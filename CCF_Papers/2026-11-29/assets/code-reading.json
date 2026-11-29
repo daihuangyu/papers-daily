@@ -1,0 +1,135 @@
+[
+  {
+    "paper": "mamba",
+    "repository": "https://github.com/state-spaces/mamba",
+    "notes": [
+      "Static review of the public module and decode kernel. MIMO uses optional TileLang for training/prefill and a CuTe decode path."
+    ],
+    "experiments_executed": false,
+    "scope": "Static review of relevant modules and configuration, not all vendored dependencies.",
+    "commit": "e9594ce1c732d97440f0332fdc43170a2294dbfa",
+    "archive_url": "https://codeload.github.com/state-spaces/mamba/tar.gz/e9594ce1c732d97440f0332fdc43170a2294dbfa",
+    "archive_sha256": "e2384aacc82612f33cae5a52929f2c7ac300cebf3d2d45a042f03befa0f3e8a6",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "46f3e7412d724fb9bedba32130b73df53625483ece8df92d29146e690434acb9"
+      },
+      {
+        "path": "mamba_ssm/modules/mamba3.py",
+        "sha256": "930c3dfa04dea8444b1c9ee8b6ac9cbbc7ef492dc5ae1f4c83051ef953eca33c"
+      },
+      {
+        "path": "mamba_ssm/ops/cute/mamba3/mamba3_step_fn.py",
+        "sha256": "5c82f3936308cfc90bb3bcdfd410c60fc80dfc3afe72c4338831341398cd7ca4"
+      }
+    ]
+  },
+  {
+    "paper": "para",
+    "repository": "https://github.com/apple-aiml-research/ml-pararnn",
+    "notes": [
+      "Read sequential, parallel CUDA and fused paths, reversed transpose-Jacobian reduction and CUDA reduction implementation."
+    ],
+    "experiments_executed": false,
+    "scope": "Static review of relevant modules and configuration, not all vendored dependencies.",
+    "commit": "513d75dade40843bb27ac4a521969997188b5459",
+    "archive_url": "https://codeload.github.com/apple-aiml-research/ml-pararnn/tar.gz/513d75dade40843bb27ac4a521969997188b5459",
+    "archive_sha256": "be3c6edadd362b95c205f0d88464ae11f67d601cdd2aa10a3b8541b8e4422f6a",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "fcd70f162b38c8cfd4f601511175ceca9e2c4dde43af782c2b5926692dfa94b5"
+      },
+      {
+        "path": "pararnn/rnn_cell/rnn_cell_application.py",
+        "sha256": "15dd34233a40862b1423bcc9b833b7163044580616daf02739722023d70346fd"
+      },
+      {
+        "path": "pararnn/csrc/parallel_reduction_kernel.h",
+        "sha256": "1d9a408516d6ffee37816576f15fea954fab6534d483582faaaeb51ef90c5b42"
+      }
+    ]
+  },
+  {
+    "paper": "bound",
+    "repository": null,
+    "notes": [
+      "No verified separate author code was located via proceedings, full PDF, authors’ institutional project or title/repository search. Appendix C specifies the experiments."
+    ],
+    "experiments_executed": false,
+    "scope": "Static review of relevant modules and configuration, not all vendored dependencies."
+  },
+  {
+    "paper": "cart",
+    "repository": "https://github.com/HazyResearch/cartridges",
+    "notes": [
+      "Reviewed trainer, cache, synthetic dialogue and tutorial configuration. Public example uses stored teacher top-k log-probabilities and full student log softmax."
+    ],
+    "experiments_executed": false,
+    "scope": "Static review of relevant modules and configuration, not all vendored dependencies.",
+    "commit": "ef34ba97a06049c34820506e2c283746284ae5f0",
+    "archive_url": "https://codeload.github.com/HazyResearch/cartridges/tar.gz/ef34ba97a06049c34820506e2c283746284ae5f0",
+    "archive_sha256": "c670d11f1f9c3fa8661087c37cafa2feb427117e327e0623e8c9e41eb8edfce5",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "98c95db6baab584368da05f32381fd3478ce8bbf788346ad69233391ca7558c4"
+      },
+      {
+        "path": "examples/arxiv/arxiv_synthesize.py",
+        "sha256": "381ee5c4bd3608aeabc912129bf48418745716c7e0fce53d0bed8f626ff36446"
+      },
+      {
+        "path": "examples/arxiv/arxiv_train.py",
+        "sha256": "f46d6ab39ef3407b23a4829d150dbab7e12c941333e6243b5595935926d05da8"
+      },
+      {
+        "path": "cartridges/synthesizers/self_study.py",
+        "sha256": "9d5054d25e1283b3d629cce91f08cf08d9d6574a1614177e650ec3486743601e"
+      },
+      {
+        "path": "cartridges/train.py",
+        "sha256": "7d063a658621b77ee2bb3f88990e0c140433fe78c159d6b54631f51b1bc3de67"
+      },
+      {
+        "path": "cartridges/cache.py",
+        "sha256": "c213e3abb744e8fa0b730dd45fed1c190a0a43897982b95df94a2f611de471d0"
+      }
+    ]
+  },
+  {
+    "paper": "flow",
+    "repository": "https://github.com/yisunlp/LongFlow",
+    "notes": [
+      "The checked entry path imports triton_kernel/attention.py, which rereads K/V in a second in-kernel pass and performs argmin afterwards. The conference PDF describes single-pass fusion; the checked code was not benchmarked."
+    ],
+    "experiments_executed": false,
+    "scope": "Static review of relevant modules and configuration, not all vendored dependencies.",
+    "commit": "89a68d30ea28857fc8e1b229544a2cc23f52a43e",
+    "archive_url": "https://codeload.github.com/yisunlp/LongFlow/tar.gz/89a68d30ea28857fc8e1b229544a2cc23f52a43e",
+    "archive_sha256": "56d0c41537288074c690478392e20328b749e25ef547f9fb55d8d2c16afe086e",
+    "files": [
+      {
+        "path": "readme.md",
+        "sha256": "aebaa4fac37b5b031e89ef2993ea420f86fdd01db1e4c17cd223f4a2db08f464"
+      },
+      {
+        "path": "generate_ours.py",
+        "sha256": "2eb0ed6bbdccd40989511a0e172cbebb1170ee4f8e1c667918ab92c49d197312"
+      },
+      {
+        "path": "models/ours.py",
+        "sha256": "7a8fe214efd4f13c9eae356c618f157424a46c6eb6e7641cbdfeca669596027f"
+      },
+      {
+        "path": "triton_kernel/attention.py",
+        "sha256": "8eefa88a474545190301e7809bd318ce3ee0825f545ebbf1e92e8a0acc68b6be"
+      },
+      {
+        "path": "triton_kernel/attention_new.py",
+        "sha256": "e50d140ecbd0bdc70447adc603a0f6da124807bf44e6b23deb3394129fe416fd"
+      }
+    ]
+  }
+]
