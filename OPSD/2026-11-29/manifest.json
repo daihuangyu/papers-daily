@@ -1,0 +1,537 @@
+{
+  "date": "2026-11-29",
+  "direction": "OPSD",
+  "topic": "多教师训练几何、黑盒反馈与证据控制",
+  "timezone": "Asia/Shanghai",
+  "window_start": "2026-10-29",
+  "window_end": "2026-11-29",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "search": {
+    "as_of_beijing": "2026-11-29T09:15:00+08:00",
+    "primary_index": "arXiv API / primary abs and PDF",
+    "arxiv_query_count": 157,
+    "terms": [
+      "on-policy distillation",
+      "on-policy self-distillation",
+      "self-distillation"
+    ],
+    "exclusions": [
+      "Previously indexed ID/title/DOI/URL",
+      "Out-of-window first release without a verified substantial revision",
+      "Unrelated or offline-only work",
+      "Workshop listing predating the window without independently confirmed in-window substantive update for SSD (2611.12016)",
+      "Fixed-cache offline final pipeline (2610.38681)",
+      "Projected teacher-guided trajectory construction followed by SFT/RL (2611.00796)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "arxiv:2611.15341",
+      "type": "paper",
+      "title": "Janus-MOPD: Tracing the Student Learning Dynamics in Multi-Teacher On-Policy Distillation",
+      "published": "2026-11-11",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-11T11:20:21+00:00",
+      "published_at_beijing": "2026-11-11T19:20:21+08:00",
+      "arxiv_id": "2611.15341",
+      "doi": "10.48550/arXiv.2611.15341",
+      "url": "https://arxiv.org/abs/2611.15341",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.15341",
+        "https://doi.org/10.48550/arXiv.2611.15341"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.15341",
+      "submission_history": "Submission history From: Zongji Yu [ view email ] [v1] Wed, 11 Nov 2026 11:20:21 UTC (14,910 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.15341v1",
+      "read_version": "v1",
+      "source_pdf_pages": 36,
+      "source_pdf_sha256": "e78ff2889632f3841526a409f01c71057fc3654edaa7e6e6c775a0f7101ab976",
+      "publication_evidence_snapshot_sha256": "02e754bf9a7623bdf1d73a342b1132bb8fa95fd521513847295d2c86c030546d",
+      "code_url": null,
+      "code_commit": null,
+      "code_status": "No dedicated author implementation verified; source lists data, settings and estimators",
+      "author_blog_url": null,
+      "figures": [
+        {
+          "file": "assets/janus-fig1.png",
+          "arxiv_id": "2611.15341",
+          "page": 1,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.101,
+            0.575,
+            0.901,
+            0.844
+          ],
+          "sha256": "b0601903a7e1727c218d4e16ad1867a77f1f650eede14f4d9afbf49163e6f886",
+          "source_url": "https://arxiv.org/pdf/2611.15341v1"
+        },
+        {
+          "file": "assets/janus-table1.png",
+          "arxiv_id": "2611.15341",
+          "page": 7,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.101,
+            0.095,
+            0.9,
+            0.417
+          ],
+          "sha256": "4945f100b2cbf88a589fe7fe77d4df24841f6d365cd2fb27b952fbc9eee6fc68",
+          "source_url": "https://arxiv.org/pdf/2611.15341v1"
+        },
+        {
+          "file": "assets/janus-fig4.png",
+          "arxiv_id": "2611.15341",
+          "page": 8,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.1,
+            0.092,
+            0.901,
+            0.384
+          ],
+          "sha256": "a105cf9bc0306369e07086231056c2ec8f9c8c9649bb9980e87ae021319a9d71",
+          "source_url": "https://arxiv.org/pdf/2611.15341v1"
+        },
+        {
+          "file": "assets/janus-fig7.png",
+          "arxiv_id": "2611.15341",
+          "page": 12,
+          "paper_figure": "Figure 7",
+          "crop_box_normalized": [
+            0.1,
+            0.095,
+            0.901,
+            0.383
+          ],
+          "sha256": "0197fe6f4c4137c2c3c3b033f9ced121dcfe962f3c1f9f0d6f8a5cd166d3b4b2",
+          "source_url": "https://arxiv.org/pdf/2611.15341v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.13249",
+      "type": "paper",
+      "title": "Domain-Routed Delta Optimization for Multi-Teacher On-Policy Distillation",
+      "published": "2026-11-09",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-09T21:21:41+00:00",
+      "published_at_beijing": "2026-11-10T05:21:41+08:00",
+      "arxiv_id": "2611.13249",
+      "doi": "10.48550/arXiv.2611.13249",
+      "url": "https://arxiv.org/abs/2611.13249",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.13249",
+        "https://doi.org/10.48550/arXiv.2611.13249"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.13249",
+      "submission_history": "Submission history From: Lin Yao [ view email ] [v1] Mon, 9 Nov 2026 21:21:41 UTC (75 KB) [v2] Thu, 12 Nov 2026 17:38:57 UTC (127 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.13249v2",
+      "read_version": "v2",
+      "source_pdf_pages": 22,
+      "source_pdf_sha256": "b63285aa44e43b1db6c4c12dc056bd9ce0cdef5d270164edab4984fe786f0beb",
+      "publication_evidence_snapshot_sha256": "3e2e039c06b94fbe052c3b4e42b9f6a096b946f748de23aa8bcd033accc70715",
+      "code_url": null,
+      "code_commit": null,
+      "code_status": "DRD training implementation and checkpoints not verified public; Appendix C lists upstream Open-MOPD revisions",
+      "author_blog_url": null,
+      "figures": [
+        {
+          "file": "assets/drd-fig1.png",
+          "arxiv_id": "2611.13249",
+          "page": 5,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.142,
+            0.116,
+            0.865,
+            0.542
+          ],
+          "sha256": "9b259389b170e78152dd91ba7c6185b099841cfe1d33f921054ae036804d1dce",
+          "source_url": "https://arxiv.org/pdf/2611.13249v2"
+        },
+        {
+          "file": "assets/drd-table2.png",
+          "arxiv_id": "2611.13249",
+          "page": 7,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.142,
+            0.12,
+            0.859,
+            0.374
+          ],
+          "sha256": "cecc2913d041c35db091d10654eebb7b1da33bceb23cd6ba6996f931e793ab0f",
+          "source_url": "https://arxiv.org/pdf/2611.13249v2"
+        },
+        {
+          "file": "assets/drd-fig2.png",
+          "arxiv_id": "2611.13249",
+          "page": 10,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.141,
+            0.107,
+            0.862,
+            0.382
+          ],
+          "sha256": "9fc175ffd2f9394d1730c5567444a9fe5664449716c7e1a8192109919a6d57f3",
+          "source_url": "https://arxiv.org/pdf/2611.13249v2"
+        },
+        {
+          "file": "assets/drd-table3.png",
+          "arxiv_id": "2611.13249",
+          "page": 8,
+          "paper_figure": "Table 3",
+          "crop_box_normalized": [
+            0.142,
+            0.12,
+            0.86,
+            0.463
+          ],
+          "sha256": "3f0149596d2ded78eadf4a22e448ad09f0e136216e9ea97ab5b991ea6ecc6694",
+          "source_url": "https://arxiv.org/pdf/2611.13249v2"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.06542",
+      "type": "paper",
+      "title": "EvoOPD: Evolving Privileged Information Strategies for Black-Box On-Policy Distillation",
+      "published": "2026-11-04",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-04T14:11:19+00:00",
+      "published_at_beijing": "2026-11-04T22:11:19+08:00",
+      "arxiv_id": "2611.06542",
+      "doi": "10.48550/arXiv.2611.06542",
+      "url": "https://arxiv.org/abs/2611.06542",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.06542",
+        "https://doi.org/10.48550/arXiv.2611.06542"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.06542",
+      "submission_history": "Submission history From: Ximo Zhu [ view email ] [v1] Wed, 4 Nov 2026 14:11:19 UTC (951 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.06542v1",
+      "read_version": "v1",
+      "source_pdf_pages": 26,
+      "source_pdf_sha256": "21d6c666ab5690202b44df435cbd0691797e11b5fcc63291a5e86112ebbf7e77",
+      "publication_evidence_snapshot_sha256": "9826e5ecd33064af9763357caa0a0f123aa57d17fbce3285cb4dddab70fe3677",
+      "code_url": null,
+      "code_commit": null,
+      "code_status": "No dedicated author training implementation verified; full loop, templates and recorded usage disclosed",
+      "author_blog_url": null,
+      "figures": [
+        {
+          "file": "assets/evo-fig2.png",
+          "arxiv_id": "2611.06542",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.169,
+            0.095,
+            0.829,
+            0.339
+          ],
+          "sha256": "63658b3623e9b65768d3941a2e8cd7a45f4248068a322725e18a5fe7e57d85bd",
+          "source_url": "https://arxiv.org/pdf/2611.06542v1"
+        },
+        {
+          "file": "assets/evo-table1.png",
+          "arxiv_id": "2611.06542",
+          "page": 5,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.171,
+            0.107,
+            0.831,
+            0.506
+          ],
+          "sha256": "e2a5a4ed7381884dcb8652db377b9628ee913a6df563662c5c04ad947f7078ac",
+          "source_url": "https://arxiv.org/pdf/2611.06542v1"
+        },
+        {
+          "file": "assets/evo-table2.png",
+          "arxiv_id": "2611.06542",
+          "page": 6,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.171,
+            0.107,
+            0.831,
+            0.506
+          ],
+          "sha256": "c340895bc1195920fffc06ed43229b360331a6573a35923e472b1c58b9bf7400",
+          "source_url": "https://arxiv.org/pdf/2611.06542v1"
+        },
+        {
+          "file": "assets/evo-fig3.png",
+          "arxiv_id": "2611.06542",
+          "page": 8,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.17,
+            0.09,
+            0.829,
+            0.27
+          ],
+          "sha256": "85729439a742ae550da9b24a82411a4e38b362cbd7125bfcdfe236dd64b46401",
+          "source_url": "https://arxiv.org/pdf/2611.06542v1"
+        },
+        {
+          "file": "assets/evo-table3-4.png",
+          "arxiv_id": "2611.06542",
+          "page": 7,
+          "paper_figure": "Tables 3–4",
+          "crop_box_normalized": [
+            0.171,
+            0.098,
+            0.83,
+            0.281
+          ],
+          "sha256": "71baf77243cc83240884b45d0b152ff058ba0a39d152417c4ca10e2ba8b9338b",
+          "source_url": "https://arxiv.org/pdf/2611.06542v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.01967",
+      "type": "paper",
+      "title": "Better Answers, Weaker Evidence Control: Evidence Bypass in On-Policy Distillation",
+      "published": "2026-11-01",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-01T15:05:28+00:00",
+      "published_at_beijing": "2026-11-01T23:05:28+08:00",
+      "arxiv_id": "2611.01967",
+      "doi": "10.48550/arXiv.2611.01967",
+      "url": "https://arxiv.org/abs/2611.01967",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.01967",
+        "https://doi.org/10.48550/arXiv.2611.01967"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.01967",
+      "submission_history": "Submission history From: Ruoran Xu [ view email ] [v1] Sun, 1 Nov 2026 15:05:28 UTC (2,107 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.01967v1",
+      "read_version": "v1",
+      "source_pdf_pages": 18,
+      "source_pdf_sha256": "9e67856bbca6dd5906a8623a4a0d6baf45e7f8bbfae56833128021891c7cc2b8",
+      "publication_evidence_snapshot_sha256": "b7f885f1671a0f3303f1980c36ff4738547268247f001b75c16c0e21fd1d8d8c",
+      "code_url": "https://github.com/RuoranXu/EP-OPD",
+      "code_commit": "adec8f823d23216b17a07f050828a7ac2bab188e",
+      "code_status": "Verified author data, paired training, teacher scoring, and evaluation entry points; no experiment rerun",
+      "author_blog_url": null,
+      "figures": [
+        {
+          "file": "assets/ep-fig2.png",
+          "arxiv_id": "2611.01967",
+          "page": 6,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.115,
+            0.076,
+            0.888,
+            0.254
+          ],
+          "sha256": "caeeb420c586b3f515ac036ecbe3572fa2aaa096e3cef6747df9bb640b9180a8",
+          "source_url": "https://arxiv.org/pdf/2611.01967v1"
+        },
+        {
+          "file": "assets/ep-table1.png",
+          "arxiv_id": "2611.01967",
+          "page": 4,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.116,
+            0.078,
+            0.89,
+            0.222
+          ],
+          "sha256": "c977ddd226e890f1c33c9300dd307a904b5f4605a299d29f7a44e61ed1a4cd0d",
+          "source_url": "https://arxiv.org/pdf/2611.01967v1"
+        },
+        {
+          "file": "assets/ep-fig3.png",
+          "arxiv_id": "2611.01967",
+          "page": 7,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.115,
+            0.078,
+            0.89,
+            0.28
+          ],
+          "sha256": "a7b7cb9188d20cd565b140a2d601553631f185c806f705ffe5706a378f897ba0",
+          "source_url": "https://arxiv.org/pdf/2611.01967v1"
+        },
+        {
+          "file": "assets/ep-table6.png",
+          "arxiv_id": "2611.01967",
+          "page": 17,
+          "paper_figure": "Table 6",
+          "crop_box_normalized": [
+            0.114,
+            0.079,
+            0.889,
+            0.215
+          ],
+          "sha256": "81249fdaa1b1de28cb8d25169fadf7ab6cfbf4528d8549d44fe4de5759235ce6",
+          "source_url": "https://arxiv.org/pdf/2611.01967v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.03272",
+      "type": "paper",
+      "title": "Diverse-Teacher On-Policy Distillation for Generative Recommendation",
+      "published": "2026-11-02",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-02T15:14:16+00:00",
+      "published_at_beijing": "2026-11-02T23:14:16+08:00",
+      "arxiv_id": "2611.03272",
+      "doi": "10.48550/arXiv.2611.03272",
+      "url": "https://arxiv.org/abs/2611.03272",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.03272",
+        "https://doi.org/10.48550/arXiv.2611.03272"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.03272",
+      "submission_history": "Submission history From: Zhipeng Yi [ view email ] [v1] Mon, 2 Nov 2026 15:14:16 UTC (854 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.03272v1",
+      "read_version": "v1",
+      "source_pdf_pages": 12,
+      "source_pdf_sha256": "0bb5359d36717513559e8d3a5e245b9a2b1c25233f0b1ee7e05c10f23dbca65e",
+      "publication_evidence_snapshot_sha256": "b1961b4e1cfcd5c382d877baa23610728ac867acee8346792e25978372162de4",
+      "code_url": null,
+      "code_commit": null,
+      "code_status": "No dedicated author implementation verified; three public datasets and model recipe disclosed",
+      "author_blog_url": null,
+      "figures": [
+        {
+          "file": "assets/hero-fig2.png",
+          "arxiv_id": "2611.03272",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.08,
+            0.056,
+            0.924,
+            0.398
+          ],
+          "sha256": "fc2b9f25bc5653aef53481bf68538e7d8d8e59880ba87b41b8e2eafccb247feb",
+          "source_url": "https://arxiv.org/pdf/2611.03272v1"
+        },
+        {
+          "file": "assets/hero-table1.png",
+          "arxiv_id": "2611.03272",
+          "page": 6,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.079,
+            0.059,
+            0.922,
+            0.366
+          ],
+          "sha256": "e0fe470e7c445f652bf9253d8e1d7e6dc9567f9c9109ab2bf467573df26f60b9",
+          "source_url": "https://arxiv.org/pdf/2611.03272v1"
+        },
+        {
+          "file": "assets/hero-fig6.png",
+          "arxiv_id": "2611.03272",
+          "page": 7,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.511,
+            0.676,
+            0.924,
+            0.828
+          ],
+          "sha256": "5d58b95339607e6e190012301e8628742f5b1401493fa695ba5d2d7fe26adef9",
+          "source_url": "https://arxiv.org/pdf/2611.03272v1"
+        },
+        {
+          "file": "assets/hero-fig8.png",
+          "arxiv_id": "2611.03272",
+          "page": 8,
+          "paper_figure": "Figure 8",
+          "crop_box_normalized": [
+            0.507,
+            0.052,
+            0.92,
+            0.133
+          ],
+          "sha256": "4c044a9e3ba005efddd43fc0ea9a7bcc33cbc30ad18f07e100667326670c09df",
+          "source_url": "https://arxiv.org/pdf/2611.03272v1"
+        }
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://arxiv.org/abs/2306.13649",
+    "https://thinkingmachines.ai/blog/on-policy-distillation/",
+    "https://huggingface.co/docs/trl/distillation_trainer",
+    "https://huggingface.co/docs/trl/grpo_trainer",
+    "https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html",
+    "https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html",
+    "https://docs.pytorch.org/docs/stable/generated/torch.optim.AdamW.html",
+    "https://ruoranxu.github.io/",
+    "https://github.com/BytedTsinghua-SIA/Open-MOPD"
+  ],
+  "review": {
+    "pages": 18,
+    "prose_code_table_fragments_checked": 276,
+    "original_figures_and_tables": 21,
+    "original_image_pixels_matched": 21,
+    "unique_formulas": 147,
+    "math_occurrences": 166,
+    "display_formula_occurrences": 12,
+    "embedded_cjk_fonts": [
+      "/AAAAAA+STSongti-TC-Bold",
+      "/AAAAAB+STSongti-TC-Bold",
+      "/AAAAAC+STSongti-TC-Bold",
+      "/AAAAAD+STSongti-TC-Bold"
+    ],
+    "quick_read_link_destination_pages": [
+      1,
+      5,
+      8,
+      12,
+      15
+    ],
+    "page_bounds_checked": true,
+    "all_pages_rendered": true,
+    "page_renderer": "PDFium",
+    "markdown_sha256": "7c19bcc32b57b9a3309046964169f9418592bdd85279b59936aba3dfdf57b663",
+    "pdf_sha256": "34b14c54b2796701aa1438d76d4e5956c84224687876127656b0f654e9159e42"
+  },
+  "artifact_sha256": {
+    "assets/QA.md": "51a1805b55d7d5ab98895767cab2909a7c0b24c32588f4bee3766a1dc62e7166",
+    "assets/SOURCES.md": "656deb4045ed0e8ce40b7488d0504f93bec579edec6ce7b3206ae3bfe7e85919",
+    "assets/drd-fig1.png": "9b259389b170e78152dd91ba7c6185b099841cfe1d33f921054ae036804d1dce",
+    "assets/drd-fig2.png": "9fc175ffd2f9394d1730c5567444a9fe5664449716c7e1a8192109919a6d57f3",
+    "assets/drd-table2.png": "cecc2913d041c35db091d10654eebb7b1da33bceb23cd6ba6996f931e793ab0f",
+    "assets/drd-table3.png": "3f0149596d2ded78eadf4a22e448ad09f0e136216e9ea97ab5b991ea6ecc6694",
+    "assets/ep-fig2.png": "caeeb420c586b3f515ac036ecbe3572fa2aaa096e3cef6747df9bb640b9180a8",
+    "assets/ep-fig3.png": "a7b7cb9188d20cd565b140a2d601553631f185c806f705ffe5706a378f897ba0",
+    "assets/ep-table1.png": "c977ddd226e890f1c33c9300dd307a904b5f4605a299d29f7a44e61ed1a4cd0d",
+    "assets/ep-table6.png": "81249fdaa1b1de28cb8d25169fadf7ab6cfbf4528d8549d44fe4de5759235ce6",
+    "assets/evo-fig2.png": "63658b3623e9b65768d3941a2e8cd7a45f4248068a322725e18a5fe7e57d85bd",
+    "assets/evo-fig3.png": "85729439a742ae550da9b24a82411a4e38b362cbd7125bfcdfe236dd64b46401",
+    "assets/evo-table1.png": "e2a5a4ed7381884dcb8652db377b9628ee913a6df563662c5c04ad947f7078ac",
+    "assets/evo-table2.png": "c340895bc1195920fffc06ed43229b360331a6573a35923e472b1c58b9bf7400",
+    "assets/evo-table3-4.png": "71baf77243cc83240884b45d0b152ff058ba0a39d152417c4ca10e2ba8b9338b",
+    "assets/hero-fig2.png": "fc2b9f25bc5653aef53481bf68538e7d8d8e59880ba87b41b8e2eafccb247feb",
+    "assets/hero-fig6.png": "5d58b95339607e6e190012301e8628742f5b1401493fa695ba5d2d7fe26adef9",
+    "assets/hero-fig8.png": "4c044a9e3ba005efddd43fc0ea9a7bcc33cbc30ad18f07e100667326670c09df",
+    "assets/hero-table1.png": "e0fe470e7c445f652bf9253d8e1d7e6dc9567f9c9109ab2bf467573df26f60b9",
+    "assets/janus-fig1.png": "b0601903a7e1727c218d4e16ad1867a77f1f650eede14f4d9afbf49163e6f886",
+    "assets/janus-fig4.png": "a105cf9bc0306369e07086231056c2ec8f9c8c9649bb9980e87ae021319a9d71",
+    "assets/janus-fig7.png": "0197fe6f4c4137c2c3c3b033f9ced121dcfe962f3c1f9f0d6f8a5cd166d3b4b2",
+    "assets/janus-table1.png": "4945f100b2cbf88a589fe7fe77d4df24841f6d365cd2fb27b952fbc9eee6fc68",
+    "assets/math-manifest.json": "dbe4888de9f99cdda4b67fb4d7174df32df2e6da8817ed0a9144c9292e15f914",
+    "assets/render_report.py": "c29639b4789922ffc7b14a5a8f62ed4bfb7553e19047698070f4eaa3f1270d1e",
+    "report.md": "7c19bcc32b57b9a3309046964169f9418592bdd85279b59936aba3dfdf57b663",
+    "report.pdf": "34b14c54b2796701aa1438d76d4e5956c84224687876127656b0f654e9159e42"
+  }
+}

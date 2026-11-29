@@ -9,7 +9,7 @@
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-11-28 | 低秩训练、专家路由与动态采样 | [Markdown](CCF_Papers/2026-11-28/report.md) · [PDF](CCF_Papers/2026-11-28/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
-| [OPD / OPSD](OPSD/README.md) | 2026-11-28 | 教师接管、遮罩自蒸馏与算力对照 | [Markdown](OPSD/2026-11-28/report.md) · [PDF](OPSD/2026-11-28/report.pdf) | [按月浏览](OPSD/archive/README.md) |
+| [OPD / OPSD](OPSD/README.md) | 2026-11-29 | 多教师训练几何、黑盒反馈与证据控制 | [Markdown](OPSD/2026-11-29/report.md) · [PDF](OPSD/2026-11-29/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-11-29 | 跨模态搜索、描述式蒸馏、递推视频状态、时间检索与音画最优传输 | [Markdown](VLM/2026-11-29/report.md) · [PDF](VLM/2026-11-29/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
