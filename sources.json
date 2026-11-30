@@ -2,6 +2,535 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2611.04943",
+      "type": "paper",
+      "arxiv_id": "2611.04943",
+      "doi": "10.48550/arXiv.2611.04943",
+      "title": "Learning Where to Look: Observation Policy Optimization for Thinking with Images",
+      "published": "2026-11-03",
+      "url": "https://arxiv.org/abs/2611.04943",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.04943",
+        "https://doi.org/10.48550/arXiv.2611.04943"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.04943",
+      "pdf_url": "https://arxiv.org/pdf/2611.04943v1",
+      "read_version": "v1",
+      "code_url": "https://github.com/Yann0122/Observation-Policy-Optimization",
+      "project_url": null,
+      "code_verification": "Official README blob 1f0f71eab2e1351ad4c41e7ad1ce5d05e7fbef81. Model and DeepEyes dataset linked. Training and evaluation code marked coming soon.",
+      "pdf_sha256": "fcb8ebd730ced487e3c3590f890838bc9a38948aaa604d84b36aa3ffab937084",
+      "figures": [
+        {
+          "file": "assets/opo-method.png",
+          "paper_figure": "Figure 2",
+          "page": 5,
+          "crop_normalized": [
+            0.169,
+            0.089,
+            0.833,
+            0.304
+          ],
+          "size": [
+            1232,
+            516
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.04943v1",
+          "png_sha256": "6c604251e9b3ee797d482d2c8e596b89f0e59b02d745f68be86fcdf4da81ab1a"
+        },
+        {
+          "file": "assets/opo-results.png",
+          "paper_figure": "Table 1",
+          "page": 8,
+          "crop_normalized": [
+            0.169,
+            0.093,
+            0.833,
+            0.559
+          ],
+          "size": [
+            1232,
+            1119
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.04943v1",
+          "png_sha256": "cdcdbe933010725908be765716e28359ea996a0e371bfbe411b1dd741f519507"
+        },
+        {
+          "file": "assets/opo-controlled.png",
+          "paper_figure": "Table 2",
+          "page": 9,
+          "crop_normalized": [
+            0.169,
+            0.092,
+            0.833,
+            0.335
+          ],
+          "size": [
+            1232,
+            583
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.04943v1",
+          "png_sha256": "d19eb84d34bc41a3b657082b17501f33c0a971ffec5e379303f3771c292c3aa5"
+        },
+        {
+          "file": "assets/opo-ablate.png",
+          "paper_figure": "Table 3",
+          "page": 10,
+          "crop_normalized": [
+            0.505,
+            0.221,
+            0.833,
+            0.48
+          ],
+          "size": [
+            608,
+            622
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.04943v1",
+          "png_sha256": "614bc76c67b73956f9a2029706b38bb22117e8831900bd54b382c6f675c08e15"
+        }
+      ],
+      "folder": "VLM/2026-11-30",
+      "aliases": [
+        "arxiv:2611.04943",
+        "doi:10.48550/arxiv.2611.04943",
+        "id:arxiv:2611.04943",
+        "title:learningwheretolookobservationpolicyoptimizationforthinkingwithimages",
+        "url:https://arxiv.org/abs/2611.04943",
+        "url:https://doi.org/10.48550/arxiv.2611.04943"
+      ]
+    },
+    {
+      "id": "arxiv:2611.26954",
+      "type": "paper",
+      "arxiv_id": "2611.26954",
+      "doi": "10.48550/arXiv.2611.26954",
+      "title": "Learning Video Foresight Reasoning from Unlabeled Videos via On-Policy Self-Distillation",
+      "published": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.26954",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.26954",
+        "https://doi.org/10.48550/arXiv.2611.26954"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.26954",
+      "pdf_url": "https://arxiv.org/pdf/2611.26954v1",
+      "read_version": "v1",
+      "code_url": "https://github.com/Jingchensun/future-opsd",
+      "project_url": "https://jingchensun.github.io/future-opsd/",
+      "code_verification": "Official README blob 1eb28b603b3e597d62bd6b4ac1e44f272d07bdd1. Training, evaluation, data preparation and four selected released checkpoints documented. Checked README, did not rerun.",
+      "pdf_sha256": "669b3edd1c49ee9c4e12e86967bfc938041375c4de087fac1bebe302ea28068a",
+      "figures": [
+        {
+          "file": "assets/future-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.096,
+            0.089,
+            0.905,
+            0.393
+          ],
+          "size": [
+            1501,
+            729
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.26954v1",
+          "png_sha256": "1f82f2715bcd97af7e64978a0108e30bc51617b3255e93a3570d6b147d93afe8"
+        },
+        {
+          "file": "assets/future-results.png",
+          "paper_figure": "Tables 1–2",
+          "page": 5,
+          "crop_normalized": [
+            0.096,
+            0.089,
+            0.905,
+            0.605
+          ],
+          "size": [
+            1501,
+            1238
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.26954v1",
+          "png_sha256": "f3e0034df3d5de19017df4c5831a2b2195e3cf902deff91095a0f5629c418458"
+        },
+        {
+          "file": "assets/future-case.png",
+          "paper_figure": "Figure 4",
+          "page": 7,
+          "crop_normalized": [
+            0.096,
+            0.088,
+            0.905,
+            0.538
+          ],
+          "size": [
+            1501,
+            1080
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.26954v1",
+          "png_sha256": "1e1984fb332bf4842f6f5e3ce17b4b41855763d625115b634c30efa543971ffd"
+        },
+        {
+          "file": "assets/future-lambda.png",
+          "paper_figure": "Figure 5",
+          "page": 8,
+          "crop_normalized": [
+            0.097,
+            0.365,
+            0.498,
+            0.607
+          ],
+          "size": [
+            744,
+            581
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.26954v1",
+          "png_sha256": "1edeb8a671feed7c11ad10cc2ab0607b26137b3c590ffe25e190a7ac067bb465"
+        },
+        {
+          "file": "assets/future-cost.png",
+          "paper_figure": "Table 6",
+          "page": 8,
+          "crop_normalized": [
+            0.505,
+            0.365,
+            0.906,
+            0.565
+          ],
+          "size": [
+            744,
+            480
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.26954v1",
+          "png_sha256": "d1b825169d2db00bc312bee8aedb1a111d613f23d8622e198178b173f71cc9b0"
+        }
+      ],
+      "folder": "VLM/2026-11-30",
+      "aliases": [
+        "arxiv:2611.26954",
+        "doi:10.48550/arxiv.2611.26954",
+        "id:arxiv:2611.26954",
+        "title:learningvideoforesightreasoningfromunlabeledvideosviaonpolicyselfdistillation",
+        "url:https://arxiv.org/abs/2611.26954",
+        "url:https://doi.org/10.48550/arxiv.2611.26954"
+      ]
+    },
+    {
+      "id": "arxiv:2611.33452",
+      "type": "paper",
+      "arxiv_id": "2611.33452",
+      "doi": "10.48550/arXiv.2611.33452",
+      "title": "HumblePRM: Improving VLM Abstention in Ambiguous Situations through Process Reward Modeling",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.33452",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.33452",
+        "https://doi.org/10.48550/arXiv.2611.33452"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.33452",
+      "pdf_url": "https://arxiv.org/pdf/2611.33452v1",
+      "read_version": "v1",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Pinned paper page 2 links the authors’ Hugging Face reward model and annotated dataset. The public web tool could not read these links; no paper-specific training code, policy weights, or data files independently read.",
+      "pdf_sha256": "456d300518a1998d30fa92e331a4313854235b58294a005f34d7ad383c3a1b6f",
+      "figures": [
+        {
+          "file": "assets/humble-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.169,
+            0.389,
+            0.843,
+            0.714
+          ],
+          "size": [
+            1251,
+            780
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.33452v1",
+          "png_sha256": "5211ed670375c0e0cb465853a35f6c131e477571f3cd4a50e6c045f04ef7a5a1"
+        },
+        {
+          "file": "assets/humble-data.png",
+          "paper_figure": "Table 1",
+          "page": 4,
+          "crop_normalized": [
+            0.168,
+            0.269,
+            0.834,
+            0.493
+          ],
+          "size": [
+            1235,
+            537
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.33452v1",
+          "png_sha256": "adae786132ec1716fcac28f360a23693f6cc50758ac6c55ccadf03236658a300"
+        },
+        {
+          "file": "assets/humble-results.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.169,
+            0.096,
+            0.834,
+            0.234
+          ],
+          "size": [
+            1234,
+            332
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.33452v1",
+          "png_sha256": "7b20e94d73a71aa2cc6b5d691cdfe2405f058d0af9a86bf89186c8c8a068e48d"
+        },
+        {
+          "file": "assets/humble-gemma.png",
+          "paper_figure": "Table 3",
+          "page": 7,
+          "crop_normalized": [
+            0.169,
+            0.695,
+            0.834,
+            0.819
+          ],
+          "size": [
+            1234,
+            298
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.33452v1",
+          "png_sha256": "b9bd8bc263eb5f417812999ff699e09fab71a0838cd4436413d1ac4c9d3b2648"
+        },
+        {
+          "file": "assets/humble-ablate.png",
+          "paper_figure": "Table 4",
+          "page": 8,
+          "crop_normalized": [
+            0.169,
+            0.134,
+            0.834,
+            0.322
+          ],
+          "size": [
+            1234,
+            451
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.33452v1",
+          "png_sha256": "000b41f94b0325c6ba52d47f51d0b561960d80fc275360794cc14e0db7569896"
+        }
+      ],
+      "folder": "VLM/2026-11-30",
+      "aliases": [
+        "arxiv:2611.33452",
+        "doi:10.48550/arxiv.2611.33452",
+        "id:arxiv:2611.33452",
+        "title:humbleprmimprovingvlmabstentioninambiguoussituationsthroughprocessrewardmodeling",
+        "url:https://arxiv.org/abs/2611.33452",
+        "url:https://doi.org/10.48550/arxiv.2611.33452"
+      ]
+    },
+    {
+      "id": "arxiv:2611.33437",
+      "type": "paper",
+      "arxiv_id": "2611.33437",
+      "doi": "10.48550/arXiv.2611.33437",
+      "title": "ViCARD: Visual Credit Assignment with Reward-Gated Distillation for Multimodal Reasoning",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.33437",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.33437",
+        "https://doi.org/10.48550/arXiv.2611.33437"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.33437",
+      "pdf_url": "https://arxiv.org/pdf/2611.33437v1",
+      "read_version": "v1",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Official ViCARD implementation or weights not verified from exact-title search and pinned paper. Vision-OPD repository is a separate baseline resource.",
+      "pdf_sha256": "f5cbdedb143e3d94051c83fab20eeee7e938adf8cc4641fd74ac113406c71d4a",
+      "figures": [
+        {
+          "file": "assets/vicard-audit.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.094,
+            0.089,
+            0.905,
+            0.367
+          ],
+          "size": [
+            1505,
+            667
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.33437v1",
+          "png_sha256": "67dbcbbe23eb62d936216c8d6d713dcec9d80b42e1e11517e605b44471ce96d5"
+        },
+        {
+          "file": "assets/vicard-method.png",
+          "paper_figure": "Figure 4",
+          "page": 6,
+          "crop_normalized": [
+            0.094,
+            0.09,
+            0.905,
+            0.356
+          ],
+          "size": [
+            1505,
+            638
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.33437v1",
+          "png_sha256": "4fa227a50b73a39cf40d618086c1894d8c160d79cad8c556601cdf728adb2a1e"
+        },
+        {
+          "file": "assets/vicard-results.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.094,
+            0.089,
+            0.905,
+            0.554
+          ],
+          "size": [
+            1505,
+            1116
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.33437v1",
+          "png_sha256": "d4c9480b0fd4e3aeacbee9d908d9473def7d00a1cdbeb1d3f22625067a9073d4"
+        },
+        {
+          "file": "assets/vicard-config.png",
+          "paper_figure": "Table 4",
+          "page": 15,
+          "crop_normalized": [
+            0.094,
+            0.089,
+            0.905,
+            0.419
+          ],
+          "size": [
+            1505,
+            792
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.33437v1",
+          "png_sha256": "34bc396ca20f4276ba841ca9072005a52552644da30a12c37535c4e2c677492b"
+        }
+      ],
+      "folder": "VLM/2026-11-30",
+      "aliases": [
+        "arxiv:2611.33437",
+        "doi:10.48550/arxiv.2611.33437",
+        "id:arxiv:2611.33437",
+        "title:vicardvisualcreditassignmentwithrewardgateddistillationformultimodalreasoning",
+        "url:https://arxiv.org/abs/2611.33437",
+        "url:https://doi.org/10.48550/arxiv.2611.33437"
+      ]
+    },
+    {
+      "id": "arxiv:2611.30165",
+      "type": "paper",
+      "arxiv_id": "2611.30165",
+      "doi": "10.48550/arXiv.2611.30165",
+      "title": "Multimodal View Training: Learning More Through Different Modalities",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.30165",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.30165",
+        "https://doi.org/10.48550/arXiv.2611.30165"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.30165",
+      "pdf_url": "https://arxiv.org/pdf/2611.30165v1",
+      "read_version": "v1",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "No official MVT implementation or trained weights verified. Original appendix links to third-party rendering dependencies and task data; Qwen3-Omni repository supplies the base model.",
+      "pdf_sha256": "51f80512a5b0ea7bb69c4cc2331c9ac30a199af4b080a0c9a848c36ad1cf5ee4",
+      "figures": [
+        {
+          "file": "assets/mvt-method.png",
+          "paper_figure": "Figure 1",
+          "page": 1,
+          "crop_normalized": [
+            0.508,
+            0.324,
+            0.91,
+            0.529
+          ],
+          "size": [
+            746,
+            492
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.30165v1",
+          "png_sha256": "a6dc6d5d2421937935df26e6ffc3f6e0c8dafa4f07137f6f94b9303c98f17e6b"
+        },
+        {
+          "file": "assets/mvt-results.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.091,
+            0.089,
+            0.913,
+            0.397
+          ],
+          "size": [
+            1525,
+            739
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.30165v1",
+          "png_sha256": "32ea1c3fcef0878a48c0569b80b533472cd01df17a34d937419576d7c6a5a1e1"
+        },
+        {
+          "file": "assets/mvt-connectors.png",
+          "paper_figure": "Table 3",
+          "page": 7,
+          "crop_normalized": [
+            0.091,
+            0.085,
+            0.913,
+            0.372
+          ],
+          "size": [
+            1525,
+            689
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.30165v1",
+          "png_sha256": "e7b930d891a6f1506c1efd92158203410ed03c5b76e954030bb812b4c492648a"
+        },
+        {
+          "file": "assets/mvt-diagnostic.png",
+          "paper_figure": "Figure 3",
+          "page": 7,
+          "crop_normalized": [
+            0.091,
+            0.373,
+            0.913,
+            0.588
+          ],
+          "size": [
+            1525,
+            516
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.30165v1",
+          "png_sha256": "09ac760650afc7c0118b3bbbc20ba54b1bb1b559a5f354c8ca782c5dd2034908"
+        }
+      ],
+      "folder": "VLM/2026-11-30",
+      "aliases": [
+        "arxiv:2611.30165",
+        "doi:10.48550/arxiv.2611.30165",
+        "id:arxiv:2611.30165",
+        "title:multimodalviewtraininglearningmorethroughdifferentmodalities",
+        "url:https://arxiv.org/abs/2611.30165",
+        "url:https://doi.org/10.48550/arxiv.2611.30165"
+      ]
+    },
+    {
       "id": "arxiv:2611.06131",
       "type": "paper",
       "arxiv_id": "2611.06131",
@@ -22597,6 +23126,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2611.04943": "VLM/2026-11-30",
+    "doi:10.48550/arxiv.2611.04943": "VLM/2026-11-30",
+    "id:arxiv:2611.04943": "VLM/2026-11-30",
+    "title:learningwheretolookobservationpolicyoptimizationforthinkingwithimages": "VLM/2026-11-30",
+    "url:https://arxiv.org/abs/2611.04943": "VLM/2026-11-30",
+    "url:https://doi.org/10.48550/arxiv.2611.04943": "VLM/2026-11-30",
+    "arxiv:2611.26954": "VLM/2026-11-30",
+    "doi:10.48550/arxiv.2611.26954": "VLM/2026-11-30",
+    "id:arxiv:2611.26954": "VLM/2026-11-30",
+    "title:learningvideoforesightreasoningfromunlabeledvideosviaonpolicyselfdistillation": "VLM/2026-11-30",
+    "url:https://arxiv.org/abs/2611.26954": "VLM/2026-11-30",
+    "url:https://doi.org/10.48550/arxiv.2611.26954": "VLM/2026-11-30",
+    "arxiv:2611.33452": "VLM/2026-11-30",
+    "doi:10.48550/arxiv.2611.33452": "VLM/2026-11-30",
+    "id:arxiv:2611.33452": "VLM/2026-11-30",
+    "title:humbleprmimprovingvlmabstentioninambiguoussituationsthroughprocessrewardmodeling": "VLM/2026-11-30",
+    "url:https://arxiv.org/abs/2611.33452": "VLM/2026-11-30",
+    "url:https://doi.org/10.48550/arxiv.2611.33452": "VLM/2026-11-30",
+    "arxiv:2611.33437": "VLM/2026-11-30",
+    "doi:10.48550/arxiv.2611.33437": "VLM/2026-11-30",
+    "id:arxiv:2611.33437": "VLM/2026-11-30",
+    "title:vicardvisualcreditassignmentwithrewardgateddistillationformultimodalreasoning": "VLM/2026-11-30",
+    "url:https://arxiv.org/abs/2611.33437": "VLM/2026-11-30",
+    "url:https://doi.org/10.48550/arxiv.2611.33437": "VLM/2026-11-30",
+    "arxiv:2611.30165": "VLM/2026-11-30",
+    "doi:10.48550/arxiv.2611.30165": "VLM/2026-11-30",
+    "id:arxiv:2611.30165": "VLM/2026-11-30",
+    "title:multimodalviewtraininglearningmorethroughdifferentmodalities": "VLM/2026-11-30",
+    "url:https://arxiv.org/abs/2611.30165": "VLM/2026-11-30",
+    "url:https://doi.org/10.48550/arxiv.2611.30165": "VLM/2026-11-30",
     "arxiv:2611.06131": "VLM/2026-11-29",
     "doi:10.48550/arxiv.2611.06131": "VLM/2026-11-29",
     "id:arxiv:2611.06131": "VLM/2026-11-29",
