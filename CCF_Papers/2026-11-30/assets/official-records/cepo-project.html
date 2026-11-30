@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>Xiangqi (Shawn) Wang — PhD Student at Notre Dame</title>
+  <meta name="description" content="Xiangqi (Shawn) Wang is a PhD student in Computer Science and Engineering at the University of Notre Dame, researching continual learning for language models.">
+  <link rel="canonical" href="https://xiangqiwang77.github.io/">
+  <meta property="og:type" content="website"><meta property="og:title" content="Xiangqi Wang — PhD Student at Notre Dame">
+  <meta property="og:description" content="First-author research in continual learning, reliable reasoning, and alignment. University of Notre Dame.">
+  <meta property="og:url" content="https://xiangqiwang77.github.io/"><meta property="og:image" content="https://xiangqiwang77.github.io/assets/social-card.png"><meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/design.css">
+  <script src="assets/main.js" defer></script>
+</head>
+<body class="home-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><a class="wordmark" href="#" aria-label="Xiangqi Wang, home">Xiangqi Wang</a><nav class="nav-links" aria-label="Main navigation"><a href="#research">Research</a><a href="#publications">First-author papers</a><a href="#experience">Experience</a><a href="collaborations/">Collaborations</a></nav><a class="header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></header>
+  <main id="main">
+
+    <section class="research-section" aria-labelledby="profile-title"><div class="section">
+      <div class="profile-intro" id="about"><img class="profile-portrait" src="assets/portrait.png" width="919" height="1111" alt="Xiangqi Wang" fetchpriority="high"><div class="profile-copy"><h1 id="profile-title">Xiangqi (Shawn) Wang</h1><p class="profile-bio">I am a PhD student in Computer Science and Engineering at the University of Notre Dame, advised by Prof. <a href="https://scholar.google.com/citations?user=BhRJe4wAAAAJ" target="_blank" rel="noopener noreferrer">Xiangliang Zhang</a>. My research focuses on continual learning for language models.</p><div class="profile-links"><a href="assets/xiangqi-wang-cv.pdf" target="_blank" rel="noopener">CV ↗</a><a href="https://scholar.google.com/citations?user=7jBSnlgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a><a href="https://github.com/XiangqiWang77" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="mailto:xwang76@nd.edu">Email ↗</a></div></div></div>
+      <div class="research-intro" id="research"><h2 id="research-title">Continual learning for language models</h2><p class="research-abstract">Language models must adapt to new experience without losing reliable reasoning or aligned behavior. My research studies this problem through test-time training, reinforcement learning, self-distillation, and preference optimization: how to select reasoning actions, enable adaptation, assess reasoning quality, limit behavioral drift, and balance competing objectives in human–model interaction.</p></div>
+      <div class="framework-heading"><h3>A sequential learning perspective</h3><p>The schematic below relates action selection and learning gains to future learning value, subject to a constraint on protected utility.</p></div>
+      <figure class="equation-figure"><div class="equation-scroll" tabindex="0" role="region" aria-label="Research equation; scroll horizontally on small screens">
+        <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" aria-label="Schematic research perspective: P at time t equals the maximum over actions of the expected current gain plus discounted future learning value. The diagram associates AdaReasoner with action selection, PrimeTTT and CE-PO with learning gain, and LGSD with future learning value.">
+          <mrow><msub><mi>P</mi><mi>t</mi></msub><mo stretchy="false">(</mo><msub><mi>θ</mi><mi>t</mi></msub><mo stretchy="false">)</mo><mo>=</mo>
+          <munder><munder><munder><mo>max</mo><msub><mi>a</mi><mi>t</mi></msub></munder><mo stretchy="true">⏟</mo></munder><mtext>AdaReasoner</mtext></munder>
+          <mi mathvariant="double-struck">E</mi><mo stretchy="true">[</mo>
+          <munder><munder><msub><mi>g</mi><mi>t</mi></msub><mo stretchy="true">⏟</mo></munder><mtable><mtr><mtd><mtext>PrimeTTT: reachable</mtext></mtd></mtr><mtr><mtd><mtext>CE-PO: valid</mtext></mtd></mtr></mtable></munder>
+          <mo>+</mo><msup><mi>γ</mi><mrow><mi>Δ</mi><mi>t</mi></mrow></msup>
+          <munder><munder><mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false">(</mo><msub><mi>θ</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false">)</mo></mrow><mo stretchy="true">⏟</mo></munder><mtext>LGSD: preserved</mtext></munder><mo stretchy="true">]</mo></mrow>
+        </math>
+        <math class="constraint-equation" xmlns="http://www.w3.org/1998/Math/MathML" display="block" aria-label="Subject to protected utility at time t minus baseline protected utility being at least minus C. Dignified Peers is associated with the protected-utility term in this schematic."><mrow><mtext>s.t.</mtext><mspace width="1.2em"/><munder><munder><mrow><msub><mi>U</mi><mi>H</mi></msub><mo stretchy="false">(</mo><msub><mi>θ</mi><mi>t</mi></msub><mo stretchy="false">)</mo><mo>−</mo><msub><mi>U</mi><mi>H</mi></msub><mo stretchy="false">(</mo><msub><mi>θ</mi><mn>0</mn></msub><mo stretchy="false">)</mo></mrow><mo stretchy="true">⏟</mo></munder><mtext>Dignified Peers: explicit protected utility</mtext></munder><mo>≥</mo><mo>−</mo><mi>C</mi><mo>.</mo></mrow></math>
+      </div><figcaption><strong>Figure 1.</strong> A schematic view connecting distinct research contributions. Each method has its own learning objective, assumptions, and evaluation. <span class="equation-mobile-hint">The equation can be scrolled horizontally.</span></figcaption></figure>
+      <details class="notation-details"><summary>Notation and interpretation</summary><p>In this schematic, <i>θ<sub>t</sub></i> denotes model parameters; <i>a<sub>t</sub></i>, a selected action; <i>g<sub>t</sub></i>, an immediate learning gain; and <i>P<sub>t</sub></i>, a long-term learning value. The factor <i>γ<sup>Δt</sup></i> discounts future value. <i>U<sub>H</sub></i> denotes protected utility, <i>θ<sub>0</sub></i> the reference model, and <i>C</i> an allowable utility decrease. These are conceptual definitions for the diagram; their operational meaning depends on the individual research setting.</p></details>
+      <div class="research-table-wrap"><table class="research-table"><caption>Research questions and corresponding first-author work</caption><thead><tr><th scope="col">Component</th><th scope="col">Research question and approach</th><th scope="col">Related work</th></tr></thead><tbody>
+        <tr id="agenda-adareasoner"><th scope="row">Action selection<br><span><i>a<sub>t</sub></i></span></th><td>How should a model select reasoning actions for different problems?<small>Reinforcement learning for an adaptive reasoning controller.</small></td><td><a href="#pub-adareasoner">AdaReasoner</a><small>NeurIPS 2025 · Spotlight</small></td></tr>
+        <tr id="agenda-primettt"><th scope="row">Test-time adaptation<br><span><i>g<sub>t</sub></i>: reachability</span></th><td>How can initialization prepare a model to learn effectively at test time?<small>Meta-learned initialization for test-time training.</small></td><td><a href="#pub-primettt">PrimeTTT</a><small>EMNLP 2026 · Main</small></td></tr>
+        <tr id="agenda-coherence-enhanced-policy-optimization"><th scope="row">Reasoning coherence<br><span><i>g<sub>t</sub></i>: validity</span></th><td>How can policy optimization account for reasoning coherence alongside answer correctness?<small>Coherence-aware reinforcement learning.</small></td><td><a href="#pub-coherence-enhanced-policy-optimization">CE-PO</a><small>EMNLP 2026 · Main</small></td></tr>
+        <tr id="agenda-locality-guided-self-distillation"><th scope="row">Behavioral preservation<br><span><i>P<sub>t+1</sub></i></span></th><td>How can self-distillation improve reasoning while limiting behavioral drift?<small>Locality-constrained self-distillation.</small></td><td><a href="#pub-locality-guided-self-distillation">LGSD</a><small>ICLR 2027 · Submission</small></td></tr>
+        <tr id="agenda-dual-preference-optimization"><th scope="row">Preference alignment<br><span><i>U<sub>H</sub></i></span></th><td>How can preference optimization balance truthfulness, anti-sycophancy, empathy, and creativity?<small>Dual preference optimization with multiple behavioral objectives.</small></td><td><a href="#pub-dual-preference-optimization">Dignified Peers</a><small>Findings of EMNLP 2026</small></td></tr>
+      </tbody></table></div>
+    </div></section>
+
+    <section class="section publication-section" id="publications" aria-labelledby="publications-title">
+      <div class="section-heading"><a class="text-link" href="https://scholar.google.com/citations?user=7jBSnlgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a></div>
+      <div class="title-row"><h2 id="publications-title">First-author publications</h2><p>Continual learning, reasoning, online learning, and AI systems.</p></div>
+      <div class="publication-tools" hidden><div class="filter-group" role="group" aria-label="Filter publications"><button type="button" data-filter="all" aria-pressed="true" class="filter-button is-active">All first-author work</button><button type="button" data-filter="published" aria-pressed="false" class="filter-button">Published &amp; accepted</button><button type="button" data-filter="progress" aria-pressed="false" class="filter-button">In progress</button></div><label class="search-field"><span class="sr-only">Search publications</span><span aria-hidden="true">⌕</span><input id="publication-search" type="search" placeholder="Search first-author research" autocomplete="off"></label></div>
+      <div class="publication-results" hidden><p id="result-count" role="status" aria-live="polite"></p><button type="button" id="clear-filters" hidden>Clear filters ×</button><span class="muted">First author on every work below</span></div>
+      <ol class="publication-list" id="publication-list">      <li class="publication" id="pub-primettt" data-year="2026" data-status="published" data-role="first" data-topics="adaptation reasoning" data-search="primettt: priming test-time training for llms via meta-learned initialization xiangqi wang, d. aishan, y. zhou, y. huang, x. zhang emnlp 2026 main  adaptation reasoning">
+        <span class="pub-number" aria-hidden="true">01</span>
+        <div class="pub-content">
+          <div class="pub-meta"><span class="pub-role pub-role-first">FIRST AUTHOR</span><span class="pub-venue">EMNLP 2026 Main</span></div>
+          <h3><a href="https://openreview.net/forum?id=rqdiyG7zvk" target="_blank" rel="noopener noreferrer">PrimeTTT: Priming Test-Time Training for LLMs via Meta-Learned Initialization<span aria-hidden="true"> ↗</span></a></h3>
+          <p class="pub-authors"><strong>Xiangqi Wang</strong>, D. Aishan, Y. Zhou, Y. Huang, X. Zhang</p>
+          <div class="pub-links"><a href="https://openreview.net/forum?id=rqdiyG7zvk" aria-label="Paper: PrimeTTT: Priming Test-Time Training for LLMs via Meta-Learned Initialization" target="_blank" rel="noopener noreferrer">Paper<span aria-hidden="true"> ↗</span></a></div>
+        </div>
+      </li>
+      <li class="publication" id="pub-coherence-enhanced-policy-optimization" data-year="2026" data-status="published" data-role="first" data-topics="reasoning alignment" data-search="right answers for the right reasons: coherence-enhanced policy optimization for large language models xiangqi wang, y. huang, y. zhou, x. luo, k. guo, y. ma, x. zhang emnlp 2026 main preprint title: causally-enhanced reinforcement policy optimization (arxiv:2509.23095). ce-po cepo reasoning alignment">
+        <span class="pub-number" aria-hidden="true">02</span>
+        <div class="pub-content">
+          <div class="pub-meta"><span class="pub-role pub-role-first">FIRST AUTHOR</span><span class="pub-venue">EMNLP 2026 Main</span></div>
+          <h3><a href="https://openreview.net/forum?id=GJTbQJf4FD" target="_blank" rel="noopener noreferrer">Right Answers for the Right Reasons: Coherence-Enhanced Policy Optimization for Large Language Models<span aria-hidden="true"> ↗</span></a></h3>
+          <p class="pub-authors"><strong>Xiangqi Wang</strong>, Y. Huang, Y. Zhou, X. Luo, K. Guo, Y. Ma, X. Zhang</p>
+          <p class="pub-note">Preprint title: Causally-Enhanced Reinforcement Policy Optimization (arXiv:2509.23095).</p>
+          <div class="pub-links"><a href="https://openreview.net/forum?id=GJTbQJf4FD" aria-label="Paper: Right Answers for the Right Reasons: Coherence-Enhanced Policy Optimization for Large Language Models" target="_blank" rel="noopener noreferrer">Paper<span aria-hidden="true"> ↗</span></a>
+          <a href="https://github.com/XiangqiWang77/causalrl" aria-label="Code: Right Answers for the Right Reasons: Coherence-Enhanced Policy Optimization for Large Language Models" target="_blank" rel="noopener noreferrer">Code<span aria-hidden="true"> ↗</span></a></div>
+        </div>
+      </li>
+      <li class="publication" id="pub-dual-preference-optimization" data-year="2026" data-status="published" data-role="first" data-topics="alignment" data-search="from evasive servants to dignified peers via dual preference optimization xiangqi wang, y. huang, h. zhuang, k. guo, x. zhang findings of emnlp 2026 preprint title: dual optimal: make your llm peer-like with dignity (arxiv:2604.00979). dignified peers lag-dpo dual optimal alignment">
+        <span class="pub-number" aria-hidden="true">03</span>
+        <div class="pub-content">
+          <div class="pub-meta"><span class="pub-role pub-role-first">FIRST AUTHOR</span><span class="pub-venue">Findings of EMNLP 2026</span></div>
+          <h3><a href="https://openreview.net/forum?id=wQ829kfLxh" target="_blank" rel="noopener noreferrer">From Evasive Servants to Dignified Peers via Dual Preference Optimization<span aria-hidden="true"> ↗</span></a></h3>
+          <p class="pub-authors"><strong>Xiangqi Wang</strong>, Y. Huang, H. Zhuang, K. Guo, X. Zhang</p>
+          <p class="pub-note">Preprint title: Dual Optimal: Make Your LLM Peer-like with Dignity (arXiv:2604.00979).</p>
+          <div class="pub-links"><a href="https://openreview.net/forum?id=wQ829kfLxh" aria-label="Paper: From Evasive Servants to Dignified Peers via Dual Preference Optimization" target="_blank" rel="noopener noreferrer">Paper<span aria-hidden="true"> ↗</span></a></div>
+        </div>
+      </li>
+      <li class="publication" id="pub-adareasoner" data-year="2025" data-status="published" data-role="first" data-topics="reasoning adaptation" data-search="adareasoner: adaptive reasoning enables more flexible thinking xiangqi wang, y. huang, y. wang, x. luo, k. guo, y. zhou, x. zhang neurips 2025 spotlight  reasoning adaptation">
+        <span class="pub-number" aria-hidden="true">04</span>
+        <div class="pub-content">
+          <div class="pub-meta"><span class="pub-role pub-role-first">FIRST AUTHOR</span><span class="pub-venue">NeurIPS 2025 Spotlight</span></div>
+          <h3><a href="https://arxiv.org/abs/2505.17312" target="_blank" rel="noopener noreferrer">AdaReasoner: Adaptive Reasoning Enables More Flexible Thinking<span aria-hidden="true"> ↗</span></a></h3>
+          <p class="pub-authors"><strong>Xiangqi Wang</strong>, Y. Huang, Y. Wang, X. Luo, K. Guo, Y. Zhou, X. Zhang</p>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2505.17312" aria-label="Paper: AdaReasoner: Adaptive Reasoning Enables More Flexible Thinking" target="_blank" rel="noopener noreferrer">Paper<span aria-hidden="true"> ↗</span></a>
+          <a href="https://github.com/XiangqiWang77/officialadareasoner" aria-label="Code: AdaReasoner: Adaptive Reasoning Enables More Flexible Thinking" target="_blank" rel="noopener noreferrer">Code<span aria-hidden="true"> ↗</span></a></div>
+        </div>
+      </li>
+      <li class="publication" id="pub-fair-online-influence-maximization" data-year="2025" data-status="published" data-role="first" data-topics="online-learning" data-search="fair online influence maximization xiangqi wang, s. zhang, j. e. a. escamilla, q. wu, x. zhang, j. kang, h. wang tmlr 2025  online-learning">
+        <span class="pub-number" aria-hidden="true">05</span>
+        <div class="pub-content">
+          <div class="pub-meta"><span class="pub-role pub-role-first">FIRST AUTHOR</span><span class="pub-venue">TMLR 2025</span></div>
+          <h3><a href="https://openreview.net/forum?id=T1NjRBI5xs" target="_blank" rel="noopener noreferrer">Fair Online Influence Maximization<span aria-hidden="true"> ↗</span></a></h3>
+          <p class="pub-authors"><strong>Xiangqi Wang</strong>, S. Zhang, J. E. A. Escamilla, Q. Wu, X. Zhang, J. Kang, H. Wang</p>
+          <div class="pub-links"><a href="https://openreview.net/forum?id=T1NjRBI5xs" aria-label="Paper: Fair Online Influence Maximization" target="_blank" rel="noopener noreferrer">Paper<span aria-hidden="true"> ↗</span></a>
+          <a href="https://github.com/wangxiangqi/Fair_IM_new" aria-label="Code: Fair Online Influence Maximization" target="_blank" rel="noopener noreferrer">Code<span aria-hidden="true"> ↗</span></a></div>
+        </div>
+      </li>
+      <li class="publication" id="pub-wildlifelookup" data-year="2025" data-status="published" data-role="first" data-topics="systems agents" data-search="wildlifelookup: a chatbot facilitating wildlife management with accessible data and insights xiangqi wang, t. yang, j. rohr, b. scheffers, n. chawla, x. zhang wsdm 2025  systems agents">
+        <span class="pub-number" aria-hidden="true">06</span>
+        <div class="pub-content">
+          <div class="pub-meta"><span class="pub-role pub-role-first">FIRST AUTHOR</span><span class="pub-venue">WSDM 2025</span></div>
+          <h3><a href="https://dl.acm.org/doi/10.1145/3701551.3704121" target="_blank" rel="noopener noreferrer">WildlifeLookup: A Chatbot Facilitating Wildlife Management with Accessible Data and Insights<span aria-hidden="true"> ↗</span></a></h3>
+          <p class="pub-authors"><strong>Xiangqi Wang</strong>, T. Yang, J. Rohr, B. Scheffers, N. Chawla, X. Zhang</p>
+          <div class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3701551.3704121" aria-label="Paper: WildlifeLookup: A Chatbot Facilitating Wildlife Management with Accessible Data and Insights" target="_blank" rel="noopener noreferrer">Paper<span aria-hidden="true"> ↗</span></a></div>
+        </div>
+      </li>
+      <li class="publication" id="pub-locality-guided-self-distillation" data-year="2027" data-status="submission" data-role="first" data-topics="adaptation reasoning" data-search="locality-guided self-distillation xiangqi wang, d. aishan, k. guo, y. huang, x. zhang iclr 2027 submission  lgsd adaptation reasoning">
+        <span class="pub-number" aria-hidden="true">07</span>
+        <div class="pub-content">
+          <div class="pub-meta"><span class="pub-role pub-role-first">FIRST AUTHOR</span><span class="pub-venue">ICLR 2027 Submission</span><span class="pub-status">Under review</span></div>
+          <h3>Locality-Guided Self-Distillation</h3>
+          <p class="pub-authors"><strong>Xiangqi Wang</strong>, D. Aishan, K. Guo, Y. Huang, X. Zhang</p>
+        </div>
+      </li>
+      <li class="publication" id="pub-sage" data-year="" data-status="submission" data-role="first" data-topics="systems adaptation" data-search="sage: a unified algebra and self-adaptive execution for ai functions in sql xiangqi wang, n. h. pham, o. hassanzadeh, d. subramanian, x. zhang sigmod submission  systems adaptation">
+        <span class="pub-number" aria-hidden="true">08</span>
+        <div class="pub-content">
+          <div class="pub-meta"><span class="pub-role pub-role-first">FIRST AUTHOR</span><span class="pub-venue">SIGMOD Submission</span><span class="pub-status">Under review</span></div>
+          <h3>SAGE: A Unified Algebra and Self-Adaptive Execution for AI Functions in SQL</h3>
+          <p class="pub-authors"><strong>Xiangqi Wang</strong>, N. H. Pham, O. Hassanzadeh, D. Subramanian, X. Zhang</p>
+        </div>
+      </li></ol><p class="empty-state" id="empty-state" hidden>No papers match that search. Try a different topic or <button type="button" id="reset-search">show all work</button>.</p>
+      <a class="collaboration-bridge" href="collaborations/"><div><h3>Co-authored publications</h3><p>Evaluation, agents, reasoning, and trustworthy AI.</p></div><span class="bridge-arrow" aria-hidden="true">↗</span></a>
+    </section>
+    <section class="experience-section" id="experience" aria-labelledby="experience-title"><div class="section">
+
+      <div class="experience-layout"><div class="experience-heading"><h2 id="experience-title">Experience and education</h2><a class="text-link" href="assets/xiangqi-wang-cv.pdf" target="_blank" rel="noopener">View full CV <span aria-hidden="true">↗</span></a></div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-date">FALL 2026</span><div><span class="timeline-kind">INDUSTRY</span><h3>SAP</h3><p class="timeline-role">Part-time iXp Research Intern</p><p class="muted">Remote, USA</p></div></article>
+          <article class="timeline-item"><span class="timeline-date">MAY — AUG 2026</span><div><span class="timeline-kind">INDUSTRY</span><h3>IBM Research</h3><p class="timeline-role">Research Intern · Yorktown Heights, NY</p><p class="muted">Developed SAGE, a unified algebra and adaptive execution framework for AI functions in SQL, optimizing model selection and query execution for quality, cost, and latency.</p></div></article>
+          <article class="timeline-item"><span class="timeline-date">2024 — PRESENT</span><div><span class="timeline-kind">EDUCATION</span><h3>University of Notre Dame</h3><p class="timeline-role">PhD Student · Computer Science and Engineering</p><p class="muted">Advisor: Prof. Xiangliang Zhang<br>South Bend, Indiana</p></div></article>
+          <article class="timeline-item"><span class="timeline-date">2020 — 2024</span><div><span class="timeline-kind">EDUCATION</span><h3>University of Science and Technology of China</h3><p class="timeline-role">B.Sc. in Computer Science · First-Class Honors</p><p class="muted">School of the Gifted Young · Hefei, China</p></div></article>
+        </div>
+      </div>
+      <p class="mentors"><span>Prior mentorship</span><a href="http://staff.ustc.edu.cn/~qiliuql/" target="_blank" rel="noopener noreferrer">Qi Liu ↗</a><a href="https://huazhengwang.github.io/" target="_blank" rel="noopener noreferrer">Huazheng Wang ↗</a><a href="https://jiank2.github.io/" target="_blank" rel="noopener noreferrer">Jian Kang ↗</a><a href="https://zhuoranyang.github.io/" target="_blank" rel="noopener noreferrer">Zhuoran Yang ↗</a></p>
+    </div></section>
+
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><a class="text-link" href="https://github.com/XiangqiWang77" target="_blank" rel="noopener noreferrer">More on GitHub <span aria-hidden="true">↗</span></a></div>
+      <div class="title-row"><h2 id="projects-title">Research software</h2><p>Implementations and research systems.</p></div>
+      <div class="project-grid">
+        <a class="project-card" href="https://github.com/XiangqiWang77/causalrl" target="_blank" rel="noopener noreferrer"><div class="project-top"><span>01 / RL INFRASTRUCTURE</span><span aria-hidden="true">↗</span></div><h3>CausalRL</h3><p>VERL extended with Jacobian-based causal scores and a parallel reward backend for policy optimization.</p><div class="project-footer"><span>Reinforcement learning</span><span>GitHub</span></div></a>
+        <a class="project-card" href="https://github.com/XiangqiWang77/officialadareasoner" target="_blank" rel="noopener noreferrer"><div class="project-top"><span>02 / ADAPTIVE INFERENCE</span><span aria-hidden="true">↗</span></div><h3>AdaReasoner</h3><p>A modular reasoning controller with reproducible training and inference pipelines. The official implementation.</p><div class="project-footer"><span>NeurIPS 2025 Spotlight</span><span>GitHub</span></div></a>
+        <a class="project-card" href="https://github.com/wangxiangqi/Fair_IM_new" target="_blank" rel="noopener noreferrer"><div class="project-top"><span>03 / ONLINE LEARNING</span><span aria-hidden="true">↗</span></div><h3>Fair Influence Maximization</h3><p>Fairness-aware combinatorial bandits with scalable optimization and online evaluation on public social graphs.</p><div class="project-footer"><span>Bandits · Fairness</span><span>GitHub</span></div></a>
+        <a class="project-card" href="https://kn-wildlife.crc.nd.edu/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span>04 / AI FOR SCIENCE</span><span aria-hidden="true">↗</span></div><h3>Knowledge Network of Wildlife</h3><p>A searchable wildlife knowledge interface and graph-RAG chatbot for species, habitat, and policy queries.</p><div class="project-footer"><span>Knowledge graphs · RAG</span><span>Website</span></div></a>
+      </div>
+      <div class="toolbox"><span class="eyebrow">Tools</span><p>PyTorch <span>·</span> Transformers <span>·</span> VERL <span>·</span> LLaMA-Factory <span>·</span> SQL <span>·</span> Git <span>·</span> Docker</p></div>
+    </section>
+
+    <section class="service-section" id="service" aria-labelledby="service-title"><div class="section">
+      <h2 id="service-title">Teaching, service, and research support</h2>
+      <div class="service-grid"><article><h3>Mentorship &amp; teaching</h3><p>I guide student-led projects from problem selection and method design through experiments and writing.</p><p class="muted">Teaching assistant for Graduate Machine Learning at Notre Dame, and Computer Programming A and Data Analysis and Practice at USTC.</p></article><article><h3>Academic service</h3><p>Reviewer for NeurIPS, ICML, ICLR, KDD, and ACL Rolling Review (2025–2026), WWW (2025), and KDD (2024).</p><p class="muted">Journal reviewing: TMLR (2025) and IEEE Transactions on Computational Social Systems. Additional service: IEEE NASC Competition.</p></article><article><h3>Research support</h3><p>NSF DISCOVER ACCESS computing allocation and OpenAI Researcher Access API credits (2025), plus Anthropic research computing support.</p><p class="muted">Contributions to data and knowledge integration through <a href="https://www.proto-okn.net/" target="_blank" rel="noopener noreferrer">NSF Proto-OKN</a>, with GPU research infrastructure through <a href="https://access-ci.org" target="_blank" rel="noopener noreferrer">NSF ACCESS</a>.</p></article></div>
+      <details class="more-details"><summary>Honors &amp; community participation <span aria-hidden="true">+</span></summary><div class="details-grid"><div><h3>Honors</h3><ul><li>Chinese Mathematics Competition · Provincial First Prize, 2022</li><li>ICPC China Regional · Competition prize, 2021</li><li>USTC Outstanding Student · Annual award</li><li>SGY 87–00 Scholarship · Nominee</li></ul></div><div><h3>Talks &amp; participation</h3><p>NSF Proto-OKN Annual Meeting; SASC Symposium; ACM WSDM Tutorial; EMNLP 2024; Third Reinforcement Learning Conference (remote).</p></div></div></details>
+    </div></section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><h2 id="contact-title">Contact</h2><div class="contact-bottom"><a class="contact-email" href="mailto:xwang76@nd.edu">xwang76@nd.edu <span aria-hidden="true">↗</span></a><div class="social-links"><a href="https://scholar.google.com/citations?user=7jBSnlgAAAAJ" target="_blank" rel="noopener noreferrer">Scholar ↗</a><a href="https://github.com/XiangqiWang77" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/xiangqi-wang-447ba6338/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="assets/xiangqi-wang-cv.pdf" target="_blank" rel="noopener">CV ↗</a></div></div></section>
+  </main>
+  <footer class="site-footer"><span>© <span id="year">2026</span> Xiangqi Wang</span><span>University of Notre Dame</span><a href="#">BACK TO TOP ↑</a></footer>
+</body>
+</html>

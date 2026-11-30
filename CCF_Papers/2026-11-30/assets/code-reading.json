@@ -1,0 +1,152 @@
+{
+  "experiments_executed": false,
+  "scope": "Static review of paper-specific source modules and configs",
+  "papers": {
+    "harmony": {
+      "repository": "https://github.com/socialfoundations/lm-harmony",
+      "commit": "88bc5c352f6491bc9e6c19a361096a31c4df6e16",
+      "entry": "https://github.com/socialfoundations/lm-harmony/tree/88bc5c352f6491bc9e6c19a361096a31c4df6e16",
+      "archive_url": "https://codeload.github.com/socialfoundations/lm-harmony/tar.gz/88bc5c352f6491bc9e6c19a361096a31c4df6e16",
+      "archive_sha256": "6e0f1358ec9e2e8df7dc817bc732942ac57df056d946a350bf8ac3c306768722",
+      "notes": "Train/eval entry points, per-benchmark dataset and prompt conversion, checkpoint selection.",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "bf0f50f4a353f9adaa7e7f6b818ff79b6bc401dbeee71076a487223cc0e26c9e"
+        },
+        {
+          "path": "main.py",
+          "sha256": "a3708f48bc130dc9628e7ec2c200f14558cde14fe2488dd304096000e3ef7b10"
+        },
+        {
+          "path": "data_utils.py",
+          "sha256": "66bcdf5535ca697b1a386d129dae81d3829f63a48c0a0665ef25803d0cb005d2"
+        },
+        {
+          "path": "eval_utils.py",
+          "sha256": "3e10f13afe4106b5797953b0e43fc3c4c35767b0f1f01c73c39f523dbb47897d"
+        }
+      ]
+    },
+    "mnpo": {
+      "repository": "https://github.com/smiles724/MNPO",
+      "commit": "2b2c67a47a06b998ad145b26d5cea9829e2d8448",
+      "entry": "https://github.com/smiles724/MNPO/tree/2b2c67a47a06b998ad145b26d5cea9829e2d8448",
+      "archive_url": "https://codeload.github.com/smiles724/MNPO/tar.gz/2b2c67a47a06b998ad145b26d5cea9829e2d8448",
+      "archive_sha256": "6be62bd080ce10d305c7518b63bb4d567c91bd242c25b5e44419c0beba4c97a6",
+      "notes": "Precomputed opponent log probabilities, normalized history weights, separate reference coefficient, squared margin target; beta also appears on detached reward metrics in this trainer.",
+      "files": [
+        {
+          "path": "mnpo_scripts/mnpo_trainer.py",
+          "sha256": "d587f2e339ea5aed52e882b9b6e333a4a9ac35a2566b2880035787f3dc6c32e5"
+        },
+        {
+          "path": "mnpo_scripts/precompute_trainer.py",
+          "sha256": "68e6e29e43ea52b80ba4ace9f159e063713e12e7685ef5a1ae835cd7639e07f4"
+        },
+        {
+          "path": "training_configs/gemma-2-9b-it-mnpo-iter1.yaml",
+          "sha256": "3f733a693e34ebfd673eae4cc299a399a5e475e908c441ecf4a8cbe54a6d536f"
+        },
+        {
+          "path": "on_policy_data_gen/preference_model_annotate.py",
+          "sha256": "e93b94051f019064c9dfc97bd9ec4161ad390455b921517af6a9046fb19e71e8"
+        }
+      ]
+    },
+    "pgen": {
+      "repository": "https://github.com/Tongyi-ConvAI/Qwen-Character",
+      "commit": "e7291e938986e79ab183163d919535cce1b32fcb",
+      "entry": "https://github.com/Tongyi-ConvAI/Qwen-Character/tree/e7291e938986e79ab183163d919535cce1b32fcb/Character-GenRM",
+      "notes": "Pinned public inference prompts, history loading, embedding-based retrieval and score aggregation. Public modules reviewed do not contain the complete three-stage training pipeline.",
+      "files": [
+        {
+          "path": "Character-GenRM/inference/single_inference.py",
+          "url": "https://raw.githubusercontent.com/Tongyi-ConvAI/Qwen-Character/e7291e938986e79ab183163d919535cce1b32fcb/Character-GenRM/inference/single_inference.py",
+          "blob": "730c374cd057b49f82717cbbe247c5a92fe5cfef",
+          "sha256": "6f18b88f4ed7c9b9ab818b6a7cbae9e7c8a2d591f5fed85e749da9422342fd37"
+        },
+        {
+          "path": "Character-GenRM/inference/PROMPTS.py",
+          "url": "https://raw.githubusercontent.com/Tongyi-ConvAI/Qwen-Character/e7291e938986e79ab183163d919535cce1b32fcb/Character-GenRM/inference/PROMPTS.py",
+          "blob": "ec0478af9a68ae68183b2da72976b4d70fdff6d3",
+          "sha256": "972c1b4ff73889e04efd9386b35c490ccb4237b221d9e158cc26ee2d23c2311b"
+        },
+        {
+          "path": "Character-GenRM/pre_process/dataset.py",
+          "url": "https://raw.githubusercontent.com/Tongyi-ConvAI/Qwen-Character/e7291e938986e79ab183163d919535cce1b32fcb/Character-GenRM/pre_process/dataset.py",
+          "blob": "968c77f90608ad29d69daec076ecdb0f84c0729a",
+          "sha256": "1dbd321fd276c18ea45e6e7991c968d1ddb6f31f83128ea93e85a4b84e3ccade"
+        },
+        {
+          "path": "Character-GenRM/prototype_learning/proto_knn_scaler.py",
+          "url": "https://raw.githubusercontent.com/Tongyi-ConvAI/Qwen-Character/e7291e938986e79ab183163d919535cce1b32fcb/Character-GenRM/prototype_learning/proto_knn_scaler.py",
+          "blob": "38ddf6be16e5144ee8dc16b9f3f8156a75fae18b",
+          "sha256": "c5474895481b4e1a2348f24a6406d4be62004c6cc7e963c36ded9476115707bb"
+        },
+        {
+          "path": "Character-GenRM/prototype_learning/scaling_with_proto.py",
+          "url": "https://raw.githubusercontent.com/Tongyi-ConvAI/Qwen-Character/e7291e938986e79ab183163d919535cce1b32fcb/Character-GenRM/prototype_learning/scaling_with_proto.py",
+          "blob": "5f891fda32264a545b4c44a62674ffade109a8c6",
+          "sha256": "3ee49cd008ca6894d8b82812ad10b34fecd1708bbf6f4216f2d1607432817f53"
+        }
+      ]
+    },
+    "rmr": {
+      "repository": "https://github.com/RM-R1-UIUC/RM-R1",
+      "commit": "d4c2542f0608e019074b9b2322fe6502e6ab7ab0",
+      "entry": "https://github.com/RM-R1-UIUC/RM-R1/tree/d4c2542f0608e019074b9b2322fe6502e6ab7ab0",
+      "archive_url": "https://codeload.github.com/RM-R1-UIUC/RM-R1/tar.gz/d4c2542f0608e019074b9b2322fe6502e6ab7ab0",
+      "archive_sha256": "0c970a77ebe0514afa20094355e2d6d6b7d0c9f80d3b05d235fedc77f2685575",
+      "notes": "The shared RLVR script calls lm_as_judge_match; parsed winner versus label produces +1 or -1. Data and weights linked in author README.",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "3acf6885b040ea4533d38a940398065a08db32456d52a6f3dca460f9e374c31c"
+        },
+        {
+          "path": "rm_r1/verl/utils/reward_score/lm_as_judge.py",
+          "sha256": "1671d9826a176ca60e3d13b6a8b83f643fe9db1b43c6e8c88ab2d274a582c65a"
+        },
+        {
+          "path": "rm_r1/scripts/RLVR/local/train_rm_r1_rlvr_qwen2.5_instruct_14b.sh",
+          "sha256": "b6240e920c3860d9f08383ceb9e8cf6fbb36561b2dbb033c3cdbb7defb253108"
+        }
+      ]
+    },
+    "cepo": {
+      "repository": "https://github.com/XiangqiWang77/causalrl",
+      "commit": "3c1e80910de1084c9c1a6961cfe221fe8f01007e",
+      "entry": "https://github.com/XiangqiWang77/causalrl/tree/3c1e80910de1084c9c1a6961cfe221fe8f01007e",
+      "archive_url": "https://codeload.github.com/XiangqiWang77/causalrl/tar.gz/HEAD",
+      "archive_sha256": "b18286d5b822f12b15c930e8572fad1f14fef00504171b949b2100d81fc8ed13",
+      "notes": "Reviewed training launch, reward server and reshuffle/gradient modules. Repository uses earlier Causal-Enhanced title; local paths and active reward configuration need adaptation.",
+      "files": [
+        {
+          "path": "readme.md",
+          "sha256": "62dda33f32121e2a76f8a82083c90a09785a0e38a0294a3c8a6bab436cf7e06b"
+        },
+        {
+          "path": "llama38.sh",
+          "sha256": "02b17db72d26447b5752101281299e947ad144630763c2c5e6de23c513f078ae"
+        },
+        {
+          "path": "reward_part/run.sh",
+          "sha256": "47105d44e18ff2bd981e615487cc4be0d6df4562b4ad1b7de7128f474b11e100"
+        },
+        {
+          "path": "reward_part/updated_server.py",
+          "sha256": "fcc5926f40c4c4caddd723012103fb6399c7953120d9e7d410f70baa83e31700"
+        },
+        {
+          "path": "reward_part/modi_signal.py",
+          "sha256": "d80323edfe2442fb613d5ad0c0c0865c1777e0670f5a67bdf5d1d68a94ae55a0"
+        },
+        {
+          "path": "reward_part/ablation_server.py",
+          "sha256": "4b890b8967a250e1925f04a7774537e503ea0eece4335e07f580645436448594"
+        }
+      ]
+    }
+  }
+}

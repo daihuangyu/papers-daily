@@ -1,0 +1,244 @@
+[
+  {
+    "file": "harmony-fig1.png",
+    "paper": "harmony",
+    "figure": "fig1",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      69,
+      77,
+      540,
+      687
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2507.05195v2",
+    "pdf_version": "arXiv v2",
+    "pdf_sha256": "206c349930486e8f6c9ae02c968d9dd5347da72949a80cc2591782ffa4436f1c",
+    "sha256": "8df7103e4708168b494a6144bfe7867af7f38723adbf901ab0db49ae82bd7c72",
+    "pixels": [
+      1413,
+      1830
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 1，arXiv v2 物理第 3 页。NQ-Open 对 ARC-Challenge，线交叉越多越不一致。作者先在置信区间允许范围内对齐名次；图中的交叉数不能直接与不按该规则算的 tau 混用。"
+  },
+  {
+    "file": "harmony-fig2.png",
+    "paper": "harmony",
+    "figure": "fig2",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      70,
+      74,
+      544,
+      310
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2507.05195v2",
+    "pdf_version": "arXiv v2",
+    "pdf_sha256": "206c349930486e8f6c9ae02c968d9dd5347da72949a80cc2591782ffa4436f1c",
+    "sha256": "e3a5178e5461ecb7b81025502ec6d4f52b556c6de54c78bb91e385c2c7d2cc80",
+    "pixels": [
+      1422,
+      708
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 2，arXiv v2 物理第 7 页。逐任务比较与其余任务的平均 Kendall tau，蓝色是直接评估，橙色是先训练再测试。全任务对平均 0.52 到 0.76，276 对中 274 对提高。"
+  },
+  {
+    "file": "mnpo-fig1.png",
+    "paper": "mnpo",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      103,
+      79,
+      510,
+      287
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2509.23102v4",
+    "pdf_version": "arXiv v4 (ICLR 2026 header)",
+    "pdf_sha256": "815e771f72c367be00bd80e352cf6df061cfae21256ef1b5de1684ae4dc07df6",
+    "sha256": "eae6b0e23fbda751f30b11309ee30afabfeba5e287f60c199506333d909fdca6",
+    "pixels": [
+      1221,
+      624
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 1，arXiv v4 物理第 2 页。上方按单对手流向读，下方左为同偏好多方参照，右为异质评委。箭头是训练或评分信息，模型本身的推理接口没有改写。"
+  },
+  {
+    "file": "mnpo-table2.png",
+    "paper": "mnpo",
+    "figure": "table2",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      103,
+      83,
+      510,
+      316
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2509.23102v4",
+    "pdf_version": "arXiv v4 (ICLR 2026 header)",
+    "pdf_sha256": "815e771f72c367be00bd80e352cf6df061cfae21256ef1b5de1684ae4dc07df6",
+    "sha256": "a90443fc4485208e4d93798001fdb9d1cbd00a75f3b7b24f0b763984db0d4878",
+    "pixels": [
+      1221,
+      699
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Table 2，arXiv v4 物理第 9 页。同一 9B 起点和 GPT-5-mini 评委下看 AlpacaEval 2.0 长度控制胜率、Arena-Hard 胜率和 MT-Bench 分数；三列单位不同。"
+  },
+  {
+    "file": "pgen-fig1.png",
+    "paper": "pgen",
+    "figure": "fig1",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      68,
+      68,
+      532,
+      350
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2602.12116v1",
+    "pdf_version": "arXiv v1",
+    "pdf_sha256": "27f3d7671b718e41724f9a41fe465c6b0700479c1759094c18a2e2c255d7b2ef",
+    "sha256": "69dbc9fcd31dc01f03b097a9d7e2681fc9ddfc4320bac6d1313a4b20d6dfe765",
+    "pixels": [
+      1392,
+      846
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 1，arXiv v1 物理第 3 页。上方是离线聚类，下方是用户偏好推断，从右侧读个人和邻居如何并入最终分数。流程图无实验基线。"
+  },
+  {
+    "file": "pgen-table1.png",
+    "paper": "pgen",
+    "figure": "table1",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      68,
+      70,
+      532,
+      466
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2602.12116v1",
+    "pdf_version": "arXiv v1",
+    "pdf_sha256": "27f3d7671b718e41724f9a41fe465c6b0700479c1759094c18a2e2c255d7b2ef",
+    "sha256": "2a42448c098ec50302bec18cea3c5aff20bfdb3eef1eb88c98c0f9016bfb9bb6",
+    "pixels": [
+      1392,
+      1188
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Table 1，arXiv v1 物理第 9 页。两组列各分 8B、70B，以平均准确率及五次运行标准误比较。先在同一数据集和模型规模内比，再看预算更高的测试时扩展行。"
+  },
+  {
+    "file": "rmr-fig2.png",
+    "paper": "rmr",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      103,
+      79,
+      510,
+      341
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2505.02387v4",
+    "pdf_version": "arXiv v4 (ICLR 2026 header)",
+    "pdf_sha256": "a38e5f68722f52aab41e4e24a486c646333adda1c1f0a92c9601c11061e96862",
+    "sha256": "01cb735c164e6f88c9332f9674f81fcb6cbae3a36a423873f75e712d357aedec",
+    "pixels": [
+      1221,
+      786
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 2，arXiv v4 物理第 3 页。从上方 scalar RM、GenRM 对照入手，再看中间如何从指令或推理底座经蒸馏和 RL 合流。此图是训练和推理流程。"
+  },
+  {
+    "file": "rmr-table1.png",
+    "paper": "rmr",
+    "figure": "table1",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      103,
+      79,
+      510,
+      461
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2505.02387v4",
+    "pdf_version": "arXiv v4 (ICLR 2026 header)",
+    "pdf_sha256": "a38e5f68722f52aab41e4e24a486c646333adda1c1f0a92c9601c11061e96862",
+    "sha256": "cb000f218c8c5cda83b1a7c751a6d180e58772e007d9e9f84de4ca66cef5537d",
+    "pixels": [
+      1221,
+      1146
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Table 1，arXiv v4 物理第 6 页。按 RewardBench、RM-Bench、RMB 分列阅读；最后一列为三套均值。作者为部分闭源基线采用报告值，不能据此比较单位推理成本。"
+  },
+  {
+    "file": "cepo-fig1.png",
+    "paper": "cepo",
+    "figure": "fig1",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      67,
+      68,
+      533,
+      276
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.293.pdf",
+    "pdf_version": "EMNLP 2026 official ACL Anthology proceedings",
+    "pdf_sha256": "0a349a73a9dd6dc0765ab07f61ca1eeaf0c96f7185c59c8c2d07a245d6c27bc5",
+    "sha256": "37d8d46cf9b9f0099937eb4d89c4dc6b42f0c3b5d1563d70299d1ef40cadfef7",
+    "pixels": [
+      1398,
+      624
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 1，ACL Anthology 正式版物理第 4 页（印刷 6732）。依次看生成、计算三条边、滤除方向、归一化和融合，正确性信号从下侧并入。流程图无对照实验。"
+  },
+  {
+    "file": "cepo-fig2.png",
+    "paper": "cepo",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      67,
+      278,
+      533,
+      448
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.293.pdf",
+    "pdf_version": "EMNLP 2026 official ACL Anthology proceedings",
+    "pdf_sha256": "0a349a73a9dd6dc0765ab07f61ca1eeaf0c96f7185c59c8c2d07a245d6c27bc5",
+    "sha256": "7ef07248dda39a13c3abea515113b2e05a0ba9c019cd3b923949cd25e74b0958",
+    "pixels": [
+      1398,
+      510
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ACL Anthology 正式版物理第 4 页（印刷 6732）。Qwen3-4B-Thinking，限制 2048 token，横轴为训练步，左右分别为最短和均值长度。原始梯度奖励 Non-CF-GRPO 更接近长度上限；该图不直接测准确率。"
+  },
+  {
+    "file": "cepo-table1.png",
+    "paper": "cepo",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      67,
+      175.8,
+      533,
+      700
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.293.pdf",
+    "pdf_version": "EMNLP 2026 official ACL Anthology proceedings",
+    "pdf_sha256": "0a349a73a9dd6dc0765ab07f61ca1eeaf0c96f7185c59c8c2d07a245d6c27bc5",
+    "sha256": "029582a393c5e21cdc53ba0d567349f0e475ee1d2b6b1e919d712442b275e607",
+    "pixels": [
+      1398,
+      1573
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Table 1，ACL Anthology 正式版物理第 7 页（印刷 6735）。五底座各自比较四测试准确率和 AFR，四次生成给均值和标准差。逐底座从 Vanilla、Naive PPO/GRPO 读到 CE 版本，勿跨底座乘除百分数。"
+  }
+]
