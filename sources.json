@@ -5992,6 +5992,462 @@
       ]
     },
     {
+      "id": "arxiv:2611.13306",
+      "type": "paper",
+      "title": "Train High, Ship Low: Efficient LoRA Synchronization for Distributed On-Policy Post-Training",
+      "published": "2026-11-09",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-09T22:18:34+00:00",
+      "published_at_beijing": "2026-11-10T06:18:34+08:00",
+      "arxiv_id": "2611.13306",
+      "doi": "10.48550/arXiv.2611.13306",
+      "url": "https://arxiv.org/abs/2611.13306",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.13306",
+        "https://doi.org/10.48550/arXiv.2611.13306"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.13306",
+      "submission_history": "Submission history From: Shenghui Li [ view email ] [v1] Mon, 9 Nov 2026 22:18:34 UTC (1,654 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.13306v1",
+      "read_version": "v1",
+      "source_pdf_pages": 19,
+      "source_pdf_sha256": "9dfc1df8e9bfa2fba855ad2cdb9e6131b545d70d5b05c107e6265025db66daf6",
+      "publication_evidence_snapshot_sha256": "c3fc4158fc59af7c63afa5fe3d602fe35039e0755c43bbe10d8a563d12022fda",
+      "code_url": null,
+      "code_commit": null,
+      "code_status": "Independent HiLo training or worker-replay implementation not located; recipes and system settings verified from paper",
+      "author_page_url": null,
+      "figures": [
+        {
+          "file": "assets/hilo-fig1.png",
+          "arxiv_id": "2611.13306",
+          "page": 3,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.108,
+            0.086,
+            0.888,
+            0.391
+          ],
+          "sha256": "d5ae8d63dc726cad9ec15ffc2e1a64b81cd9433048ea5e48281fdc49c7a5df4b",
+          "source_url": "https://arxiv.org/pdf/2611.13306v1"
+        },
+        {
+          "file": "assets/hilo-table1.png",
+          "arxiv_id": "2611.13306",
+          "page": 6,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.109,
+            0.086,
+            0.89,
+            0.444
+          ],
+          "sha256": "448b27afd416ff1a6d0c090411e43ad33f9fbc21da0732127ddd198c92f95e57",
+          "source_url": "https://arxiv.org/pdf/2611.13306v1"
+        },
+        {
+          "file": "assets/hilo-fig2.png",
+          "arxiv_id": "2611.13306",
+          "page": 6,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.508,
+            0.46,
+            0.888,
+            0.791
+          ],
+          "sha256": "54d72d722ba15578a32f7a8d7bd6d95bab26a31f9b41ebefcc40ab924f8eaa27",
+          "source_url": "https://arxiv.org/pdf/2611.13306v1"
+        },
+        {
+          "file": "assets/hilo-table3.png",
+          "arxiv_id": "2611.13306",
+          "page": 8,
+          "paper_figure": "Table 3",
+          "crop_box_normalized": [
+            0.508,
+            0.086,
+            0.887,
+            0.244
+          ],
+          "sha256": "8c7a3f2f29f89e4c4a7b9c5db6e03463ef445513d25f55dbba5f8287af2478ac",
+          "source_url": "https://arxiv.org/pdf/2611.13306v1"
+        }
+      ],
+      "folder": "OPSD/2026-11-30",
+      "aliases": [
+        "arxiv:2611.13306",
+        "doi:10.48550/arxiv.2611.13306",
+        "id:arxiv:2611.13306",
+        "title:trainhighshiplowefficientlorasynchronizationfordistributedonpolicyposttraining",
+        "url:https://arxiv.org/abs/2611.13306",
+        "url:https://doi.org/10.48550/arxiv.2611.13306"
+      ]
+    },
+    {
+      "id": "arxiv:2611.20674",
+      "type": "paper",
+      "title": "LEAF-OPD: Learning to Forget from Privileged Contexts via On-Policy Distillation",
+      "published": "2026-11-16",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-16T07:37:49+00:00",
+      "published_at_beijing": "2026-11-16T15:37:49+08:00",
+      "arxiv_id": "2611.20674",
+      "doi": "10.48550/arXiv.2611.20674",
+      "url": "https://arxiv.org/abs/2611.20674",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.20674",
+        "https://doi.org/10.48550/arXiv.2611.20674"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.20674",
+      "submission_history": "Submission history From: Zirui Pang [ view email ] [v1] Mon, 16 Nov 2026 07:37:49 UTC (2,318 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.20674v1",
+      "read_version": "v1",
+      "source_pdf_pages": 23,
+      "source_pdf_sha256": "095ccd4554aa230afd99c2857a7e917a5d4dd50ae6b7ebd4059c2f2ab4a63857",
+      "publication_evidence_snapshot_sha256": "1b3d0d1e000b2f8d90eaa906b91c7bf57a06378823ce1f50113d00a338d62710",
+      "code_url": null,
+      "code_commit": null,
+      "code_status": "Independent LEAF-OPD training repository not located; benchmark, prompts and settings verified from paper",
+      "author_page_url": null,
+      "figures": [
+        {
+          "file": "assets/leaf-fig2.png",
+          "arxiv_id": "2611.20674",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.17,
+            0.086,
+            0.834,
+            0.369
+          ],
+          "sha256": "a4e02f585f0cb95d0151c99522b8248b81698bdeab04a6ebbf8c043de04282cb",
+          "source_url": "https://arxiv.org/pdf/2611.20674v1"
+        },
+        {
+          "file": "assets/leaf-fig4.png",
+          "arxiv_id": "2611.20674",
+          "page": 6,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.17,
+            0.085,
+            0.834,
+            0.252
+          ],
+          "sha256": "38be6832bace5df5592332df093a3d76dc783af1ac7be6f98a1712c3449a4953",
+          "source_url": "https://arxiv.org/pdf/2611.20674v1"
+        },
+        {
+          "file": "assets/leaf-table1.png",
+          "arxiv_id": "2611.20674",
+          "page": 7,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.17,
+            0.085,
+            0.833,
+            0.364
+          ],
+          "sha256": "af94a58ce25ca0792d23b9b06af2aaa22943acf451e69cc2faf28f860fe83dc8",
+          "source_url": "https://arxiv.org/pdf/2611.20674v1"
+        },
+        {
+          "file": "assets/leaf-table4.png",
+          "arxiv_id": "2611.20674",
+          "page": 9,
+          "paper_figure": "Table 4",
+          "crop_box_normalized": [
+            0.17,
+            0.085,
+            0.834,
+            0.246
+          ],
+          "sha256": "ae06496d9ace83e6009387c376c76b9addf0be8d41aba8422af10e1039edd35d",
+          "source_url": "https://arxiv.org/pdf/2611.20674v1"
+        }
+      ],
+      "folder": "OPSD/2026-11-30",
+      "aliases": [
+        "arxiv:2611.20674",
+        "doi:10.48550/arxiv.2611.20674",
+        "id:arxiv:2611.20674",
+        "title:leafopdlearningtoforgetfromprivilegedcontextsviaonpolicydistillation",
+        "url:https://arxiv.org/abs/2611.20674",
+        "url:https://doi.org/10.48550/arxiv.2611.20674"
+      ]
+    },
+    {
+      "id": "arxiv:2611.05313",
+      "type": "paper",
+      "title": "MDSKILL: Learning to Internalize Skill Memory through Multi-View Distillation for Efficient Dynamic Agent Self-Evolution",
+      "published": "2026-11-03",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-03T18:19:55+00:00",
+      "published_at_beijing": "2026-11-04T02:19:55+08:00",
+      "arxiv_id": "2611.05313",
+      "doi": "10.48550/arXiv.2611.05313",
+      "url": "https://arxiv.org/abs/2611.05313",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.05313",
+        "https://doi.org/10.48550/arXiv.2611.05313"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.05313",
+      "submission_history": "Submission history From: Dian Jin [ view email ] [v1] Tue, 3 Nov 2026 18:19:55 UTC (2,512 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.05313v1",
+      "read_version": "v1",
+      "source_pdf_pages": 19,
+      "source_pdf_sha256": "a9de33fa012b3aab98e5eec81425b26b94ff12c78bb221de3b78dea2106b2582",
+      "publication_evidence_snapshot_sha256": "67ae0f23ec3ba5e46f89076475288b96f1462a5c16a304c8669da7b64517998f",
+      "code_url": "https://anonymous.4open.science/r/MDSKILL-CF53",
+      "code_commit": null,
+      "code_status": "Author link and root file tree verified; source-file API requires authentication, commit and runnable environment not verified",
+      "author_page_url": null,
+      "figures": [
+        {
+          "file": "assets/mdskill-fig4.png",
+          "arxiv_id": "2611.05313",
+          "page": 5,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.17,
+            0.09,
+            0.837,
+            0.432
+          ],
+          "sha256": "b031c15c8a01817ffa431af9c883fa18b80ac01a2910fea64d1b6f47ee7c3d35",
+          "source_url": "https://arxiv.org/pdf/2611.05313v1"
+        },
+        {
+          "file": "assets/mdskill-table1.png",
+          "arxiv_id": "2611.05313",
+          "page": 8,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.17,
+            0.09,
+            0.853,
+            0.646
+          ],
+          "sha256": "ab1f9a5abd0464ddce4228c76dc4a841dff4fd94904ad3fb7fb370dbed0616c5",
+          "source_url": "https://arxiv.org/pdf/2611.05313v1"
+        },
+        {
+          "file": "assets/mdskill-fig6.png",
+          "arxiv_id": "2611.05313",
+          "page": 9,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.169,
+            0.091,
+            0.849,
+            0.569
+          ],
+          "sha256": "58f873b3afdc2c320894e813b580b05e5bf7b3074c95a3a788d0db37624d5df6",
+          "source_url": "https://arxiv.org/pdf/2611.05313v1"
+        }
+      ],
+      "folder": "OPSD/2026-11-30",
+      "aliases": [
+        "arxiv:2611.05313",
+        "doi:10.48550/arxiv.2611.05313",
+        "id:arxiv:2611.05313",
+        "title:mdskilllearningtointernalizeskillmemorythroughmultiviewdistillationforefficientdynamicagentselfevolution",
+        "url:https://arxiv.org/abs/2611.05313",
+        "url:https://doi.org/10.48550/arxiv.2611.05313"
+      ]
+    },
+    {
+      "id": "arxiv:2611.02839",
+      "type": "paper",
+      "title": "CARE: Grounded Recursive Self-Improvement for Production Customer-Service Agents",
+      "published": "2026-11-02",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-02T09:39:52+00:00",
+      "published_at_beijing": "2026-11-02T17:39:52+08:00",
+      "arxiv_id": "2611.02839",
+      "doi": "10.48550/arXiv.2611.02839",
+      "url": "https://arxiv.org/abs/2611.02839",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.02839",
+        "https://doi.org/10.48550/arXiv.2611.02839"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.02839",
+      "submission_history": "Submission history From: Yanbei Jiang [ view email ] [v1] Mon, 2 Nov 2026 09:39:52 UTC (106 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.02839v1",
+      "read_version": "v1",
+      "source_pdf_pages": 38,
+      "source_pdf_sha256": "8c1572ce5641230712a3db1fa5b522e8147786044842b69c7570a9740c65e5a8",
+      "publication_evidence_snapshot_sha256": "c5ed236cd214fb8e45f772713d623bc4b1a6486bc3ed9ef6cfba50acfc4eaa9a",
+      "code_url": null,
+      "code_commit": null,
+      "code_status": "No independent CARE training implementation or production dataset verified publicly; author publication entry checked",
+      "author_page_url": "https://you68681.github.io/",
+      "figures": [
+        {
+          "file": "assets/care-fig1.png",
+          "arxiv_id": "2611.02839",
+          "page": 5,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.11,
+            0.073,
+            0.907,
+            0.672
+          ],
+          "sha256": "c9f17ef803610227ba198c7e53881332277795a89720b1e377f1135ef194a02d",
+          "source_url": "https://arxiv.org/pdf/2611.02839v1"
+        },
+        {
+          "file": "assets/care-fig5.png",
+          "arxiv_id": "2611.02839",
+          "page": 18,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.11,
+            0.084,
+            0.907,
+            0.397
+          ],
+          "sha256": "2af87a3c4f721e40f554c6f567dff6e3d7296b5e2b3f2f129d67516afe2da984",
+          "source_url": "https://arxiv.org/pdf/2611.02839v1"
+        },
+        {
+          "file": "assets/care-results.png",
+          "arxiv_id": "2611.02839",
+          "page": 26,
+          "paper_figure": "Table 6 / Figure 7",
+          "crop_box_normalized": [
+            0.11,
+            0.088,
+            0.907,
+            0.739
+          ],
+          "sha256": "4f3b4aecb0d4f0b4c064080c935683bfa3816e15506a1591b702d083e0c7ac1d",
+          "source_url": "https://arxiv.org/pdf/2611.02839v1"
+        },
+        {
+          "file": "assets/care-table9.png",
+          "arxiv_id": "2611.02839",
+          "page": 28,
+          "paper_figure": "Tables 9–10",
+          "crop_box_normalized": [
+            0.11,
+            0.088,
+            0.907,
+            0.34
+          ],
+          "sha256": "34b8531bf5e226b31f7ed095bb2efc599f39c88b77fcd723684aa00efab35366",
+          "source_url": "https://arxiv.org/pdf/2611.02839v1"
+        }
+      ],
+      "folder": "OPSD/2026-11-30",
+      "aliases": [
+        "arxiv:2611.02839",
+        "doi:10.48550/arxiv.2611.02839",
+        "id:arxiv:2611.02839",
+        "title:caregroundedrecursiveselfimprovementforproductioncustomerserviceagents",
+        "url:https://arxiv.org/abs/2611.02839",
+        "url:https://doi.org/10.48550/arxiv.2611.02839"
+      ]
+    },
+    {
+      "id": "arxiv:2611.09597",
+      "type": "paper",
+      "title": "RuACT: Recovering Inactive Rubrics as Adaptive Critics and Teachers",
+      "published": "2026-11-06",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-06T15:27:17+00:00",
+      "published_at_beijing": "2026-11-06T23:27:17+08:00",
+      "arxiv_id": "2611.09597",
+      "doi": "10.48550/arXiv.2611.09597",
+      "url": "https://arxiv.org/abs/2611.09597",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.09597",
+        "https://doi.org/10.48550/arXiv.2611.09597"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.09597",
+      "submission_history": "Submission history From: Yijun Li [ view email ] [v1] Fri, 6 Nov 2026 15:27:17 UTC (2,000 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.09597v1",
+      "read_version": "v1",
+      "source_pdf_pages": 22,
+      "source_pdf_sha256": "62997adb602f2c9a648c07e1c9ff9571f83baa380b19aa2ef38f967a723e9fe5",
+      "publication_evidence_snapshot_sha256": "ee690d296c451dae3b59339fa28a7ae2d1ab655e624021afe47ca1fc10ae745a",
+      "code_url": "https://github.com/ZJU-REAL/RuACT",
+      "code_commit": "f5fb023fbf8af0dda5b7bdc621f39b2bfcc3bb51",
+      "code_status": "Author teacher gate, distillation, group rewards and critic worker code checked; training not rerun",
+      "author_page_url": "https://zjureal.com/RuACT/",
+      "figures": [
+        {
+          "file": "assets/ruact-fig3.png",
+          "arxiv_id": "2611.09597",
+          "page": 4,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.109,
+            0.087,
+            0.891,
+            0.436
+          ],
+          "sha256": "e99f5295c801d7f1727fa9b1a077313142d8c51380cd93541e66228551493585",
+          "source_url": "https://arxiv.org/pdf/2611.09597v1"
+        },
+        {
+          "file": "assets/ruact-table1.png",
+          "arxiv_id": "2611.09597",
+          "page": 6,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.11,
+            0.087,
+            0.89,
+            0.465
+          ],
+          "sha256": "4dd037ac2c46e32557b9c36d7d892bd35d39cbde3dca4c48f53c03d08a6c7b18",
+          "source_url": "https://arxiv.org/pdf/2611.09597v1"
+        },
+        {
+          "file": "assets/ruact-fig4.png",
+          "arxiv_id": "2611.09597",
+          "page": 6,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.109,
+            0.473,
+            0.495,
+            0.705
+          ],
+          "sha256": "43bc9296036e3933e5d2216282ed6513bfa903067a41d19d65b1b61e2a6c743b",
+          "source_url": "https://arxiv.org/pdf/2611.09597v1"
+        },
+        {
+          "file": "assets/ruact-table5.png",
+          "arxiv_id": "2611.09597",
+          "page": 8,
+          "paper_figure": "Table 5",
+          "crop_box_normalized": [
+            0.11,
+            0.088,
+            0.489,
+            0.264
+          ],
+          "sha256": "b6d639c57c066a958071fefae753fbf65787283e87413a5d97651cf7bf5de94a",
+          "source_url": "https://arxiv.org/pdf/2611.09597v1"
+        }
+      ],
+      "folder": "OPSD/2026-11-30",
+      "aliases": [
+        "arxiv:2611.09597",
+        "doi:10.48550/arxiv.2611.09597",
+        "id:arxiv:2611.09597",
+        "title:ruactrecoveringinactiverubricsasadaptivecriticsandteachers",
+        "url:https://arxiv.org/abs/2611.09597",
+        "url:https://doi.org/10.48550/arxiv.2611.09597"
+      ]
+    },
+    {
       "id": "arxiv:2611.15341",
       "type": "paper",
       "title": "Janus-MOPD: Tracing the Student Learning Dynamics in Multi-Teacher On-Policy Distillation",
@@ -23523,6 +23979,36 @@
     "id:vllm-release:0.33.0": "VLM/2026-11-16",
     "title:vllmv0330release": "VLM/2026-11-16",
     "url:https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "VLM/2026-11-16",
+    "arxiv:2611.13306": "OPSD/2026-11-30",
+    "doi:10.48550/arxiv.2611.13306": "OPSD/2026-11-30",
+    "id:arxiv:2611.13306": "OPSD/2026-11-30",
+    "title:trainhighshiplowefficientlorasynchronizationfordistributedonpolicyposttraining": "OPSD/2026-11-30",
+    "url:https://arxiv.org/abs/2611.13306": "OPSD/2026-11-30",
+    "url:https://doi.org/10.48550/arxiv.2611.13306": "OPSD/2026-11-30",
+    "arxiv:2611.20674": "OPSD/2026-11-30",
+    "doi:10.48550/arxiv.2611.20674": "OPSD/2026-11-30",
+    "id:arxiv:2611.20674": "OPSD/2026-11-30",
+    "title:leafopdlearningtoforgetfromprivilegedcontextsviaonpolicydistillation": "OPSD/2026-11-30",
+    "url:https://arxiv.org/abs/2611.20674": "OPSD/2026-11-30",
+    "url:https://doi.org/10.48550/arxiv.2611.20674": "OPSD/2026-11-30",
+    "arxiv:2611.05313": "OPSD/2026-11-30",
+    "doi:10.48550/arxiv.2611.05313": "OPSD/2026-11-30",
+    "id:arxiv:2611.05313": "OPSD/2026-11-30",
+    "title:mdskilllearningtointernalizeskillmemorythroughmultiviewdistillationforefficientdynamicagentselfevolution": "OPSD/2026-11-30",
+    "url:https://arxiv.org/abs/2611.05313": "OPSD/2026-11-30",
+    "url:https://doi.org/10.48550/arxiv.2611.05313": "OPSD/2026-11-30",
+    "arxiv:2611.02839": "OPSD/2026-11-30",
+    "doi:10.48550/arxiv.2611.02839": "OPSD/2026-11-30",
+    "id:arxiv:2611.02839": "OPSD/2026-11-30",
+    "title:caregroundedrecursiveselfimprovementforproductioncustomerserviceagents": "OPSD/2026-11-30",
+    "url:https://arxiv.org/abs/2611.02839": "OPSD/2026-11-30",
+    "url:https://doi.org/10.48550/arxiv.2611.02839": "OPSD/2026-11-30",
+    "arxiv:2611.09597": "OPSD/2026-11-30",
+    "doi:10.48550/arxiv.2611.09597": "OPSD/2026-11-30",
+    "id:arxiv:2611.09597": "OPSD/2026-11-30",
+    "title:ruactrecoveringinactiverubricsasadaptivecriticsandteachers": "OPSD/2026-11-30",
+    "url:https://arxiv.org/abs/2611.09597": "OPSD/2026-11-30",
+    "url:https://doi.org/10.48550/arxiv.2611.09597": "OPSD/2026-11-30",
     "arxiv:2611.15341": "OPSD/2026-11-29",
     "doi:10.48550/arxiv.2611.15341": "OPSD/2026-11-29",
     "id:arxiv:2611.15341": "OPSD/2026-11-29",
