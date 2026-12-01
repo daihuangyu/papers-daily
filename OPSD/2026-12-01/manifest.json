@@ -1,0 +1,522 @@
+{
+  "date": "2026-12-01",
+  "direction": "OPSD",
+  "topic": "在线蒸馏的反馈冲突、教师特权与智能体记忆",
+  "timezone": "Asia/Shanghai",
+  "window_start": "2026-11-01",
+  "window_end": "2026-12-01",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "search": {
+    "as_of_beijing": "2026-12-01T09:15:00+08:00",
+    "primary_index": "arXiv API plus supplementary web searches and explicit abstract/submission/PDF checks",
+    "arxiv_api_query": "(ti:\"on-policy distillation\" OR abs:\"on-policy self-distillation\" OR ti:\"self-distillation\" OR abs:\"on-policy distillation\" OR abs:\"on policy self distillation\") AND submittedDate:[202610311600 TO 202612010115]",
+    "arxiv_query_count": 155,
+    "terms": [
+      "on-policy distillation",
+      "on-policy self-distillation",
+      "self-distillation"
+    ],
+    "exclusions": [
+      "Previously indexed ID/title/DOI/URL across all directions",
+      "Out-of-window first release without verified material revision",
+      "Off-policy only, unrelated self-distillation and application-specific vision work outside the issue scope",
+      "BOPD (2611.13680) and OPSD4MAS (2611.16206) are indexed in OPSD/2026-11-16; exact aliases and manifest entries confirmed",
+      "Inference-Time Weak-to-Strong Transfer (2611.35245) uses verified responses from a frozen guided policy for rejection fine-tuning; not selected",
+      "No arXiv revision needed as five eligible first releases were verified"
+    ]
+  },
+  "sources": [
+    {
+      "id": "arxiv:2611.37385",
+      "type": "paper",
+      "title": "Reconciling Conflicting Signals in LLM Post-Training",
+      "published": "2026-11-27",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-27T12:51:59+00:00",
+      "published_at_beijing": "2026-11-27T20:51:59+08:00",
+      "arxiv_id": "2611.37385",
+      "doi": "10.48550/arXiv.2611.37385",
+      "url": "https://arxiv.org/abs/2611.37385",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.37385",
+        "https://doi.org/10.48550/arXiv.2611.37385"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.37385",
+      "submission_history": "Submission history From: Zhouyang Yu [ view email ] [v1] Fri, 27 Nov 2026 12:51:59 UTC (2,367 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.37385v1",
+      "read_version": "v1",
+      "source_pdf_pages": 16,
+      "source_pdf_sha256": "5897c33139d42cd43d645350bad68b33b08a70025e1c37ac4d471700ab34e1f7",
+      "publication_evidence_snapshot_sha256": "b34b19365276f70ffce7466d73176cce337a6a7f8ff10916771ce26a586ddca9",
+      "code_url": null,
+      "code_commit": null,
+      "code_status": "No author-specific MOPA implementation verified; algorithm and settings checked in paper",
+      "author_page_url": null,
+      "figures": [
+        {
+          "file": "assets/mopa-fig2.png",
+          "arxiv_id": "2611.37385",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.085,
+            0.082,
+            0.916,
+            0.306
+          ],
+          "sha256": "9d51bee214e4d5f0e8927d9855e90ec849f6bb9946194f21d303b2deba6e4d57",
+          "source_url": "https://arxiv.org/pdf/2611.37385v1"
+        },
+        {
+          "file": "assets/mopa-fig3.png",
+          "arxiv_id": "2611.37385",
+          "page": 4,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.085,
+            0.076,
+            0.916,
+            0.33
+          ],
+          "sha256": "9f8cba367ddc11d0a67e7c72e64ebf2ec5dc2ed678401bbc71ee52ee70d63cc7",
+          "source_url": "https://arxiv.org/pdf/2611.37385v1"
+        },
+        {
+          "file": "assets/mopa-table1.png",
+          "arxiv_id": "2611.37385",
+          "page": 5,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.085,
+            0.075,
+            0.916,
+            0.535
+          ],
+          "sha256": "34544d80b32e87b1ea49580b402d31b7915472a75cd410e7bafc2d3fdfb45461",
+          "source_url": "https://arxiv.org/pdf/2611.37385v1"
+        },
+        {
+          "file": "assets/mopa-fig6.png",
+          "arxiv_id": "2611.37385",
+          "page": 8,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.085,
+            0.075,
+            0.916,
+            0.24
+          ],
+          "sha256": "479da306e128670b51ae9273480adfc842f8891caf4cd573def81c67665ac112",
+          "source_url": "https://arxiv.org/pdf/2611.37385v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.36826",
+      "type": "paper",
+      "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+      "published": "2026-11-27",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-27T02:56:44+00:00",
+      "published_at_beijing": "2026-11-27T10:56:44+08:00",
+      "arxiv_id": "2611.36826",
+      "doi": "10.48550/arXiv.2611.36826",
+      "url": "https://arxiv.org/abs/2611.36826",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.36826",
+        "https://doi.org/10.48550/arXiv.2611.36826"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.36826",
+      "submission_history": "Submission history From: Shaoping Huang [ view email ] [v1] Fri, 27 Nov 2026 02:56:44 UTC (1,717 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.36826v1",
+      "read_version": "v1",
+      "source_pdf_pages": 22,
+      "source_pdf_sha256": "2d816280481514b4cef090ac73cf3f7c1f9230520ed212bb6098625626badedc",
+      "publication_evidence_snapshot_sha256": "f9b7f8f0305065c6408ed18941e7220e69f9c3c3bb58e522375f4f35ae7d0187",
+      "code_url": null,
+      "code_commit": null,
+      "code_status": "No public author implementation or downloadable matched traces verified",
+      "author_page_url": null,
+      "figures": [
+        {
+          "file": "assets/rag-fig2.png",
+          "arxiv_id": "2611.36826",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.11,
+            0.083,
+            0.884,
+            0.35
+          ],
+          "sha256": "562dc0c0ec9d41a49f9f0fc939ceeafb97e82ad0cfb2be25bdeeeb0c78aa0c02",
+          "source_url": "https://arxiv.org/pdf/2611.36826v1"
+        },
+        {
+          "file": "assets/rag-fig4.png",
+          "arxiv_id": "2611.36826",
+          "page": 5,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.506,
+            0.08,
+            0.884,
+            0.351
+          ],
+          "sha256": "41d5751bb10d7aaaba2a9941d4dfdcd1acbab54d7dabff833c796a50f97c837a",
+          "source_url": "https://arxiv.org/pdf/2611.36826v1"
+        },
+        {
+          "file": "assets/rag-fig5.png",
+          "arxiv_id": "2611.36826",
+          "page": 6,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.109,
+            0.082,
+            0.884,
+            0.316
+          ],
+          "sha256": "5ccc5a9636a202137cea398d7bf9eca2dc0667b224c4ce0d80ddffcba54e40dd",
+          "source_url": "https://arxiv.org/pdf/2611.36826v1"
+        },
+        {
+          "file": "assets/rag-table2.png",
+          "arxiv_id": "2611.36826",
+          "page": 7,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.11,
+            0.082,
+            0.885,
+            0.493
+          ],
+          "sha256": "330853dc7a92a950ad555272c7159f72ad385e6c022327a727186e5d5b093a55",
+          "source_url": "https://arxiv.org/pdf/2611.36826v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.35669",
+      "type": "paper",
+      "title": "Behavioral Traits as Privileged Supervision for Self-Distilled Reasoning",
+      "published": "2026-11-26",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-26T07:20:04+00:00",
+      "published_at_beijing": "2026-11-26T15:20:04+08:00",
+      "arxiv_id": "2611.35669",
+      "doi": "10.48550/arXiv.2611.35669",
+      "url": "https://arxiv.org/abs/2611.35669",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.35669",
+        "https://doi.org/10.48550/arXiv.2611.35669"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.35669",
+      "submission_history": "Submission history From: Fulin Lin [ view email ] [v1] Thu, 26 Nov 2026 07:20:04 UTC (619 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.35669v1",
+      "read_version": "v1",
+      "source_pdf_pages": 29,
+      "source_pdf_sha256": "269495515e44bbf7a532e24e30f039a746b61ac7ac5437976067703e053ee7bb",
+      "publication_evidence_snapshot_sha256": "e74ccc0b3687b15cec4672a33ddea3803b661deb61588b6da053eb3472fc06bc",
+      "code_url": null,
+      "code_commit": null,
+      "code_status": "No public author-specific implementation verified; supplementary prompts and algorithm inspected",
+      "author_page_url": null,
+      "figures": [
+        {
+          "file": "assets/trait-fig2.png",
+          "arxiv_id": "2611.35669",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.17,
+            0.09,
+            0.838,
+            0.462
+          ],
+          "sha256": "c3fc6779ca1b16f4a34f7f27d706ac081bdfe61feb6cda2dcb94311105ae1d05",
+          "source_url": "https://arxiv.org/pdf/2611.35669v1"
+        },
+        {
+          "file": "assets/trait-table1.png",
+          "arxiv_id": "2611.35669",
+          "page": 6,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.17,
+            0.103,
+            0.836,
+            0.45
+          ],
+          "sha256": "d7740efa28ff384cc66f5abcda2aac7faf1707b95e5b549201184f2c411b86cd",
+          "source_url": "https://arxiv.org/pdf/2611.35669v1"
+        },
+        {
+          "file": "assets/trait-fig3.png",
+          "arxiv_id": "2611.35669",
+          "page": 8,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.17,
+            0.096,
+            0.841,
+            0.369
+          ],
+          "sha256": "07a736d42f0dace338b955bc3bbce620a12354e6557c5984cb0715672f82e9ec",
+          "source_url": "https://arxiv.org/pdf/2611.35669v1"
+        },
+        {
+          "file": "assets/trait-table3.png",
+          "arxiv_id": "2611.35669",
+          "page": 8,
+          "paper_figure": "Table 3",
+          "crop_box_normalized": [
+            0.17,
+            0.375,
+            0.835,
+            0.542
+          ],
+          "sha256": "bb4c438fd343bbb10c644582a554b1607c0c3f510be703a48cdd6fb5dde0ac57",
+          "source_url": "https://arxiv.org/pdf/2611.35669v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.11204",
+      "type": "paper",
+      "title": "Not Yet in the Profile: Uncertainty-Aware Dynamic User Profiling by Learning from Future Interactions",
+      "published": "2026-11-08",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-08T07:37:36+00:00",
+      "published_at_beijing": "2026-11-08T15:37:36+08:00",
+      "arxiv_id": "2611.11204",
+      "doi": "10.48550/arXiv.2611.11204",
+      "url": "https://arxiv.org/abs/2611.11204",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.11204",
+        "https://doi.org/10.48550/arXiv.2611.11204"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.11204",
+      "submission_history": "Submission history From: Jieyong Kim [ view email ] [v1] Sun, 8 Nov 2026 07:37:36 UTC (702 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.11204v1",
+      "read_version": "v1",
+      "source_pdf_pages": 13,
+      "source_pdf_sha256": "7ac916562de36e9b56372e879cfe84dc4fb46d205001f19a1deaa24548990e9e",
+      "publication_evidence_snapshot_sha256": "4b60740641c56212718ea94e73a2cea5a72b97943a2261fd065d8dccbc4ee888",
+      "code_url": null,
+      "code_commit": null,
+      "code_status": "Paper states code release but an author-specific repository or runnable package was not located; training and masking settings verified",
+      "author_page_url": null,
+      "figures": [
+        {
+          "file": "assets/uapm-fig3.png",
+          "arxiv_id": "2611.11204",
+          "page": 4,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.082,
+            0.103,
+            0.921,
+            0.337
+          ],
+          "sha256": "9a53ffc1b60d8e146095cfa4070859f8de3e44e62cc5c92e1416d0271e060a5e",
+          "source_url": "https://arxiv.org/pdf/2611.11204v1"
+        },
+        {
+          "file": "assets/uapm-table2.png",
+          "arxiv_id": "2611.11204",
+          "page": 6,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.513,
+            0.101,
+            0.922,
+            0.432
+          ],
+          "sha256": "688ddb7479176df75f10a8a490a6fbeb863eeb9fc4594f9fe575d1314483bf37",
+          "source_url": "https://arxiv.org/pdf/2611.11204v1"
+        },
+        {
+          "file": "assets/uapm-table3.png",
+          "arxiv_id": "2611.11204",
+          "page": 7,
+          "paper_figure": "Table 3",
+          "crop_box_normalized": [
+            0.081,
+            0.103,
+            0.492,
+            0.353
+          ],
+          "sha256": "e7b82de8b73bd068def2db5cf09958d411abc860605a9d36b1c0449f5513ed84",
+          "source_url": "https://arxiv.org/pdf/2611.11204v1"
+        },
+        {
+          "file": "assets/uapm-table5.png",
+          "arxiv_id": "2611.11204",
+          "page": 8,
+          "paper_figure": "Table 5",
+          "crop_box_normalized": [
+            0.081,
+            0.1,
+            0.491,
+            0.326
+          ],
+          "sha256": "e349f9dc76d5839e50352e9ac6f21e56126d1448032f5fe4f0659a1342f5082c",
+          "source_url": "https://arxiv.org/pdf/2611.11204v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.05636",
+      "type": "paper",
+      "title": "Route to Remember: Adaptive Memory Selection for LLM Agents",
+      "published": "2026-11-03",
+      "publication_date_timezone": "UTC",
+      "published_at_utc": "2026-11-03T21:21:14+00:00",
+      "published_at_beijing": "2026-11-04T05:21:14+08:00",
+      "arxiv_id": "2611.05636",
+      "doi": "10.48550/arXiv.2611.05636",
+      "url": "https://arxiv.org/abs/2611.05636",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.05636",
+        "https://doi.org/10.48550/arXiv.2611.05636"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.05636",
+      "submission_history": "Submission history From: Zeyu Fang [ view email ] [v1] Tue, 3 Nov 2026 21:21:14 UTC (59 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.05636v1",
+      "read_version": "v1",
+      "source_pdf_pages": 18,
+      "source_pdf_sha256": "e6b5412b1935a75a680d8e50ba80eb3c99debd21afa65f44b3f2d67434d44e86",
+      "publication_evidence_snapshot_sha256": "6527ecee471a2ee6df72ba0d8ef9157a7945c9fd3fe2704dd31c0ba49464a420",
+      "code_url": null,
+      "code_commit": null,
+      "code_status": "No public author implementation verified; objective, datasets, rollouts and retrieval settings checked from v1",
+      "author_page_url": null,
+      "figures": [
+        {
+          "file": "assets/route-tables12.png",
+          "arxiv_id": "2611.05636",
+          "page": 6,
+          "paper_figure": "Tables 1–2",
+          "crop_box_normalized": [
+            0.17,
+            0.083,
+            0.837,
+            0.483
+          ],
+          "sha256": "ab87510f4ab4f7212bd099de644ad620b7090dfe9ccdf83cdbf956ccae0906ce",
+          "source_url": "https://arxiv.org/pdf/2611.05636v1"
+        },
+        {
+          "file": "assets/route-figs12.png",
+          "arxiv_id": "2611.05636",
+          "page": 7,
+          "paper_figure": "Figures 1–2",
+          "crop_box_normalized": [
+            0.17,
+            0.088,
+            0.84,
+            0.31
+          ],
+          "sha256": "846229f4459958a3c9547aa0fa98e479858b453171f9f1e48af40c116ce7c152",
+          "source_url": "https://arxiv.org/pdf/2611.05636v1"
+        },
+        {
+          "file": "assets/route-fig3.png",
+          "arxiv_id": "2611.05636",
+          "page": 9,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.17,
+            0.085,
+            0.838,
+            0.331
+          ],
+          "sha256": "ae378becb554a36591545e3c64ba17a22682798171dcff3c0e015c7f1129edb3",
+          "source_url": "https://arxiv.org/pdf/2611.05636v1"
+        },
+        {
+          "file": "assets/route-tables45.png",
+          "arxiv_id": "2611.05636",
+          "page": 13,
+          "paper_figure": "Tables 4–5",
+          "crop_box_normalized": [
+            0.17,
+            0.085,
+            0.838,
+            0.328
+          ],
+          "sha256": "f9bc7717a99de6b04aeea0b781de8cb41b086a734ee1da1e9e6feb9f37704ce2",
+          "source_url": "https://arxiv.org/pdf/2611.05636v1"
+        }
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://thinkingmachines.ai/blog/on-policy-distillation/",
+    "https://huggingface.co/docs/trl/distillation_trainer",
+    "https://docs.pytorch.org/docs/stable/generated/torch.nn.KLDivLoss.html",
+    "https://huggingface.co/docs/trl/grpo_trainer",
+    "https://arxiv.org/abs/1707.06347",
+    "https://arxiv.org/abs/2306.13649",
+    "https://github.com/siyan-zhao/OPSD",
+    "https://qwen.ai/blog?id=qwen3.5"
+  ],
+  "review": {
+    "pages": 19,
+    "prose_code_table_fragments_checked": 244,
+    "original_figures_and_tables": 20,
+    "original_image_pixels_matched": 20,
+    "unique_formulas": 129,
+    "math_occurrences": 136,
+    "display_formula_occurrences": 11,
+    "embedded_cjk_fonts": [
+      "/AAAAAA+STSongti-TC-Bold",
+      "/AAAAAB+STSongti-TC-Bold",
+      "/AAAAAC+STSongti-TC-Bold",
+      "/AAAAAD+STSongti-TC-Bold"
+    ],
+    "quick_read_link_destination_pages": [
+      1,
+      4,
+      8,
+      12,
+      15
+    ],
+    "page_bounds_checked": true,
+    "all_pages_rendered": true,
+    "page_renderer": "PDFium",
+    "markdown_sha256": "c8b6e724c30e741019320787691bc0eafa39f81b7fbc8dcad0917e99da7c537e",
+    "pdf_sha256": "b5d890ba1864686f7e31d4c5c32c577874b637d8343b1e1e77d9c11e8ae459df"
+  },
+  "artifact_sha256": {
+    "assets/QA.md": "485ad7c15cdc96f7e2165fee6f7732436f4067453c801ee6c9df323fd5eba38c",
+    "assets/SOURCES.md": "6525908e53c46e3da1508b94d6b1239db18f21c0bb688b4233347250120e0fdd",
+    "assets/math-manifest.json": "dc7b2c578ca595039d8366c74824abc2b78592ad94a2d70ea16af909c708f5fa",
+    "assets/mopa-fig2.png": "9d51bee214e4d5f0e8927d9855e90ec849f6bb9946194f21d303b2deba6e4d57",
+    "assets/mopa-fig3.png": "9f8cba367ddc11d0a67e7c72e64ebf2ec5dc2ed678401bbc71ee52ee70d63cc7",
+    "assets/mopa-fig6.png": "479da306e128670b51ae9273480adfc842f8891caf4cd573def81c67665ac112",
+    "assets/mopa-table1.png": "34544d80b32e87b1ea49580b402d31b7915472a75cd410e7bafc2d3fdfb45461",
+    "assets/rag-fig2.png": "562dc0c0ec9d41a49f9f0fc939ceeafb97e82ad0cfb2be25bdeeeb0c78aa0c02",
+    "assets/rag-fig4.png": "41d5751bb10d7aaaba2a9941d4dfdcd1acbab54d7dabff833c796a50f97c837a",
+    "assets/rag-fig5.png": "5ccc5a9636a202137cea398d7bf9eca2dc0667b224c4ce0d80ddffcba54e40dd",
+    "assets/rag-table2.png": "330853dc7a92a950ad555272c7159f72ad385e6c022327a727186e5d5b093a55",
+    "assets/render_report.py": "2bea3a3603ab33406b9796019913a8baeefc3c9aea0673fc509459ef014bc403",
+    "assets/route-fig3.png": "ae378becb554a36591545e3c64ba17a22682798171dcff3c0e015c7f1129edb3",
+    "assets/route-figs12.png": "846229f4459958a3c9547aa0fa98e479858b453171f9f1e48af40c116ce7c152",
+    "assets/route-tables12.png": "ab87510f4ab4f7212bd099de644ad620b7090dfe9ccdf83cdbf956ccae0906ce",
+    "assets/route-tables45.png": "f9bc7717a99de6b04aeea0b781de8cb41b086a734ee1da1e9e6feb9f37704ce2",
+    "assets/trait-fig2.png": "c3fc6779ca1b16f4a34f7f27d706ac081bdfe61feb6cda2dcb94311105ae1d05",
+    "assets/trait-fig3.png": "07a736d42f0dace338b955bc3bbce620a12354e6557c5984cb0715672f82e9ec",
+    "assets/trait-table1.png": "d7740efa28ff384cc66f5abcda2aac7faf1707b95e5b549201184f2c411b86cd",
+    "assets/trait-table3.png": "bb4c438fd343bbb10c644582a554b1607c0c3f510be703a48cdd6fb5dde0ac57",
+    "assets/uapm-fig3.png": "9a53ffc1b60d8e146095cfa4070859f8de3e44e62cc5c92e1416d0271e060a5e",
+    "assets/uapm-table2.png": "688ddb7479176df75f10a8a490a6fbeb863eeb9fc4594f9fe575d1314483bf37",
+    "assets/uapm-table3.png": "e7b82de8b73bd068def2db5cf09958d411abc860605a9d36b1c0449f5513ed84",
+    "assets/uapm-table5.png": "e349f9dc76d5839e50352e9ac6f21e56126d1448032f5fe4f0659a1342f5082c",
+    "report.md": "c8b6e724c30e741019320787691bc0eafa39f81b7fbc8dcad0917e99da7c537e",
+    "report.pdf": "b5d890ba1864686f7e31d4c5c32c577874b637d8343b1e1e77d9c11e8ae459df"
+  }
+}
