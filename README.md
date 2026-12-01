@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-11-30 | 奖励建模、偏好对齐与评测 | [Markdown](CCF_Papers/2026-11-30/report.md) · [PDF](CCF_Papers/2026-11-30/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-11-30 | 在线蒸馏的梯度同步、遗忘、技能和反馈 | [Markdown](OPSD/2026-11-30/report.md) · [PDF](OPSD/2026-11-30/report.pdf) | [按月浏览](OPSD/archive/README.md) |
-| [VLM 后训练](VLM/README.md) | 2026-11-30 | 裁图动作优化、视频预判蒸馏、拒答校准、视觉信用分配与多模态视角监督 | [Markdown](VLM/2026-11-30/report.md) · [PDF](VLM/2026-11-30/report.pdf) | [按月浏览](VLM/archive/README.md) |
+| [VLM 后训练](VLM/README.md) | 2026-12-01 | 裁图搜索、视觉奖励分配、坐标监督、少样本交互蒸馏与导航 | [Markdown](VLM/2026-12-01/report.md) · [PDF](VLM/2026-12-01/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
 

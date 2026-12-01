@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-01",
+  "direction": "VLM",
+  "topic": "裁图搜索、视觉奖励分配、坐标监督、少样本交互蒸馏与导航",
+  "window_start": "2026-11-01",
+  "window_end": "2026-12-01",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "sources": [
+    {
+      "id": "arxiv:2611.19200",
+      "type": "paper",
+      "arxiv_id": "2611.19200",
+      "doi": "10.48550/arXiv.2611.19200",
+      "title": "LogT: Logically Think with Images for Visual Search",
+      "published": "2026-11-14",
+      "url": "https://arxiv.org/abs/2611.19200",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.19200",
+        "https://doi.org/10.48550/arXiv.2611.19200"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.19200",
+      "pdf_url": "https://arxiv.org/pdf/2611.19200v1",
+      "read_version": "v1",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed PDF, author page and exact-title queries checked. Independent author training repo, LogT dataset and trained checkpoint were not verified. Qwen and veRL links are dependencies.",
+      "pdf_sha256": "1c55b5faa48f3076cea648b968441247b289dcd380422677aee26ebb57ce6c8c",
+      "figures": [
+        {
+          "file": "assets/logt-method.png",
+          "paper_figure": "Figure 3",
+          "page": 4,
+          "crop_normalized": [
+            0.104,
+            0.075,
+            0.905,
+            0.428
+          ],
+          "size": [
+            1486,
+            847
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.19200v1",
+          "png_sha256": "924d8fac1e47a38aeb90a5bf6961801925c614c8480ad1ec7b7b1965c4123619"
+        },
+        {
+          "file": "assets/logt-results.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.108,
+            0.076,
+            0.901,
+            0.57
+          ],
+          "size": [
+            1471,
+            1186
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.19200v1",
+          "png_sha256": "bf09cc39ae80602727b16166c64f80b4251190fa4ae69f574397b4fa964f1da7"
+        },
+        {
+          "file": "assets/logt-crop.png",
+          "paper_figure": "Figures 4–5",
+          "page": 8,
+          "crop_normalized": [
+            0.106,
+            0.072,
+            0.903,
+            0.317
+          ],
+          "size": [
+            1478,
+            588
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.19200v1",
+          "png_sha256": "3cfac83549dd7f72be5347fba112f381464ae966593899e6558c7ced7e27127e"
+        },
+        {
+          "file": "assets/logt-efficiency.png",
+          "paper_figure": "Figure 6",
+          "page": 9,
+          "crop_normalized": [
+            0.105,
+            0.073,
+            0.902,
+            0.397
+          ],
+          "size": [
+            1478,
+            778
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.19200v1",
+          "png_sha256": "1d0432ab4ec5076fa02d44626c7cb3a6fc8c1b060fd543c3657dc9eed925613f"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.22438",
+      "type": "paper",
+      "arxiv_id": "2611.22438",
+      "doi": "10.48550/arXiv.2611.22438",
+      "title": "Eyes in the Update? Learning Where Rewards Land in Multimodal Reasoning",
+      "published": "2026-11-17",
+      "url": "https://arxiv.org/abs/2611.22438",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.22438",
+        "https://doi.org/10.48550/arXiv.2611.22438"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.22438",
+      "pdf_url": "https://arxiv.org/pdf/2611.22438v1",
+      "read_version": "v1",
+      "code_url": "https://github.com/lixuan27/Gaze-RL-main",
+      "project_url": null,
+      "code_verification": "Author README blob 282459f2525191858f14e86a790a01677ac76a87. Landing field, clipped loss, toy CPU update and inference documented; no full experiment reproduced.",
+      "pdf_sha256": "6215882b50e2712fb156e090315d53d91f73cad01db758a6b640e7cab2641446",
+      "figures": [
+        {
+          "file": "assets/gaze-method.png",
+          "paper_figure": "Figure 1",
+          "page": 1,
+          "crop_normalized": [
+            0.124,
+            0.509,
+            0.902,
+            0.888
+          ],
+          "size": [
+            1443,
+            909
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.22438v1",
+          "png_sha256": "d8fd55d30c28427cb19d5d5d1bf3e031189b2a757de6be319bb4d96a299c5d78"
+        },
+        {
+          "file": "assets/gaze-image.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.095,
+            0.406,
+            0.903,
+            0.704
+          ],
+          "size": [
+            1499,
+            716
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.22438v1",
+          "png_sha256": "0905f8cea66460f097255f802ae0720d6204874109b32fd7c33a7163e22c09a1"
+        },
+        {
+          "file": "assets/gaze-video.png",
+          "paper_figure": "Table 3",
+          "page": 8,
+          "crop_normalized": [
+            0.098,
+            0.1,
+            0.902,
+            0.393
+          ],
+          "size": [
+            1491,
+            703
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.22438v1",
+          "png_sha256": "d96ce3b3c981ccaafc0a9b6565cb7c6df5d3f99c269bccd79ce3ecf6c6201709"
+        },
+        {
+          "file": "assets/gaze-diagnostics.png",
+          "paper_figure": "Figure 4",
+          "page": 10,
+          "crop_normalized": [
+            0.1,
+            0.382,
+            0.903,
+            0.638
+          ],
+          "size": [
+            1489,
+            614
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.22438v1",
+          "png_sha256": "3e6364219317ee47ebba4238a9dffbea1054ce0db60b45ae5082b4288041ac74"
+        },
+        {
+          "file": "assets/gaze-ablation.png",
+          "paper_figure": "Figure 5",
+          "page": 10,
+          "crop_normalized": [
+            0.1,
+            0.645,
+            0.904,
+            0.892
+          ],
+          "size": [
+            1491,
+            593
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.22438v1",
+          "png_sha256": "f144e88284735bdd8530cd850fd1ea927930a8850eeaf5c27331a4cd18484448"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.08485",
+      "type": "paper",
+      "arxiv_id": "2611.08485",
+      "doi": "10.48550/arXiv.2611.08485",
+      "title": "Where and Why is Grounded Reasoning Useful?",
+      "published": "2026-11-05",
+      "url": "https://arxiv.org/abs/2611.08485",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.08485",
+        "https://doi.org/10.48550/arXiv.2611.08485"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.08485",
+      "pdf_url": "https://arxiv.org/pdf/2611.08485v1",
+      "read_version": "v1",
+      "code_url": "https://github.com/elorian-ai/why-grounding",
+      "project_url": "https://elorian.ai/blog/why-grounding",
+      "code_verification": "Author README blob fbfa170965c3447a0ffbcd6f33bc049f977a69e5. SFT, RL, decode corruption, synthetic probe and BrickVision evaluation entry points documented. Author links datasets, outputs and checkpoints; individual datasets and checkpoints were not downloaded.",
+      "pdf_sha256": "b384c7ef1c07c5226dbe5327300d5b45a7f0ef566f32ace6d1d8b1fdafa3d582",
+      "figures": [
+        {
+          "file": "assets/grounding-concept.png",
+          "paper_figure": "Figure 1",
+          "page": 1,
+          "crop_normalized": [
+            0.173,
+            0.527,
+            0.831,
+            0.804
+          ],
+          "size": [
+            1221,
+            665
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.08485v1",
+          "png_sha256": "650d3359be3b8144a2758b169d39425d410044069cc37c902e42513c90f1ff39"
+        },
+        {
+          "file": "assets/grounding-noise.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.174,
+            0.095,
+            0.83,
+            0.41
+          ],
+          "size": [
+            1217,
+            756
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.08485v1",
+          "png_sha256": "55c0111d422752099a18e986861cea3d6aa36127b9101d9823d93ae34997e03a"
+        },
+        {
+          "file": "assets/grounding-results.png",
+          "paper_figure": "Table 3",
+          "page": 6,
+          "crop_normalized": [
+            0.174,
+            0.099,
+            0.829,
+            0.406
+          ],
+          "size": [
+            1215,
+            736
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.08485v1",
+          "png_sha256": "b4d6e59e7b90a284f68b4014ae9e2983c194ba9a7a92d249434a39195f1f9003"
+        },
+        {
+          "file": "assets/grounding-probes.png",
+          "paper_figure": "Figure 4",
+          "page": 7,
+          "crop_normalized": [
+            0.174,
+            0.098,
+            0.831,
+            0.559
+          ],
+          "size": [
+            1219,
+            1107
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.08485v1",
+          "png_sha256": "1a46757744ba80d349099b91b4c68543947e4055b01cb789aa906b1676012f12"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.28618",
+      "type": "paper",
+      "arxiv_id": "2611.28618",
+      "doi": "10.48550/arXiv.2611.28618",
+      "title": "Distilling Visual Agents from Limited Interaction Experience",
+      "published": "2026-11-21",
+      "url": "https://arxiv.org/abs/2611.28618",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.28618",
+        "https://doi.org/10.48550/arXiv.2611.28618"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.28618",
+      "pdf_url": "https://arxiv.org/pdf/2611.28618v1",
+      "read_version": "v1",
+      "code_url": "https://github.com/elated-sawyer/visual-agent-distillation",
+      "project_url": null,
+      "code_verification": "Author README blob f8375ba8a460c32bd5a29775973e539fe3735fd9. Training and evaluation on supplied selected trajectories published; selection front end outside release.",
+      "pdf_sha256": "a0911a5b2443dc865059bbc94a9aff624b2573a2bb01132d246dbc1f57200213",
+      "figures": [
+        {
+          "file": "assets/agents-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.086,
+            0.076,
+            0.916,
+            0.562
+          ],
+          "size": [
+            1539,
+            1167
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.28618v1",
+          "png_sha256": "d35c51c3c4f728d84f33c9bf10f7b1f7161385e6d88111ae36af7b10a7e8134b"
+        },
+        {
+          "file": "assets/agents-results.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.078,
+            0.545,
+            0.923,
+            0.862
+          ],
+          "size": [
+            1567,
+            761
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.28618v1",
+          "png_sha256": "5a7c3d7adcf545956c1b948d393add1b7ed34256f532948dc833f68360679288"
+        },
+        {
+          "file": "assets/agents-budget.png",
+          "paper_figure": "Figure 4",
+          "page": 6,
+          "crop_normalized": [
+            0.086,
+            0.076,
+            0.916,
+            0.346
+          ],
+          "size": [
+            1539,
+            648
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.28618v1",
+          "png_sha256": "d9e7c5f260a6e32bb2ecba5adfd9649c3cd59eaa1408003da65e85e3b99e5e10"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.16246",
+      "type": "paper",
+      "arxiv_id": "2611.16246",
+      "doi": "10.48550/arXiv.2611.16246",
+      "title": "What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation",
+      "published": "2026-11-12",
+      "url": "https://arxiv.org/abs/2611.16246",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.16246",
+        "https://doi.org/10.48550/arXiv.2611.16246"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.16246",
+      "pdf_url": "https://arxiv.org/pdf/2611.16246v1",
+      "read_version": "v1",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Pinned v1 paper and exact-title queries checked. arXiv lists v4 on Nov 22. No dedicated H2E code, session data or trained adapter independently verified. NavGPT-3 is the base-policy paper.",
+      "pdf_sha256": "d5121aeb0b0f383d43f0e4e64a9e327351d557fe427520bc903646aaace00499",
+      "figures": [
+        {
+          "file": "assets/h2e-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.085,
+            0.08,
+            0.915,
+            0.394
+          ],
+          "size": [
+            1539,
+            754
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.16246v1",
+          "png_sha256": "de792e18cad738fec3646eaf5a04de1405e1b8f5d2571f160d7ec64670a9e74e"
+        },
+        {
+          "file": "assets/h2e-results.png",
+          "paper_figure": "Table 2",
+          "page": 5,
+          "crop_normalized": [
+            0.087,
+            0.076,
+            0.912,
+            0.354
+          ],
+          "size": [
+            1531,
+            668
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.16246v1",
+          "png_sha256": "9f38cb2d39e83efcc9b2ab9b41b58a407ea95abf7861333b77e1314cc319939e"
+        },
+        {
+          "file": "assets/h2e-reach.png",
+          "paper_figure": "Figure 4",
+          "page": 7,
+          "crop_normalized": [
+            0.089,
+            0.09,
+            0.493,
+            0.373
+          ],
+          "size": [
+            750,
+            679
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.16246v1",
+          "png_sha256": "a750e250d9ea444c612a7e796419e4520f1efe35c7fca18d5ad64507382e85ef"
+        },
+        {
+          "file": "assets/h2e-ablation.png",
+          "paper_figure": "Tables 7–8",
+          "page": 7,
+          "crop_normalized": [
+            0.503,
+            0.083,
+            0.914,
+            0.478
+          ],
+          "size": [
+            762,
+            948
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.16246v1",
+          "png_sha256": "51265bfb128cbda0a69ca00f8bc0ad38756f46c3a4475f08c10175a7c3eb3fef"
+        },
+        {
+          "file": "assets/h2e-stop.png",
+          "paper_figure": "Figure 5",
+          "page": 8,
+          "crop_normalized": [
+            0.087,
+            0.081,
+            0.916,
+            0.492
+          ],
+          "size": [
+            1538,
+            987
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.16246v1",
+          "png_sha256": "06ed9130ff976f018e0bd5620abe3fd889496f4450e1b634e4ae13978aace1a0"
+        }
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://aihabitat.org/docs/habitat-lab/",
+    "https://arxiv.org/abs/1707.06347",
+    "https://arxiv.org/abs/2106.09685",
+    "https://arxiv.org/abs/2610.10787",
+    "https://elorian.ai/blog/why-grounding",
+    "https://github.com/QwenLM/Qwen2.5-VL",
+    "https://github.com/elated-sawyer/visual-agent-distillation",
+    "https://github.com/elorian-ai/why-grounding",
+    "https://github.com/lixuan27/Gaze-RL-main",
+    "https://huggingface.co/datasets/elorian-ai/BrickVision",
+    "https://huggingface.co/datasets/elorian-ai/why-grounding",
+    "https://huggingface.co/docs/peft/en/conceptual_guides/lora",
+    "https://huggingface.co/docs/transformers/en/cache_explanation",
+    "https://huggingface.co/docs/trl/en/grpo_trainer",
+    "https://thinkingmachines.ai/blog/on-policy-distillation/",
+    "https://verl.readthedocs.io/en/latest/"
+  ],
+  "execution_environment": {
+    "actual": "local macOS fallback, existing authorized SSH",
+    "cloud_schedule": "remote runbook records paused, pending environment binding verification",
+    "cloud_migration_thread_access": "Located ChatGPT thread 6afaf053-3b64-83ec-9e22-28f2cc04d0a2; readable turns contain no evidence of independent execution",
+    "cloud_same_day_report_verified": false,
+    "credentials_copied": false
+  },
+  "search_log": [
+    {
+      "date": "2026-12-01",
+      "queries": [
+        "arXiv November 2026 small VLM post-training fine-grained visual search and tool-use RL",
+        "arXiv November 2026 multimodal RL visually grounded reward credit assignment",
+        "arXiv November 2026 coordinate grounding controlled SFT and RL reasoning",
+        "arXiv November 2026 distilling visual agents from few interaction histories",
+        "arXiv November 2026 task-level experience distillation embodied navigation"
+      ],
+      "verification": "Official arXiv submission histories, fixed v1 PDFs, and exact title plus author implementation searches. Full-index ID, DOI, normalized titles and URLs checked."
+    },
+    {
+      "candidate": "2611.26196 and 2611.27780",
+      "decision": "Already indexed by VLM reports on Nov 22 and Nov 24 respectively."
+    },
+    {
+      "candidate": "2611.34036; 2611.27788; 2611.17789",
+      "decision": "Contrastive or non-generative vision model adaptation; lower fit than a generative small-VLM post-training study."
+    },
+    {
+      "candidate": "2611.31198 ToolSmith",
+      "decision": "Lower priority for this report given emphasis on the construction of a tool library."
+    }
+  ],
+  "checks": {
+    "original_figure_crops": 21,
+    "primary_pdfs_downloaded": 5,
+    "primary_pdf_physical_pages": 106,
+    "trained_models": false,
+    "dedup": "All directions; generated index validator checks existing and new report manifests.",
+    "pdf": "See assets/QA.md for full-text, original-crop, render, and PDF jump verification.",
+    "evidence_caveats": [
+      "LogT 120x refers to small SFT training compute and is separate from SFT trace generation.",
+      "Gaze-RL NExT-QA on Qwen is below base, while some general benchmark columns favor another RL baseline.",
+      "Grounding randomization measures reliance on explicit coordinates. Accuracy effects differ by benchmark, and each synthetic variant is a single run.",
+      "Visual agent replay matches response count independently of tokens, teacher costs and environment access; some endpoints are collaborator-reported.",
+      "H2E figures and metrics are from v1. The 100-episode comparison with the planner is distinct from the 3,189-episode main validation."
+    ]
+  }
+}
