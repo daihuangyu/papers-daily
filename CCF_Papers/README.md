@@ -7,16 +7,16 @@
 引用数保留来源与查询日，跨所有方向和日期按论文ID、DOI、URL、标题及改题别名去重。
 计划北京时间每天10:00；运行和发布约定见 [AUTOMATION.md](AUTOMATION.md)，日程启用状态由调度端核验。
 
-[仓库首页](../README.md) · [全部历史月份](archive/README.md) · [最新月份 2026-11](archive/2026-11.md)
+[仓库首页](../README.md) · [全部历史月份](archive/README.md) · [最新月份 2026-12](archive/2026-12.md)
 
 ## 最近 7 期
 
 | 日期 | 主题 | 篇数 | 阅读 |
 | --- | --- | ---: | --- |
+| 2026-12-01 | 扩散模型的训练与并行解码 | 5 | [Markdown](2026-12-01/report.md) · [PDF](2026-12-01/report.pdf) |
 | 2026-11-30 | 奖励建模、偏好对齐与评测 | 5 | [Markdown](2026-11-30/report.md) · [PDF](2026-11-30/report.pdf) |
 | 2026-11-29 | 长序列建模与 KV 缓存压缩 | 5 | [Markdown](2026-11-29/report.md) · [PDF](2026-11-29/report.pdf) |
 | 2026-11-28 | 低秩训练、专家路由与动态采样 | 5 | [Markdown](2026-11-28/report.md) · [PDF](2026-11-28/report.pdf) |
 | 2026-11-27 | 推理核验与训练解码效率 | 5 | [Markdown](2026-11-27/report.md) · [PDF](2026-11-27/report.pdf) |
 | 2026-11-26 | 学习率调度与推理时适应 | 5 | [Markdown](2026-11-26/report.md) · [PDF](2026-11-26/report.pdf) |
 | 2026-11-25 | 主动推理训练与大模型高效解码 | 5 | [Markdown](2026-11-25/report.md) · [PDF](2026-11-25/report.pdf) |
-| 2026-11-24 | 安全偏好、预训练覆盖、半监督对齐与自适应计算预算 | 5 | [Markdown](2026-11-24/report.md) · [PDF](2026-11-24/report.pdf) |

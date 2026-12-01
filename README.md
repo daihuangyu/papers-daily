@@ -8,7 +8,7 @@
 
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
-| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-11-30 | 奖励建模、偏好对齐与评测 | [Markdown](CCF_Papers/2026-11-30/report.md) · [PDF](CCF_Papers/2026-11-30/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
+| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-01 | 扩散模型的训练与并行解码 | [Markdown](CCF_Papers/2026-12-01/report.md) · [PDF](CCF_Papers/2026-12-01/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-01 | 在线蒸馏的反馈冲突、教师特权与智能体记忆 | [Markdown](OPSD/2026-12-01/report.md) · [PDF](OPSD/2026-12-01/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-12-01 | 裁图搜索、视觉奖励分配、坐标监督、少样本交互蒸馏与导航 | [Markdown](VLM/2026-12-01/report.md) · [PDF](VLM/2026-12-01/report.pdf) | [按月浏览](VLM/archive/README.md) |
 

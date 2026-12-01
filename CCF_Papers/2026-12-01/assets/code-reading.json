@@ -1,0 +1,68 @@
+{
+  "papl": {
+    "repository": "https://github.com/pengzhangzhi/PAPL",
+    "commit": "c59e4e156b8472f7dfa41c3543b5d9893a86fc56",
+    "archive_sha256": "cb67f899a719c5ac9804c7e3592c83dfc1f9fa2d189422da170db66b2f6736ae",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "0411ca301dce1eb7926378548b792c8fa8217fe9223a86a92f2bf7e7c642ef9d"
+      }
+    ],
+    "related_training_repository": {
+      "repo": "https://github.com/pengzhangzhi/Open-dLLM",
+      "commit": "5b9ba4d12c92be0010b99c61fc1129a89deeec04",
+      "reviewed_file": "tasks/train_torch.py",
+      "archive_sha256": "b956b6f2c35ad35996f411774237dff0dc51c1faa3cf1472762654026f098382",
+      "file_sha256": "4195bba676f5f39ba892fd4512f272e0908f4c7099569cc4785ab3a8d8b6841a"
+    },
+    "notes": "Minimal single-forward loss in README; Open-dLLM code training entry point reviewed separately.",
+    "experiments_executed": false
+  },
+  "dflare": {
+    "repository": "https://github.com/Tencent/AngelSpec",
+    "commit": "9f11dd0450c44ec5a0a7c18eb35f8a8565fb52ee",
+    "archive_sha256": "427643d8e4bcedb20944cf125dc0ef17f68f0a62aa0bd0d725a495d4169bb84d",
+    "files": [
+      {
+        "path": "angelspec/models/draft/dflare.py",
+        "sha256": "299f226db057b6a6a05d5a93366efe5cc0f8d1cd3b60a289ab45b5e1ff2ee6fd"
+      },
+      {
+        "path": "configs/vllm_qwen3_8b_dflare.yaml",
+        "sha256": "cc6251ce9f98e8060d7a74397f41d20c9905ff58f324cbff1044646cd381edcb"
+      },
+      {
+        "path": "angelspec/config/dflare_qwen3_8b_draft_config.json",
+        "sha256": "d03403fe41eacf29190a3b42eaa6f78443bb385cc808445ee05d9f0afde5858a"
+      },
+      {
+        "path": "docs/concepts/dflare.md",
+        "sha256": "1319d2b295a2644ccb29bc4c230cd305a0d428f98b37a9796f6b74bc596bae16"
+      }
+    ],
+    "notes": "AngelSlim links the DFlare implementation; checked AngelSpec layerwise fusion module, target layout configuration and project documentation.",
+    "experiments_executed": false
+  },
+  "glass": {
+    "repository": "https://github.com/PeterHolderrieth/glass_flows_tutorial",
+    "commit": "c629d660ed08fee07b4db579cb87e2aec85e5e70",
+    "files": [
+      {
+        "path": "glass_flows_tutorial.ipynb",
+        "url": "https://raw.githubusercontent.com/PeterHolderrieth/glass_flows_tutorial/c629d660ed08fee07b4db579cb87e2aec85e5e70/glass_flows_tutorial.ipynb",
+        "sha256": "d5e43da5feed42b8e3225f663cde66751a031ea65fcb4706639cc38f074314ce"
+      }
+    ],
+    "notes": "Checked pinned author tutorial notebook; toy conditional transport code, not the full FLUX reward experiments.",
+    "experiments_executed": false
+  },
+  "reason": {
+    "notes": "Theoretical paper; checked proceedings, PDF, author institution and title searches. No separate author repository verified.",
+    "experiments_executed": false
+  },
+  "parallel": {
+    "notes": "Theoretical paper; checked proceedings and supplemental PDF, first-author publication listing and title searches. No separate author repository verified.",
+    "experiments_executed": false
+  }
+}
