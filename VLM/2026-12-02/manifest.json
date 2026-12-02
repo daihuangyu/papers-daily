@@ -1,0 +1,568 @@
+{
+  "date": "2026-12-02",
+  "direction": "VLM",
+  "topic": "视觉深搜、前缀蒸馏、工具强化、答题重看图与幻觉修复",
+  "window_start": "2026-11-02",
+  "window_end": "2026-12-02",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "sources": [
+    {
+      "id": "arxiv:2611.35691",
+      "type": "paper",
+      "arxiv_id": "2611.35691",
+      "doi": "10.48550/arXiv.2611.35691",
+      "title": "VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35691",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.35691",
+        "https://doi.org/10.48550/arXiv.2611.35691"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.35691",
+      "pdf_url": "https://arxiv.org/pdf/2611.35691v1",
+      "read_version": "v1",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Section 5 of the official PDF states future release. No author implementation, data download, or checkpoint could be independently verified. MS-SWIFT and veRL are dependencies.",
+      "pdf_sha256": "cce12d837c64553b15fd6715ab467f65a0d68b6ac07dfa5e79a2d4260b62a437",
+      "figures": [
+        {
+          "file": "assets/vgr-pipeline.png",
+          "paper_figure": "Figure 1",
+          "page": 4,
+          "crop_normalized": [
+            0.094,
+            0.085,
+            0.903,
+            0.51
+          ],
+          "size": [
+            1501,
+            1020
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.35691v1",
+          "png_sha256": "5275d600da13c4922a1ae3f1c0da2cfe05954f3b5fe6564b005184968e3a75e3"
+        },
+        {
+          "file": "assets/vgr-branches.png",
+          "paper_figure": "Figure 2",
+          "page": 5,
+          "crop_normalized": [
+            0.095,
+            0.085,
+            0.906,
+            0.505
+          ],
+          "size": [
+            1505,
+            1008
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.35691v1",
+          "png_sha256": "5c250384235513862174655f7cd51d9dc3dd5a6343104f150deb4562415edbac"
+        },
+        {
+          "file": "assets/vgr-results.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.092,
+            0.085,
+            0.907,
+            0.466
+          ],
+          "size": [
+            1511,
+            914
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.35691v1",
+          "png_sha256": "c25dfb20e732e7759350c3c484fe8bea610cefaf083cfadef21c898fbc3c53c6"
+        },
+        {
+          "file": "assets/vgr-data.png",
+          "paper_figure": "Table 4",
+          "page": 8,
+          "crop_normalized": [
+            0.093,
+            0.254,
+            0.494,
+            0.366
+          ],
+          "size": [
+            743,
+            268
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.35691v1",
+          "png_sha256": "19410bd3ed49548fb06abafce2640f751841c53d6849e50284c50387cda0f3d9"
+        },
+        {
+          "file": "assets/vgr-rl.png",
+          "paper_figure": "Table 5",
+          "page": 8,
+          "crop_normalized": [
+            0.508,
+            0.085,
+            0.906,
+            0.22
+          ],
+          "size": [
+            739,
+            324
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.35691v1",
+          "png_sha256": "d96800d4bf38d9ca0a26c1d92a9199aca06c196bfcd2780b9f473850e9c5e822"
+        },
+        {
+          "file": "assets/vgr-rollout.png",
+          "paper_figure": "Figure 3",
+          "page": 16,
+          "crop_normalized": [
+            0.08,
+            0.092,
+            0.911,
+            0.489
+          ],
+          "size": [
+            1542,
+            953
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.35691v1",
+          "png_sha256": "124e630e434b697b5617922a573e8b53009f2367840bbfc20bbdf6fc5f46e0f0"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.37223",
+      "type": "paper",
+      "arxiv_id": "2611.37223",
+      "doi": "10.48550/arXiv.2611.37223",
+      "title": "PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37223",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.37223",
+        "https://doi.org/10.48550/arXiv.2611.37223"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.37223",
+      "pdf_url": "https://arxiv.org/pdf/2611.37223v1",
+      "read_version": "v1",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "No paper-specific author repository or adapter verified. Pinned appendix gives Algorithm 1 and implementation and cost conditions. The vLLM reference serves as a dependency.",
+      "pdf_sha256": "4edca77cf57a4941f264b77e0a933544e5634d2cbfe8d865f8abf0fc1db71dea",
+      "figures": [
+        {
+          "file": "assets/prft-pipeline.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.092,
+            0.084,
+            0.904,
+            0.516
+          ],
+          "size": [
+            1506,
+            1036
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.37223v1",
+          "png_sha256": "1f1674d6bb282ccb732684c7a57f8db2700e3fe901503f24de1ed52d50bc0fac"
+        },
+        {
+          "file": "assets/prft-results.png",
+          "paper_figure": "Table 1",
+          "page": 4,
+          "crop_normalized": [
+            0.091,
+            0.085,
+            0.913,
+            0.512
+          ],
+          "size": [
+            1525,
+            1025
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.37223v1",
+          "png_sha256": "cd7ad7b0fcbef9c3ce7b0d123ef09a54288b0202de2b25ed8d22cf2dc2b33a43"
+        },
+        {
+          "file": "assets/prft-transfer.png",
+          "paper_figure": "Figure 3",
+          "page": 6,
+          "crop_normalized": [
+            0.091,
+            0.084,
+            0.912,
+            0.382
+          ],
+          "size": [
+            1523,
+            715
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.37223v1",
+          "png_sha256": "7c5aaacd83e20206b25e51c08e180381af0b698202457e971d03331d30d50570"
+        },
+        {
+          "file": "assets/prft-ablate.png",
+          "paper_figure": "Table 3",
+          "page": 7,
+          "crop_normalized": [
+            0.09,
+            0.087,
+            0.491,
+            0.377
+          ],
+          "size": [
+            744,
+            696
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.37223v1",
+          "png_sha256": "3623aeee74100baa25f33698e3811b75f8effa4f191d53106c2c47d0446fc84c"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.30193",
+      "type": "paper",
+      "arxiv_id": "2611.30193",
+      "doi": "10.48550/arXiv.2611.30193",
+      "title": "Visual-RFT++: Extending Visual Reinforcement Fine-Tuning to Multimodal Tool Use",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.30193",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.30193",
+        "https://doi.org/10.48550/arXiv.2611.30193"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.30193",
+      "pdf_url": "https://arxiv.org/pdf/2611.30193v1",
+      "read_version": "v1",
+      "code_url": "https://github.com/Liuziyu77/Visual-RFT",
+      "project_url": null,
+      "code_verification": "Paper-linked official README blob 43087a2da851eaaceb47ed07d841b52a6649e9c8 documents prior Visual-RFT perception and Visual-ARFT tool implementations plus MAT paths. No separate ++ reproduction entry was verified.",
+      "pdf_sha256": "b097a7301828312d53f96009fce2c8f90fb30eb16a32d605804300e3fdff17b4",
+      "figures": [
+        {
+          "file": "assets/rft-perception.png",
+          "paper_figure": "Figure 3",
+          "page": 4,
+          "crop_normalized": [
+            0.081,
+            0.065,
+            0.92,
+            0.408
+          ],
+          "size": [
+            1557,
+            823
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.30193v1",
+          "png_sha256": "910658765736c6d5ac4b355fc2028cdd745e05340845edd5fa721a84466be144"
+        },
+        {
+          "file": "assets/rft-agent.png",
+          "paper_figure": "Figure 4",
+          "page": 6,
+          "crop_normalized": [
+            0.081,
+            0.066,
+            0.917,
+            0.36
+          ],
+          "size": [
+            1551,
+            706
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.30193v1",
+          "png_sha256": "232995af5892da8364dd9c5f9174414861bc532e33ba175a5edd69f0b24ea80e"
+        },
+        {
+          "file": "assets/rft-results.png",
+          "paper_figure": "Table VII",
+          "page": 11,
+          "crop_normalized": [
+            0.081,
+            0.064,
+            0.916,
+            0.365
+          ],
+          "size": [
+            1549,
+            722
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.30193v1",
+          "png_sha256": "042b434e5c77f694dc234954fe2614a45fb08cfe51f4b41fd433f7ecbd6ad149"
+        },
+        {
+          "file": "assets/rft-sensitivity.png",
+          "paper_figure": "Tables XIV–XVII",
+          "page": 15,
+          "crop_normalized": [
+            0.079,
+            0.064,
+            0.918,
+            0.367
+          ],
+          "size": [
+            1556,
+            727
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.30193v1",
+          "png_sha256": "f5d48c4c2b4064ad4e6ed3f26e88c1451c0b57c147332add7bfc83fec5237266"
+        }
+      ],
+      "related_preprints": [
+        "https://arxiv.org/abs/2503.01785",
+        "https://arxiv.org/abs/2505.14246"
+      ]
+    },
+    {
+      "id": "arxiv:2611.28665",
+      "type": "paper",
+      "arxiv_id": "2611.28665",
+      "doi": "10.48550/arXiv.2611.28665",
+      "title": "Seeing Right, Writing Wrong: Where Short Chain-of-Thought Breaks Spatial VQA",
+      "published": "2026-11-21",
+      "url": "https://arxiv.org/abs/2611.28665",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.28665",
+        "https://doi.org/10.48550/arXiv.2611.28665"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.28665",
+      "pdf_url": "https://arxiv.org/pdf/2611.28665v1",
+      "read_version": "v1",
+      "code_url": "https://github.com/MING-ZCH/seeing-right-writing-wrong",
+      "project_url": "https://ming-zch.github.io/seeing-right-writing-wrong/",
+      "code_verification": "Author README blob 5d7536426362eee5e428b3a4439ddff48c27ad74. Authors link datasets, prompts, outputs and analysis code. Full commands, artifacts and pilot training were not rerun.",
+      "pdf_sha256": "0efad0fd6b92e6eb98963cc83676807053152bc06f1637463b3af683abf848a5",
+      "figures": [
+        {
+          "file": "assets/see-failure.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.087,
+            0.091,
+            0.911,
+            0.485
+          ],
+          "size": [
+            1529,
+            946
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.28665v1",
+          "png_sha256": "c2ab2bff32e427d2d07224f5a5d2002da60db5ba13532ef1c81d2295f9e323ac"
+        },
+        {
+          "file": "assets/see-commit.png",
+          "paper_figure": "Figure 4",
+          "page": 8,
+          "crop_normalized": [
+            0.089,
+            0.096,
+            0.918,
+            0.478
+          ],
+          "size": [
+            1538,
+            917
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.28665v1",
+          "png_sha256": "5910521878c9c8b8612ab3b55d4919c667b4edc074c6003241a39946dc905af8"
+        },
+        {
+          "file": "assets/see-swap.png",
+          "paper_figure": "Table 6",
+          "page": 11,
+          "crop_normalized": [
+            0.088,
+            0.088,
+            0.916,
+            0.319
+          ],
+          "size": [
+            1536,
+            555
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.28665v1",
+          "png_sha256": "ebda170f76af97b4babf012f63850be420dcc3d5bc378292b46b1c3a127d3b7a"
+        },
+        {
+          "file": "assets/see-lora.png",
+          "paper_figure": "Table 15",
+          "page": 19,
+          "crop_normalized": [
+            0.088,
+            0.089,
+            0.914,
+            0.327
+          ],
+          "size": [
+            1532,
+            571
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.28665v1",
+          "png_sha256": "00cd57b3bcefe1a8b6cd40b88ba6fa325f297248698f3cb0a95b9b08c7f35b54"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.15809",
+      "type": "paper",
+      "arxiv_id": "2611.15809",
+      "doi": "10.48550/arXiv.2611.15809",
+      "title": "Fine-Grained Generative Hallucination Detection and Correction for Aerial Image Captioning",
+      "published": "2026-11-11",
+      "url": "https://arxiv.org/abs/2611.15809",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.15809",
+        "https://doi.org/10.48550/arXiv.2611.15809"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.15809",
+      "pdf_url": "https://arxiv.org/pdf/2611.15809v1",
+      "read_version": "v1",
+      "code_url": "https://github.com/Debolena7/Hal_Detect",
+      "project_url": null,
+      "code_verification": "The paper explicitly names this author URL. Both public web and GitHub README retrieval returned 404 at the research date; exact training release and weights were not independently verified. Appendix, prompt and LID source were consulted.",
+      "pdf_sha256": "5b2221a6847f6df0b943f1e1b800c26107639adae2bf303a2da52d6e0e275f62",
+      "figures": [
+        {
+          "file": "assets/aerial-pipeline.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.221,
+            0.145,
+            0.795,
+            0.343
+          ],
+          "size": [
+            1065,
+            475
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.15809v1",
+          "png_sha256": "9d1ad1c8760d92c716d33e8534ea562df0ae2bcbcc90d77f8b53ff4516402541"
+        },
+        {
+          "file": "assets/aerial-detect.png",
+          "paper_figure": "Table 1",
+          "page": 9,
+          "crop_normalized": [
+            0.352,
+            0.143,
+            0.655,
+            0.365
+          ],
+          "size": [
+            562,
+            533
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.15809v1",
+          "png_sha256": "c7040f76124594fda5f96ad94385ab8ba3b1881af16774357f88f0f194738b34"
+        },
+        {
+          "file": "assets/aerial-refine.png",
+          "paper_figure": "Table 2",
+          "page": 10,
+          "crop_normalized": [
+            0.209,
+            0.141,
+            0.793,
+            0.374
+          ],
+          "size": [
+            1083,
+            560
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.15809v1",
+          "png_sha256": "908e6f8de5c257798a77a49091cec0191d77a39ff829c63ef6e379d9d131ad10"
+        },
+        {
+          "file": "assets/aerial-cases.png",
+          "paper_figure": "Figure 2",
+          "page": 12,
+          "crop_normalized": [
+            0.214,
+            0.143,
+            0.789,
+            0.324
+          ],
+          "size": [
+            1067,
+            435
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.15809v1",
+          "png_sha256": "ef7b8dad973970ae4c8b37a2ce4c5d266f4b9a5fbba3c015ff4797111884e3da"
+        }
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://arxiv.org/abs/2503.01785",
+    "https://arxiv.org/abs/2505.14246",
+    "https://arxiv.org/abs/2507.18071",
+    "https://github.com/Debolena7/Hal_Detect",
+    "https://github.com/Liuziyu77/Visual-RFT",
+    "https://github.com/MING-ZCH/seeing-right-writing-wrong",
+    "https://github.com/QwenLM/Qwen3-VL",
+    "https://huggingface.co/datasets/laolao77/MAT",
+    "https://huggingface.co/docs/peft/en/conceptual_guides/lora",
+    "https://huggingface.co/docs/trl/en/grpo_trainer",
+    "https://ming-zch.github.io/seeing-right-writing-wrong/",
+    "https://openaccess.thecvf.com/content/WACV2025/html/Basak_Aerial_Mirage_Unmasking_Hallucinations_in_Large_Vision_Language_Models_WACV_2025_paper.html",
+    "https://swift.readthedocs.io/en/latest/",
+    "https://thinkingmachines.ai/blog/on-policy-distillation/",
+    "https://verl.readthedocs.io/en/latest/"
+  ],
+  "execution_environment": {
+    "actual": "local macOS fallback, existing authorized SSH",
+    "cloud_schedule": "remote main AUTOMATION.md records paused, pending environment binding verification",
+    "cloud_migration_thread_access": "Located ChatGPT thread 6afaf053-3b64-83ec-9e22-28f2cc04d0a2; readable turns contain no evidence of independent execution",
+    "cloud_same_day_report_verified": false,
+    "credentials_copied": false
+  },
+  "search_log": [
+    {
+      "date": "2026-12-02",
+      "queries": [
+        "arXiv 2611 small vision-language post-training with group-relative reinforcement, November 2026",
+        "arXiv 2611 multimodal reasoning distillation and visual answer grounding",
+        "arXiv November 2026 tool training visual search and multimodal image manipulation",
+        "arXiv November 2026 small VLM fine-tuning for fine-grained visual hallucination",
+        "Exact-title and author-code checks for all five included papers"
+      ],
+      "verification": "Checked initial submission histories in arXiv, then read pinned v1 PDFs. Dedup against repository sources.json and across all manifests by canonical ID/DOI/URL/title, then validate index."
+    },
+    {
+      "candidate": "2611.06131, 2611.25210, 2611.32147, 2611.26409, 2611.02008, 2611.14436",
+      "decision": "Previously published by VLM; excluded."
+    },
+    {
+      "candidate": "2611.41797 RoMA",
+      "decision": "Recent, but main setting is a 27B robotic manipulation policy; prioritized 1B–9B evidence."
+    },
+    {
+      "candidate": "2611.31198 ToolSmith and 2611.37149 RELAY",
+      "decision": "Lower priority given core claims on tool-library synthesis and inference relay, respectively."
+    },
+    {
+      "candidate": "2503.01785 and 2505.14246",
+      "decision": "Related historical work only, outside the window. Visual-RFT++ is the separately identified substantially expanded paper (perception and tool reward setup, controlled same-tool comparisons and training sensitivity); earlier portions identified in prose and not counted separately."
+    }
+  ],
+  "checks": {
+    "original_figure_crops": 22,
+    "primary_pdfs_downloaded": 5,
+    "primary_pdf_physical_pages": 133,
+    "trained_models": false,
+    "dedup": "All directions; generated index validator checks existing and new report manifests.",
+    "pdf": "See assets/QA.md for text, math, same-source crop, visual rendition and jump checks.",
+    "evidence_caveats": [
+      "VGR-Searcher branch necessity is within inspected candidate pools. Prior specialized baselines can use distinct tool harnesses.",
+      "PRFT matched-row Step Cut and shared-pool Budget Cut are two regimes. Teacher Natural and forced-readout scores differ; cold and warm cache costs differ.",
+      "Visual-RFT++ extends earlier Visual-RFT and Visual-ARFT. Perception and agent experiments differ; control for the tool environment and same-backbone settings.",
+      "Seeing Right is a multi-model diagnosis with a single-model LoRA pilot. MATCH and CF differ on text fallback and held-out retention.",
+      "Aerial detector F1 and editor hallucination scores are different protocols. Ground-truth spans are an oracle. Paper-linked code URL could not be read."
+    ]
+  }
+}
