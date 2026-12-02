@@ -14451,6 +14451,865 @@
       ]
     },
     {
+      "id": "arxiv:2505.16932",
+      "key": "polar",
+      "type": "paper",
+      "title": "The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm",
+      "authors": [
+        "Noah Amsel",
+        "David Persson",
+        "Christopher Musco",
+        "Robert M. Gower"
+      ],
+      "title_aliases": [],
+      "published": "2025-05-22",
+      "original_date": "2025-05-22",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/df88b275bef31ac96c85f0c4013734fc-Abstract-Conference.html",
+      "arxiv_id": "2505.16932",
+      "doi": "10.48550/arXiv.2505.16932",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2505.16932",
+        "https://arxiv.org/abs/2505.16932v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/df88b275bef31ac96c85f0c4013734fc-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/df88b275bef31ac96c85f0c4013734fc-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2505.16932",
+        "https://iclr.cc/virtual/2026/oral/10006554",
+        "https://iclr.cc/virtual/2026/poster/10006553"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2505.16932v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/polar-abs.html",
+        "snapshot_sha256": "49b83f886c1d8f7cf6f20758ce34aadc5f782483ba5b901f08796dafeff90f86"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/df88b275bef31ac96c85f0c4013734fc-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main conference proceedings",
+          "snapshot": "assets/official-records/polar-proceedings.html",
+          "snapshot_sha256": "931ea4548ef02ba803079ad0360608b18e950f058c1c1e7343d0623d4a95c89e"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-02",
+          "label": "oral",
+          "event_id": "10006554",
+          "url": "https://iclr.cc/virtual/2026/oral/10006554",
+          "list_url": "https://iclr.cc/virtual/2026/events/oral",
+          "snapshot": "assets/official-records/iclr-orals.html",
+          "snapshot_sha256": "113d1361dfdab010c8742bf1e46be3dc1cdc3dd69cc05970d4bf6060a03a05d4",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10006553"
+        }
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/df88b275bef31ac96c85f0c4013734fc-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 official proceedings PDF",
+      "source_pdf_sha256": "ecf4837ee6846a8dbb3435cbd679a8f219ddfdfa20c409ec92234ca416509e75",
+      "source_pdf_pages": 38,
+      "version_review": {},
+      "project_or_author_blog_url": null,
+      "code_url": "https://github.com/NoahAmsel/PolarExpress",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read coefficients, implementation and plotting notebook; paper links a separate polar branch for LLM experiments.",
+        "commit": "f717e2c6b3ef6f67a5e00ab7f5371a85377e6fbe",
+        "checked_on": "2026-12-02",
+        "record": "assets/code-reading.json"
+      },
+      "citation_count": {
+        "value": 167,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4415145305",
+        "queried_at": "2026-12-02",
+        "timezone": "Asia/Shanghai",
+        "snapshot": "assets/citation-records/polar-citations.json",
+        "record_updated_at": "2026-11-30T10:53:49.223530",
+        "match": "arXiv DOI with matching title and paper identity"
+      },
+      "figures": [
+        {
+          "file": "polar-fig2.png",
+          "paper": "polar",
+          "figure": "fig2",
+          "physical_pdf_page": 5,
+          "crop_points_from_top_left": [
+            105,
+            81,
+            507,
+            249
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/df88b275bef31ac96c85f0c4013734fc-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "ecf4837ee6846a8dbb3435cbd679a8f219ddfdfa20c409ec92234ca416509e75",
+          "sha256": "2ffe6e7401345b2991c2de178eab6aae75d69a46b28f2accfa97a9f5f1efadd8",
+          "pixels": [
+            1206,
+            504
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ICLR 正式 PDF 物理第 5 页。黑线为目标 1，横轴为输入奇异值，左端下界 0.03。看各轮的整个像区间，展示的是数学构造而非模型得分。"
+        },
+        {
+          "file": "polar-fig3.png",
+          "paper": "polar",
+          "figure": "fig3",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            105,
+            79,
+            508,
+            341
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/df88b275bef31ac96c85f0c4013734fc-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "ecf4837ee6846a8dbb3435cbd679a8f219ddfdfa20c409ec92234ca416509e75",
+          "sha256": "4f59dd50b21343ab27fbf6aeebd26362586c5bce2522d0a9bb48feddf57994c2",
+          "pixels": [
+            1209,
+            786
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 3，ICLR 正式 PDF 物理第 8 页。左右是合成矩阵和 GPT-2 权重梯度。相同五次多项式预算下对比 Newton-Schulz、Jordan、You；下界误设会拖慢初期，误差轴表示相对极因子的谱范数误差。"
+        },
+        {
+          "file": "polar-fig5.png",
+          "paper": "polar",
+          "figure": "fig5",
+          "physical_pdf_page": 10,
+          "crop_points_from_top_left": [
+            105,
+            79,
+            508,
+            285
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/df88b275bef31ac96c85f0c4013734fc-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "ecf4837ee6846a8dbb3435cbd679a8f219ddfdfa20c409ec92234ca416509e75",
+          "sha256": "d221d3d759ed13945f3cce6a5f72aa57f982c39fa34b60b3ae5988df4a55abc8",
+          "pixels": [
+            1209,
+            618
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 5，ICLR 正式 PDF 物理第 10 页。用同一 GPT-2-Small 和 1B FineWeb tokens 对比迭代轮数与精确 SVD，左轴看最终验证损失，右图看中位单步秒数。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-02",
+      "aliases": [
+        "arxiv:2505.16932",
+        "doi:10.48550/arxiv.2505.16932",
+        "id:arxiv:2505.16932",
+        "title:thepolarexpressoptimalmatrixsignmethodsandtheirapplicationtothemuonalgorithm",
+        "url:https://arxiv.org/abs/2505.16932",
+        "url:https://doi.org/10.48550/arxiv.2505.16932",
+        "url:https://iclr.cc/virtual/2026/oral/10006554",
+        "url:https://iclr.cc/virtual/2026/poster/10006553",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/df88b275bef31ac96c85f0c4013734fc-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/df88b275bef31ac96c85f0c4013734fc-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2510.09160",
+      "key": "wasi",
+      "type": "paper",
+      "title": "Efficient Resource-Constrained Training of Transformers via Subspace Optimization",
+      "authors": [
+        "Le-Trung Nguyen",
+        "Enzo Tartaglione",
+        "Van-Tam Nguyen"
+      ],
+      "title_aliases": [],
+      "published": "2025-10-10",
+      "original_date": "2025-10-10",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/80a3e084ea06328d59a8a160c5265d02-Abstract-Conference.html",
+      "arxiv_id": "2510.09160",
+      "doi": "10.48550/arXiv.2510.09160",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2510.09160",
+        "https://arxiv.org/abs/2510.09160v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/80a3e084ea06328d59a8a160c5265d02-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/80a3e084ea06328d59a8a160c5265d02-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2510.09160",
+        "https://iclr.cc/virtual/2026/oral/10011897",
+        "https://iclr.cc/virtual/2026/poster/10011896"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2510.09160v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/wasi-abs.html",
+        "snapshot_sha256": "740124900ce290afa6f69be2185104b5ab1a4fbf86b05930ce18130626f0ad63"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/80a3e084ea06328d59a8a160c5265d02-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main conference proceedings",
+          "snapshot": "assets/official-records/wasi-proceedings.html",
+          "snapshot_sha256": "94ce6c84689fc14713a99cdebaaf2a407737b40829d1af26f0aa617bfe4571f4"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-02",
+          "label": "oral",
+          "event_id": "10011897",
+          "url": "https://iclr.cc/virtual/2026/oral/10011897",
+          "list_url": "https://iclr.cc/virtual/2026/events/oral",
+          "snapshot": "assets/official-records/iclr-orals.html",
+          "snapshot_sha256": "113d1361dfdab010c8742bf1e46be3dc1cdc3dd69cc05970d4bf6060a03a05d4",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10011896"
+        }
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/80a3e084ea06328d59a8a160c5265d02-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 official proceedings PDF",
+      "source_pdf_sha256": "4d24a4dbbe21186b8a6bc64fff22954786b8ef9c2d23aa639159b48fbc0e0d5d",
+      "source_pdf_pages": 21,
+      "version_review": {},
+      "project_or_author_blog_url": null,
+      "code_url": "https://github.com/Le-TrungNguyen/ICLR2026-WASI",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read weight/activation compression, fused linear paths and baseline variant.",
+        "commit": "a3b37d7dccbd14a54f6efd21d7e9e6524a92a3a5",
+        "checked_on": "2026-12-02",
+        "record": "assets/code-reading.json"
+      },
+      "citation_count": {
+        "value": 2,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4417123798",
+        "queried_at": "2026-12-02",
+        "timezone": "Asia/Shanghai",
+        "snapshot": "assets/citation-records/wasi-citations.json",
+        "record_updated_at": "2026-11-30T10:53:49.223530",
+        "match": "arXiv DOI with matching title and paper identity"
+      },
+      "figures": [
+        {
+          "file": "wasi-fig1.png",
+          "paper": "wasi",
+          "figure": "fig1",
+          "physical_pdf_page": 1,
+          "crop_points_from_top_left": [
+            363,
+            444,
+            508,
+            676
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/80a3e084ea06328d59a8a160c5265d02-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "4d24a4dbbe21186b8a6bc64fff22954786b8ef9c2d23aa639159b48fbc0e0d5d",
+          "sha256": "54891c6f8bf088714edbbb9e1d83053b531d22405a84d39788c122f6455be13b",
+          "pixels": [
+            435,
+            696
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 1，ICLR 正式 PDF 物理第 1 页。权重和激活是不同路径，图中标的 WSI 与 ASI 在反向计算时相接。流程图没有实测基线。"
+        },
+        {
+          "file": "wasi-fig7.png",
+          "paper": "wasi",
+          "figure": "fig7",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            105,
+            77,
+            507,
+            246
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/80a3e084ea06328d59a8a160c5265d02-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "4d24a4dbbe21186b8a6bc64fff22954786b8ef9c2d23aa639159b48fbc0e0d5d",
+          "sha256": "e43f92a6d049544405fd610bcbeab39bb7e073928669c1eaa9a9595fc91ac637",
+          "pixels": [
+            1206,
+            507
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 7，ICLR 正式 PDF 物理第 9 页。由右往左可看到资源减少的同时比较准确率。每个点只统计从末端开始被微调的层，不能外推为整机峰值下降。"
+        },
+        {
+          "file": "wasi-fig8.png",
+          "paper": "wasi",
+          "figure": "fig8",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            304,
+            303,
+            508,
+            484
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/80a3e084ea06328d59a8a160c5265d02-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "4d24a4dbbe21186b8a6bc64fff22954786b8ef9c2d23aa639159b48fbc0e0d5d",
+          "sha256": "fa20f1cb93d8beed207d659c4c568e7ed935a6d5570bd6fcc88be32607e1ea89",
+          "pixels": [
+            612,
+            543
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 8，ICLR 正式 PDF 物理第 9 页。Raspberry Pi 5 上 ViT 的 CIFAR-10 单迭代，batch 128。每组的蓝、橙柱分别是训练和推理耗时，右端原版是对照。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-02",
+      "aliases": [
+        "arxiv:2510.09160",
+        "doi:10.48550/arxiv.2510.09160",
+        "id:arxiv:2510.09160",
+        "title:efficientresourceconstrainedtrainingoftransformersviasubspaceoptimization",
+        "url:https://arxiv.org/abs/2510.09160",
+        "url:https://doi.org/10.48550/arxiv.2510.09160",
+        "url:https://iclr.cc/virtual/2026/oral/10011897",
+        "url:https://iclr.cc/virtual/2026/poster/10011896",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/80a3e084ea06328d59a8a160c5265d02-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/80a3e084ea06328d59a8a160c5265d02-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2510.04212",
+      "key": "flash",
+      "type": "paper",
+      "title": "Why Low-Precision Transformer Training Fails: An Analysis on Flash Attention",
+      "authors": [
+        "Haiquan Qiu",
+        "Quanming Yao"
+      ],
+      "title_aliases": [],
+      "published": "2025-10-05",
+      "original_date": "2025-10-05",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/733209a1f12071a7ec979e8ffaeb1d99-Abstract-Conference.html",
+      "arxiv_id": "2510.04212",
+      "doi": "10.48550/arXiv.2510.04212",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2510.04212",
+        "https://arxiv.org/abs/2510.04212v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/733209a1f12071a7ec979e8ffaeb1d99-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/733209a1f12071a7ec979e8ffaeb1d99-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2510.04212",
+        "https://iclr.cc/virtual/2026/oral/10011904",
+        "https://iclr.cc/virtual/2026/poster/10011903"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2510.04212v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/flash-abs.html",
+        "snapshot_sha256": "f5b8983e00cb2e63528c6413b2b17f47c824028b8e71045864419e5c88dd5d99"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/733209a1f12071a7ec979e8ffaeb1d99-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main conference proceedings",
+          "snapshot": "assets/official-records/flash-proceedings.html",
+          "snapshot_sha256": "223c7b028f64477e9627b13c77cf0ec4cfac0960871e93e822f444fc6f0b3ca0"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-02",
+          "label": "oral",
+          "event_id": "10011904",
+          "url": "https://iclr.cc/virtual/2026/oral/10011904",
+          "list_url": "https://iclr.cc/virtual/2026/events/oral",
+          "snapshot": "assets/official-records/iclr-orals.html",
+          "snapshot_sha256": "113d1361dfdab010c8742bf1e46be3dc1cdc3dd69cc05970d4bf6060a03a05d4",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10011903"
+        }
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/733209a1f12071a7ec979e8ffaeb1d99-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 official proceedings PDF",
+      "source_pdf_sha256": "757975a6fd2acb96d0a9e1403a14154b018ee5031ab066abe7a5b7c177cfae12",
+      "source_pdf_pages": 24,
+      "version_review": {},
+      "project_or_author_blog_url": null,
+      "code_url": "https://github.com/ucker/why-low-precision-training-fails",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read PyTorch tiled attention, precision and batch replay code and OpenWebText preprocessing.",
+        "commit": "02f0ab60521a9a2bb24760969616e4c3c139588d",
+        "checked_on": "2026-12-02",
+        "record": "assets/code-reading.json"
+      },
+      "citation_count": {
+        "value": 17,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4414971172",
+        "queried_at": "2026-12-02",
+        "timezone": "Asia/Shanghai",
+        "snapshot": "assets/citation-records/flash-citations.json",
+        "record_updated_at": "2026-11-30T10:53:49.223530",
+        "match": "arXiv DOI with matching title and paper identity"
+      },
+      "figures": [
+        {
+          "file": "flash-fig1.png",
+          "paper": "flash",
+          "figure": "fig1",
+          "physical_pdf_page": 3,
+          "crop_points_from_top_left": [
+            105,
+            77,
+            508,
+            266
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/733209a1f12071a7ec979e8ffaeb1d99-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "757975a6fd2acb96d0a9e1403a14154b018ee5031ab066abe7a5b7c177cfae12",
+          "sha256": "8611d475841274b65462a7400811b22f0cdc5c8786e51df73a59c40131f828a5",
+          "pixels": [
+            1209,
+            567
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 1，ICLR 正式 PDF 物理第 3 页。按箭头读失稳定位、BF16 乘加偏差和梯度放大。这是作者分析流程，定量对照见 Fig. 7。"
+        },
+        {
+          "file": "flash-fig7.png",
+          "paper": "flash",
+          "figure": "fig7",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            105,
+            77,
+            508,
+            234
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/733209a1f12071a7ec979e8ffaeb1d99-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "757975a6fd2acb96d0a9e1403a14154b018ee5031ab066abe7a5b7c177cfae12",
+          "sha256": "f95a8c73dc5dbc175b1b58ada873907c0ef32463ce7487033838d56a8012b6ae",
+          "pixels": [
+            1209,
+            471
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 7，ICLR 正式 PDF 物理第 9 页。横轴为训练步，纵轴为验证损失。三栏分别是 GPT-2S 与 AdamW、GPT-2S 与 Muon、GPT-2M 与 AdamW。各栏比较经典 Flash Attention 与改偏移后的验证曲线。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-02",
+      "aliases": [
+        "arxiv:2510.04212",
+        "doi:10.48550/arxiv.2510.04212",
+        "id:arxiv:2510.04212",
+        "title:whylowprecisiontransformertrainingfailsananalysisonflashattention",
+        "url:https://arxiv.org/abs/2510.04212",
+        "url:https://doi.org/10.48550/arxiv.2510.04212",
+        "url:https://iclr.cc/virtual/2026/oral/10011904",
+        "url:https://iclr.cc/virtual/2026/poster/10011903",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/733209a1f12071a7ec979e8ffaeb1d99-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/733209a1f12071a7ec979e8ffaeb1d99-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2507.12142",
+      "key": "riem",
+      "type": "paper",
+      "title": "LoRA meets Riemannion: Muon Optimizer for Parametrization-independent Low-Rank Adapters",
+      "authors": [
+        "Vladimir Bogachev",
+        "Vladimir Aletov",
+        "Alexander Molozhavenko",
+        "Denis Bobkov",
+        "Vera Soboleva",
+        "Aibek Alanov",
+        "Maxim Rakhuba"
+      ],
+      "title_aliases": [],
+      "published": "2025-07-16",
+      "original_date": "2025-07-16",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8505a7e1da40320bf5692d7edec5aa45-Abstract-Conference.html",
+      "arxiv_id": "2507.12142",
+      "doi": "10.48550/arXiv.2507.12142",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2507.12142",
+        "https://arxiv.org/abs/2507.12142v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8505a7e1da40320bf5692d7edec5aa45-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/8505a7e1da40320bf5692d7edec5aa45-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2507.12142",
+        "https://iclr.cc/virtual/2026/poster/10009014"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2507.12142v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/riem-abs.html",
+        "snapshot_sha256": "f4634f5f486b09f0a06a3ed8554996373c3e34be81f90968573e2b6e672fb2b3"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8505a7e1da40320bf5692d7edec5aa45-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main conference proceedings",
+          "snapshot": "assets/official-records/riem-proceedings.html",
+          "snapshot_sha256": "ccdd72759cfd64193e85074aa04c7fe1c48e164597496e25a43fdc7777ab3f54"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-02",
+          "label": "poster",
+          "event_id": "10009014",
+          "url": "https://iclr.cc/virtual/2026/poster/10009014",
+          "list_url": "https://iclr.cc/virtual/2026/events/poster",
+          "snapshot": "assets/official-records/iclr-posters.html",
+          "snapshot_sha256": "0b2a1927f7816543c3b880313ae144c021e20bf8252a9430b0d06fc5474b373d"
+        }
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8505a7e1da40320bf5692d7edec5aa45-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 official proceedings PDF",
+      "source_pdf_sha256": "13ce8dacbd047b58d279df00a3d061a799b1d1825edf64197a70a60ecf15aff1",
+      "source_pdf_pages": 26,
+      "version_review": {},
+      "project_or_author_blog_url": null,
+      "code_url": "https://github.com/Bogachevv/RiemanianFinetune",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Formal paper link writes Bogachev, missing the second v in the verified repository owner Bogachevv. Reviewed optimizer, compact retraction and RSVD initialization.",
+        "commit": "2d681f8bcd5ed115d30d9b9efe74ceb3b68dfa17",
+        "checked_on": "2026-12-02",
+        "record": "assets/code-reading.json"
+      },
+      "citation_count": {
+        "value": 26,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4414802004",
+        "queried_at": "2026-12-02",
+        "timezone": "Asia/Shanghai",
+        "snapshot": "assets/citation-records/riem-citations.json",
+        "record_updated_at": "2026-11-30T10:53:49.223530",
+        "match": "arXiv DOI with matching title and paper identity"
+      },
+      "figures": [
+        {
+          "file": "riem-alg5.png",
+          "paper": "riem",
+          "figure": "alg5",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            105,
+            505,
+            509,
+            668
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8505a7e1da40320bf5692d7edec5aa45-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "13ce8dacbd047b58d279df00a3d061a799b1d1825edf64197a70a60ecf15aff1",
+          "sha256": "dd2e45b7fe6f8cae587a996bc380570ca12953232b9706ef57cace4965aa5f53",
+          "pixels": [
+            1212,
+            489
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Algorithm 5，ICLR 正式 PDF 物理第 8 页。按反传、动量转运、极分解和低秩回缩读。右栏的复杂度描述对应操作；训练时间还包括整模计算。"
+        },
+        {
+          "file": "riem-table1.png",
+          "paper": "riem",
+          "figure": "table1",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            104,
+            426,
+            509,
+            563
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8505a7e1da40320bf5692d7edec5aa45-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "13ce8dacbd047b58d279df00a3d061a799b1d1825edf64197a70a60ecf15aff1",
+          "sha256": "c0a2e05f4770218ec4764f92982587cef6ca210fc7c66caaefc2e20675e4d98f",
+          "pixels": [
+            1215,
+            411
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Table 1，ICLR 正式 PDF 物理第 9 页。适配器均设秩 16，八任务的训练集合并、测试集分别测量。逐行比较 Adam、DoRA、因子 Muon 等；最右列为百分比汇总。"
+        },
+        {
+          "file": "riem-fig2.png",
+          "paper": "riem",
+          "figure": "fig2",
+          "physical_pdf_page": 10,
+          "crop_points_from_top_left": [
+            104,
+            79,
+            509,
+            239
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8505a7e1da40320bf5692d7edec5aa45-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "13ce8dacbd047b58d279df00a3d061a799b1d1825edf64197a70a60ecf15aff1",
+          "sha256": "10f13b5048c3ec5398682267db706f0a69a657865b33671d516a24c3787522b7",
+          "pixels": [
+            1215,
+            480
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ICLR 正式 PDF 物理第 10 页。给定两种主体和相同的提示词，比较 600 步下 LoRA 与作者方法在秩 4、8、16 时的样例。该图允许逐组看主体保真与提示词遵循，定量总体趋势需另看原文 Fig. 1。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-02",
+      "aliases": [
+        "arxiv:2507.12142",
+        "doi:10.48550/arxiv.2507.12142",
+        "id:arxiv:2507.12142",
+        "title:lorameetsriemannionmuonoptimizerforparametrizationindependentlowrankadapters",
+        "url:https://arxiv.org/abs/2507.12142",
+        "url:https://doi.org/10.48550/arxiv.2507.12142",
+        "url:https://iclr.cc/virtual/2026/poster/10009014",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/8505a7e1da40320bf5692d7edec5aa45-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/8505a7e1da40320bf5692d7edec5aa45-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2603.15990",
+      "key": "w2t",
+      "type": "paper",
+      "title": "W2T: LoRA Weights Already Know What They Can Do",
+      "authors": [
+        "Xiaolong Han",
+        "Ferrante Neri",
+        "Jiang Zijian",
+        "Fang Wu",
+        "Yanfang Ye",
+        "Lu Yin",
+        "Zehong Wang"
+      ],
+      "title_aliases": [],
+      "published": "2026-03-16",
+      "original_date": "2026-03-16",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://aclanthology.org/2026.emnlp-main.158/",
+      "arxiv_id": "2603.15990",
+      "doi": "10.18653/2026.emnlp-main.158",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2603.15990",
+        "https://arxiv.org/abs/2603.15990v1",
+        "https://aclanthology.org/2026.emnlp-main.158/",
+        "https://aclanthology.org/2026.emnlp-main.158.pdf",
+        "https://doi.org/10.18653/2026.emnlp-main.158",
+        "https://doi.org/10.48550/arXiv.2603.15990"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2603.15990v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/w2t-abs.html",
+        "snapshot_sha256": "1ca2707b100ef523fe4446b60ca5ef5d89c60f233e1c80a84690f64819b16b73"
+      },
+      "venue": "EMNLP",
+      "acceptance_year": 2026,
+      "ccf_rank": "B",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 58,
+          "snapshot": "assets/official-records/ccf-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://aclanthology.org/2026.emnlp-main.158/",
+          "venue": "EMNLP",
+          "year": 2026,
+          "basis": "Official main conference proceedings",
+          "snapshot": "assets/official-records/w2t-official.html",
+          "snapshot_sha256": "e7fa2aa3701a549bac34b2247022dc17769796b73a33f1a93b125b1aab3f73ae"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-02",
+          "label": "poster",
+          "row": "431-MAIN / Poster Session F / Board 167",
+          "url": "https://docs.google.com/spreadsheets/d/1aXGTy_7Xeh-OXIs3iJSbDpUsZ6YhbfA76b17kBZH0Yk/edit?gid=943432490#gid=943432490",
+          "snapshot": "assets/official-records/emnlp-schedule.csv",
+          "snapshot_sha256": "968a4c637f2499ecaaff75f1cd2cab2911750bdd02aacf2eb3fc61cdc612f350"
+        }
+      },
+      "pdf_url": "https://aclanthology.org/2026.emnlp-main.158.pdf",
+      "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+      "source_pdf_sha256": "e4a4c43a5cdf8d9fdffbdf6361649be649f54b684a9ac71929e91a873bbed77d",
+      "source_pdf_pages": 16,
+      "version_review": {
+        "author_name_as_indexed": "Jiang Zijian",
+        "notes": "Author names follow the main proceedings record."
+      },
+      "project_or_author_blog_url": "https://zehong-wang.github.io/publications.html",
+      "code_url": "https://github.com/xiaolonghan2000/Weight2Token",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Reviewed QR-SVD sign fixing, token encoder, classification and performance regression. Sign fixing by itself does not settle rotation in a degenerate singular subspace.",
+        "commit": "4979345ade7ef90a072cfa9728492312b22baa64",
+        "checked_on": "2026-12-02",
+        "record": "assets/code-reading.json"
+      },
+      "citation_count": {
+        "value": 9,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7139041171",
+        "queried_at": "2026-12-02",
+        "timezone": "Asia/Shanghai",
+        "snapshot": "assets/citation-records/w2t-citations.json",
+        "record_updated_at": "2026-11-26T09:34:50.682384",
+        "match": "arXiv DOI with matching title and paper identity",
+        "conference_doi_lookup": {
+          "source_url": "https://api.openalex.org/works/https://doi.org/10.18653/2026.emnlp-main.158",
+          "snapshot": "assets/citation-records/w2t-doi-citations.json",
+          "value": 9,
+          "match": "Same OpenAlex work; counted once."
+        }
+      },
+      "figures": [
+        {
+          "file": "w2t-fig2.png",
+          "paper": "w2t",
+          "figure": "fig2",
+          "physical_pdf_page": 4,
+          "crop_points_from_top_left": [
+            67,
+            78,
+            528,
+            434
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.158.pdf",
+          "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+          "pdf_sha256": "e4a4c43a5cdf8d9fdffbdf6361649be649f54b684a9ac71929e91a873bbed77d",
+          "sha256": "b84abe142e0ad53157e4cb1aa3080bfb630c2cc20de3a5d48b533212a30eae98",
+          "pixels": [
+            1383,
+            1068
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ACL Anthology 正式 PDF 物理第 4 页。自左至右读等价因子转为奇异分量、分量 token 化、秩层聚合和位置层预测。各任务共享表示，监督定义不同。"
+        },
+        {
+          "file": "w2t-table23.png",
+          "paper": "w2t",
+          "figure": "table23",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            67,
+            204,
+            528,
+            398
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.158.pdf",
+          "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+          "pdf_sha256": "e4a4c43a5cdf8d9fdffbdf6361649be649f54b684a9ac71929e91a873bbed77d",
+          "sha256": "7269c272e0c7edc9289fd422c35ba97fcee1ca5a9dfb4dc532ef8d500c724457",
+          "pixels": [
+            1383,
+            582
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Table 2、Table 3，ACL Anthology 正式 PDF 物理第 6 页。左表区分 Valid 与 Test。右表的学习型表示用 ARC-Easy 预测训练，迁移时未做检索微调；RawCos 直接比较原始因子。Average 为四任务平均，可分读 GSM8K 与 MBPP。"
+        },
+        {
+          "file": "w2t-fig4.png",
+          "paper": "w2t",
+          "figure": "fig4",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            68,
+            273,
+            293,
+            474
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.158.pdf",
+          "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+          "pdf_sha256": "e4a4c43a5cdf8d9fdffbdf6361649be649f54b684a9ac71929e91a873bbed77d",
+          "sha256": "fd5808dc7354889e7a60381ea0321b1d08c44a8b8f7d6901738832b4711ce3f0",
+          "pixels": [
+            675,
+            603
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 4，ACL Anthology 正式 PDF 物理第 7 页。固定 CelebA-LoRA 比较完整模型、分别移除秩层或位置层，以及移除 QR–SVD 后直接拼接原始因子。纵轴越高越好，每组在同一种属性分类指标下横向比较。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-02",
+      "aliases": [
+        "arxiv:2603.15990",
+        "doi:10.18653/2026.emnlp-main.158",
+        "doi:10.48550/arxiv.2603.15990",
+        "id:arxiv:2603.15990",
+        "title:w2tloraweightsalreadyknowwhattheycando",
+        "url:https://aclanthology.org/2026.emnlp-main.158",
+        "url:https://aclanthology.org/2026.emnlp-main.158.pdf",
+        "url:https://arxiv.org/abs/2603.15990",
+        "url:https://doi.org/10.18653/2026.emnlp-main.158",
+        "url:https://doi.org/10.48550/arxiv.2603.15990"
+      ]
+    },
+    {
       "id": "arxiv:2509.23405",
       "key": "papl",
       "type": "paper",
@@ -28155,6 +29014,55 @@
     "id:arxiv:2611.12411": "OPSD/2026-11-16",
     "title:physopsdcodeasprivilegeforphysicallyplausiblevideogeneration": "OPSD/2026-11-16",
     "url:https://arxiv.org/abs/2611.12411": "OPSD/2026-11-16",
+    "arxiv:2505.16932": "CCF_Papers/2026-12-02",
+    "doi:10.48550/arxiv.2505.16932": "CCF_Papers/2026-12-02",
+    "id:arxiv:2505.16932": "CCF_Papers/2026-12-02",
+    "title:thepolarexpressoptimalmatrixsignmethodsandtheirapplicationtothemuonalgorithm": "CCF_Papers/2026-12-02",
+    "url:https://arxiv.org/abs/2505.16932": "CCF_Papers/2026-12-02",
+    "url:https://doi.org/10.48550/arxiv.2505.16932": "CCF_Papers/2026-12-02",
+    "url:https://iclr.cc/virtual/2026/oral/10006554": "CCF_Papers/2026-12-02",
+    "url:https://iclr.cc/virtual/2026/poster/10006553": "CCF_Papers/2026-12-02",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/df88b275bef31ac96c85f0c4013734fc-Paper-Conference.pdf": "CCF_Papers/2026-12-02",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/df88b275bef31ac96c85f0c4013734fc-Abstract-Conference.html": "CCF_Papers/2026-12-02",
+    "arxiv:2510.09160": "CCF_Papers/2026-12-02",
+    "doi:10.48550/arxiv.2510.09160": "CCF_Papers/2026-12-02",
+    "id:arxiv:2510.09160": "CCF_Papers/2026-12-02",
+    "title:efficientresourceconstrainedtrainingoftransformersviasubspaceoptimization": "CCF_Papers/2026-12-02",
+    "url:https://arxiv.org/abs/2510.09160": "CCF_Papers/2026-12-02",
+    "url:https://doi.org/10.48550/arxiv.2510.09160": "CCF_Papers/2026-12-02",
+    "url:https://iclr.cc/virtual/2026/oral/10011897": "CCF_Papers/2026-12-02",
+    "url:https://iclr.cc/virtual/2026/poster/10011896": "CCF_Papers/2026-12-02",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/80a3e084ea06328d59a8a160c5265d02-Paper-Conference.pdf": "CCF_Papers/2026-12-02",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/80a3e084ea06328d59a8a160c5265d02-Abstract-Conference.html": "CCF_Papers/2026-12-02",
+    "arxiv:2510.04212": "CCF_Papers/2026-12-02",
+    "doi:10.48550/arxiv.2510.04212": "CCF_Papers/2026-12-02",
+    "id:arxiv:2510.04212": "CCF_Papers/2026-12-02",
+    "title:whylowprecisiontransformertrainingfailsananalysisonflashattention": "CCF_Papers/2026-12-02",
+    "url:https://arxiv.org/abs/2510.04212": "CCF_Papers/2026-12-02",
+    "url:https://doi.org/10.48550/arxiv.2510.04212": "CCF_Papers/2026-12-02",
+    "url:https://iclr.cc/virtual/2026/oral/10011904": "CCF_Papers/2026-12-02",
+    "url:https://iclr.cc/virtual/2026/poster/10011903": "CCF_Papers/2026-12-02",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/733209a1f12071a7ec979e8ffaeb1d99-Paper-Conference.pdf": "CCF_Papers/2026-12-02",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/733209a1f12071a7ec979e8ffaeb1d99-Abstract-Conference.html": "CCF_Papers/2026-12-02",
+    "arxiv:2507.12142": "CCF_Papers/2026-12-02",
+    "doi:10.48550/arxiv.2507.12142": "CCF_Papers/2026-12-02",
+    "id:arxiv:2507.12142": "CCF_Papers/2026-12-02",
+    "title:lorameetsriemannionmuonoptimizerforparametrizationindependentlowrankadapters": "CCF_Papers/2026-12-02",
+    "url:https://arxiv.org/abs/2507.12142": "CCF_Papers/2026-12-02",
+    "url:https://doi.org/10.48550/arxiv.2507.12142": "CCF_Papers/2026-12-02",
+    "url:https://iclr.cc/virtual/2026/poster/10009014": "CCF_Papers/2026-12-02",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/8505a7e1da40320bf5692d7edec5aa45-Paper-Conference.pdf": "CCF_Papers/2026-12-02",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/8505a7e1da40320bf5692d7edec5aa45-Abstract-Conference.html": "CCF_Papers/2026-12-02",
+    "arxiv:2603.15990": "CCF_Papers/2026-12-02",
+    "doi:10.18653/2026.emnlp-main.158": "CCF_Papers/2026-12-02",
+    "doi:10.48550/arxiv.2603.15990": "CCF_Papers/2026-12-02",
+    "id:arxiv:2603.15990": "CCF_Papers/2026-12-02",
+    "title:w2tloraweightsalreadyknowwhattheycando": "CCF_Papers/2026-12-02",
+    "url:https://aclanthology.org/2026.emnlp-main.158": "CCF_Papers/2026-12-02",
+    "url:https://aclanthology.org/2026.emnlp-main.158.pdf": "CCF_Papers/2026-12-02",
+    "url:https://arxiv.org/abs/2603.15990": "CCF_Papers/2026-12-02",
+    "url:https://doi.org/10.18653/2026.emnlp-main.158": "CCF_Papers/2026-12-02",
+    "url:https://doi.org/10.48550/arxiv.2603.15990": "CCF_Papers/2026-12-02",
     "arxiv:2509.23405": "CCF_Papers/2026-12-01",
     "doi:10.48550/arxiv.2509.23405": "CCF_Papers/2026-12-01",
     "id:arxiv:2509.23405": "CCF_Papers/2026-12-01",

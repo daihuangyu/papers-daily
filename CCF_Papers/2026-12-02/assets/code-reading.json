@@ -1,0 +1,151 @@
+{
+  "polar": {
+    "repository": "https://github.com/NoahAmsel/PolarExpress",
+    "commit": "f717e2c6b3ef6f67a5e00ab7f5371a85377e6fbe",
+    "archive_sha256": "cbba7a265963c865af6f3c7744689a0ff2e185feabe173b5bbc040471b0e90c5",
+    "files": [
+      {
+        "path": "polar_express.py",
+        "sha256": "6b6b5dbe7d59422995a7eb3694af74ba5acad7a230705933650a37a56ad75d09"
+      },
+      {
+        "path": "plotsforpolar.ipynb",
+        "sha256": "cf450f31811c44cc0fd14291c92aa688244fe83966f1fcd5e1e41511623d6bca"
+      },
+      {
+        "path": "README.md",
+        "sha256": "05147a49c3d38d7de926981922f268cb49dfedd090645ed3f271e5e20d44fd8f"
+      }
+    ],
+    "notes": "Read coefficients, implementation and plotting notebook; paper links a separate polar branch for LLM experiments.",
+    "experiments_executed": false,
+    "training_repository": {
+      "repository": "https://github.com/modichirag/GPT-opt",
+      "commit": "cf8f059c790a7351843cbf1e6b12a03910bd122a",
+      "archive_sha256": "8b3f5ab615fbb63616a4a5e91c377afaf63c6d9217664b39bb28fed29b83d213",
+      "files": [
+        {
+          "path": "gptopt/optim/muon.py",
+          "sha256": "c69662e0aaf3d433df5254cf55961ec6ed3e752e1e976ad17b4d820d465642be"
+        },
+        {
+          "path": "gptopt/train_distributed.py",
+          "sha256": "f63596e13ff97d3e30dbb5b14b178cd134abef1a076816c6872367d9c6f6a04f"
+        },
+        {
+          "path": "README.md",
+          "sha256": "50ea5f0d58487fc18145f5e02f32b55e6d19fe97beef6ea118c5a8e2b642805b"
+        }
+      ],
+      "branch": "polar"
+    }
+  },
+  "wasi": {
+    "repository": "https://github.com/Le-TrungNguyen/ICLR2026-WASI",
+    "commit": "a3b37d7dccbd14a54f6efd21d7e9e6524a92a3a5",
+    "archive_sha256": "07e4c78aabaeba14e0bae39dc96801cf3256bd530183faed3a77bce52efb0e76",
+    "files": [
+      {
+        "path": "main/custom_op/linear/linear_WASI.py",
+        "sha256": "4d4bb5d0148b0b0330b6d550f36b3e907b02b9090ac1b1de3923603b2860fb93"
+      },
+      {
+        "path": "main/custom_op/linear/wasi_fused.py",
+        "sha256": "3f71ff18d6af2d4e16d6562923acd848fdde8b820b316b57954c1c792a43b30f"
+      },
+      {
+        "path": "main/custom_op/linear/linear_WSI.py",
+        "sha256": "c36904a4068f285798163a1841abc17c34cfe74b91c058835cfed0c62441e995"
+      },
+      {
+        "path": "README.md",
+        "sha256": "52d58e5a90a9fa5ccb3b379372293c60b57f6e45fc25b2a04e05e8bc1ffc6c1d"
+      }
+    ],
+    "notes": "Read weight/activation compression, fused linear paths and baseline variant.",
+    "experiments_executed": false
+  },
+  "flash": {
+    "repository": "https://github.com/ucker/why-low-precision-training-fails",
+    "commit": "02f0ab60521a9a2bb24760969616e4c3c139588d",
+    "archive_sha256": "4b106d1c679728d4be6900b0f345a6ca9e71bf259d732aa9999b3cc8a1e57925",
+    "files": [
+      {
+        "path": "attention.py",
+        "sha256": "20f8b0da274e6006a0ac59b51077a6cf22aa672a31f845ee123da82654def80e"
+      },
+      {
+        "path": "train.py",
+        "sha256": "afd1f5ca0021858ca194e4eb092fa171c258423297a94e727f76ccfc8755824b"
+      },
+      {
+        "path": "model.py",
+        "sha256": "06d8ba1e5a8f0729afdf07bd72355a75ce91e457849b7f24710fa7282e77f4c3"
+      },
+      {
+        "path": "data/openwebtext/prepare.py",
+        "sha256": "ad87b5c57e0193af5097d3a7bfc9f40f8b38b6ad33723ad84d8f208751683f8d"
+      },
+      {
+        "path": "README.md",
+        "sha256": "f84b1e64ca7db0562a0f1ed38a9f3a6ea059b1d8acf9db6e9a98f3fcf0469162"
+      }
+    ],
+    "notes": "Read PyTorch tiled attention, precision and batch replay code and OpenWebText preprocessing.",
+    "experiments_executed": false
+  },
+  "riem": {
+    "repository": "https://github.com/Bogachevv/RiemanianFinetune",
+    "commit": "2d681f8bcd5ed115d30d9b9efe74ceb3b68dfa17",
+    "archive_sha256": "2a7a47bb19edaf5962ee9ffe6b5d031d532ed1075b8e52de14ee5ee0926f0b2b",
+    "files": [
+      {
+        "path": "src/optimizers/RiemannianLoRA.py",
+        "sha256": "a0f60da60170a392d65924bd32f1e5fd71c68295a1275177cfc62774d9201ef1"
+      },
+      {
+        "path": "src/initializers/optimal_projection.py",
+        "sha256": "63e84f1fb873711bb49461e59e20452e62ece32743a7bc4f50d300d2989977fc"
+      },
+      {
+        "path": "dataset_generation/generate_common_reasoning.py",
+        "sha256": "2e8fcb47823f87ba263236c8b76d95d3398fd244e59948f9735b24422203c95d"
+      },
+      {
+        "path": "README.md",
+        "sha256": "7f9eaf0a920fb8e4fecda6159ed3555ea5b97762f4d5bfe74c7fd34c379be895"
+      }
+    ],
+    "notes": "Formal paper link writes Bogachev, missing the second v in the verified repository owner Bogachevv. Reviewed optimizer, compact retraction and RSVD initialization.",
+    "experiments_executed": false
+  },
+  "w2t": {
+    "repository": "https://github.com/xiaolonghan2000/Weight2Token",
+    "commit": "4979345ade7ef90a072cfa9728492312b22baa64",
+    "archive_sha256": "3230bb96254d01a6930d1bb7eb8a5836d03efa365c5ccb4eebee4028dd08311e",
+    "files": [
+      {
+        "path": "llm/common/w2t_utils.py",
+        "sha256": "ea93067e7e3a31edaa9f09d544e9aea2d46b4bed61a82e7b281c3ca97b2dfa23"
+      },
+      {
+        "path": "llm/common/w2t_models.py",
+        "sha256": "9d373644aae7eb3cfd8e22000a9fa0a33caed9d9b04d75a883951dfb18b12392"
+      },
+      {
+        "path": "llm/regression/perf_prediction_pipeline.py",
+        "sha256": "c7ac8211bd68d28c55d285d7730c2fb820405b8955b050f6204317f3862783de"
+      },
+      {
+        "path": "llm/classification/train_w2t_classifier.py",
+        "sha256": "d9094842a61a4820e995e1bfe9cb5ae855549a97ffd1d3539a0720d42eccb476"
+      },
+      {
+        "path": "README.md",
+        "sha256": "68bfb58ce18aa5c21fdbab5cf9be86b971882d29b97030c6140dc8b5b773de82"
+      }
+    ],
+    "notes": "Reviewed QR-SVD sign fixing, token encoder, classification and performance regression. Sign fixing by itself does not settle rotation in a degenerate singular subspace.",
+    "experiments_executed": false
+  }
+}

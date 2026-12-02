@@ -8,7 +8,7 @@
 
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
-| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-01 | 扩散模型的训练与并行解码 | [Markdown](CCF_Papers/2026-12-01/report.md) · [PDF](CCF_Papers/2026-12-01/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
+| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-02 | 高效训练与低秩适配 | [Markdown](CCF_Papers/2026-12-02/report.md) · [PDF](CCF_Papers/2026-12-02/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-02 | 在线蒸馏的分叉偏好、教师选择与行动前沿 | [Markdown](OPSD/2026-12-02/report.md) · [PDF](OPSD/2026-12-02/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-12-02 | 视觉深搜、前缀蒸馏、工具强化、答题重看图与幻觉修复 | [Markdown](VLM/2026-12-02/report.md) · [PDF](VLM/2026-12-02/report.pdf) | [按月浏览](VLM/archive/README.md) |
 

@@ -1,0 +1,310 @@
+[
+  {
+    "file": "polar-fig2.png",
+    "paper": "polar",
+    "figure": "fig2",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      105,
+      81,
+      507,
+      249
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/df88b275bef31ac96c85f0c4013734fc-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "ecf4837ee6846a8dbb3435cbd679a8f219ddfdfa20c409ec92234ca416509e75",
+    "sha256": "2ffe6e7401345b2991c2de178eab6aae75d69a46b28f2accfa97a9f5f1efadd8",
+    "pixels": [
+      1206,
+      504
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ICLR 正式 PDF 物理第 5 页。黑线为目标 1，横轴为输入奇异值，左端下界 0.03。看各轮的整个像区间，展示的是数学构造而非模型得分。"
+  },
+  {
+    "file": "polar-fig3.png",
+    "paper": "polar",
+    "figure": "fig3",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      105,
+      79,
+      508,
+      341
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/df88b275bef31ac96c85f0c4013734fc-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "ecf4837ee6846a8dbb3435cbd679a8f219ddfdfa20c409ec92234ca416509e75",
+    "sha256": "4f59dd50b21343ab27fbf6aeebd26362586c5bce2522d0a9bb48feddf57994c2",
+    "pixels": [
+      1209,
+      786
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 3，ICLR 正式 PDF 物理第 8 页。左右是合成矩阵和 GPT-2 权重梯度。相同五次多项式预算下对比 Newton-Schulz、Jordan、You；下界误设会拖慢初期，误差轴表示相对极因子的谱范数误差。"
+  },
+  {
+    "file": "polar-fig5.png",
+    "paper": "polar",
+    "figure": "fig5",
+    "physical_pdf_page": 10,
+    "crop_points_from_top_left": [
+      105,
+      79,
+      508,
+      285
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/df88b275bef31ac96c85f0c4013734fc-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "ecf4837ee6846a8dbb3435cbd679a8f219ddfdfa20c409ec92234ca416509e75",
+    "sha256": "d221d3d759ed13945f3cce6a5f72aa57f982c39fa34b60b3ae5988df4a55abc8",
+    "pixels": [
+      1209,
+      618
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 5，ICLR 正式 PDF 物理第 10 页。用同一 GPT-2-Small 和 1B FineWeb tokens 对比迭代轮数与精确 SVD，左轴看最终验证损失，右图看中位单步秒数。"
+  },
+  {
+    "file": "wasi-fig1.png",
+    "paper": "wasi",
+    "figure": "fig1",
+    "physical_pdf_page": 1,
+    "crop_points_from_top_left": [
+      363,
+      444,
+      508,
+      676
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/80a3e084ea06328d59a8a160c5265d02-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "4d24a4dbbe21186b8a6bc64fff22954786b8ef9c2d23aa639159b48fbc0e0d5d",
+    "sha256": "54891c6f8bf088714edbbb9e1d83053b531d22405a84d39788c122f6455be13b",
+    "pixels": [
+      435,
+      696
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 1，ICLR 正式 PDF 物理第 1 页。权重和激活是不同路径，图中标的 WSI 与 ASI 在反向计算时相接。流程图没有实测基线。"
+  },
+  {
+    "file": "wasi-fig7.png",
+    "paper": "wasi",
+    "figure": "fig7",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      105,
+      77,
+      507,
+      246
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/80a3e084ea06328d59a8a160c5265d02-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "4d24a4dbbe21186b8a6bc64fff22954786b8ef9c2d23aa639159b48fbc0e0d5d",
+    "sha256": "e43f92a6d049544405fd610bcbeab39bb7e073928669c1eaa9a9595fc91ac637",
+    "pixels": [
+      1206,
+      507
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 7，ICLR 正式 PDF 物理第 9 页。由右往左可看到资源减少的同时比较准确率。每个点只统计从末端开始被微调的层，不能外推为整机峰值下降。"
+  },
+  {
+    "file": "wasi-fig8.png",
+    "paper": "wasi",
+    "figure": "fig8",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      304,
+      303,
+      508,
+      484
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/80a3e084ea06328d59a8a160c5265d02-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "4d24a4dbbe21186b8a6bc64fff22954786b8ef9c2d23aa639159b48fbc0e0d5d",
+    "sha256": "fa20f1cb93d8beed207d659c4c568e7ed935a6d5570bd6fcc88be32607e1ea89",
+    "pixels": [
+      612,
+      543
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 8，ICLR 正式 PDF 物理第 9 页。Raspberry Pi 5 上 ViT 的 CIFAR-10 单迭代，batch 128。每组的蓝、橙柱分别是训练和推理耗时，右端原版是对照。"
+  },
+  {
+    "file": "flash-fig1.png",
+    "paper": "flash",
+    "figure": "fig1",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      105,
+      77,
+      508,
+      266
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/733209a1f12071a7ec979e8ffaeb1d99-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "757975a6fd2acb96d0a9e1403a14154b018ee5031ab066abe7a5b7c177cfae12",
+    "sha256": "8611d475841274b65462a7400811b22f0cdc5c8786e51df73a59c40131f828a5",
+    "pixels": [
+      1209,
+      567
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 1，ICLR 正式 PDF 物理第 3 页。按箭头读失稳定位、BF16 乘加偏差和梯度放大。这是作者分析流程，定量对照见 Fig. 7。"
+  },
+  {
+    "file": "flash-fig7.png",
+    "paper": "flash",
+    "figure": "fig7",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      105,
+      77,
+      508,
+      234
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/733209a1f12071a7ec979e8ffaeb1d99-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "757975a6fd2acb96d0a9e1403a14154b018ee5031ab066abe7a5b7c177cfae12",
+    "sha256": "f95a8c73dc5dbc175b1b58ada873907c0ef32463ce7487033838d56a8012b6ae",
+    "pixels": [
+      1209,
+      471
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 7，ICLR 正式 PDF 物理第 9 页。横轴为训练步，纵轴为验证损失。三栏分别是 GPT-2S 与 AdamW、GPT-2S 与 Muon、GPT-2M 与 AdamW。各栏比较经典 Flash Attention 与改偏移后的验证曲线。"
+  },
+  {
+    "file": "riem-alg5.png",
+    "paper": "riem",
+    "figure": "alg5",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      105,
+      505,
+      509,
+      668
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8505a7e1da40320bf5692d7edec5aa45-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "13ce8dacbd047b58d279df00a3d061a799b1d1825edf64197a70a60ecf15aff1",
+    "sha256": "dd2e45b7fe6f8cae587a996bc380570ca12953232b9706ef57cace4965aa5f53",
+    "pixels": [
+      1212,
+      489
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Algorithm 5，ICLR 正式 PDF 物理第 8 页。按反传、动量转运、极分解和低秩回缩读。右栏的复杂度描述对应操作；训练时间还包括整模计算。"
+  },
+  {
+    "file": "riem-table1.png",
+    "paper": "riem",
+    "figure": "table1",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      104,
+      426,
+      509,
+      563
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8505a7e1da40320bf5692d7edec5aa45-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "13ce8dacbd047b58d279df00a3d061a799b1d1825edf64197a70a60ecf15aff1",
+    "sha256": "c0a2e05f4770218ec4764f92982587cef6ca210fc7c66caaefc2e20675e4d98f",
+    "pixels": [
+      1215,
+      411
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Table 1，ICLR 正式 PDF 物理第 9 页。适配器均设秩 16，八任务的训练集合并、测试集分别测量。逐行比较 Adam、DoRA、因子 Muon 等；最右列为百分比汇总。"
+  },
+  {
+    "file": "riem-fig2.png",
+    "paper": "riem",
+    "figure": "fig2",
+    "physical_pdf_page": 10,
+    "crop_points_from_top_left": [
+      104,
+      79,
+      509,
+      239
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8505a7e1da40320bf5692d7edec5aa45-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "13ce8dacbd047b58d279df00a3d061a799b1d1825edf64197a70a60ecf15aff1",
+    "sha256": "10f13b5048c3ec5398682267db706f0a69a657865b33671d516a24c3787522b7",
+    "pixels": [
+      1215,
+      480
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ICLR 正式 PDF 物理第 10 页。给定两种主体和相同的提示词，比较 600 步下 LoRA 与作者方法在秩 4、8、16 时的样例。该图允许逐组看主体保真与提示词遵循，定量总体趋势需另看原文 Fig. 1。"
+  },
+  {
+    "file": "w2t-fig2.png",
+    "paper": "w2t",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      67,
+      78,
+      528,
+      434
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.158.pdf",
+    "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+    "pdf_sha256": "e4a4c43a5cdf8d9fdffbdf6361649be649f54b684a9ac71929e91a873bbed77d",
+    "sha256": "b84abe142e0ad53157e4cb1aa3080bfb630c2cc20de3a5d48b533212a30eae98",
+    "pixels": [
+      1383,
+      1068
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ACL Anthology 正式 PDF 物理第 4 页。自左至右读等价因子转为奇异分量、分量 token 化、秩层聚合和位置层预测。各任务共享表示，监督定义不同。"
+  },
+  {
+    "file": "w2t-table23.png",
+    "paper": "w2t",
+    "figure": "table23",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      67,
+      204,
+      528,
+      398
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.158.pdf",
+    "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+    "pdf_sha256": "e4a4c43a5cdf8d9fdffbdf6361649be649f54b684a9ac71929e91a873bbed77d",
+    "sha256": "7269c272e0c7edc9289fd422c35ba97fcee1ca5a9dfb4dc532ef8d500c724457",
+    "pixels": [
+      1383,
+      582
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Table 2、Table 3，ACL Anthology 正式 PDF 物理第 6 页。左表区分 Valid 与 Test。右表的学习型表示用 ARC-Easy 预测训练，迁移时未做检索微调；RawCos 直接比较原始因子。Average 为四任务平均，可分读 GSM8K 与 MBPP。"
+  },
+  {
+    "file": "w2t-fig4.png",
+    "paper": "w2t",
+    "figure": "fig4",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      68,
+      273,
+      293,
+      474
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.158.pdf",
+    "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+    "pdf_sha256": "e4a4c43a5cdf8d9fdffbdf6361649be649f54b684a9ac71929e91a873bbed77d",
+    "sha256": "fd5808dc7354889e7a60381ea0321b1d08c44a8b8f7d6901738832b4711ce3f0",
+    "pixels": [
+      675,
+      603
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 4，ACL Anthology 正式 PDF 物理第 7 页。固定 CelebA-LoRA 比较完整模型、分别移除秩层或位置层，以及移除 QR–SVD 后直接拼接原始因子。纵轴越高越好，每组在同一种属性分类指标下横向比较。"
+  }
+]
