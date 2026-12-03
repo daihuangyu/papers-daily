@@ -1,0 +1,143 @@
+{
+  "micro": {
+    "repository": "https://github.com/dill-lab/micro-benchmarking-reliability",
+    "commit": "e5391177aee49427b281d92e610ad0f798114be6",
+    "archive_sha256": "da1c6536603279da92999302a9c5206f62cb551009344f1702e49d212648c69f",
+    "files": [
+      {
+        "path": "mdad.py",
+        "sha256": "bf3b0b39dc55a2520d6c4e2881c039041e4800b1f635718a9a7eb0da31fd2170"
+      },
+      {
+        "path": "evaluate-microbenchmarks.py",
+        "sha256": "d437a2a96a2cb11cca4d978b66b908ee932f7ff85df891212fa599b87bffa929"
+      },
+      {
+        "path": "microbenchmarks.py",
+        "sha256": "c4a066ec14dad7a4734660879f2f18444960fb4c10b109053cff47f0ca44401c"
+      },
+      {
+        "path": "README.md",
+        "sha256": "6300a2f1e987f91c725cff1a54a75e3e45de7ca43ebbb9b1ffe17bd9c4a7ebb6"
+      }
+    ],
+    "notes": "Read model/data partition handling, bootstrap MDAD, and the Anchor Points and IRT experiment paths. The abstract and Section 5 report different 10-item BBH thresholds; the report uses the main result with the discrepancy disclosed.",
+    "experiments_executed": false
+  },
+  "tokens": {
+    "repository": "https://github.com/deeplearning-wisc/attn-dynamics-basis",
+    "commit": "73bb71eb2fb7d3380186e62eb58557535418187f",
+    "archive_sha256": "47d574347cf7555a064c645929950a719e4628997c30b11a2850a93a54954e90",
+    "files": [
+      {
+        "path": "tiny-self-attn-natural.py",
+        "sha256": "0edb28338ced0284d7db15ddef210dfbf4c89566c24581e7117cca0cab07dfbe"
+      },
+      {
+        "path": "tiny-tokenize-natural.py",
+        "sha256": "f96d750d0cb2cf6a857b9e9fffdeb1b673e78a5c8896eaa52dee1fadcd10b1d6"
+      },
+      {
+        "path": "tiny-self-attn-bpe.py",
+        "sha256": "5e9eed450e383cb95513cccecdd82aebd40c70530cb9f7edaeca6cc4b7148a7c"
+      },
+      {
+        "path": "pythia.py",
+        "sha256": "d66a484620dbb3debf58bb108512110fe48bcb2b6ab6af879af322dc21763272"
+      },
+      {
+        "path": "pythia-per-head.py",
+        "sha256": "a95771f7a5bb17996122f48ee00f757a0ec4d7b0c51c369d04a69ee015e36c27"
+      },
+      {
+        "path": "README.md",
+        "sha256": "7a46e5ffa1691986ec9afd00a07324f7c3980a9c70a1fa164922cd03589ef9c7"
+      }
+    ],
+    "notes": "Read data preparation, natural/BPE training and Pythia layer/per-head analysis. The coauthor page links the verified code.",
+    "experiments_executed": false
+  },
+  "temporal": {
+    "repository": "https://github.com/AI4LIFE-GROUP/temporal-saes",
+    "commit": "8daecb2ab39be81b7bc0f26ae62160f5fb38e822",
+    "archive_sha256": "903c1da1f50ee6d87df34a1c02f4d7a07fe2fd83abc1e3361ad48b4bc3c1e22a",
+    "files": [
+      {
+        "path": "dictionary_learning/dictionary_learning/train_temporal.py",
+        "sha256": "5c38bff37f1513857f986010f3b5a888c19ec11f7bf59d6c6e83b21acd71d466"
+      },
+      {
+        "path": "dictionary_learning/dictionary_learning/trainers/temporal_sequence_top_k.py",
+        "sha256": "76904a1e4727bd8bb1d2552a59fd40aab740c9e35255ac2ba50230fb38c83cb9"
+      },
+      {
+        "path": "dictionary_learning/dictionary_learning/buffer.py",
+        "sha256": "0cefb6a4cf951f7ab962cf3d8e8948aa6d28674eedd325cfbda79c74a6cfd55b"
+      },
+      {
+        "path": "README.md",
+        "sha256": "be3b7e45be323856dcde40d27f71b137b2dfe1c3396b7adb7712ec930a8f86b8"
+      }
+    ],
+    "notes": "Reviewed paired buffering, nested reconstruction and symmetric contrastive code. The current source uses dot-product logits and averages the two cross-entropies; the formal exposition uses cosine and sums the two losses.",
+    "experiments_executed": false
+  },
+  "seeds": {
+    "repository": "https://github.com/EleutherAI/sparsify",
+    "commit": "42c064525b1cdd2b97f4a4807e247e89025d552c",
+    "archive_sha256": "5cf2292ad48fda7b953bedfc79f250af0a0d3ec8194d44155076a26c8fe7ae98",
+    "files": [
+      {
+        "path": "sparsify/sparse_coder.py",
+        "sha256": "721b4b1377d09544e60077a03b81f5712b625cb9797650281b3314740ba90c51"
+      },
+      {
+        "path": "sparsify/trainer.py",
+        "sha256": "dcdeaf289d6cc1eb495abcca4d9a99abdf215af59ef8106d1d432f68c9dadd93"
+      },
+      {
+        "path": "sparsify/config.py",
+        "sha256": "82afe74dab0e330cbe904c8d539d65fb9846b5aa599203afe3db221ef147cd1a"
+      },
+      {
+        "path": "README.md",
+        "sha256": "06f6a6eabc052715395af37c7dd1539b833e0cab5b536d5871f4ace19baaa8ca"
+      }
+    ],
+    "notes": "Read the author-maintained Sparsify library named in the paper. This current library snapshot is not a paper-specific training revision or the assignment/plotting experiment package; no standalone experiment repository was verified.",
+    "experiments_executed": false
+  },
+  "kron": {
+    "repository": "https://github.com/corl-team/kronsae",
+    "commit": "8b781979bf7b19d37cdc970b40f24ef6818f9589",
+    "archive_sha256": "dac301c68f15b85ee58b2952676ddf1576252bb945ba2038f766ef1f55183513",
+    "files": [
+      {
+        "path": "sae/kronsae.py",
+        "sha256": "f308b973604ef32caf9b29c791a0c4a953bbd6eb7926a0d63a6fc9d17c6a4196"
+      },
+      {
+        "path": "training.py",
+        "sha256": "e760d88828bb626faa1374e11ea0d1feb7522382a1c1cc542ce7a8ef36a65449"
+      },
+      {
+        "path": "activation_store.py",
+        "sha256": "b2c437db38e8ccc08144193e1926e5d92ec400b4ff0375c63bc06602e7ce27c1"
+      },
+      {
+        "path": "configs/paper/gemma_kronsae.yaml",
+        "sha256": "30b0643ab7b90489efc28563d0f9ca6cd9dd433a190c05c8b1cb975d4be443e8"
+      },
+      {
+        "path": "eval.py",
+        "sha256": "52ec02390602bc5bf6fd8d6c6d02f120ea79fd28582f8d0ce2ba217cdec1f271"
+      },
+      {
+        "path": "README.md",
+        "sha256": "059b53204302a9708291db71130d59cef9db776543c2cdcd3b04d1649f240ed6"
+      }
+    ],
+    "notes": "Read both factors, stable mAND, TopK, AuxK, evaluation and the published training config. The formal claims use the equal-token protocol; analytic encoder FLOPs are not measured full end-to-end speed.",
+    "experiments_executed": false
+  }
+}

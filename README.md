@@ -8,7 +8,7 @@
 
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
-| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-02 | 高效训练与低秩适配 | [Markdown](CCF_Papers/2026-12-02/report.md) · [PDF](CCF_Papers/2026-12-02/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
+| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-03 | 语言模型评测与特征可解释性 | [Markdown](CCF_Papers/2026-12-03/report.md) · [PDF](CCF_Papers/2026-12-03/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-03 | 在线蒸馏的自造提示、解法保护与回放校正 | [Markdown](OPSD/2026-12-03/report.md) · [PDF](OPSD/2026-12-03/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-12-03 | 裁图监督可信度、少搜强化、时间顺序蒸馏、噪声偏好与无标注域适应 | [Markdown](VLM/2026-12-03/report.md) · [PDF](VLM/2026-12-03/report.pdf) | [按月浏览](VLM/archive/README.md) |
 

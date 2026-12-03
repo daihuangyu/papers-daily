@@ -1,0 +1,266 @@
+[
+  {
+    "file": "micro-fig2.png",
+    "paper": "micro",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      105,
+      464,
+      510,
+      710
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2e2960f2fe9e981f33f51c78656e3ca2-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "4b7cc346ed6f8da2ceede7b995427bccba655ff6c1ad0306ac44e42033820d8d",
+    "sha256": "7e5ef359cec38dbc4af427dc0936aa4c46e6aa07bdaf28bb422ccadcb0adfe90",
+    "pixels": [
+      1215,
+      738
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ICLR 正式 PDF 物理第 4 页。MMLU-Pro 用 300 个选题模型，对比均匀随机和 Anchor Points。前三栏横轴为完整分差，曲线首次跨 0.8 线的分差转到右栏。误差棒为 50 次试验的 95% bootstrap 区间。"
+  },
+  {
+    "file": "micro-fig3.png",
+    "paper": "micro",
+    "figure": "fig3",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      104,
+      76,
+      510,
+      301
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2e2960f2fe9e981f33f51c78656e3ca2-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "4b7cc346ed6f8da2ceede7b995427bccba655ff6c1ad0306ac44e42033820d8d",
+    "sha256": "2f027a43ca2c028451dea61a3957c341546784a610049278a28957856ebc394f",
+    "pixels": [
+      1218,
+      675
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 3，ICLR 正式 PDF 物理第 6 页。上排 MMLU-Pro、下排 BBH。每列题量相同，比较六种选题方法，最右栏用 MDAD 汇总，数值越低越好。"
+  },
+  {
+    "file": "tokens-fig2.png",
+    "paper": "tokens",
+    "figure": "fig2",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      104,
+      70,
+      509,
+      249
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/fd4e8712bc4aaa97cc51cf93ffe2366d-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "3c3dbab7127a859e559c40e95d55062c1e3db4c2bc1e91a802446ad0d70ca1bb",
+    "sha256": "be30c1775e37825c31adfde0445d94feec93428a4c3ad2aa967d0aeaf0164085",
+    "pixels": [
+      1215,
+      537
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ICLR 正式 PDF 物理第 5 页。先看左边三类语料统计，再沿箭头看输出、值、注意力与位置参数如何共享它们。图为理论流程，实测对照在后图。"
+  },
+  {
+    "file": "tokens-fig6.png",
+    "paper": "tokens",
+    "figure": "fig6",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      104,
+      596,
+      510,
+      707
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/fd4e8712bc4aaa97cc51cf93ffe2366d-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "3c3dbab7127a859e559c40e95d55062c1e3db4c2bc1e91a802446ad0d70ca1bb",
+    "sha256": "7fa9f21d200c33700f8f4bd00fef3bb676c806085ba866d3d9aed0e628251158",
+    "pixels": [
+      1218,
+      333
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 6，ICLR 正式 PDF 物理第 9 页。固定 Pythia-1.4B 与 OpenWebText，横轴是检查点、纵轴是层。三个面板是注意力映射、去掉 MLP 的嵌入比较及嵌入映射的协方差余弦。颜色高代表方向一致，不代表预测误差的绝对值。"
+  },
+  {
+    "file": "temporal-fig1.png",
+    "paper": "temporal",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      104,
+      74,
+      510,
+      321
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e4c2d7ec1f8c6020ee69c3101dcbaadc-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "dfb1da53e6c7bc367a301b7f56fc165cc775d79d55f84ca9f7c6aa1e6ffbebc8",
+    "sha256": "b9cea70f07cabe367e860b556cf8ca0ed9972c44eb7f23d2586892b8ebf0779c",
+    "pixels": [
+      1218,
+      741
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 1，ICLR 正式 PDF 物理第 2 页。三段主题不同的文本拼接后比较 Matryoshka SAE 和 T-SAE 的激活。沿横轴看跨词持续的条带以及主题切换。该示例用于说明假设，总体重建用 Table 1。"
+  },
+  {
+    "file": "temporal-table1.png",
+    "paper": "temporal",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      77,
+      510,
+      227
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e4c2d7ec1f8c6020ee69c3101dcbaadc-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "dfb1da53e6c7bc367a301b7f56fc165cc775d79d55f84ca9f7c6aa1e6ffbebc8",
+    "sha256": "a07705eeaf1a9689ca78e59c6b474254be3a9c254b7ee2f503f8a0282498a7a9",
+    "pixels": [
+      1218,
+      450
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Table 1，ICLR 正式 PDF 物理第 7 页。逐个底座比较 T-SAE、Matryoshka 与 BatchTopK，FVE 越高重建越好，Smoothness 的数值小表示变化较小，高低组各自读。"
+  },
+  {
+    "file": "temporal-fig3.png",
+    "paper": "temporal",
+    "figure": "fig3",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      104,
+      77,
+      510,
+      226
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e4c2d7ec1f8c6020ee69c3101dcbaadc-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "dfb1da53e6c7bc367a301b7f56fc165cc775d79d55f84ca9f7c6aa1e6ffbebc8",
+    "sha256": "e3e81c4cb3c69cc50a0201f9d31156a664ba33a60ce399960e6d592df515346d",
+    "pixels": [
+      1218,
+      447
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 3，ICLR 正式 PDF 物理第 6 页。固定 Gemma 2 2B、MMLU，三栏从左到右是语义、语境和词性。横轴是探针可用的特征数，Dense 用全部特征。模型原始激活与 SAE 字典宽度不同。"
+  },
+  {
+    "file": "seeds-fig1.png",
+    "paper": "seeds",
+    "figure": "fig1",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      103,
+      76,
+      510,
+      363
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3c1fe56b043848b211030c202764c6a7-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "be386a370850dc542a7392784e460f7d3f8c56d5da75c35b36d3c1942d415558",
+    "sha256": "d9aad8b08e569c804de156d8a463cf4f5eb893e4d7a5771646f75b47ab577964",
+    "pixels": [
+      1221,
+      861
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 1，ICLR 正式 PDF 物理第 4 页。两份 32K 字典都训练于 Pythia-160M 第六个 MLP。两个方向的余弦越接近右上越一致，颜色标出两种匹配是否选中同一对象，线为密度轮廓。"
+  },
+  {
+    "file": "seeds-fig4.png",
+    "paper": "seeds",
+    "figure": "fig4",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      103,
+      74,
+      510,
+      314
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3c1fe56b043848b211030c202764c6a7-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "be386a370850dc542a7392784e460f7d3f8c56d5da75c35b36d3c1942d415558",
+    "sha256": "b9977f3c971d8a205ffbab7fde37522f7638028e01b3d5d4c1f9136cf4489441",
+    "pixels": [
+      1221,
+      720
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 4，ICLR 正式 PDF 物理第 7 页。Pythia-160M 的同位置实验，横向三栏分别改变字典大小、TopK 活跃数和训练量，纵轴为共享率。未单独标注时字典 32K、训练使用 Pile 的前 8B tokens。"
+  },
+  {
+    "file": "kron-fig2.png",
+    "paper": "kron",
+    "figure": "fig2",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      66,
+      68,
+      528,
+      272
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.2480.pdf",
+    "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+    "pdf_sha256": "e643cb9ac6e8e05a521be157270f51aa00697b6f869de4c4401830902de27230",
+    "sha256": "603b5114695eb25d27d33a73e7b4e5a411169804b1073e694386bee7b7da65e3",
+    "pixels": [
+      1386,
+      612
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ACL Anthology 正式 PDF 物理第 2 页。从左到右读分头的 base 与 extension、组内组合、展平并稀疏选择、解码。图中的字母表示模型内部特征，不代表英语语义标签。"
+  },
+  {
+    "file": "kron-fig3.png",
+    "paper": "kron",
+    "figure": "fig3",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      67,
+      68,
+      527,
+      357
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.2480.pdf",
+    "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+    "pdf_sha256": "e643cb9ac6e8e05a521be157270f51aa00697b6f869de4c4401830902de27230",
+    "sha256": "c743a5d54066a3afbe0a70e3969be715cb09d2784bec1ed0b3dd5b4151c8f791",
+    "pixels": [
+      1380,
+      867
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 3，ACL Anthology 正式 PDF 物理第 5 页。Gemma 2 2B、Qwen2.5 1.5B 的第 12 层，训练 250M tokens。横轴为平均活跃数，按字典宽度分别比较稠密 TopK 与不同分组大小的 KronSAE，以纵轴 EV 判断重建。"
+  },
+  {
+    "file": "kron-fig6.png",
+    "paper": "kron",
+    "figure": "fig6",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      67,
+      67,
+      295,
+      233
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.2480.pdf",
+    "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+    "pdf_sha256": "e643cb9ac6e8e05a521be157270f51aa00697b6f869de4c4401830902de27230",
+    "sha256": "71f8f8479d8d74f0f849a131df70d270f8f7b69c28e536a0abdcefbbdbdf521c",
+    "pixels": [
+      684,
+      498
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 6，ACL Anthology 正式 PDF 物理第 6 页。以 TopK 为零变化的参照，向左表示编码 FLOPs 降低，纵轴为重建方差解释率变化。读 Pareto 前沿而非所有点的均值，注意此处是编码 FLOPs。"
+  }
+]
