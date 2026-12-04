@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-03 | 语言模型评测与特征可解释性 | [Markdown](CCF_Papers/2026-12-03/report.md) · [PDF](CCF_Papers/2026-12-03/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-03 | 在线蒸馏的自造提示、解法保护与回放校正 | [Markdown](OPSD/2026-12-03/report.md) · [PDF](OPSD/2026-12-03/report.pdf) | [按月浏览](OPSD/archive/README.md) |
-| [VLM 后训练](VLM/README.md) | 2026-12-03 | 裁图监督可信度、少搜强化、时间顺序蒸馏、噪声偏好与无标注域适应 | [Markdown](VLM/2026-12-03/report.md) · [PDF](VLM/2026-12-03/report.pdf) | [按月浏览](VLM/archive/README.md) |
+| [VLM 后训练](VLM/README.md) | 2026-12-04 | 遮挡自蒸馏、多专家蒸馏、检索进度、视觉强化学习与几何监督 | [Markdown](VLM/2026-12-04/report.md) · [PDF](VLM/2026-12-04/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
 
