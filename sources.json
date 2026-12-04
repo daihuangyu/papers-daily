@@ -16356,6 +16356,899 @@
       ]
     },
     {
+      "id": "arxiv:2604.06169",
+      "key": "inplace",
+      "type": "paper",
+      "title": "In-Place Test-Time Training",
+      "authors": [
+        "Guhao Feng",
+        "Shengjie Luo",
+        "Kai Hua",
+        "Ge Zhang",
+        "Wenhao Huang",
+        "Di He",
+        "Tianle Cai"
+      ],
+      "title_aliases": [],
+      "published": "2026-04-07",
+      "original_date": "2026-04-07",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ba6f5879d7f382241316f7dda7e6b8ac-Abstract-Conference.html",
+      "arxiv_id": "2604.06169",
+      "doi": "10.48550/arXiv.2604.06169",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2604.06169",
+        "https://arxiv.org/abs/2604.06169v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ba6f5879d7f382241316f7dda7e6b8ac-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/ba6f5879d7f382241316f7dda7e6b8ac-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2604.06169",
+        "https://iclr.cc/virtual/2026/oral/10008405",
+        "https://iclr.cc/virtual/2026/poster/10008404"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2604.06169v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/inplace-abs.html",
+        "snapshot_sha256": "bd2e43e7238913dc6fd4623af9301224182fa752b0003f86d31ee014ee8387c2"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ba6f5879d7f382241316f7dda7e6b8ac-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main conference proceedings",
+          "snapshot": "assets/official-records/inplace-proceedings.html",
+          "snapshot_sha256": "d6e5f6f69d67738b77f21e82767b76d4c1104521e8ecec5ac47fd2bfcd2ab062"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-04",
+          "label": "oral",
+          "event_id": "10008405",
+          "url": "https://iclr.cc/virtual/2026/oral/10008405",
+          "list_url": "https://iclr.cc/virtual/2026/events/oral",
+          "snapshot": "assets/official-records/iclr-orals.html",
+          "snapshot_sha256": "e00d26b829b62c0f1dbdf46c6de9740729184c5534850d0f3dc75c9702ad1ac9",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10008404"
+        }
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ba6f5879d7f382241316f7dda7e6b8ac-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 official proceedings PDF",
+      "source_pdf_sha256": "ca5523184fa87ff4c33e19c2631131cb02ea27271744094b29c1f388e3c60ebf",
+      "source_pdf_pages": 21,
+      "version_review": {},
+      "project_or_author_blog_url": null,
+      "code_url": "https://github.com/ByteDance-Seed/In-Place-TTT",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read chunk update in the training implementation, token/fast-weight cache in inference, and the training entrypoint. The preprint and proceedings both describe replacing the MLP down projection; the GitHub repo also covers later base model configurations. The arXiv v1 date is a verified preprint-release date, not an inferred OpenReview visibility date.",
+        "commit": "be2324829b0e91c8fd10a74d4b43714fde6676e1",
+        "checked_on": "2026-12-04",
+        "record": "assets/code-reading.json"
+      },
+      "citation_count": {
+        "value": 28,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7151775650",
+        "queried_at": "2026-12-04",
+        "timezone": "Asia/Shanghai",
+        "snapshot": "assets/citation-records/inplace-citations.json",
+        "record_updated_at": "2026-12-02T15:51:56.393564",
+        "match": "arXiv DOI with matching title and paper identity"
+      },
+      "figures": [
+        {
+          "file": "inplace-fig1.png",
+          "paper": "inplace",
+          "figure": "fig1",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            104,
+            77,
+            510,
+            321
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ba6f5879d7f382241316f7dda7e6b8ac-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "ca5523184fa87ff4c33e19c2631131cb02ea27271744094b29c1f388e3c60ebf",
+          "sha256": "7f3785c260b803b481893dd6119f16bf96af69acf68073f98e44c4d5a04f3b67",
+          "pixels": [
+            1218,
+            732
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 1，ICLR 正式 PDF 物理第 6 页。观察块的输出箭头领先于写入箭头。值构造从局部表示提取预测信息，后续块才使用这一更新。"
+        },
+        {
+          "file": "inplace-table1.png",
+          "paper": "inplace",
+          "figure": "table1",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            104,
+            435,
+            510,
+            624
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ba6f5879d7f382241316f7dda7e6b8ac-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "ca5523184fa87ff4c33e19c2631131cb02ea27271744094b29c1f388e3c60ebf",
+          "sha256": "16099f5cfd8ca49105aa85e46f56487ec0353a37b1ec6148f922b6ec89f50407",
+          "pixels": [
+            1218,
+            567
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Table 1，ICLR 正式 PDF 物理第 7 页。优先比较共享 Qwen3-4B-Base 和继续预训练设置的最后两行。横向读长度，256K 为外推，单位为平均正确率百分数。"
+        },
+        {
+          "file": "inplace-fig4.png",
+          "paper": "inplace",
+          "figure": "fig4",
+          "physical_pdf_page": 10,
+          "crop_points_from_top_left": [
+            104,
+            77,
+            510,
+            213
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ba6f5879d7f382241316f7dda7e6b8ac-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "ca5523184fa87ff4c33e19c2631131cb02ea27271744094b29c1f388e3c60ebf",
+          "sha256": "ec88fe924bc87f407c771832f0e23f5c8e15eb36d4dbc9423fe0c8a0c589abab",
+          "pixels": [
+            1218,
+            408
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 4，ICLR 正式 PDF 物理第 10 页。比较 4B 模型的滑窗和全注意力各自的 TTT 对照。左两图读 prefill 吞吐，右两图读显存，均在 H800 单请求前缀预填充口径下。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-04",
+      "aliases": [
+        "arxiv:2604.06169",
+        "doi:10.48550/arxiv.2604.06169",
+        "id:arxiv:2604.06169",
+        "title:inplacetesttimetraining",
+        "url:https://arxiv.org/abs/2604.06169",
+        "url:https://doi.org/10.48550/arxiv.2604.06169",
+        "url:https://iclr.cc/virtual/2026/oral/10008405",
+        "url:https://iclr.cc/virtual/2026/poster/10008404",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/ba6f5879d7f382241316f7dda7e6b8ac-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/ba6f5879d7f382241316f7dda7e6b8ac-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2507.02092",
+      "key": "ebt",
+      "type": "paper",
+      "title": "Energy-Based Transformers are Scalable Learners and Thinkers",
+      "authors": [
+        "Alexi Gladstone",
+        "Ganesh Nanduru",
+        "Md Mofijul Islam",
+        "Peixuan Han",
+        "Hyeonjeong Ha",
+        "Aman Chadha",
+        "Yilun Du",
+        "Heng Ji",
+        "Jundong Li",
+        "Tariq Iqbal"
+      ],
+      "title_aliases": [],
+      "published": "2025-07-02",
+      "original_date": "2025-07-02",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e19a65fd53b6f9a88b354da98813465d-Abstract-Conference.html",
+      "arxiv_id": "2507.02092",
+      "doi": "10.48550/arXiv.2507.02092",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2507.02092",
+        "https://arxiv.org/abs/2507.02092v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e19a65fd53b6f9a88b354da98813465d-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/e19a65fd53b6f9a88b354da98813465d-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2507.02092",
+        "https://iclr.cc/virtual/2026/oral/10008833",
+        "https://iclr.cc/virtual/2026/poster/10008832"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2507.02092v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/ebt-abs.html",
+        "snapshot_sha256": "d0e90afbd69984291a4705343a3141a4c7014265532aeb8fc72353f9d4920a4e"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e19a65fd53b6f9a88b354da98813465d-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main conference proceedings",
+          "snapshot": "assets/official-records/ebt-proceedings.html",
+          "snapshot_sha256": "93cf620c50ee10194671d4a06f74ec3024971915edfabce0aac75c2e2474a04f"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-04",
+          "label": "oral",
+          "event_id": "10008833",
+          "url": "https://iclr.cc/virtual/2026/oral/10008833",
+          "list_url": "https://iclr.cc/virtual/2026/events/oral",
+          "snapshot": "assets/official-records/iclr-orals.html",
+          "snapshot_sha256": "e00d26b829b62c0f1dbdf46c6de9740729184c5534850d0f3dc75c9702ad1ac9",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10008832"
+        }
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e19a65fd53b6f9a88b354da98813465d-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 official proceedings PDF",
+      "source_pdf_sha256": "2ef62ac479b152272ffff6dfc5821267abad044539287e450f43c4f4aa496795",
+      "source_pdf_pages": 44,
+      "version_review": {
+        "author_project_evidence": {
+          "snapshot": "assets/official-records/ebt-project.html",
+          "snapshot_sha256": "aeb9f0199ba978a5b10a1b32ab1902639c99bc256db8ff66e2ce97a22079a082"
+        }
+      },
+      "project_or_author_blog_url": "https://energy-based-transformers.github.io/",
+      "code_url": "https://github.com/alexiglad/EBT",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read the autoregressive energy model, candidate-update training path and text generation. Loss scaling slopes and measured training time are different quantities.",
+        "commit": "19420cbeae655bbf11930219a675ade6897019e8",
+        "checked_on": "2026-12-04",
+        "record": "assets/code-reading.json"
+      },
+      "citation_count": {
+        "value": 61,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W6929327167",
+        "queried_at": "2026-12-04",
+        "timezone": "Asia/Shanghai",
+        "snapshot": "assets/citation-records/ebt-citations.json",
+        "record_updated_at": "2026-12-02T15:51:56.393564",
+        "match": "arXiv DOI with matching title and paper identity"
+      },
+      "figures": [
+        {
+          "file": "ebt-fig2.png",
+          "paper": "ebt",
+          "figure": "fig2",
+          "physical_pdf_page": 3,
+          "crop_points_from_top_left": [
+            104,
+            75,
+            510,
+            296
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e19a65fd53b6f9a88b354da98813465d-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "2ef62ac479b152272ffff6dfc5821267abad044539287e450f43c4f4aa496795",
+          "sha256": "10906f442040f92ebfc34db08271d614cc942dd2e085f0023bc6a75d96c59ee4",
+          "pixels": [
+            1218,
+            663
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ICLR 正式 PDF 物理第 3 页。看每列同一预测位怎样重复打分与修正。模型参数学习发生在训练，右侧的候选下降是不同操作。"
+        },
+        {
+          "file": "ebt-fig5.png",
+          "paper": "ebt",
+          "figure": "fig5",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            104,
+            220,
+            510,
+            380
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e19a65fd53b6f9a88b354da98813465d-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "2ef62ac479b152272ffff6dfc5821267abad044539287e450f43c4f4aa496795",
+          "sha256": "ce65e3e83d2e3516800ae5cd011403bb712124032bbf08ddd364104deda82afc",
+          "pixels": [
+            1218,
+            480
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 5，ICLR 正式 PDF 物理第 7 页。EBT 与 Transformer++ 的预测损失随参数、算量和宽度变化。比较拟合斜率和曲线当前高度，不能把斜率解释成实测每步更快。"
+        },
+        {
+          "file": "ebt-fig7.png",
+          "paper": "ebt",
+          "figure": "fig7",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            104,
+            76,
+            510,
+            317
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e19a65fd53b6f9a88b354da98813465d-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "2ef62ac479b152272ffff6dfc5821267abad044539287e450f43c4f4aa496795",
+          "sha256": "f182315b6a259bbf5c53a98adb29470a86da0d00114625953e2bc0df6be49491",
+          "pixels": [
+            1218,
+            723
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 7，ICLR 正式 PDF 物理第 9 页。分图比较训练进度、分布变化及不同推理策略。左图横轴为前向次数，右图横轴为训练 token 数。每次按能量梯度修正还需要反传。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-04",
+      "aliases": [
+        "arxiv:2507.02092",
+        "doi:10.48550/arxiv.2507.02092",
+        "id:arxiv:2507.02092",
+        "title:energybasedtransformersarescalablelearnersandthinkers",
+        "url:https://arxiv.org/abs/2507.02092",
+        "url:https://doi.org/10.48550/arxiv.2507.02092",
+        "url:https://iclr.cc/virtual/2026/oral/10008833",
+        "url:https://iclr.cc/virtual/2026/poster/10008832",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/e19a65fd53b6f9a88b354da98813465d-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/e19a65fd53b6f9a88b354da98813465d-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2510.14826",
+      "key": "infinity",
+      "type": "paper",
+      "title": "To Infinity and Beyond: Tool-Use Unlocks Length Generalization in State Space Models",
+      "authors": [
+        "Eran Malach",
+        "Omid Saremi",
+        "Sinead Williamson",
+        "Arwen Bradley",
+        "Aryo Lotfi",
+        "Emmanuel Abbe",
+        "Joshua Susskind",
+        "Etai Littwin"
+      ],
+      "title_aliases": [],
+      "published": "2025-10-16",
+      "original_date": "2025-10-16",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4a6884ee51a981046ecf5b449f776dff-Abstract-Conference.html",
+      "arxiv_id": "2510.14826",
+      "doi": "10.48550/arXiv.2510.14826",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2510.14826",
+        "https://arxiv.org/abs/2510.14826v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4a6884ee51a981046ecf5b449f776dff-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/4a6884ee51a981046ecf5b449f776dff-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2510.14826",
+        "https://iclr.cc/virtual/2026/oral/10007057",
+        "https://iclr.cc/virtual/2026/poster/10007056"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2510.14826v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/infinity-abs.html",
+        "snapshot_sha256": "8cb6c08ad78626b374de24c3d01f94df8cceb0403e1e1ba9860a514cf1c23b50"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4a6884ee51a981046ecf5b449f776dff-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main conference proceedings",
+          "snapshot": "assets/official-records/infinity-proceedings.html",
+          "snapshot_sha256": "59d58b9e96d84431df6c32e49864fdd25edfefedb71c8bae12f23e9441b8b9b9"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-04",
+          "label": "oral",
+          "event_id": "10007057",
+          "url": "https://iclr.cc/virtual/2026/oral/10007057",
+          "list_url": "https://iclr.cc/virtual/2026/events/oral",
+          "snapshot": "assets/official-records/iclr-orals.html",
+          "snapshot_sha256": "e00d26b829b62c0f1dbdf46c6de9740729184c5534850d0f3dc75c9702ad1ac9",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10007056"
+        }
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4a6884ee51a981046ecf5b449f776dff-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 official proceedings PDF",
+      "source_pdf_sha256": "1e794752e371a4b6852fcf1f9b6b4a7ace8541c66bf4282a97a0e962237bcf43",
+      "source_pdf_pages": 27,
+      "version_review": {
+        "author_project_evidence": {
+          "snapshot": "assets/official-records/infinity-project.html",
+          "snapshot_sha256": "bf3778dbc676a57b020da056d315c08697e7e5f207de6718bb68ac3d302d68da"
+        }
+      },
+      "project_or_author_blog_url": "https://machinelearning.apple.com/research/to-infinity",
+      "code_url": null,
+      "code_availability": {
+        "status": "no_paper_specific_repository_verified",
+        "notes": "Checked the formal appendix, official programme, arXiv and Apple author-institution page. The paper cites public base models and a software agent dependency. No paper-specific experiment repository was verified.",
+        "commit": null,
+        "checked_on": "2026-12-04",
+        "record": "assets/code-reading.json"
+      },
+      "citation_count": {
+        "value": 7,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7092282971",
+        "queried_at": "2026-12-04",
+        "timezone": "Asia/Shanghai",
+        "snapshot": "assets/citation-records/infinity-citations.json",
+        "record_updated_at": "2026-11-30T10:53:49.223530",
+        "match": "arXiv DOI with matching title and paper identity"
+      },
+      "figures": [
+        {
+          "file": "infinity-fig2.png",
+          "paper": "infinity",
+          "figure": "fig2",
+          "physical_pdf_page": 3,
+          "crop_points_from_top_left": [
+            104,
+            64,
+            510,
+            328
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4a6884ee51a981046ecf5b449f776dff-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "1e794752e371a4b6852fcf1f9b6b4a7ace8541c66bf4282a97a0e962237bcf43",
+          "sha256": "1372fa112449cb616fe21e64e35372b5a183d4a8407b27a15f63837d96af36f6",
+          "pixels": [
+            1218,
+            792
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ICLR 正式 PDF 物理第 3 页。左图区分内部想法、工具操作、观测和最终输出。右图比较 5 位训练的模型在更长位数上的准确率，须看横轴刻度以及每类模型的曲线。"
+        },
+        {
+          "file": "infinity-table1.png",
+          "paper": "infinity",
+          "figure": "table1",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            104,
+            77,
+            510,
+            191
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4a6884ee51a981046ecf5b449f776dff-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "1e794752e371a4b6852fcf1f9b6b4a7ace8541c66bf4282a97a0e962237bcf43",
+          "sha256": "4de5ea92f063281a3950520eff09c6c5de0cb4d4a19d3a32f4ba8dcf908defa8",
+          "pixels": [
+            1218,
+            342
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Table 1，ICLR 正式 PDF 物理第 7 页。每格给训练规模、评测规模和准确率。各模型的评测上限长度可能不同，应先对齐最后的测试长度再比较。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-04",
+      "aliases": [
+        "arxiv:2510.14826",
+        "doi:10.48550/arxiv.2510.14826",
+        "id:arxiv:2510.14826",
+        "title:toinfinityandbeyondtooluseunlockslengthgeneralizationinstatespacemodels",
+        "url:https://arxiv.org/abs/2510.14826",
+        "url:https://doi.org/10.48550/arxiv.2510.14826",
+        "url:https://iclr.cc/virtual/2026/oral/10007057",
+        "url:https://iclr.cc/virtual/2026/poster/10007056",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/4a6884ee51a981046ecf5b449f776dff-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/4a6884ee51a981046ecf5b449f776dff-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2506.05233",
+      "key": "mesa",
+      "type": "paper",
+      "title": "MesaNet: Sequence Modeling by Locally Optimal Test-Time Training",
+      "authors": [
+        "Johannes von Oswald",
+        "Nino Scherrer",
+        "Seijin Kobayashi",
+        "Luca Versari",
+        "Songlin Yang",
+        "Maximilian Schlegel",
+        "Kaitlin Maile",
+        "Yanick Schimpf",
+        "Oliver Sieberling",
+        "Alexander Meulemans",
+        "Guillaume Lajoie",
+        "Rif A. Saurous",
+        "Charlotte Frenkel",
+        "Razvan Pascanu",
+        "Blaise Aguera y Arcas",
+        "Joao Sacramento"
+      ],
+      "title_aliases": [],
+      "published": "2025-06-05",
+      "original_date": "2025-06-05",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2c3d5a4eff20d24390a445762d61bfbb-Abstract-Conference.html",
+      "arxiv_id": "2506.05233",
+      "doi": "10.48550/arXiv.2506.05233",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2506.05233",
+        "https://arxiv.org/abs/2506.05233v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2c3d5a4eff20d24390a445762d61bfbb-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/2c3d5a4eff20d24390a445762d61bfbb-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2506.05233",
+        "https://iclr.cc/virtual/2026/poster/10006633"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2506.05233v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/mesa-abs.html",
+        "snapshot_sha256": "ac227c9b77f78c23d0860814f3704027e63aa7275b904e5e4396216e2094ec2a"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2c3d5a4eff20d24390a445762d61bfbb-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main conference proceedings",
+          "snapshot": "assets/official-records/mesa-proceedings.html",
+          "snapshot_sha256": "9db040820f218cc59222b846c9cdcf8f422c0467df84b08fc210082e689bb3ca"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-04",
+          "label": "poster",
+          "event_id": "10006633",
+          "url": "https://iclr.cc/virtual/2026/poster/10006633",
+          "list_url": "https://iclr.cc/virtual/2026/events/poster",
+          "snapshot": "assets/official-records/iclr-posters.html",
+          "snapshot_sha256": "d6e300efc3081f22c424f877f4db448e2b4f0c9c8b801ce2c6610675d305a373"
+        }
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2c3d5a4eff20d24390a445762d61bfbb-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 official proceedings PDF",
+      "source_pdf_sha256": "0d19c13d6b10df14c96affe0efda045bfe552aa639e076281dcc65438d229a5f",
+      "source_pdf_pages": 51,
+      "version_review": {},
+      "project_or_author_blog_url": null,
+      "code_url": "https://github.com/fla-org/flash-linear-attention",
+      "code_availability": {
+        "status": "paper_linked_gpu_library_review_only",
+        "notes": "The paper links FLA for the GPU implementation. Reviewed the Mesa layer, exact baseline, chunk CG and decode kernel; the separate paper-scale TPU training implementation was not verified.",
+        "commit": "e8eeff08f7d890a7cc1cb666bddd6b965e58f681",
+        "checked_on": "2026-12-04",
+        "record": "assets/code-reading.json"
+      },
+      "citation_count": {
+        "value": 89,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4416076766",
+        "queried_at": "2026-12-04",
+        "timezone": "Asia/Shanghai",
+        "snapshot": "assets/citation-records/mesa-citations.json",
+        "record_updated_at": "2026-12-02T15:51:56.393564",
+        "match": "arXiv DOI with matching title and paper identity"
+      },
+      "figures": [
+        {
+          "file": "mesa-fig1.png",
+          "paper": "mesa",
+          "figure": "fig1",
+          "physical_pdf_page": 2,
+          "crop_points_from_top_left": [
+            104,
+            67,
+            510,
+            275
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2c3d5a4eff20d24390a445762d61bfbb-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "0d19c13d6b10df14c96affe0efda045bfe552aa639e076281dcc65438d229a5f",
+          "sha256": "fb4527f9594868994a14a4cedc2e4d7a2b82a315976b5f5ffd539a4bf3db5472",
+          "pixels": [
+            1218,
+            624
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 1，ICLR 正式 PDF 物理第 2 页。图左读替换发生在哪个解码器子层，图右读键、值、查询、累积统计量和局部优化如何产生输出。"
+        },
+        {
+          "file": "mesa-fig5.png",
+          "paper": "mesa",
+          "figure": "fig5",
+          "physical_pdf_page": 10,
+          "crop_points_from_top_left": [
+            104,
+            115,
+            510,
+            261
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2c3d5a4eff20d24390a445762d61bfbb-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "0d19c13d6b10df14c96affe0efda045bfe552aa639e076281dcc65438d229a5f",
+          "sha256": "5f92bd0639f636633f334379e823759973e94bf415fddcf0ca4cfc36150da3d3",
+          "pixels": [
+            1218,
+            438
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 5，ICLR 正式 PDF 物理第 10 页。固定 1B MesaNet 和 50B SlimPajama 训练 token，只改推理时的共轭梯度预算或停止准则。沿位置查看训练上下文以内和外推的困惑度。"
+        },
+        {
+          "file": "mesa-table2.png",
+          "paper": "mesa",
+          "figure": "table2",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            104,
+            73,
+            308,
+            262
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2c3d5a4eff20d24390a445762d61bfbb-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 official proceedings PDF",
+          "pdf_sha256": "0d19c13d6b10df14c96affe0efda045bfe552aa639e076281dcc65438d229a5f",
+          "sha256": "bcaef9b8b61a3e2e60d574112964002da9667cb19b155fbc182ac60e10e38c03",
+          "pixels": [
+            612,
+            567
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Table 2，ICLR 正式 PDF 物理第 7 页。均为 1B、50B 训练 token 的主比较，按同一列看 Mesa、Hawk-Mesa、Gated DeltaNet、滑窗或全注意力。数值越低越好，含更短序列的 LAMBADA 单独读。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-04",
+      "aliases": [
+        "arxiv:2506.05233",
+        "doi:10.48550/arxiv.2506.05233",
+        "id:arxiv:2506.05233",
+        "title:mesanetsequencemodelingbylocallyoptimaltesttimetraining",
+        "url:https://arxiv.org/abs/2506.05233",
+        "url:https://doi.org/10.48550/arxiv.2506.05233",
+        "url:https://iclr.cc/virtual/2026/poster/10006633",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/2c3d5a4eff20d24390a445762d61bfbb-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/2c3d5a4eff20d24390a445762d61bfbb-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2605.28053",
+      "key": "rw",
+      "type": "paper",
+      "title": "RW-TTT: Batched Serving for Request-Owned Test-Time Training State",
+      "authors": [
+        "Jian Yang",
+        "Zhizhuo Kou",
+        "Chen Han",
+        "Hao Zhang",
+        "Yao Tian",
+        "Sirui Han",
+        "Yike Guo"
+      ],
+      "title_aliases": [],
+      "published": "2026-05-27",
+      "original_date": "2026-05-27",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://aclanthology.org/2026.emnlp-main.232/",
+      "arxiv_id": "2605.28053",
+      "doi": "10.18653/2026.emnlp-main.232",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2605.28053",
+        "https://arxiv.org/abs/2605.28053v1",
+        "https://aclanthology.org/2026.emnlp-main.232/",
+        "https://aclanthology.org/2026.emnlp-main.232.pdf",
+        "https://doi.org/10.18653/2026.emnlp-main.232",
+        "https://doi.org/10.48550/arXiv.2605.28053"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2605.28053v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/rw-abs.html",
+        "snapshot_sha256": "499d6c32b7088a3d643f22bfb4529a20d9972364e2b8b16911d7eda7a7b781d3"
+      },
+      "venue": "EMNLP",
+      "acceptance_year": 2026,
+      "ccf_rank": "B",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 58,
+          "snapshot": "assets/official-records/ccf-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://aclanthology.org/2026.emnlp-main.232/",
+          "venue": "EMNLP",
+          "year": 2026,
+          "basis": "Official main conference proceedings",
+          "snapshot": "assets/official-records/rw-official.html",
+          "snapshot_sha256": "5c1ff3419e77550b50a43cd68fd9e1f551ad4d7501916836e4b75b6b465c4458"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-04",
+          "label": "poster",
+          "row": "637-MAIN / Poster Session C / Board 173",
+          "url": "https://docs.google.com/spreadsheets/d/1aXGTy_7Xeh-OXIs3iJSbDpUsZ6YhbfA76b17kBZH0Yk/edit?gid=943432490#gid=943432490",
+          "snapshot": "assets/official-records/emnlp-schedule.csv",
+          "snapshot_sha256": "968a4c637f2499ecaaff75f1cd2cab2911750bdd02aacf2eb3fc61cdc612f350"
+        }
+      },
+      "pdf_url": "https://aclanthology.org/2026.emnlp-main.232.pdf",
+      "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+      "source_pdf_sha256": "d22d40fed66a93dfc54718264a961f8cea3e70e7c993c6aec8594342cb51929e",
+      "source_pdf_pages": 11,
+      "version_review": {
+        "same_work_basis": "The EMNLP paper and the arXiv preprint have the same title and author group, with some ordering and name-display differences. The author list here follows the formal proceedings."
+      },
+      "project_or_author_blog_url": null,
+      "code_url": null,
+      "code_availability": {
+        "status": "no_paper_specific_repository_verified",
+        "notes": "Checked the formal appendix, official event and arXiv. The public In-Place TTT repository is the underlying model implementation. No original serving-runtime repository was verified.",
+        "commit": null,
+        "checked_on": "2026-12-04",
+        "record": "assets/code-reading.json"
+      },
+      "citation_count": {
+        "value": 0,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7162635588",
+        "queried_at": "2026-12-04",
+        "timezone": "Asia/Shanghai",
+        "snapshot": "assets/citation-records/rw-citations.json",
+        "record_updated_at": "2026-11-30T10:53:49.223530",
+        "match": "arXiv DOI with matching title and paper identity",
+        "conference_doi_lookup": {
+          "source_url": "https://api.openalex.org/works/https://doi.org/10.18653/2026.emnlp-main.232",
+          "snapshot": "assets/citation-records/rw-doi-citations.json",
+          "value": 0,
+          "match": "Same OpenAlex work; counted once."
+        }
+      },
+      "figures": [
+        {
+          "file": "rw-fig2.png",
+          "paper": "rw",
+          "figure": "fig2",
+          "physical_pdf_page": 5,
+          "crop_points_from_top_left": [
+            66,
+            63,
+            529,
+            379
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.232.pdf",
+          "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+          "pdf_sha256": "d22d40fed66a93dfc54718264a961f8cea3e70e7c993c6aec8594342cb51929e",
+          "sha256": "0ed09c6b80b956705021c1da09cebf945aba054de65345a973f536f76d2a1e61",
+          "pixels": [
+            1389,
+            948
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ACL Anthology 正式 PDF 物理第 5 页。按列读请求元数据、只读与写入分组、执行及提交，底部共享的是固定底座。该图描述调度，与快权重如何求梯度是两件事。"
+        },
+        {
+          "file": "rw-table4.png",
+          "paper": "rw",
+          "figure": "table4",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            302,
+            66,
+            531,
+            261
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.232.pdf",
+          "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+          "pdf_sha256": "d22d40fed66a93dfc54718264a961f8cea3e70e7c993c6aec8594342cb51929e",
+          "sha256": "deda0bf38a7e6cf882d506a54f878e2fea7e93441606f8aba45b3f8b4188bac3",
+          "pixels": [
+            687,
+            585
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Table 4，ACL Anthology 正式 PDF 物理第 6 页。固定 4K prompt、512 解码 token 和 8 路，正表先比一致负载下的串行、三副本、阶段分组和完整版，再看突发与全部更新的压力行。"
+        },
+        {
+          "file": "rw-fig3.png",
+          "paper": "rw",
+          "figure": "fig3",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            67,
+            68,
+            295,
+            282
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.232.pdf",
+          "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+          "pdf_sha256": "d22d40fed66a93dfc54718264a961f8cea3e70e7c993c6aec8594342cb51929e",
+          "sha256": "27c9ff879d3c1cc4d16618e7d6b164cb38215d0da4d1df5aeed9138c3cb3c4a5",
+          "pixels": [
+            684,
+            642
+          ],
+          "modification": "Original PDF crop at 216 dpi.",
+          "caption_conditions_and_reading_guide": "图 原文 Fig. 3，ACL Anthology 正式 PDF 物理第 7 页。固定 16K 提示，左图按实际占用内存比较，右图按并发数比较。标出 OOM 的点不能当成吞吐为零的实跑结果。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-04",
+      "aliases": [
+        "arxiv:2605.28053",
+        "doi:10.18653/2026.emnlp-main.232",
+        "doi:10.48550/arxiv.2605.28053",
+        "id:arxiv:2605.28053",
+        "title:rwtttbatchedservingforrequestownedtesttimetrainingstate",
+        "url:https://aclanthology.org/2026.emnlp-main.232",
+        "url:https://aclanthology.org/2026.emnlp-main.232.pdf",
+        "url:https://arxiv.org/abs/2605.28053",
+        "url:https://doi.org/10.18653/2026.emnlp-main.232",
+        "url:https://doi.org/10.48550/arxiv.2605.28053"
+      ]
+    },
+    {
       "id": "arxiv:2510.08730",
       "key": "micro",
       "type": "paper",
@@ -31849,6 +32742,55 @@
     "id:arxiv:2611.12411": "OPSD/2026-11-16",
     "title:physopsdcodeasprivilegeforphysicallyplausiblevideogeneration": "OPSD/2026-11-16",
     "url:https://arxiv.org/abs/2611.12411": "OPSD/2026-11-16",
+    "arxiv:2604.06169": "CCF_Papers/2026-12-04",
+    "doi:10.48550/arxiv.2604.06169": "CCF_Papers/2026-12-04",
+    "id:arxiv:2604.06169": "CCF_Papers/2026-12-04",
+    "title:inplacetesttimetraining": "CCF_Papers/2026-12-04",
+    "url:https://arxiv.org/abs/2604.06169": "CCF_Papers/2026-12-04",
+    "url:https://doi.org/10.48550/arxiv.2604.06169": "CCF_Papers/2026-12-04",
+    "url:https://iclr.cc/virtual/2026/oral/10008405": "CCF_Papers/2026-12-04",
+    "url:https://iclr.cc/virtual/2026/poster/10008404": "CCF_Papers/2026-12-04",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/ba6f5879d7f382241316f7dda7e6b8ac-Paper-Conference.pdf": "CCF_Papers/2026-12-04",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/ba6f5879d7f382241316f7dda7e6b8ac-Abstract-Conference.html": "CCF_Papers/2026-12-04",
+    "arxiv:2507.02092": "CCF_Papers/2026-12-04",
+    "doi:10.48550/arxiv.2507.02092": "CCF_Papers/2026-12-04",
+    "id:arxiv:2507.02092": "CCF_Papers/2026-12-04",
+    "title:energybasedtransformersarescalablelearnersandthinkers": "CCF_Papers/2026-12-04",
+    "url:https://arxiv.org/abs/2507.02092": "CCF_Papers/2026-12-04",
+    "url:https://doi.org/10.48550/arxiv.2507.02092": "CCF_Papers/2026-12-04",
+    "url:https://iclr.cc/virtual/2026/oral/10008833": "CCF_Papers/2026-12-04",
+    "url:https://iclr.cc/virtual/2026/poster/10008832": "CCF_Papers/2026-12-04",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/e19a65fd53b6f9a88b354da98813465d-Paper-Conference.pdf": "CCF_Papers/2026-12-04",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/e19a65fd53b6f9a88b354da98813465d-Abstract-Conference.html": "CCF_Papers/2026-12-04",
+    "arxiv:2510.14826": "CCF_Papers/2026-12-04",
+    "doi:10.48550/arxiv.2510.14826": "CCF_Papers/2026-12-04",
+    "id:arxiv:2510.14826": "CCF_Papers/2026-12-04",
+    "title:toinfinityandbeyondtooluseunlockslengthgeneralizationinstatespacemodels": "CCF_Papers/2026-12-04",
+    "url:https://arxiv.org/abs/2510.14826": "CCF_Papers/2026-12-04",
+    "url:https://doi.org/10.48550/arxiv.2510.14826": "CCF_Papers/2026-12-04",
+    "url:https://iclr.cc/virtual/2026/oral/10007057": "CCF_Papers/2026-12-04",
+    "url:https://iclr.cc/virtual/2026/poster/10007056": "CCF_Papers/2026-12-04",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/4a6884ee51a981046ecf5b449f776dff-Paper-Conference.pdf": "CCF_Papers/2026-12-04",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/4a6884ee51a981046ecf5b449f776dff-Abstract-Conference.html": "CCF_Papers/2026-12-04",
+    "arxiv:2506.05233": "CCF_Papers/2026-12-04",
+    "doi:10.48550/arxiv.2506.05233": "CCF_Papers/2026-12-04",
+    "id:arxiv:2506.05233": "CCF_Papers/2026-12-04",
+    "title:mesanetsequencemodelingbylocallyoptimaltesttimetraining": "CCF_Papers/2026-12-04",
+    "url:https://arxiv.org/abs/2506.05233": "CCF_Papers/2026-12-04",
+    "url:https://doi.org/10.48550/arxiv.2506.05233": "CCF_Papers/2026-12-04",
+    "url:https://iclr.cc/virtual/2026/poster/10006633": "CCF_Papers/2026-12-04",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/2c3d5a4eff20d24390a445762d61bfbb-Paper-Conference.pdf": "CCF_Papers/2026-12-04",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/2c3d5a4eff20d24390a445762d61bfbb-Abstract-Conference.html": "CCF_Papers/2026-12-04",
+    "arxiv:2605.28053": "CCF_Papers/2026-12-04",
+    "doi:10.18653/2026.emnlp-main.232": "CCF_Papers/2026-12-04",
+    "doi:10.48550/arxiv.2605.28053": "CCF_Papers/2026-12-04",
+    "id:arxiv:2605.28053": "CCF_Papers/2026-12-04",
+    "title:rwtttbatchedservingforrequestownedtesttimetrainingstate": "CCF_Papers/2026-12-04",
+    "url:https://aclanthology.org/2026.emnlp-main.232": "CCF_Papers/2026-12-04",
+    "url:https://aclanthology.org/2026.emnlp-main.232.pdf": "CCF_Papers/2026-12-04",
+    "url:https://arxiv.org/abs/2605.28053": "CCF_Papers/2026-12-04",
+    "url:https://doi.org/10.18653/2026.emnlp-main.232": "CCF_Papers/2026-12-04",
+    "url:https://doi.org/10.48550/arxiv.2605.28053": "CCF_Papers/2026-12-04",
     "arxiv:2510.08730": "CCF_Papers/2026-12-03",
     "doi:10.48550/arxiv.2510.08730": "CCF_Papers/2026-12-03",
     "id:arxiv:2510.08730": "CCF_Papers/2026-12-03",

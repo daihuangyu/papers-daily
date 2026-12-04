@@ -8,7 +8,7 @@
 
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
-| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-03 | 语言模型评测与特征可解释性 | [Markdown](CCF_Papers/2026-12-03/report.md) · [PDF](CCF_Papers/2026-12-03/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
+| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-04 | 推理时适配与长序列 | [Markdown](CCF_Papers/2026-12-04/report.md) · [PDF](CCF_Papers/2026-12-04/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-04 | 扩散语言蒸馏与有状态智能体学习 | [Markdown](OPSD/2026-12-04/report.md) · [PDF](OPSD/2026-12-04/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-12-04 | 遮挡自蒸馏、多专家蒸馏、检索进度、视觉强化学习与几何监督 | [Markdown](VLM/2026-12-04/report.md) · [PDF](VLM/2026-12-04/report.pdf) | [按月浏览](VLM/archive/README.md) |
 

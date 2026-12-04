@@ -1,0 +1,87 @@
+{
+  "inplace": {
+    "repository": "https://github.com/ByteDance-Seed/In-Place-TTT",
+    "commit": "be2324829b0e91c8fd10a74d4b43714fde6676e1",
+    "archive_sha256": "4b397bb597d16d29deef8021f48aaeb8402a0e4016309a7ff5da2e55d4d9dedc",
+    "files": [
+      {
+        "path": "hf_models/hf_qwen3/modeling_qwen3.py",
+        "sha256": "a26d64cf85c985c4825a66d64815baa5956a2739593aad1969e9cc09d937a1d1"
+      },
+      {
+        "path": "inference_model/hf_qwen3/modeling_qwen3.py",
+        "sha256": "98ec94bcf1780635d7817b993a0bf4fa1f1a7e3a35415dce8a46c345a52a2858"
+      },
+      {
+        "path": "tasks/train_torch.py",
+        "sha256": "fd037d4213bd8c947bb2596840dac62a6fbefcb45ee381e904519aae21db63f1"
+      },
+      {
+        "path": "README.md",
+        "sha256": "dbf3c84af257e596c2a1d7b197922c522d7c86f42cea3d973653da2b8f83c2fa"
+      }
+    ],
+    "notes": "Read chunk update in the training implementation, token/fast-weight cache in inference, and the training entrypoint. The preprint and proceedings both describe replacing the MLP down projection; the GitHub repo also covers later base model configurations. The arXiv v1 date is a verified preprint-release date, not an inferred OpenReview visibility date.",
+    "experiments_executed": false
+  },
+  "ebt": {
+    "repository": "https://github.com/alexiglad/EBT",
+    "commit": "19420cbeae655bbf11930219a675ade6897019e8",
+    "archive_sha256": "1084057b1a7f82cf1e4fccc9749e6abdb4a97e00b0f38194c8833f4e7ebcdede",
+    "files": [
+      {
+        "path": "model/ar_ebt_default.py",
+        "sha256": "84981b46f4df2b10ff08ceeba0d5b32bb5070116d0a94ff2135ab61d3c74be06"
+      },
+      {
+        "path": "example_code/minimal_nlp_training_loop.py",
+        "sha256": "5759064dba166650802ddcf9e4822d06bcbd7cb238f04f49c6a9ba61e8dc1310"
+      },
+      {
+        "path": "inference/nlp/generate_text.py",
+        "sha256": "555e089ee491bcb1d4107ae72fcb956663fc0e94fe53d33587fd1b221be2755f"
+      },
+      {
+        "path": "README.md",
+        "sha256": "4ebda20add2a1734cbb523410fb1042f5501c75e60fb95a09bff6ac16042afc5"
+      }
+    ],
+    "notes": "Read the autoregressive energy model, candidate-update training path and text generation. Loss scaling slopes and measured training time are different quantities.",
+    "experiments_executed": false
+  },
+  "infinity": {
+    "files": [],
+    "notes": "Checked the formal appendix, official programme, arXiv and Apple author-institution page. The paper cites public base models and a software agent dependency. No paper-specific experiment repository was verified.",
+    "experiments_executed": false
+  },
+  "mesa": {
+    "repository": "https://github.com/fla-org/flash-linear-attention",
+    "commit": "e8eeff08f7d890a7cc1cb666bddd6b965e58f681",
+    "archive_sha256": "fb5a89b5522530aba945670c67e0fa545786ad3f16f577d2037fe1b812561398",
+    "files": [
+      {
+        "path": "fla/layers/mesa_net.py",
+        "sha256": "92064ee4885730487ad4fe886900225f71ad71143a9989e48bb617bd812ab877"
+      },
+      {
+        "path": "fla/ops/mesa_net/naive.py",
+        "sha256": "cefde34feef551e80d6f427220a9cfbfc39d772cc7bb8c1e1044edb749c9bf30"
+      },
+      {
+        "path": "fla/ops/mesa_net/chunk_cg_solver_fwd.py",
+        "sha256": "c50a429bcdbdb49fc135092af4cbf42d69397bd1ed6028ec868629615d38e1ec"
+      },
+      {
+        "path": "fla/ops/mesa_net/decoding_one_step.py",
+        "sha256": "36582d2fb1cc9a75f51b2c80df0aa15ea8b0dd3d771f55e9d2719cef9a639f67"
+      }
+    ],
+    "notes": "The paper links FLA for the GPU implementation. Reviewed the Mesa layer, exact baseline, chunk CG and decode kernel; the separate paper-scale TPU training implementation was not verified.",
+    "experiments_executed": false
+  },
+  "rw": {
+    "files": [],
+    "notes": "Checked the formal appendix, official event and arXiv. The public In-Place TTT repository is the underlying model implementation. No original serving-runtime repository was verified.",
+    "experiments_executed": false
+  }
+}

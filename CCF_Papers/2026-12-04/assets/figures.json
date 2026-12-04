@@ -1,0 +1,310 @@
+[
+  {
+    "file": "inplace-fig1.png",
+    "paper": "inplace",
+    "figure": "fig1",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      104,
+      77,
+      510,
+      321
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ba6f5879d7f382241316f7dda7e6b8ac-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "ca5523184fa87ff4c33e19c2631131cb02ea27271744094b29c1f388e3c60ebf",
+    "sha256": "7f3785c260b803b481893dd6119f16bf96af69acf68073f98e44c4d5a04f3b67",
+    "pixels": [
+      1218,
+      732
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 1，ICLR 正式 PDF 物理第 6 页。观察块的输出箭头领先于写入箭头。值构造从局部表示提取预测信息，后续块才使用这一更新。"
+  },
+  {
+    "file": "inplace-table1.png",
+    "paper": "inplace",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      435,
+      510,
+      624
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ba6f5879d7f382241316f7dda7e6b8ac-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "ca5523184fa87ff4c33e19c2631131cb02ea27271744094b29c1f388e3c60ebf",
+    "sha256": "16099f5cfd8ca49105aa85e46f56487ec0353a37b1ec6148f922b6ec89f50407",
+    "pixels": [
+      1218,
+      567
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Table 1，ICLR 正式 PDF 物理第 7 页。优先比较共享 Qwen3-4B-Base 和继续预训练设置的最后两行。横向读长度，256K 为外推，单位为平均正确率百分数。"
+  },
+  {
+    "file": "inplace-fig4.png",
+    "paper": "inplace",
+    "figure": "fig4",
+    "physical_pdf_page": 10,
+    "crop_points_from_top_left": [
+      104,
+      77,
+      510,
+      213
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ba6f5879d7f382241316f7dda7e6b8ac-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "ca5523184fa87ff4c33e19c2631131cb02ea27271744094b29c1f388e3c60ebf",
+    "sha256": "ec88fe924bc87f407c771832f0e23f5c8e15eb36d4dbc9423fe0c8a0c589abab",
+    "pixels": [
+      1218,
+      408
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 4，ICLR 正式 PDF 物理第 10 页。比较 4B 模型的滑窗和全注意力各自的 TTT 对照。左两图读 prefill 吞吐，右两图读显存，均在 H800 单请求前缀预填充口径下。"
+  },
+  {
+    "file": "ebt-fig2.png",
+    "paper": "ebt",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      104,
+      75,
+      510,
+      296
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e19a65fd53b6f9a88b354da98813465d-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "2ef62ac479b152272ffff6dfc5821267abad044539287e450f43c4f4aa496795",
+    "sha256": "10906f442040f92ebfc34db08271d614cc942dd2e085f0023bc6a75d96c59ee4",
+    "pixels": [
+      1218,
+      663
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ICLR 正式 PDF 物理第 3 页。看每列同一预测位怎样重复打分与修正。模型参数学习发生在训练，右侧的候选下降是不同操作。"
+  },
+  {
+    "file": "ebt-fig5.png",
+    "paper": "ebt",
+    "figure": "fig5",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      220,
+      510,
+      380
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e19a65fd53b6f9a88b354da98813465d-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "2ef62ac479b152272ffff6dfc5821267abad044539287e450f43c4f4aa496795",
+    "sha256": "ce65e3e83d2e3516800ae5cd011403bb712124032bbf08ddd364104deda82afc",
+    "pixels": [
+      1218,
+      480
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 5，ICLR 正式 PDF 物理第 7 页。EBT 与 Transformer++ 的预测损失随参数、算量和宽度变化。比较拟合斜率和曲线当前高度，不能把斜率解释成实测每步更快。"
+  },
+  {
+    "file": "ebt-fig7.png",
+    "paper": "ebt",
+    "figure": "fig7",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      104,
+      76,
+      510,
+      317
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e19a65fd53b6f9a88b354da98813465d-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "2ef62ac479b152272ffff6dfc5821267abad044539287e450f43c4f4aa496795",
+    "sha256": "f182315b6a259bbf5c53a98adb29470a86da0d00114625953e2bc0df6be49491",
+    "pixels": [
+      1218,
+      723
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 7，ICLR 正式 PDF 物理第 9 页。分图比较训练进度、分布变化及不同推理策略。左图横轴为前向次数，右图横轴为训练 token 数。每次按能量梯度修正还需要反传。"
+  },
+  {
+    "file": "infinity-fig2.png",
+    "paper": "infinity",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      104,
+      64,
+      510,
+      328
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4a6884ee51a981046ecf5b449f776dff-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "1e794752e371a4b6852fcf1f9b6b4a7ace8541c66bf4282a97a0e962237bcf43",
+    "sha256": "1372fa112449cb616fe21e64e35372b5a183d4a8407b27a15f63837d96af36f6",
+    "pixels": [
+      1218,
+      792
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ICLR 正式 PDF 物理第 3 页。左图区分内部想法、工具操作、观测和最终输出。右图比较 5 位训练的模型在更长位数上的准确率，须看横轴刻度以及每类模型的曲线。"
+  },
+  {
+    "file": "infinity-table1.png",
+    "paper": "infinity",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      77,
+      510,
+      191
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4a6884ee51a981046ecf5b449f776dff-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "1e794752e371a4b6852fcf1f9b6b4a7ace8541c66bf4282a97a0e962237bcf43",
+    "sha256": "4de5ea92f063281a3950520eff09c6c5de0cb4d4a19d3a32f4ba8dcf908defa8",
+    "pixels": [
+      1218,
+      342
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Table 1，ICLR 正式 PDF 物理第 7 页。每格给训练规模、评测规模和准确率。各模型的评测上限长度可能不同，应先对齐最后的测试长度再比较。"
+  },
+  {
+    "file": "mesa-fig1.png",
+    "paper": "mesa",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      104,
+      67,
+      510,
+      275
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2c3d5a4eff20d24390a445762d61bfbb-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "0d19c13d6b10df14c96affe0efda045bfe552aa639e076281dcc65438d229a5f",
+    "sha256": "fb4527f9594868994a14a4cedc2e4d7a2b82a315976b5f5ffd539a4bf3db5472",
+    "pixels": [
+      1218,
+      624
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 1，ICLR 正式 PDF 物理第 2 页。图左读替换发生在哪个解码器子层，图右读键、值、查询、累积统计量和局部优化如何产生输出。"
+  },
+  {
+    "file": "mesa-fig5.png",
+    "paper": "mesa",
+    "figure": "fig5",
+    "physical_pdf_page": 10,
+    "crop_points_from_top_left": [
+      104,
+      115,
+      510,
+      261
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2c3d5a4eff20d24390a445762d61bfbb-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "0d19c13d6b10df14c96affe0efda045bfe552aa639e076281dcc65438d229a5f",
+    "sha256": "5f92bd0639f636633f334379e823759973e94bf415fddcf0ca4cfc36150da3d3",
+    "pixels": [
+      1218,
+      438
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 5，ICLR 正式 PDF 物理第 10 页。固定 1B MesaNet 和 50B SlimPajama 训练 token，只改推理时的共轭梯度预算或停止准则。沿位置查看训练上下文以内和外推的困惑度。"
+  },
+  {
+    "file": "mesa-table2.png",
+    "paper": "mesa",
+    "figure": "table2",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      73,
+      308,
+      262
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2c3d5a4eff20d24390a445762d61bfbb-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 official proceedings PDF",
+    "pdf_sha256": "0d19c13d6b10df14c96affe0efda045bfe552aa639e076281dcc65438d229a5f",
+    "sha256": "bcaef9b8b61a3e2e60d574112964002da9667cb19b155fbc182ac60e10e38c03",
+    "pixels": [
+      612,
+      567
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Table 2，ICLR 正式 PDF 物理第 7 页。均为 1B、50B 训练 token 的主比较，按同一列看 Mesa、Hawk-Mesa、Gated DeltaNet、滑窗或全注意力。数值越低越好，含更短序列的 LAMBADA 单独读。"
+  },
+  {
+    "file": "rw-fig2.png",
+    "paper": "rw",
+    "figure": "fig2",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      66,
+      63,
+      529,
+      379
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.232.pdf",
+    "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+    "pdf_sha256": "d22d40fed66a93dfc54718264a961f8cea3e70e7c993c6aec8594342cb51929e",
+    "sha256": "0ed09c6b80b956705021c1da09cebf945aba054de65345a973f536f76d2a1e61",
+    "pixels": [
+      1389,
+      948
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 2，ACL Anthology 正式 PDF 物理第 5 页。按列读请求元数据、只读与写入分组、执行及提交，底部共享的是固定底座。该图描述调度，与快权重如何求梯度是两件事。"
+  },
+  {
+    "file": "rw-table4.png",
+    "paper": "rw",
+    "figure": "table4",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      302,
+      66,
+      531,
+      261
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.232.pdf",
+    "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+    "pdf_sha256": "d22d40fed66a93dfc54718264a961f8cea3e70e7c993c6aec8594342cb51929e",
+    "sha256": "deda0bf38a7e6cf882d506a54f878e2fea7e93441606f8aba45b3f8b4188bac3",
+    "pixels": [
+      687,
+      585
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Table 4，ACL Anthology 正式 PDF 物理第 6 页。固定 4K prompt、512 解码 token 和 8 路，正表先比一致负载下的串行、三副本、阶段分组和完整版，再看突发与全部更新的压力行。"
+  },
+  {
+    "file": "rw-fig3.png",
+    "paper": "rw",
+    "figure": "fig3",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      67,
+      68,
+      295,
+      282
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.232.pdf",
+    "pdf_version": "EMNLP 2026 official ACL Anthology PDF",
+    "pdf_sha256": "d22d40fed66a93dfc54718264a961f8cea3e70e7c993c6aec8594342cb51929e",
+    "sha256": "27c9ff879d3c1cc4d16618e7d6b164cb38215d0da4d1df5aeed9138c3cb3c4a5",
+    "pixels": [
+      684,
+      642
+    ],
+    "modification": "Original PDF crop at 216 dpi.",
+    "caption_conditions_and_reading_guide": "图 原文 Fig. 3，ACL Anthology 正式 PDF 物理第 7 页。固定 16K 提示，左图按实际占用内存比较，右图按并发数比较。标出 OOM 的点不能当成吞吐为零的实跑结果。"
+  }
+]
