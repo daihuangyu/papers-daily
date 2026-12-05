@@ -1,0 +1,562 @@
+{
+  "date": "2026-12-05",
+  "direction": "VLM",
+  "topic": "长视频记忆检索、双教师区域蒸馏、语言差距、运动几何与渲染采样",
+  "window_start": "2026-11-05",
+  "window_end": "2026-12-05",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "sources": [
+    {
+      "id": "arxiv:2611.41408",
+      "type": "paper",
+      "arxiv_id": "2611.41408",
+      "doi": "10.48550/arXiv.2611.41408",
+      "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.41408",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.41408",
+        "https://doi.org/10.48550/arXiv.2611.41408"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.41408",
+      "pdf_url": "https://arxiv.org/pdf/2611.41408v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/Shadow-Weave/PMM",
+      "project_url": "https://shadow-weave.github.io/PMM/",
+      "code_verification": "Verified author README blob 0bce3c840b21895d86cd3ee5c90b2e3923fb1a08 and public examples/hippovlog/README.md blob c557a4e1f3c533bb211c72f2a703e2b8258ead48. Inference, memory builder, weights and example available; training code is marked for later release. The repository notes differences between default and released memory configurations.",
+      "pdf_sha256": "000463873acb23317840b4bd5241163aec806a401b3d252a72c99ea674dcd33e",
+      "figures": [
+        {
+          "file": "assets/pmm-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.091,
+            0.088,
+            0.91,
+            0.412
+          ],
+          "size": [
+            1519,
+            778
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.41408v1",
+          "png_sha256": "1a81be94c34f99ca8ea240ddf5ace701f6cca990baeaba7ffe54d80f0c6bd673"
+        },
+        {
+          "file": "assets/pmm-results.png",
+          "paper_figure": "Table 2",
+          "page": 6,
+          "crop_normalized": [
+            0.092,
+            0.086,
+            0.908,
+            0.569
+          ],
+          "size": [
+            1513,
+            1160
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.41408v1",
+          "png_sha256": "30e62af8042f0147e5a2706c3067620806e87fd877f570803fb11e72f6b91eeb"
+        },
+        {
+          "file": "assets/pmm-case.png",
+          "paper_figure": "Figure 4",
+          "page": 8,
+          "crop_normalized": [
+            0.09,
+            0.087,
+            0.911,
+            0.369
+          ],
+          "size": [
+            1523,
+            677
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.41408v1",
+          "png_sha256": "37f6d72f7b6f6350584c104ace4e33c4f7627865f1be2e2081c4ce9200eae031"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.03255",
+      "type": "paper",
+      "arxiv_id": "2612.03255",
+      "doi": "10.48550/arXiv.2612.03255",
+      "title": "Grasp Any Region v2: Generalist Multimodal Region Experts at Scale",
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03255",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.03255",
+        "https://doi.org/10.48550/arXiv.2612.03255"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.03255",
+      "pdf_url": "https://arxiv.org/pdf/2612.03255v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/Multimedia-Semantic-Analytics-Lab/Grasp-Any-Region-v2",
+      "project_url": "https://msalab-pku.github.io/projects/Grasp-Any-Region-v2/index.html",
+      "code_verification": "Verified author README blob 27f01e88152201ed7ac283d7e544a1908f737768, repository contents, and train/opd/train.sh blob 3dc440727b729146bad9a782cc73a7655cfb29c2; actual trainer paths, pinned OPD environment, data and weights are linked. This continuation adds GAR-v2 and GAR-Lite experiments absent from the conference version GAR-v1, arXiv:2510.18876.",
+      "pdf_sha256": "e1562c1f771d2c376b31d5cfb77e43e3440a09bfc15a67086738fa594d1ed1fa",
+      "figures": [
+        {
+          "file": "assets/gar-filter.png",
+          "paper_figure": "Figure 4",
+          "page": 6,
+          "crop_normalized": [
+            0.111,
+            0.091,
+            0.888,
+            0.366
+          ],
+          "size": [
+            1441,
+            660
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.03255v1",
+          "png_sha256": "bbd43c0fcb1d544539390abf340599176833633d63f278927d49276915c2dfbd"
+        },
+        {
+          "file": "assets/gar-method.png",
+          "paper_figure": "Figure 5",
+          "page": 8,
+          "crop_normalized": [
+            0.111,
+            0.094,
+            0.89,
+            0.394
+          ],
+          "size": [
+            1445,
+            720
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.03255v1",
+          "png_sha256": "ab4f9e9db4bb0abd9b41810b9eec07e04a8ecc9cd9cee1c123dd18cf6abfd3cc"
+        },
+        {
+          "file": "assets/gar-regional.png",
+          "paper_figure": "Table 3",
+          "page": 11,
+          "crop_normalized": [
+            0.112,
+            0.092,
+            0.89,
+            0.524
+          ],
+          "size": [
+            1443,
+            1037
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.03255v1",
+          "png_sha256": "76616a3a282a43737077617927faa86432a3eeed081bcd620f6d6724fb0f75fc"
+        },
+        {
+          "file": "assets/gar-general.png",
+          "paper_figure": "Table 6",
+          "page": 12,
+          "crop_normalized": [
+            0.111,
+            0.447,
+            0.89,
+            0.707
+          ],
+          "size": [
+            1445,
+            624
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.03255v1",
+          "png_sha256": "56ecdca2ed3ae438f5cbf006352e18b73bc4eadc2c23e2f847560ddddedd7345"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.02892",
+      "type": "paper",
+      "arxiv_id": "2612.02892",
+      "doi": "10.48550/arXiv.2612.02892",
+      "title": "AdaOPD: Mitigating Language-Style Gap in On-Policy Distillation for Medical VLM Post-Training",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02892",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.02892",
+        "https://doi.org/10.48550/arXiv.2612.02892"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.02892",
+      "pdf_url": "https://arxiv.org/pdf/2612.02892v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/JornyWan/AdaOPD",
+      "project_url": "https://jornywan.github.io/AdaOPD/",
+      "code_verification": "PDF links the authors’ GitHub. Verified README blob 82df14389e2b95b2c1459ff8223f06f21b95ef58 and public root listing with README/docs only. Public project page has an illustrative weight calculator, no trainable model or runnable optimizer verified.",
+      "pdf_sha256": "37eb702757992160899c303323d41cd54a182dc19b199f91836360d79a6f2e7d",
+      "figures": [
+        {
+          "file": "assets/ada-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.098,
+            0.245,
+            0.904,
+            0.51
+          ],
+          "size": [
+            1495,
+            636
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.02892v1",
+          "png_sha256": "2d66986f3faa3f65d0eba18decc10200a031c95a5a2d22c1452fb174ef07d036"
+        },
+        {
+          "file": "assets/ada-results.png",
+          "paper_figure": "Table 1",
+          "page": 8,
+          "crop_normalized": [
+            0.097,
+            0.207,
+            0.902,
+            0.447
+          ],
+          "size": [
+            1493,
+            576
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.02892v1",
+          "png_sha256": "68d204ad22b62750c2f89a203852242aacc8b0fe3c15b42b448c4996c03660f1"
+        },
+        {
+          "file": "assets/ada-loops.png",
+          "paper_figure": "Figure 4",
+          "page": 8,
+          "crop_normalized": [
+            0.097,
+            0.726,
+            0.901,
+            0.904
+          ],
+          "size": [
+            1491,
+            428
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.02892v1",
+          "png_sha256": "e9f692596f2fbfa9d108419fa5bb25de21bf5190827a6a55a3bc3a69a447acc7"
+        },
+        {
+          "file": "assets/ada-joint.png",
+          "paper_figure": "Table 2",
+          "page": 9,
+          "crop_normalized": [
+            0.097,
+            0.467,
+            0.902,
+            0.699
+          ],
+          "size": [
+            1493,
+            557
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.02892v1",
+          "png_sha256": "ace51578de630fcdfa19a14b9e93dba88d5bd51e022b10967a433c6c358f4a24"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.02737",
+      "type": "paper",
+      "arxiv_id": "2612.02737",
+      "doi": "10.48550/arXiv.2612.02737",
+      "title": "MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02737",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.02737",
+        "https://doi.org/10.48550/arXiv.2612.02737"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.02737",
+      "pdf_url": "https://arxiv.org/pdf/2612.02737v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "The authors say the code and data will be shared upon release. No dedicated author public repository or weights verified. The paper gives the map text format, model dependencies, and LoRA training set information.",
+      "pdf_sha256": "37843dc38c69a76baabfe6be755c6c641b9da35df9f28d8e7a1f40e1fbef32b6",
+      "figures": [
+        {
+          "file": "assets/map-data.png",
+          "paper_figure": "Figure 2",
+          "page": 2,
+          "crop_normalized": [
+            0.092,
+            0.091,
+            0.91,
+            0.3
+          ],
+          "size": [
+            1517,
+            502
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.02737v1",
+          "png_sha256": "41e5e4b63ec34947f309009d379ad7ab7e6529fa728a637b5ab8f25e6f6867d6"
+        },
+        {
+          "file": "assets/map-method.png",
+          "paper_figure": "Figure 5",
+          "page": 6,
+          "crop_normalized": [
+            0.091,
+            0.09,
+            0.909,
+            0.295
+          ],
+          "size": [
+            1517,
+            492
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.02737v1",
+          "png_sha256": "155dda662e739f0d36ea5ab088c04988ba7261689f5cf504daaa1e1602414691"
+        },
+        {
+          "file": "assets/map-results.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.09,
+            0.087,
+            0.913,
+            0.352
+          ],
+          "size": [
+            1527,
+            636
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.02737v1",
+          "png_sha256": "6c6d3555f2102c32ac4c4041ca45aa8f97532daa29b3ebe91b8c29c461be6cf0"
+        },
+        {
+          "file": "assets/map-train.png",
+          "paper_figure": "Table 3",
+          "page": 7,
+          "crop_normalized": [
+            0.09,
+            0.354,
+            0.487,
+            0.562
+          ],
+          "size": [
+            736,
+            499
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.02737v1",
+          "png_sha256": "ff70a5d693d93ab9529b66a86ec6fb89bc522f35a23b74322f1848aa5013ccaa"
+        },
+        {
+          "file": "assets/map-tracks.png",
+          "paper_figure": "Figure 6",
+          "page": 8,
+          "crop_normalized": [
+            0.091,
+            0.09,
+            0.909,
+            0.301
+          ],
+          "size": [
+            1517,
+            506
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.02737v1",
+          "png_sha256": "7f476ea75c8833e2b135c24e88f383213481ac6b492841deee6c542eafb873b2"
+        },
+        {
+          "file": "assets/map-ablate.png",
+          "paper_figure": "Figure 7",
+          "page": 8,
+          "crop_normalized": [
+            0.091,
+            0.744,
+            0.487,
+            0.918
+          ],
+          "size": [
+            734,
+            417
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.02737v1",
+          "png_sha256": "8f1c75f64a403fdba4b061ee6414f8ec70b9ddab94a50823698ef359ba926915"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.06237",
+      "type": "paper",
+      "arxiv_id": "2612.06237",
+      "doi": "10.48550/arXiv.2612.06237",
+      "title": "QAPT: Question-Aware Path Tracing for Vision-Language Models",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06237",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.06237",
+        "https://doi.org/10.48550/arXiv.2612.06237"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.06237",
+      "pdf_url": "https://arxiv.org/pdf/2612.06237v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": "https://whois-jiahui.fun/project_pages/QAPT",
+      "code_verification": "Author project page reached and inspected; it includes rendering examples and comparisons. No trainable checkpoint, executable workflow or custom renderer source verified; Blender/Cycles and other software listed in the paper are dependencies.",
+      "pdf_sha256": "f33a16aacf0def24c356b2f3183a5eb8057baafea3a78bd9b61d28df114a1a48",
+      "figures": [
+        {
+          "file": "assets/qapt-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.092,
+            0.086,
+            0.909,
+            0.356
+          ],
+          "size": [
+            1515,
+            648
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06237v1",
+          "png_sha256": "08615d75c5d430fe5504cd7f128bd83565a853e3a9e11d4ce556758fd24f4da4"
+        },
+        {
+          "file": "assets/qapt-cases.png",
+          "paper_figure": "Figure 4",
+          "page": 6,
+          "crop_normalized": [
+            0.092,
+            0.086,
+            0.909,
+            0.297
+          ],
+          "size": [
+            1515,
+            507
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06237v1",
+          "png_sha256": "4c8a3e7d043c90b86c7291d55cc0b2ccc23fc890f97f002df702683ca342a217"
+        },
+        {
+          "file": "assets/qapt-results.png",
+          "paper_figure": "Table 5",
+          "page": 7,
+          "crop_normalized": [
+            0.092,
+            0.086,
+            0.909,
+            0.592
+          ],
+          "size": [
+            1515,
+            1215
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06237v1",
+          "png_sha256": "8aa60122570cf80e5400d0724461c66abfd3bb0aa370afd9df00538378a07680"
+        },
+        {
+          "file": "assets/qapt-ablate.png",
+          "paper_figure": "Tables 2–4",
+          "page": 6,
+          "crop_normalized": [
+            0.509,
+            0.312,
+            0.909,
+            0.853
+          ],
+          "size": [
+            742,
+            1298
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06237v1",
+          "png_sha256": "2ef2aa27a139633b61df13272a5c6e2fe9ebad528dab14d0b9a25e660e45923c"
+        }
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://arxiv.org/abs/2106.09685",
+    "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/sampling.html",
+    "https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html",
+    "https://github.com/JornyWan/AdaOPD",
+    "https://github.com/Multimedia-Semantic-Analytics-Lab/Grasp-Any-Region-v2",
+    "https://github.com/Shadow-Weave/PMM",
+    "https://github.com/facebookresearch/vggt",
+    "https://huggingface.co/Shadow-Weave/PMM-9B",
+    "https://huggingface.co/collections/laolida-w/grasp-any-region-v2-6b002a71be1352a0fb2ccbd4",
+    "https://huggingface.co/docs/trl/en/distillation_trainer",
+    "https://huggingface.co/docs/trl/en/grpo_trainer",
+    "https://huggingface.co/learn/computer-vision-course/en/unit4/multimodal-models/vlm-intro",
+    "https://jornywan.github.io/AdaOPD/",
+    "https://msalab-pku.github.io/projects/Grasp-Any-Region-v2/index.html",
+    "https://physionet.org/content/mimic-cxr/",
+    "https://proceedings.mlr.press/v70/sundararajan17a.html",
+    "https://shadow-weave.github.io/PMM/",
+    "https://spinningup.openai.com/en/latest/spinningup/rl_intro3.html",
+    "https://thinkingmachines.ai/blog/on-policy-distillation/",
+    "https://whois-jiahui.fun/project_pages/QAPT"
+  ],
+  "execution_environment": {
+    "actual": "local macOS fallback, existing authorized SSH",
+    "cloud_schedule": "remote main AUTOMATION.md records paused, pending environment binding verification",
+    "cloud_migration_thread_access": "Read migration thread 6afaf053-3b64-83ec-9e22-28f2cc04d0a2 and remote AUTOMATION.md; last confirmed cloud task state remains paused, environment not verified.",
+    "cloud_same_day_report_verified": false,
+    "credentials_copied": false
+  },
+  "search_log": [
+    {
+      "date": "2026-12-05",
+      "official_lists": [
+        "https://arxiv.org/list/cs.CV/recent",
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "queries": [
+        "small VLM post-training, long-video code reasoning SFT GRPO",
+        "Qwen VLM region specialist, medical VLM style on-policy adaptation",
+        "LoRA motion geometry maps, question-aware rendering sample-aware VLM",
+        "exact title and author project, training code or runnable examples"
+      ],
+      "verification": "Read five arXiv v1 histories and fixed PDFs. Compared all five base arXiv IDs, DOI aliases, canonical paper URLs, and normalized titles against the current sources index and all direction manifests."
+    },
+    {
+      "candidate": "2510.18876 Grasp Any Region (ICLR 2026)",
+      "decision": "Earlier related conference version, not counted. The Dec 2 GAR-v2 manuscript adds the new training/filtering and distinct student architecture path and experiments, checked against history."
+    },
+    {
+      "candidate": "2612.03702 KnowinBrain-1.5",
+      "decision": "Qualified candidate with a Qwen3-VL-8B backbone, deferred to preserve method diversity because GAR already covers multi-teacher visual distillation."
+    },
+    {
+      "candidate": "2612.03224 Seen but Overruled, 2612.05322 Look Again, Then Trust",
+      "decision": "Prioritized papers training a compact VLM for its task rather than judge readout/calibration or training-free visual reinspection."
+    },
+    {
+      "candidate": "2612.06138 RAPID",
+      "decision": "Image-encoder distillation from scratch, lower fit than generative VLM post-training."
+    }
+  ],
+  "checks": {
+    "original_figure_crops": 21,
+    "primary_pdfs_downloaded": 5,
+    "primary_pdf_physical_pages": 118,
+    "trained_models": false,
+    "dedup": "All directions; generated index validator checks existing and new report manifests.",
+    "pdf": "See assets/QA.md for text, math, original crop hashes, visual rendition and PDF links.",
+    "evidence_caveats": [
+      "PMM writer and submodel are frozen, but total compute includes both them and the Root across repeated calls. Public repository provides inference only for this paper.",
+      "GAR-v2 is a substantive continuation. Report distinguishes same-input controls, evaluator differences, and the crop protocol.",
+      "AdaOPD gap is an operational residual, not a pure style identifier; report metrics are paper evaluations.",
+      "MapMaker gains combine externally supplied geometric cues and LoRA, and do not establish internal 3D reconstruction.",
+      "QAPT performance applies to controllable synthetic scenes; 0.8 spp is a full-frame mean with sparse active regions."
+    ]
+  }
+}

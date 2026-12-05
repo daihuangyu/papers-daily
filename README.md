@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-04 | 推理时适配与长序列 | [Markdown](CCF_Papers/2026-12-04/report.md) · [PDF](CCF_Papers/2026-12-04/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-04 | 扩散语言蒸馏与有状态智能体学习 | [Markdown](OPSD/2026-12-04/report.md) · [PDF](OPSD/2026-12-04/report.pdf) | [按月浏览](OPSD/archive/README.md) |
-| [VLM 后训练](VLM/README.md) | 2026-12-04 | 遮挡自蒸馏、多专家蒸馏、检索进度、视觉强化学习与几何监督 | [Markdown](VLM/2026-12-04/report.md) · [PDF](VLM/2026-12-04/report.pdf) | [按月浏览](VLM/archive/README.md) |
+| [VLM 后训练](VLM/README.md) | 2026-12-05 | 长视频记忆检索、双教师区域蒸馏、语言差距、运动几何与渲染采样 | [Markdown](VLM/2026-12-05/report.md) · [PDF](VLM/2026-12-05/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
 
