@@ -1,0 +1,310 @@
+[
+  {
+    "file": "tidpo-table1.png",
+    "paper": "tidpo",
+    "figure": "table1",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      104,
+      76,
+      510,
+      272
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/172fe9f8cc55953bad5c24774bf0142b-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "4d013e1bd0e8ede7722165380a6681f6e2f0df55af21e1ff07e1c2500ac07b20",
+    "sha256": "0f4285cd110b4069f3c0d611ceccf657e2c763afda48b615c8735fec66a15ae4",
+    "pixels": [
+      1218,
+      588
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1A · 原表 1，ICLR 正式 PDF 物理页 8。按相同基座集合和六项基准读 Avg，TI-DPO 62.3、DPO 57.7、TIS-DPO 61.1、GRPO 62.1。GRPO 在 GSM8K 和 GPQA 高于 TI-DPO，表内并未证明算力和训练反馈类型对等。"
+  },
+  {
+    "file": "tidpo-fig1.png",
+    "paper": "tidpo",
+    "figure": "fig1",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      104,
+      421,
+      511,
+      615
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/172fe9f8cc55953bad5c24774bf0142b-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "4d013e1bd0e8ede7722165380a6681f6e2f0df55af21e1ff07e1c2500ac07b20",
+    "sha256": "312a3e43629b98074a0e1fb065ceeb533b140268a30bed513bb18ddd0b97803d",
+    "pixels": [
+      1221,
+      582
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1B · 原图 1，ICLR 正式 PDF 物理页 8。Llama-3.1-8B 的横轴是训练步，纵轴是 TruthfulQA 或 IFEval 准确率。以同横坐标看收敛趋势，不能把训练步排序直接当作 GPU 用时排序。"
+  },
+  {
+    "file": "tidpo-table2.png",
+    "paper": "tidpo",
+    "figure": "table2",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      104,
+      245,
+      510,
+      382
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/172fe9f8cc55953bad5c24774bf0142b-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "4d013e1bd0e8ede7722165380a6681f6e2f0df55af21e1ff07e1c2500ac07b20",
+    "sha256": "1b5c1294545c087b962f485c3ad12634bbbf968e2f735181c8c2785b45489df7",
+    "pixels": [
+      1218,
+      411
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1C · 原表 2，ICLR 正式 PDF 物理页 9。只看 Llama-3.2-3B-Instruct 同表消融。去三元项 Math 从 80.7 降至 79.0，去高斯先验 Reliability 从 86.8 降至 82.5。表 2 是六类归一化分数，不能拿它直接替换表 1 的原评测指标。附录表 B8 在 40% 标签噪声设置下为 TI-DPO 68.3、DPO 60.1、TPO 65.7。"
+  },
+  {
+    "file": "feedback-fig1.png",
+    "paper": "feedback",
+    "figure": "fig1",
+    "physical_pdf_page": 1,
+    "crop_points_from_top_left": [
+      104,
+      461,
+      511,
+      638
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/613c72b51ebd8f44cd4126252348c624-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "399772cba0b307da0d3b09e9d100ce84cac325f86c204cf1f43125b083390aa0",
+    "sha256": "017e52857e18f1be8346cf4af08855034c3d3b208c6a406fe5ba433ac6f0387c",
+    "pixels": [
+      1221,
+      531
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2A · 原图 1，ICLR 正式 PDF 物理页 1。左侧一对回答和人投票，中间由 SAE 提取差异再对投票回归，右侧是三种应用。图中示意百分比用于说明读法，实验见后两图。"
+  },
+  {
+    "file": "feedback-fig2.png",
+    "paper": "feedback",
+    "figure": "fig2",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      77,
+      511,
+      277
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/613c72b51ebd8f44cd4126252348c624-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "399772cba0b307da0d3b09e9d100ce84cac325f86c204cf1f43125b083390aa0",
+    "sha256": "442321fbbc54f4363ee6b5ef5cd600c183fba2c44d5c19a90bbbbe216dcafc47",
+    "pixels": [
+      1221,
+      600
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2B · 原图 2，ICLR 正式 PDF 物理页 7。点为控制长度后的胜率边际变化，颜色表示数据集，横线为 95% bootstrap 区间。相同表述在不同数据集可跨过零线。图略去低保真或缺乏显著关联的项目，空格表示未展示，不能当作效应为零。"
+  },
+  {
+    "file": "feedback-fig3.png",
+    "paper": "feedback",
+    "figure": "fig3",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      104,
+      77,
+      511,
+      325
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/613c72b51ebd8f44cd4126252348c624-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "399772cba0b307da0d3b09e9d100ce84cac325f86c204cf1f43125b083390aa0",
+    "sha256": "fcab123ba0a8e23508e76e9acecef714d86a02f1682eee6780927ef30fa15d5a",
+    "pixels": [
+      1221,
+      744
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2C · 原图 3，ICLR 正式 PDF 物理页 9。左侧同一 Llama-3.2-3B 奖励模型用 Arena 原标注或修订标注训练，最多翻转 1,000 对时 Safety 准确率从 8.9% 到 46.2%，非安全项目在原置信区间内。右侧比较按特征幅度主动提问与随机采样对留出 AUC 的贡献，限于段落与列表等选定排版。纵向误差分别重抽实验样本或标注者。"
+  },
+  {
+    "file": "trace-fig5.png",
+    "paper": "trace",
+    "figure": "fig5",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      115,
+      76,
+      510,
+      228
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9d0ee47d732bd526c4a03d4aecc39bc1-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "23b09cfb186c354aeeabf470cdc7f9644c2664e958418d761cf932d1c5d6bb4c",
+    "sha256": "a83e131b7eb65e6e65213cee08b89a10308bbba4547053c4769f10e258d04def",
+    "pixels": [
+      1185,
+      456
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3A · 原图 5，ICLR 正式 PDF 物理页 5。用数学题画出截断位置、强制作答、采样和代理平均分。横向是保留长度增加，多个位置的数值组成曲线。它展示检测操作，不能从单样例推断整个基准结果。"
+  },
+  {
+    "file": "trace-fig10.png",
+    "paper": "trace",
+    "figure": "fig10",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      104,
+      623,
+      511,
+      724
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9d0ee47d732bd526c4a03d4aecc39bc1-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "23b09cfb186c354aeeabf470cdc7f9644c2664e958418d761cf932d1c5d6bb4c",
+    "sha256": "db00ccbf66c0f3bc4941af68f0bb5a9f47f61800f24e20357a113f9f8c50b351",
+    "pixels": [
+      1221,
+      303
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3B · 原图 10，ICLR 正式 PDF 物理页 6。横轴是被审计模型，橙色为 TRACE、蓝色为 72B 链式推理监督员；左右的干扰渠道不同。Qwen2.5-3B 在左侧为 0.932 对 0.660，右侧为 0.927 对 0.528。编程图 9 的一个 Qwen2.5-3B 设置为 0.593 对 0.457，与 32B 监督比较。样本先在同一代理机制下筛出奖励为 1，再由独立复判构建标签，不能跨成随机全量流量的误报率。"
+  },
+  {
+    "file": "sky-fig2.png",
+    "paper": "sky",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      104,
+      76,
+      510,
+      298
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d8836d0294651a867c2ca51012923997-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "aff954df7941198653f68fc2b51e0a84a47ddb986a423a71929c4c740ca311e2",
+    "sha256": "5e72e5d430a927adcda7203bbc27e0edb99ce52d69d169bd600aab9f76afb4aa",
+    "pixels": [
+      1218,
+      666
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4A · 原图 2，ICLR 正式 PDF 物理页 4。循箭头看上方人审、银标训练与错误检索的反馈循环，再看下半部的模型一致性与大规模自动筛选。两阶段使用人工的边界由 Gold RM 训练数据决定。"
+  },
+  {
+    "file": "sky-table1.png",
+    "paper": "sky",
+    "figure": "table1",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      104,
+      76,
+      510,
+      313
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d8836d0294651a867c2ca51012923997-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "aff954df7941198653f68fc2b51e0a84a47ddb986a423a71929c4c740ca311e2",
+    "sha256": "33cae64304d061ee0c19189aa7e3db2b932c12331dfd70f64b4d48dc818162b3",
+    "pixels": [
+      1218,
+      711
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4B · 原表 1，ICLR 正式 PDF 物理页 6。7 个基准平均，标准 8B 版为 85.8，扩量 8B 版为 88.6，INF-ORM 70B 为 73.8，GPT-4o 为 70.4。RewardBench2 分别为 84.1、86.5、76.5、64.9。各行大小、预训练和标注投入不同；缺项目的生成式模型没有完整均值，不能补作零分。单基准与七项平均分别解读。"
+  },
+  {
+    "file": "sky-fig5.png",
+    "paper": "sky",
+    "figure": "fig5",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      343,
+      365,
+      511,
+      487
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d8836d0294651a867c2ca51012923997-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "aff954df7941198653f68fc2b51e0a84a47ddb986a423a71929c4c740ca311e2",
+    "sha256": "7a399b00da7935e4233dab408aaa3131ae62d52f05106abe14d1b2b633025564",
+    "pixels": [
+      504,
+      366
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4C · 原图 5，ICLR 正式 PDF 物理页 9。第一轮的种子基线 71.0、混未核实数据 70.9、仅 LLM 71.1、人机复核 73.3、再加自适应检索 74.2。纵轴从 70 起，读柱顶原标值。此处不同做法留下的样本数有差别，且没有重跑全递归流程。"
+  },
+  {
+    "file": "flip-fig3.png",
+    "paper": "flip",
+    "figure": "fig3",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      67,
+      65,
+      530,
+      202
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.2629.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "74e42316ff16067a64e1b892a08dddc33bea1a4c874ab5e5c378b7619983326e",
+    "sha256": "976234c83dc5eb5747388adc898fcbec341dbd799d3f2fbc20551228846be167",
+    "pixels": [
+      1389,
+      411
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5A · 原图 3，ACL Anthology 正式 PDF 物理页 4（印刷页 59779）。虚线隔开直接评分、候选排序和反向重构方案，右侧对猜出的指令与原题评分。它示意流程，图中值不代表基准均值。"
+  },
+  {
+    "file": "flip-table1.png",
+    "paper": "flip",
+    "figure": "table1",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      67,
+      72,
+      530,
+      305
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.2629.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "74e42316ff16067a64e1b892a08dddc33bea1a4c874ab5e5c378b7619983326e",
+    "sha256": "31c4d02b11d487c81dfc020d9fc7a0b515d5a3e2c4bdf54409514ba4b0975ea2",
+    "pixels": [
+      1389,
+      699
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5B · 原表 1，ACL Anthology 正式 PDF 物理页 6（印刷页 59781）。四选一随机率 25%，整体 FLIP 34.5%，pointwise 17.3%，listwise 21.0%，pairwise 19.7%。论文的 79.6% 是三种相对提升的平均。Focus 59.6%，Precise IF 23.3% 仍低于随机。三类比较基线可见的候选数量不同；解析不出结果时计错，附录 K 单列了有效格式子集。"
+  },
+  {
+    "file": "flip-fig4.png",
+    "paper": "flip",
+    "figure": "fig4",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      66,
+      71,
+      530,
+      261
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.2629.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "74e42316ff16067a64e1b892a08dddc33bea1a4c874ab5e5c378b7619983326e",
+    "sha256": "cafc005539dd3477c10d51ae51f574322d8824750df8e931a613907b89734304",
+    "pixels": [
+      1392,
+      570
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5C · 原图 4，ACL Anthology 正式 PDF 物理页 7（印刷页 59782）。从左到右是 AlpacaEval、MATH、Human Interest、IFEval，上下分别按 OLMo2 和 Llama3 家族聚合。横轴候选数，纵轴各任务自己的指标；先在同 panel 和同一候选预算内对照蓝色 FLIP、随机及三类 judge。"
+  }
+]

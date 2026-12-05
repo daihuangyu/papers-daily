@@ -1,0 +1,110 @@
+{
+  "tidpo": {
+    "notes": "Static review of training, saliency and loss paths.",
+    "experiments_executed": false,
+    "repository": "https://github.com/gracefulning/TIDPO",
+    "commit": "e04a0926869a8f9fe9c9e9ce395394fd2c697fe2",
+    "archive_sha256": "cc40ccbe1ea08f0c80f84baf6281e2df62ce16cf57215eb7df3c6b675caf3ec6",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "b0523429a229e7544f33bbbf3a3ae8e067b99087155b81eae59772a7e016284a"
+      },
+      {
+        "path": "train.py",
+        "sha256": "5b9f213e97122f2d82b571833970e09d08794330989c60ea36fe890faefc0dd2"
+      },
+      {
+        "path": "trainers.py",
+        "sha256": "5fb907eecc2d00a6b97d7ac45db4bd86ce4d58197b7a58363233e40040ae113f"
+      },
+      {
+        "path": "gradient_attribution.py",
+        "sha256": "a02a39e6052d0e3db4fe544f389ffb4c2c0f79dd90a8d12797c3c1b6b44d7858"
+      }
+    ]
+  },
+  "feedback": {
+    "notes": "Reviewed embeddings, signed SAE, interpretation, statistical filtering, and reward-baseline implementation.",
+    "experiments_executed": false,
+    "repository": "https://github.com/rmovva/wimhf",
+    "commit": "13f705ea2babb1d9ea56715168dbb3c20b34c827",
+    "archive_sha256": "66441670b4d9a204c17d875ba62797376cdd0e0ad3b25686b68adedba70bdef0",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "ca6e5bafd96c1c3a7ad56a91f0662f5c610b5b0b17f3efedb9c87db061eb5b3a"
+      },
+      {
+        "path": "wimhf/embedding.py",
+        "sha256": "2c2930f01f9f18c1d5c6951e6190b2eb300defb71a7915f7ba0b581e181c4b24"
+      },
+      {
+        "path": "wimhf/sae.py",
+        "sha256": "caf97042972d2f60a46e2263b3d4252fecdf7d1cffdf0a6c30b8e913c7518622"
+      },
+      {
+        "path": "wimhf/interpretation.py",
+        "sha256": "48b3fa02dfed7ddc058885c5cf386f36b49f2d483d31073cb6c652f35e8722b5"
+      },
+      {
+        "path": "wimhf/feature_selection.py",
+        "sha256": "ee19bc7850ed9682673a840ea9f4bcf1a0002d3d5fb8977eacbce2013e73e29f"
+      },
+      {
+        "path": "wimhf/reward_modeling.py",
+        "sha256": "f08ca09e87c8b851157fc312b2c139f83570374fa8ca1e6c9e36c44cdeb2025d"
+      }
+    ]
+  },
+  "trace": {
+    "notes": "No independent author experiment repository verified in the formal proceedings, official session, preprint, and title/author searches. The report examines the oversight algorithm and experimental controls.",
+    "experiments_executed": false
+  },
+  "sky": {
+    "notes": "Author repository contains a paper and inference example, with weights and dataset pointers. No full data filtering or human curation training pipeline verified.",
+    "experiments_executed": false,
+    "repository": "https://github.com/SkyworkAI/Skywork-Reward-V2",
+    "commit": "4f380f4fb9c2ec65fac55238c81cac58fd3e2310",
+    "archive_sha256": "d5cb68b5a64c5a7fa4e32f5e4fc84dbb2057b2ae4ff255b6e40beaeed7f49ab5",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "0a9d447c17ef5b719ceb92ec954b9c17f11fb7ac5b4e33f0c4e7ece863420134"
+      }
+    ]
+  },
+  "flip": {
+    "notes": "Reviewed author scoring and instruction-reconstruction prompts from fixed commit.",
+    "experiments_executed": false,
+    "repository": "https://github.com/yikee/FLIP",
+    "commit": "1f1c235e0cb4a935eca9365e44cdc1586ab775de",
+    "archive_sha256": "632d60c9a6b94ce722da65a39043847ab4272f890fc645630d96f92d0499f00d",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "24cadeddfe9bcfe406b32078302422556a673dacbca79bf40ce8cb294362eee3"
+      },
+      {
+        "path": "metrics.py",
+        "sha256": "f3bc9c99575210f6270c5b7b5bdbb6ac196f5adb9521b45c96fda209a24cf629"
+      },
+      {
+        "path": "prompts/FLIP_SYSTEM.prompt",
+        "sha256": "0be1f226ccc5b1926f583fb28f13add05d519a0f8647889d5da548e6dbc819c6"
+      },
+      {
+        "path": "prompts/FLIP_USER.prompt",
+        "sha256": "d98e46689cbfcab4f3b8cbd1985efa01c37f012ed5d3dae56dc9ecb739aa1520"
+      },
+      {
+        "path": "open-instruct/open_instruct/ground_truth_utils.py",
+        "sha256": "c4c589664ab86dadf12fd804987fe1828fca48640871deee12aaeeaaeb31a30b"
+      },
+      {
+        "path": "open-instruct/open_instruct/judge_utils.py",
+        "sha256": "420621dc39707037a2c7303ac0d442dbfa815b8d0f4250af8f47c51777ee4a90"
+      }
+    ]
+  }
+}
