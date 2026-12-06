@@ -1,0 +1,159 @@
+{
+  "revela": {
+    "notes": "Static reading of batch data path, trainer and shipped training command. The modified Transformers dependency is linked by the author.",
+    "experiments_executed": false,
+    "repository": "https://github.com/TRUMANCFY/Revela",
+    "commit": "d32cc7e367cb5ab52d5221b61c5b18349ef1c8db",
+    "archive_sha256": "612bbc13f696610057b2295beb052c3b2c6671883c271ef89da6df523a005227",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "67e3ec7c6d1c58b7e2e4310ae9ceb9a0fc23543937ae2d9d0d7767ed66a68ca8"
+      },
+      {
+        "path": "train.sh",
+        "sha256": "ea4e2cddf11d40c0000416573506ddabcbcf65e920638c0767c624cbab70d1ee"
+      },
+      {
+        "path": "src/tevatron/llm_retriever/dataset.py",
+        "sha256": "b0a39b8d42c0a025b3c30a250344f4fef0a67766c893fc6008a3a561d645b4f9"
+      },
+      {
+        "path": "src/tevatron/llm_retriever/trainer.py",
+        "sha256": "9d19e736e17c4503e4c4be5bf5c9b619bed9f915486a7c18b21a2fe006d283b8"
+      },
+      {
+        "path": "src/tevatron/llm_retriever/driver/train.py",
+        "sha256": "61d19916d2f38c815f5135cf17532c6b1a8919889e08bdc8c855f87956e7f94f"
+      }
+    ]
+  },
+  "qrag": {
+    "notes": "Read value-target, rollout and answer-evaluation entry points. Repository defaults vary by dataset.",
+    "experiments_executed": false,
+    "repository": "https://github.com/griver/Q-RAG",
+    "commit": "42358d78ac491843763b90677f07237471c97086",
+    "archive_sha256": "ea52ac85a946dec8c48f2f62b2ad8b75ffd88f3111a8c672d657000771600fc7",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "99cda4ff9c7ec79b04feab28726c8637424c0ac92be51489c52bedd0176e7011"
+      },
+      {
+        "path": "train_q_rag.py",
+        "sha256": "e412a85fe6c2fe06eb6c0f406c8b824fe6063d975dbfb54b8c3c1615558fa4c2"
+      },
+      {
+        "path": "configs/training.yaml",
+        "sha256": "eb0bae23a1c9a6e18cb83e2596b9197b7ed36cee55a546be66f1bfdf83220f4e"
+      },
+      {
+        "path": "eval_retriever.py",
+        "sha256": "01d7f693d9507bbfef6c14f6a976c07ae45ce2d99a491a3f5559f8b4f4521f1a"
+      },
+      {
+        "path": "eval_llm_openqa.py",
+        "sha256": "76ac1cbfbc3a67ba248b12ce0f3df7bbb08ffcefc3b696a9cc3bf87bac2771a9"
+      },
+      {
+        "path": "rl/agents/pqn.py",
+        "sha256": "5e69ee5e20f098c101ceebb0c3713a3e63ffcd0a1b614d7180c1b474465cce39"
+      }
+    ]
+  },
+  "meta": {
+    "notes": "Read late interaction, MMR training and model embedding code. The 7B batch-size discrepancy in the paper is recorded in the report.",
+    "experiments_executed": false,
+    "repository": "https://github.com/facebookresearch/MetaEmbed",
+    "commit": "5abd6b408157dd1bdfd253f3acc949a7e9a8d8de",
+    "archive_sha256": "c61ec31eb3590dfd8088ab1076feb30b3e5c3be6e359375007af0e8643907a9c",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "9485fc1b6bb44c0d27c2b22606e98011c808cfab0ef52f148527df71b5898fd1"
+      },
+      {
+        "path": "colpali_engine/loss/late_interaction_losses.py",
+        "sha256": "a68295fc4764b9b6cc122b526ce6870bc47c7547b18e1b19fc2a0ed5fe96ef6d"
+      },
+      {
+        "path": "colpali_engine/models/qwen2_5/lastqwen2_5/modeling_lastqwen2_5.py",
+        "sha256": "d2ed57a576f5a2545ed3917abb8584baff6c312dc9c831775d72377485ffae28"
+      },
+      {
+        "path": "scripts/train/train_colbert.py",
+        "sha256": "6707d1bcc2eea4ea70c9ac16e608f17600c3b00c14015481384fe9aac72b9867"
+      }
+    ]
+  },
+  "deep": {
+    "notes": "Public release supports tree/trajectory construction, imitation and offline calibration. Full online camera-ready pipeline not verified in the examined snapshot.",
+    "experiments_executed": false,
+    "repository": "https://github.com/icip-cas/DeepRAG",
+    "commit": "26e5fcdccfe249d9611b465fdb5c358c3226e658",
+    "archive_sha256": "ec91e0ea4425ad9e99950351f199e913599c08fc85e20c99653b3612dac74909",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "a06a1d616528f02960e428c73300c0a514e109ee5392e5065b1d12c596761106"
+      },
+      {
+        "path": "src/algorithms/sragsamplev2.py",
+        "sha256": "b6fc11f24f44cb9fbd8ba05c3833de61e72f49934af57d0572f6adffd6672fb4"
+      },
+      {
+        "path": "src/algorithms/sragsampledpo.py",
+        "sha256": "60f98efd4038021110222585ee68a3d8f83824c78cadea57b44b10a9509a4e99"
+      },
+      {
+        "path": "src/algorithms/sragsftv2.py",
+        "sha256": "e124e1980d905410891a352e3807db90bc4549ce1f4032cf45d82635d45634cf"
+      },
+      {
+        "path": "src/retriever.py",
+        "sha256": "81692bf05b23e3980ae36ba66bac648b8afd1a05f04ae14928f95c556766477a"
+      },
+      {
+        "path": "scripts/training/stage1.sh",
+        "sha256": "d2d02d974349d02afe343300f37f4c1b76470a2c63665cce076beb8032f7281a"
+      },
+      {
+        "path": "scripts/training/stage2.sh",
+        "sha256": "fb6ed70d72194cd38e4b76bd75dcf2c1b8b249cd2801e49218f7fdf1eca9e530"
+      }
+    ]
+  },
+  "small": {
+    "notes": "Read widening, cached contrastive base training, token weight head, data pipeline and evaluation. Official ACL main proceedings and main-track agenda take precedence over conflicting author bibliography.",
+    "experiments_executed": false,
+    "repository": "https://github.com/DataScienceUIBK/SmallReason-ColBERT",
+    "commit": "3490a2723ed2aa7c3ea3dcc524e93406cdcac6f5",
+    "archive_sha256": "2dca9bae326a1c9cba6e7209b9a664f429ae8494fa82ea61b3dbb943efaaef70",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "d13bbeaa959842a960c5eec5c471f52ad03f8203558c79d689453c314b4d2c78"
+      },
+      {
+        "path": "train/train_base.py",
+        "sha256": "23e961c5f1d1c06d77d9b56ac8ddca164892b23de06e902ed89de5b19a1910a3"
+      },
+      {
+        "path": "train/train_head.py",
+        "sha256": "a0af8b330b2f524830e49eeff81f685c3214efa3b3d222c527844d180151d56e"
+      },
+      {
+        "path": "train/widen_projection.py",
+        "sha256": "60ac7085bdc43cdec09d99ec4fe4f835e35db0fdce051c92a54709ced73c7a0f"
+      },
+      {
+        "path": "data/prepare_data.py",
+        "sha256": "9da110b16a09b51d6f6c5c138c95697b199a1dd0eb99a308b48f9c31236794e5"
+      },
+      {
+        "path": "eval/eval_bright.py",
+        "sha256": "6b9c29eb18f0864fbac3563f784a9e3280df5332f904f94db23e9e525623f05e"
+      }
+    ]
+  }
+}

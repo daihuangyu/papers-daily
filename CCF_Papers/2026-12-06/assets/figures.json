@@ -1,0 +1,332 @@
+[
+  {
+    "file": "revela-fig1.png",
+    "paper": "revela",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      104,
+      77,
+      510,
+      213
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0343104ddbfc48f35f06aaae88980e48-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "45316a3d75d427f956d8ff16c88a5174f1fcbd41f5b1e8575b3d2075e1ec0cfe",
+    "sha256": "e49ec43b5b9ac70861153bb51cd30b14c579c4cf991c031806a8ef68917e5e7c",
+    "pixels": [
+      1218,
+      408
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1A · 原图 1，ICLR 正式 PDF 物理页 2。左侧同批文本送入检索器，右侧语言模型消费加权跨文档上下文，虚线表示预测损失回传。颜色对应示例文档，示意关系不是相关性标签。"
+  },
+  {
+    "file": "revela-table1.png",
+    "paper": "revela",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      137,
+      510,
+      272
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0343104ddbfc48f35f06aaae88980e48-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "45316a3d75d427f956d8ff16c88a5174f1fcbd41f5b1e8575b3d2075e1ec0cfe",
+    "sha256": "2e548124b1dd63238b9d92af21f724f1e463b7105d3d191075e1ef042fd51099",
+    "pixels": [
+      1218,
+      405
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1B · 原表 1，ICLR 正式 PDF 物理页 7。CoIR 十项任务平均 nDCG@10，Revela 3B 为 60.1、同规模 REPLUG 53.9、E5-Mistral 7B 57.3、Voyage-2 56.3。比较最后一行，再回看单个任务，Revela 在部分领域低于最佳结果。商业 API 数值来自原基准，监督来源与模型规模各异。"
+  },
+  {
+    "file": "revela-fig3.png",
+    "paper": "revela",
+    "figure": "fig3",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      102,
+      449,
+      510,
+      607
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0343104ddbfc48f35f06aaae88980e48-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "45316a3d75d427f956d8ff16c88a5174f1fcbd41f5b1e8575b3d2075e1ec0cfe",
+    "sha256": "d2c15f3755b7f8f5797d040bc8f2d3fdb5ca1ce93fa85388e01c9829c7003e2a",
+    "pixels": [
+      1224,
+      474
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1C · 原图 3，ICLR 正式 PDF 物理页 7。左右为不同基准，纵轴均为 nDCG@10。用实心柱看不同规模 Revela，BRIGHT 左图 Revela 3B 为 20.1、E5-Mistral 17.9。BEIR 右图 Revela 3B 为 45.6，与 E5-PT 持平。图中计算量是报告口径下的对比，不能据此推断端到端部署费用。"
+  },
+  {
+    "file": "qrag-fig1.png",
+    "paper": "qrag",
+    "figure": "fig1",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      135,
+      213,
+      481,
+      399
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/372dee09e0c3c17df69d990b4735adac-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "674cd1e557fed1f2900045a6a83e24c86625531098bdd138e11b2228dbe154af",
+    "sha256": "f024b53313e40bb885bf3f5b2aa4a0e68cd256a058b749b3867d1d2e8b473d40",
+    "pixels": [
+      1038,
+      558
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2A · 原图 1，ICLR 正式 PDF 物理页 3。动作侧先编码块，状态侧每步根据已有证据重编问题。注意箭头从同一池取新块，并把更新后的状态用于下一轮。"
+  },
+  {
+    "file": "qrag-fig2.png",
+    "paper": "qrag",
+    "figure": "fig2",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      107,
+      546,
+      510,
+      683
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/372dee09e0c3c17df69d990b4735adac-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "674cd1e557fed1f2900045a6a83e24c86625531098bdd138e11b2228dbe154af",
+    "sha256": "43bbd03288fa761a3ea81b4b24e94c4153c9cec94e46eb24aeebfc42984dac1c",
+    "pixels": [
+      1209,
+      411
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2B · 原图 2，ICLR 正式 PDF 物理页 6。横轴是长文长度，纵轴答题准确率，左右分别比较多任务均值与需要至少三个事实的 QA3。线的样式区分直接训练与相关数据训练。极长区间只可对照有报告的曲线；10M 是检索环境大小，生成器没有读入 10M token。"
+  },
+  {
+    "file": "qrag-table2.png",
+    "paper": "qrag",
+    "figure": "table2",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      104,
+      500,
+      510,
+      670
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/372dee09e0c3c17df69d990b4735adac-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "674cd1e557fed1f2900045a6a83e24c86625531098bdd138e11b2228dbe154af",
+    "sha256": "9a7d3bc536954ffa70866c4860573fabfd065a116fb4f74c4016b6b5e295fc47",
+    "pixels": [
+      1218,
+      510
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2C · 原表 2，ICLR 正式 PDF 物理页 8。HotPotQA 的 Q-RAG Fact F1 0.93、Beam 0.97，MuSiQue OOD 为 0.71 对 0.61，平均 Ans F1 为 0.64 对 0.59。两种检索器用同一 QwQ-32B 生成；Beam 另给金标事实数，部分其他基线直接引用已发表结果。"
+  },
+  {
+    "file": "meta-fig1.png",
+    "paper": "meta",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      104,
+      65,
+      510,
+      289
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/288720e07ddd4c9e2bfdab2d3cdbfd02-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "c39353e97342786365908da74a271d2b2ae146ee42ec841a75d78f8dceb2b613",
+    "sha256": "8afe886fb7f85497455e72aa60c0a66e58d9b17cc557576d70f84db216855f90",
+    "pixels": [
+      1218,
+      672
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3A · 原图 1，ICLR 正式 PDF 物理页 2。与左上单向量、右上传统晚交互对照，下半部展示 Meta Tokens 和多预算对比训练。候选侧长度可比查询侧长，两侧各取自己的嵌套前缀。"
+  },
+  {
+    "file": "meta-fig3.png",
+    "paper": "meta",
+    "figure": "fig3",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      104,
+      75,
+      511,
+      167
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/288720e07ddd4c9e2bfdab2d3cdbfd02-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "c39353e97342786365908da74a271d2b2ae146ee42ec841a75d78f8dceb2b613",
+    "sha256": "a6a93a3393bb426e87eb875bcf55740fdca8b6b94b84fd2121bf73a20bf4d171",
+    "pixels": [
+      1221,
+      276
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3B · 原图 3，ICLR 正式 PDF 物理页 8。横轴为查询与候选向量预算，纵轴是同一 MMEB 上的 Precision@1。7B 全预算 76.6，32B 78.7。比较同一面板和同一基座；同尺度单向量基线显示的差值并非端到端时延提升。"
+  },
+  {
+    "file": "meta-table3.png",
+    "paper": "meta",
+    "figure": "table3",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      104,
+      148,
+      510,
+      229
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/288720e07ddd4c9e2bfdab2d3cdbfd02-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "c39353e97342786365908da74a271d2b2ae146ee42ec841a75d78f8dceb2b613",
+    "sha256": "53210f089d20b29fd95c3ce8729e628bded364697a10c5dcb7bfc1cac0fe4880",
+    "pixels": [
+      1218,
+      243
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3C · 原表 3，ICLR 正式 PDF 物理页 9。7B 在 A100 上评 100,000 候选、计分批 1,000，使用 bf16 索引。预算 (1,1) 为 0.68 GiB、1.67 ms、71.3%，(16,64) 为 42.72 GiB、6.25 ms、76.6%。时间均值与波动来自十次、只测计分。查询编码、索引构建与线上并发开销另算。"
+  },
+  {
+    "file": "deep-fig2.png",
+    "paper": "deep",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      104,
+      80,
+      510,
+      224
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bdff657cb9351656c025da8e1dc538a4-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "b74a99f9831ceba5ff1a9674a10f1a3636cc81647d78d9e565a3a0717a32e0e2",
+    "sha256": "6df36cdade9020f793db9468f1dad38e9d6987c222f0d5c8459d254f25476f55",
+    "pixels": [
+      1218,
+      432
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4A · 原图 2，ICLR 正式 PDF 物理页 3。左侧两色分支对应凭内部知识与调用检索，右侧将最低成本正确路线上对应的节点用于离线校准，或按终局奖励更新在线策略。图中的工序为训练，推理按一条选中的轨迹走。"
+  },
+  {
+    "file": "deep-table1.png",
+    "paper": "deep",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      116,
+      511,
+      397
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bdff657cb9351656c025da8e1dc538a4-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "b74a99f9831ceba5ff1a9674a10f1a3636cc81647d78d9e565a3a0717a32e0e2",
+    "sha256": "b6f012e741d50d5049bc7faa3921ba0668a4e06c20e443471885c8000a4de7a9",
+    "pixels": [
+      1221,
+      843
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4B · 原表 1，ICLR 正式 PDF 物理页 7。按相同基座块读平均列。Llama-3-8B 下 Imi、离线、在线分别为 39.78、41.47、42.36，R1-Searcher++ 40.85。Qwen-2.5-32B 则分别为 32.21、35.72、41.05，对照 37.94。表里星号指是否用同一训练数据的对照，并非每个方法均配平搜索预算。"
+  },
+  {
+    "file": "deep-figs6-7.png",
+    "paper": "deep",
+    "figure": "figs6-7",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      242,
+      350,
+      511,
+      452
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bdff657cb9351656c025da8e1dc538a4-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "b74a99f9831ceba5ff1a9674a10f1a3636cc81647d78d9e565a3a0717a32e0e2",
+    "sha256": "124b9602fa0f250d9fc782e2271d24004153cbcab39bfda5a83aa6242f96cb25",
+    "pixels": [
+      807,
+      306
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4C · 原图 6 与 7，ICLR 正式 PDF 物理页 9。用双纵轴分别读分数与检索次数。图 6 比较最低成本演示、最高检索次数演示和随机路径，图 7 比较最优路线上构造偏好与全节点等做法。图 7 句级变体检索次数较少但分数明显降低，少查本身不是成功标准。"
+  },
+  {
+    "file": "small-fig1.png",
+    "paper": "small",
+    "figure": "fig1",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      68,
+      65,
+      530,
+      319
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.460.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "d865dbff8118aba1ab0afb102eb1ae8e61261af68f050a5e307748b6bef54dfc",
+    "sha256": "f60a7e11b3e0bd0bdeecff15ee6a21baa7f662234da10d0397e66f15c1e38bca",
+    "pixels": [
+      1386,
+      762
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5A · 原图 1，ACL Anthology 正式 PDF 物理页 3（印刷页 10566）。左侧显示查询门值如何进入逐词 MaxSim，右侧三阶段从基座预热、难负例磨练走到冻结式门控微调。"
+  },
+  {
+    "file": "small-table1.png",
+    "paper": "small",
+    "figure": "table1",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      67,
+      136,
+      529,
+      363
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.460.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "d865dbff8118aba1ab0afb102eb1ae8e61261af68f050a5e307748b6bef54dfc",
+    "sha256": "d78b1c1f2d01251bd547a2ad5eb4881b6b05bab9bc26eb5796d953beb41883d1",
+    "pixels": [
+      1386,
+      681
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5B · 原表 1，ACL Anthology 正式 PDF 物理页 5（印刷页 10568）。BRIGHT 的 12 子集平均 nDCG@10，原 32M 18.16、训练后无门 19.61、有门 21.41。150M Reason-ModernColBERT 已发表 22.62，同评测协议重跑是 21.97。均值接近仍有子集差异，留意 Pony 采用较短查询上限。"
+  },
+  {
+    "file": "small-table6.png",
+    "paper": "small",
+    "figure": "table6",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      67,
+      313,
+      295,
+      396
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.460.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "d865dbff8118aba1ab0afb102eb1ae8e61261af68f050a5e307748b6bef54dfc",
+    "sha256": "5c062338d874d51a5a9eb39341c77f28a4372945345b62faa4789d851cba8c68",
+    "pixels": [
+      684,
+      249
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5C · 原表 6，ACL Anthology 正式 PDF 物理页 8（印刷页 10571）。固定基座，IDF 得 20.06，Top-4 MaxSim 得 21.66，有门主方法 21.41。阈值门控只有十个子集，需和相同子集的主模型 20.16、Top-4 的 20.37 对照。"
+  }
+]
