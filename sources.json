@@ -9069,6 +9069,496 @@
       ]
     },
     {
+      "id": "arxiv:2611.32515",
+      "type": "paper",
+      "title": "Branch and Consolidate: A Unified Recipe for Multi-Teacher On-Policy Distillation",
+      "published": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.32515",
+      "arxiv_id": "2611.32515",
+      "doi": "10.48550/arXiv.2611.32515",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.32515",
+        "https://doi.org/10.48550/arXiv.2611.32515"
+      ],
+      "publication_date_basis": "v1 submission plus official arXiv announcement schedule and dated archive",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.32515",
+      "listing_category": "cs.LG",
+      "listing_evidence_url": null,
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://mlsanity.com/paper/2611.32515/"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://mlsanity.com/paper/2611.32515/": "56177419d538bba18ccf5e347dcdfd54f7add44e2efecb7505a2d43fd30a4c34"
+      },
+      "publication_evidence_snapshot_sha256": "caf27a2c084be257b5689ea4a727ac34a6e96ee0c17ea6df8b907a6c281edfea",
+      "arxiv_v1_submitted_at_utc": "2026-11-24T12:42:16+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-24T20:42:16+08:00",
+      "submission_history": "From: Zikun Qu [ view email ] [v1] Tue, 24 Nov 2026 12:42:16 UTC (764 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.32515v1",
+      "read_version": "v1",
+      "source_pdf_pages": 16,
+      "source_pdf_sha256": "203389579c16dc9accdac3fd7eb23a3f8347644f33318261500a67ad45461241",
+      "code_status": "Dedicated author implementation unverified; Algorithm 1 and public five-domain experiment recipe checked",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/branch-fig1.png",
+          "arxiv_id": "2611.32515",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.115,
+            0.082,
+            0.888,
+            0.381
+          ],
+          "sha256": "e1405b59110f8bf5e0bebaeebab83b03691a697a4d8f075a55ec5cf8624ea2a5",
+          "source_url": "https://arxiv.org/pdf/2611.32515v1"
+        },
+        {
+          "file": "assets/branch-fig2.png",
+          "arxiv_id": "2611.32515",
+          "page": 7,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.116,
+            0.079,
+            0.893,
+            0.261
+          ],
+          "sha256": "0942c3a062f91413c83936c2a0130bf8c02914b352277830f4346c3dade54052",
+          "source_url": "https://arxiv.org/pdf/2611.32515v1"
+        },
+        {
+          "file": "assets/branch-table6.png",
+          "arxiv_id": "2611.32515",
+          "page": 13,
+          "paper_figure": "Table 6",
+          "crop_box_normalized": [
+            0.115,
+            0.084,
+            0.89,
+            0.282
+          ],
+          "sha256": "f229b138213b7a5a0d0f6430289b034dfa4dd8ef7fc5b535a5e38468bb723bfc",
+          "source_url": "https://arxiv.org/pdf/2611.32515v1"
+        },
+        {
+          "file": "assets/branch-table3.png",
+          "arxiv_id": "2611.32515",
+          "page": 8,
+          "paper_figure": "Table 3",
+          "crop_box_normalized": [
+            0.118,
+            0.075,
+            0.49,
+            0.39
+          ],
+          "sha256": "763887232e0ca39cabc5a65aae3c2c935f86e5010039e2fe3565dac49eccb911",
+          "source_url": "https://arxiv.org/pdf/2611.32515v1"
+        }
+      ],
+      "folder": "OPSD/2026-12-06",
+      "aliases": [
+        "arxiv:2611.32515",
+        "doi:10.48550/arxiv.2611.32515",
+        "id:arxiv:2611.32515",
+        "title:branchandconsolidateaunifiedrecipeformultiteacheronpolicydistillation",
+        "url:https://arxiv.org/abs/2611.32515",
+        "url:https://doi.org/10.48550/arxiv.2611.32515"
+      ]
+    },
+    {
+      "id": "arxiv:2611.35245",
+      "type": "paper",
+      "title": "Inference-Time Weak-to-Strong Transfer for Efficient Distillation",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.35245",
+      "arxiv_id": "2611.35245",
+      "doi": "10.48550/arXiv.2611.35245",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.35245",
+        "https://doi.org/10.48550/arXiv.2611.35245"
+      ],
+      "publication_date_basis": "First public arXiv category announcement",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.35245",
+      "listing_category": "cs.LG",
+      "listing_evidence_url": "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+      "date_corroboration_urls": [],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "fae99593d0989a2ce60d0a7db25a4732f8b33b2e3128f81ed249acdfba0d9d29"
+      },
+      "publication_evidence_snapshot_sha256": "11fd49254e0cd7b5fc5fac7642869a08cb50d72385f49888b2d35d8e0085c943",
+      "arxiv_v1_submitted_at_utc": "2026-11-25T21:32:35+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-26T05:32:35+08:00",
+      "submission_history": "From: Weitong Zhang [ view email ] [v1] Wed, 25 Nov 2026 21:32:35 UTC (135 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.35245v1",
+      "read_version": "v1",
+      "source_pdf_pages": 21,
+      "source_pdf_sha256": "875bc2facd69740cc180c7c336c9a7e9b52964253b9c047f967e679706377218",
+      "code_status": "Paper announces future code release; dedicated implementation unverified; Appendix B checked",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/itrft-fig1.png",
+          "arxiv_id": "2611.35245",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.102,
+            0.069,
+            0.9,
+            0.287
+          ],
+          "sha256": "a166cebc53cab5d2a1187d0d5c1e518335eb68d1d94be077ab5c346beecc5a57",
+          "source_url": "https://arxiv.org/pdf/2611.35245v1"
+        },
+        {
+          "file": "assets/itrft-fig23.png",
+          "arxiv_id": "2611.35245",
+          "page": 6,
+          "paper_figure": "Figures 2 and 3",
+          "crop_box_normalized": [
+            0.102,
+            0.069,
+            0.9,
+            0.532
+          ],
+          "sha256": "caddabeec3d3ced714416e64c0545b2cad2a3578e5744d04a76581132730f774",
+          "source_url": "https://arxiv.org/pdf/2611.35245v1"
+        },
+        {
+          "file": "assets/itrft-fig4.png",
+          "arxiv_id": "2611.35245",
+          "page": 9,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.103,
+            0.069,
+            0.898,
+            0.314
+          ],
+          "sha256": "819f830c1aa7bca85d1e1260f7dda4fc3a7d9befcc20b7690761001c0b4dc516",
+          "source_url": "https://arxiv.org/pdf/2611.35245v1"
+        },
+        {
+          "file": "assets/itrft-table2.png",
+          "arxiv_id": "2611.35245",
+          "page": 10,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.193,
+            0.143,
+            0.807,
+            0.255
+          ],
+          "sha256": "81c4e9b229d32b5a5d06d25f7b3f1ab34b570c6e6e7d5f04bab22aa6bd18f4bb",
+          "source_url": "https://arxiv.org/pdf/2611.35245v1"
+        }
+      ],
+      "folder": "OPSD/2026-12-06",
+      "aliases": [
+        "arxiv:2611.35245",
+        "doi:10.48550/arxiv.2611.35245",
+        "id:arxiv:2611.35245",
+        "title:inferencetimeweaktostrongtransferforefficientdistillation",
+        "url:https://arxiv.org/abs/2611.35245",
+        "url:https://doi.org/10.48550/arxiv.2611.35245"
+      ]
+    },
+    {
+      "id": "arxiv:2611.39870",
+      "type": "paper",
+      "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2611.39870",
+      "arxiv_id": "2611.39870",
+      "doi": "10.48550/arXiv.2611.39870",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.39870",
+        "https://doi.org/10.48550/arXiv.2611.39870"
+      ],
+      "publication_date_basis": "First public arXiv category announcement",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.39870",
+      "listing_category": "cs.CL",
+      "listing_evidence_url": "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+      "date_corroboration_urls": [],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "b9c67050f8dcfea5a7605f6a0a8b4a7d103dcdd7ef8faf81bf3d3252afd28e0d"
+      },
+      "publication_evidence_snapshot_sha256": "42d87d12b1e5f9192b515663d502fd5f71b869be14a4647d6663080d0359e8e0",
+      "arxiv_v1_submitted_at_utc": "2026-11-29T16:55:26+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-30T00:55:26+08:00",
+      "submission_history": "From: Zechun Liu [ view email ] [v1] Sun, 29 Nov 2026 16:55:26 UTC (325 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.39870v1",
+      "read_version": "v1",
+      "source_pdf_pages": 26,
+      "source_pdf_sha256": "2d17e6ef94dd0d449fa20166cd3832b7281a3d5494e07613046105814d76662c",
+      "code_status": "Author release includes weights, model implementation, chat template and inference code; full training implementation unverified",
+      "code_url": "https://huggingface.co/facebook/MobileLLM-R2-2.5B/tree/16677b39fb98efb8a58cfd905b5baa2c25ae80e1",
+      "figures": [
+        {
+          "file": "assets/mobile-fig2.png",
+          "arxiv_id": "2611.39870",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.108,
+            0.081,
+            0.887,
+            0.191
+          ],
+          "sha256": "dee3c15e902bd1a72896005e5c97af74d650341d8d130d0762136f0fd60bc4f8",
+          "source_url": "https://arxiv.org/pdf/2611.39870v1"
+        },
+        {
+          "file": "assets/mobile-fig6.png",
+          "arxiv_id": "2611.39870",
+          "page": 11,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.112,
+            0.074,
+            0.886,
+            0.326
+          ],
+          "sha256": "e97ff51acab62735deddaa29f253d43f6e36a8c2e268e07b340ae993d24df343",
+          "source_url": "https://arxiv.org/pdf/2611.39870v1"
+        },
+        {
+          "file": "assets/mobile-table6.png",
+          "arxiv_id": "2611.39870",
+          "page": 12,
+          "paper_figure": "Table 6",
+          "crop_box_normalized": [
+            0.307,
+            0.112,
+            0.694,
+            0.193
+          ],
+          "sha256": "ee204cc79134b6eab510486ef2380f97e56ab39fba61a4476dae45c0c791f70c",
+          "source_url": "https://arxiv.org/pdf/2611.39870v1"
+        },
+        {
+          "file": "assets/mobile-table8.png",
+          "arxiv_id": "2611.39870",
+          "page": 13,
+          "paper_figure": "Table 8",
+          "crop_box_normalized": [
+            0.151,
+            0.126,
+            0.85,
+            0.187
+          ],
+          "sha256": "883981f8d71983907308385fc63c5e10a230660a84ce4f93cf01eca415acb19e",
+          "source_url": "https://arxiv.org/pdf/2611.39870v1"
+        },
+        {
+          "file": "assets/mobile-table18.png",
+          "arxiv_id": "2611.39870",
+          "page": 25,
+          "paper_figure": "Table 18",
+          "crop_box_normalized": [
+            0.133,
+            0.099,
+            0.868,
+            0.196
+          ],
+          "sha256": "f8a4ea2f8506d5ad70c58762991dff08f0aab6c8d7a2b24ba4820d5eaa20c584",
+          "source_url": "https://arxiv.org/pdf/2611.39870v1"
+        }
+      ],
+      "author_page_url": "https://facebookresearch.github.io/MobileLLM/R2/",
+      "author_model_release_date": "2026-11-30",
+      "code_revision": "16677b39fb98efb8a58cfd905b5baa2c25ae80e1",
+      "code_role": "Inference and template implementation",
+      "model_release_metadata_sha256": "d247f1abcf8a855abdcfeaee697a23748513043b3fd7d9eac2bc732d2ba4a29d",
+      "folder": "OPSD/2026-12-06",
+      "aliases": [
+        "arxiv:2611.39870",
+        "doi:10.48550/arxiv.2611.39870",
+        "id:arxiv:2611.39870",
+        "title:mobilellmr2advancingondevicelanguagemodelsfromreasoningtoagents",
+        "url:https://arxiv.org/abs/2611.39870",
+        "url:https://doi.org/10.48550/arxiv.2611.39870"
+      ]
+    },
+    {
+      "id": "arxiv:2611.30090",
+      "type": "paper",
+      "title": "Post-Training Agents for Long-Document Reasoning",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.30090",
+      "arxiv_id": "2611.30090",
+      "doi": "10.48550/arXiv.2611.30090",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.30090",
+        "https://doi.org/10.48550/arXiv.2611.30090"
+      ],
+      "publication_date_basis": "v1 submission plus official arXiv announcement schedule and dated archive",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.30090",
+      "listing_category": "cs.AI",
+      "listing_evidence_url": "https://arxiv.org/list/cs.AI/2026-11?skip=0&show=2000",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://mlsanity.com/paper/2611.30090/"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.AI/2026-11?skip=0&show=2000": "de3d0eb7ee848e258d99e9830a44ea688dc55c3f688858ab028977f78381e716",
+        "https://mlsanity.com/paper/2611.30090/": "a91f35afac9039b3c066d0464cc3cdbe84c094281f781817f138c8d529b80f58"
+      },
+      "publication_evidence_snapshot_sha256": "9a791d751480d3e81d45e8188672c80128a326976d27dbd4bb341c5646d34004",
+      "arxiv_v1_submitted_at_utc": "2026-11-23T05:51:19+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-23T13:51:19+08:00",
+      "submission_history": "From: Edwin Chen [ view email ] [v1] Mon, 23 Nov 2026 05:51:19 UTC (35 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.30090v1",
+      "read_version": "v1",
+      "source_pdf_pages": 14,
+      "source_pdf_sha256": "c30ab5ff554d231924802f7916086d1688b6cfcbcbe1c3d4bce9e8cb8ad961d9",
+      "code_status": "Dedicated end-to-end implementation and adapter unverified; underlying model and Inspect Evals are external dependencies",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/long-fig1.png",
+          "arxiv_id": "2611.30090",
+          "page": 4,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.174,
+            0.085,
+            0.827,
+            0.206
+          ],
+          "sha256": "d27b487dd8983e494d356feb991ab55c982a0ee0346c61f3e1f7852ceaf2259b",
+          "source_url": "https://arxiv.org/pdf/2611.30090v1"
+        },
+        {
+          "file": "assets/long-fig2.png",
+          "arxiv_id": "2611.30090",
+          "page": 6,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.173,
+            0.088,
+            0.829,
+            0.304
+          ],
+          "sha256": "ad81aae52e111c36d968191c50c3bb86171fc6b25f4371af1e91afc507a73830",
+          "source_url": "https://arxiv.org/pdf/2611.30090v1"
+        },
+        {
+          "file": "assets/long-tables34.png",
+          "arxiv_id": "2611.30090",
+          "page": 5,
+          "paper_figure": "Tables 3 and 4",
+          "crop_box_normalized": [
+            0.174,
+            0.09,
+            0.829,
+            0.464
+          ],
+          "sha256": "7dec9bb93a91be9c4740b079b6b446d5275b7188c67459738eb612fdc7c80539",
+          "source_url": "https://arxiv.org/pdf/2611.30090v1"
+        }
+      ],
+      "author_page_url": "https://surgehq.ai/blog/gdp-pdf-post-training",
+      "related_release_note": "Same training run studied in earlier author report; this preprint adds R3, training dynamics and efficiency analysis. Not a second arXiv version.",
+      "folder": "OPSD/2026-12-06",
+      "aliases": [
+        "arxiv:2611.30090",
+        "doi:10.48550/arxiv.2611.30090",
+        "id:arxiv:2611.30090",
+        "title:posttrainingagentsforlongdocumentreasoning",
+        "url:https://arxiv.org/abs/2611.30090",
+        "url:https://doi.org/10.48550/arxiv.2611.30090"
+      ]
+    },
+    {
+      "id": "arxiv:2612.01296",
+      "type": "paper",
+      "title": "What Words Cannot Carry: Paralinguistic Listening Notes for On-Policy Speech Language Model Distillation",
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.01296",
+      "arxiv_id": "2612.01296",
+      "doi": "10.48550/arXiv.2612.01296",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.01296",
+        "https://doi.org/10.48550/arXiv.2612.01296"
+      ],
+      "publication_date_basis": "First public arXiv category announcement",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.01296",
+      "listing_category": "cs.SD",
+      "listing_evidence_url": "https://arxiv.org/list/cs.SD/recent?skip=0&show=2000",
+      "date_corroboration_urls": [],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.SD/recent?skip=0&show=2000": "468b1dadcc0eb12a874d911249d2422b10fbef16373dd60edd8a89d9859543d8"
+      },
+      "publication_evidence_snapshot_sha256": "1339a0599632671589d7bc6092dfe0b767dc1d42e9cadd078d679520103cf579",
+      "arxiv_v1_submitted_at_utc": "2026-12-01T08:55:12+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-01T16:55:12+08:00",
+      "submission_history": "From: Qiyang Sun [ view email ] [v1] Tue, 1 Dec 2026 08:55:12 UTC (264 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.01296v1",
+      "read_version": "v1",
+      "source_pdf_pages": 21,
+      "source_pdf_sha256": "55e63371c4ba122c18bb23356c287d5f9c0ec30e5d77748f8a301c7c042c1ed4",
+      "code_status": "Dedicated author implementation and recipe checkpoints unverified; Appendix A and student base releases checked",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/note-fig2.png",
+          "arxiv_id": "2612.01296",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.116,
+            0.083,
+            0.887,
+            0.265
+          ],
+          "sha256": "9c1590f7c8bf1279a1d0e8b551cfb5d2af7e4777c7e26ef05f957b82c50c3144",
+          "source_url": "https://arxiv.org/pdf/2612.01296v1"
+        },
+        {
+          "file": "assets/note-tables12.png",
+          "arxiv_id": "2612.01296",
+          "page": 6,
+          "paper_figure": "Tables 1 and 2",
+          "crop_box_normalized": [
+            0.117,
+            0.077,
+            0.888,
+            0.438
+          ],
+          "sha256": "fd56831e2ad512c8d887c16f0313e61af2c1ad21ed6bca4a3525de23d98dec0b",
+          "source_url": "https://arxiv.org/pdf/2612.01296v1"
+        },
+        {
+          "file": "assets/note-fig3.png",
+          "arxiv_id": "2612.01296",
+          "page": 8,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.112,
+            0.081,
+            0.888,
+            0.262
+          ],
+          "sha256": "d68dbca9a4bf7500c808754166fa53c1439ba4cc1acf5f85a98d347839090b85",
+          "source_url": "https://arxiv.org/pdf/2612.01296v1"
+        }
+      ],
+      "folder": "OPSD/2026-12-06",
+      "aliases": [
+        "arxiv:2612.01296",
+        "doi:10.48550/arxiv.2612.01296",
+        "id:arxiv:2612.01296",
+        "title:whatwordscannotcarryparalinguisticlisteningnotesforonpolicyspeechlanguagemodeldistillation",
+        "url:https://arxiv.org/abs/2612.01296",
+        "url:https://doi.org/10.48550/arxiv.2612.01296"
+      ]
+    },
+    {
       "id": "arxiv:2612.04920",
       "type": "paper",
       "title": "Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation",
@@ -34581,6 +35071,36 @@
     "id:vllm-release:0.33.0": "VLM/2026-11-16",
     "title:vllmv0330release": "VLM/2026-11-16",
     "url:https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "VLM/2026-11-16",
+    "arxiv:2611.32515": "OPSD/2026-12-06",
+    "doi:10.48550/arxiv.2611.32515": "OPSD/2026-12-06",
+    "id:arxiv:2611.32515": "OPSD/2026-12-06",
+    "title:branchandconsolidateaunifiedrecipeformultiteacheronpolicydistillation": "OPSD/2026-12-06",
+    "url:https://arxiv.org/abs/2611.32515": "OPSD/2026-12-06",
+    "url:https://doi.org/10.48550/arxiv.2611.32515": "OPSD/2026-12-06",
+    "arxiv:2611.35245": "OPSD/2026-12-06",
+    "doi:10.48550/arxiv.2611.35245": "OPSD/2026-12-06",
+    "id:arxiv:2611.35245": "OPSD/2026-12-06",
+    "title:inferencetimeweaktostrongtransferforefficientdistillation": "OPSD/2026-12-06",
+    "url:https://arxiv.org/abs/2611.35245": "OPSD/2026-12-06",
+    "url:https://doi.org/10.48550/arxiv.2611.35245": "OPSD/2026-12-06",
+    "arxiv:2611.39870": "OPSD/2026-12-06",
+    "doi:10.48550/arxiv.2611.39870": "OPSD/2026-12-06",
+    "id:arxiv:2611.39870": "OPSD/2026-12-06",
+    "title:mobilellmr2advancingondevicelanguagemodelsfromreasoningtoagents": "OPSD/2026-12-06",
+    "url:https://arxiv.org/abs/2611.39870": "OPSD/2026-12-06",
+    "url:https://doi.org/10.48550/arxiv.2611.39870": "OPSD/2026-12-06",
+    "arxiv:2611.30090": "OPSD/2026-12-06",
+    "doi:10.48550/arxiv.2611.30090": "OPSD/2026-12-06",
+    "id:arxiv:2611.30090": "OPSD/2026-12-06",
+    "title:posttrainingagentsforlongdocumentreasoning": "OPSD/2026-12-06",
+    "url:https://arxiv.org/abs/2611.30090": "OPSD/2026-12-06",
+    "url:https://doi.org/10.48550/arxiv.2611.30090": "OPSD/2026-12-06",
+    "arxiv:2612.01296": "OPSD/2026-12-06",
+    "doi:10.48550/arxiv.2612.01296": "OPSD/2026-12-06",
+    "id:arxiv:2612.01296": "OPSD/2026-12-06",
+    "title:whatwordscannotcarryparalinguisticlisteningnotesforonpolicyspeechlanguagemodeldistillation": "OPSD/2026-12-06",
+    "url:https://arxiv.org/abs/2612.01296": "OPSD/2026-12-06",
+    "url:https://doi.org/10.48550/arxiv.2612.01296": "OPSD/2026-12-06",
     "arxiv:2612.04920": "OPSD/2026-12-05",
     "doi:10.48550/arxiv.2612.04920": "OPSD/2026-12-05",
     "id:arxiv:2612.04920": "OPSD/2026-12-05",
