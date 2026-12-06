@@ -2,6 +2,509 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.04778",
+      "type": "paper",
+      "arxiv_id": "2612.04778",
+      "doi": "10.48550/arXiv.2612.04778",
+      "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.04778",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.04778",
+        "https://doi.org/10.48550/arXiv.2612.04778"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.04778",
+      "pdf_url": "https://arxiv.org/pdf/2612.04778v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": "https://david-bominwei.github.io/CoMT-Project-Page/",
+      "code_verification": "Verified first-author project site (HTTP 200, index.html blob bd86edf7d3a4bf14c348eb44872423fd2d42a71b), Hugging Face model and dataset APIs (both public and ungated). Model listing includes four shards and grounding heads; dataset listing includes SFT and RL Parquet shards. The author-linked training repository returned 404 via public HTTP and the GitHub API. No training or inference rerun.",
+      "pdf_sha256": "d045008173daf9806002b220c8df105831af458f04a76b786d4ae7967319f493",
+      "figures": [
+        {
+          "file": "assets/comt-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.088,
+            0.087,
+            0.916,
+            0.665
+          ],
+          "size": [
+            1536,
+            1387
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.04778v1",
+          "png_sha256": "e61f70143b937a74876b4b16bf7028f43ae62c1ec57945208ca09d6833cc1b5a"
+        },
+        {
+          "file": "assets/comt-results.png",
+          "paper_figure": "Table 3",
+          "page": 5,
+          "crop_normalized": [
+            0.087,
+            0.087,
+            0.916,
+            0.333
+          ],
+          "size": [
+            1538,
+            590
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.04778v1",
+          "png_sha256": "957dd8df175bd014796fc65cd781a60c3e8e4611e3e8bc55ea0f3d85fc39f35a"
+        },
+        {
+          "file": "assets/comt-example.png",
+          "paper_figure": "Figure 3",
+          "page": 6,
+          "crop_normalized": [
+            0.086,
+            0.088,
+            0.916,
+            0.518
+          ],
+          "size": [
+            1539,
+            1032
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.04778v1",
+          "png_sha256": "2afe362b7c6085a888f1420b337bdda4e08b493663937efee6694b7c740d7bd3"
+        },
+        {
+          "file": "assets/comt-ablate.png",
+          "paper_figure": "Figure 5",
+          "page": 8,
+          "crop_normalized": [
+            0.511,
+            0.087,
+            0.917,
+            0.391
+          ],
+          "size": [
+            753,
+            729
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.04778v1",
+          "png_sha256": "c4b9c0291b6b12069afa37f811835c70c833170b585b1ef49b45aab6ca3d6feb"
+        }
+      ],
+      "author_listed_code_url": "https://github.com/David-BominWei/CoMT",
+      "verified_model_revision_url": "https://huggingface.co/Deiweiwei/CoMT-4B/tree/884bc4d02092b820bfb4be74e922a650a2af65ab",
+      "verified_dataset_revision_url": "https://huggingface.co/datasets/Deiweiwei/CoMT-training-data/tree/1c6107f478cb540b1281ead5af3031da6117e888",
+      "folder": "VLM/2026-12-06",
+      "aliases": [
+        "arxiv:2612.04778",
+        "doi:10.48550/arxiv.2612.04778",
+        "id:arxiv:2612.04778",
+        "title:chainofmultimodalthoughtinterleavedtextualandlatentvisualreasoning",
+        "url:https://arxiv.org/abs/2612.04778",
+        "url:https://doi.org/10.48550/arxiv.2612.04778"
+      ]
+    },
+    {
+      "id": "arxiv:2612.05871",
+      "type": "paper",
+      "arxiv_id": "2612.05871",
+      "doi": "10.48550/arXiv.2612.05871",
+      "title": "GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05871",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.05871",
+        "https://doi.org/10.48550/arXiv.2612.05871"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.05871",
+      "pdf_url": "https://arxiv.org/pdf/2612.05871v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "The v1 reproducibility statement on physical page 26 promises later release of training/evaluation code, checkpoints and data conversion. No dedicated author release was verified.",
+      "pdf_sha256": "57a957a309aec37cf401dcd3240cfaeddf4d205e226f8e3d0a479259c0172a1f",
+      "figures": [
+        {
+          "file": "assets/genesis-method.png",
+          "paper_figure": "Figure 2 (diagram)",
+          "page": 3,
+          "crop_normalized": [
+            0.086,
+            0.062,
+            0.916,
+            0.365
+          ],
+          "size": [
+            1539,
+            727
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.05871v1",
+          "png_sha256": "39f1a1ff486360e92f670ace202568c84fad56fbe509beefc07fa56098a783f7"
+        },
+        {
+          "file": "assets/genesis-distill.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.087,
+            0.062,
+            0.915,
+            0.485
+          ],
+          "size": [
+            1536,
+            1015
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.05871v1",
+          "png_sha256": "e2728c31269e207a6a832a056f93b5c154ce7520b0630e1ab26e2721bd168acf"
+        },
+        {
+          "file": "assets/genesis-results.png",
+          "paper_figure": "Tables 1–2",
+          "page": 7,
+          "crop_normalized": [
+            0.086,
+            0.065,
+            0.916,
+            0.525
+          ],
+          "size": [
+            1539,
+            1104
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.05871v1",
+          "png_sha256": "cac6b0f0d746ae7b30a2ec3b8e0d3b3201af265131ac3d299b0e4c5d39ed1bad"
+        },
+        {
+          "file": "assets/genesis-ablate.png",
+          "paper_figure": "Table 4",
+          "page": 8,
+          "crop_normalized": [
+            0.084,
+            0.268,
+            0.916,
+            0.444
+          ],
+          "size": [
+            1543,
+            423
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.05871v1",
+          "png_sha256": "4901e7fbe7418c3ddec2f94f63df465cc937e42c95317eabdd8bc13f3e56e91d"
+        }
+      ],
+      "folder": "VLM/2026-12-06",
+      "aliases": [
+        "arxiv:2612.05871",
+        "doi:10.48550/arxiv.2612.05871",
+        "id:arxiv:2612.05871",
+        "title:genesispibidirectionalattentionandmultiteacherdistillationforembodiedspatialreasoning",
+        "url:https://arxiv.org/abs/2612.05871",
+        "url:https://doi.org/10.48550/arxiv.2612.05871"
+      ]
+    },
+    {
+      "id": "arxiv:2612.05643",
+      "type": "paper",
+      "arxiv_id": "2612.05643",
+      "doi": "10.48550/arXiv.2612.05643",
+      "title": "ReferClearly - Enabling Referring Segmentation on Specialized Domains with Expressions from Reinforcement Learning Enhanced VLMs",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05643",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.05643",
+        "https://doi.org/10.48550/arXiv.2612.05643"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.05643",
+      "pdf_url": "https://arxiv.org/pdf/2612.05643v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Checked paper and exact-title project/code search. No dedicated public training implementation or model weights verified. The paper discloses the domain filters, rollouts, LoRA setup, and the reward/evaluation model split.",
+      "pdf_sha256": "540da16da30115b56f71166e772d2f0ea83385ade2d6be12da97f1bfeb1dac51",
+      "figures": [
+        {
+          "file": "assets/refer-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.117,
+            0.115,
+            0.493,
+            0.554
+          ],
+          "size": [
+            638,
+            1054
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.05643v1",
+          "png_sha256": "cfbd3f439e022874185a3af0fc54f1653b245ab973f6256cd15fda96ab2a105e"
+        },
+        {
+          "file": "assets/refer-results.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.11,
+            0.103,
+            0.891,
+            0.572
+          ],
+          "size": [
+            1325,
+            1126
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.05643v1",
+          "png_sha256": "1a4c149d5c7f9101cda3f7276c286e36e4ab034d90fb52b22f820e00afe757df"
+        },
+        {
+          "file": "assets/refer-example.png",
+          "paper_figure": "Figure 4",
+          "page": 9,
+          "crop_normalized": [
+            0.113,
+            0.11,
+            0.89,
+            0.546
+          ],
+          "size": [
+            1318,
+            1046
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.05643v1",
+          "png_sha256": "df953665bec08badd76ada53f90e0e6f4ed67c4c136a75530ce303727f77c441"
+        }
+      ],
+      "folder": "VLM/2026-12-06",
+      "aliases": [
+        "arxiv:2612.05643",
+        "doi:10.48550/arxiv.2612.05643",
+        "id:arxiv:2612.05643",
+        "title:referclearlyenablingreferringsegmentationonspecializeddomainswithexpressionsfromreinforcementlearningenhancedvlms",
+        "url:https://arxiv.org/abs/2612.05643",
+        "url:https://doi.org/10.48550/arxiv.2612.05643"
+      ]
+    },
+    {
+      "id": "arxiv:2612.03702",
+      "type": "paper",
+      "arxiv_id": "2612.03702",
+      "doi": "10.48550/arXiv.2612.03702",
+      "title": "KnowinBrain-1.5: Building an Embodied Vision-Language Model through Supervision and Capability Integration",
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03702",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.03702",
+        "https://doi.org/10.48550/arXiv.2612.03702"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.03702",
+      "pdf_url": "https://arxiv.org/pdf/2612.03702v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "The v1 conclusion on physical page 8 states a plan to release weights. No author 1.5 weights or dedicated public training code verified. The paper lists model setup and per-stage LoRA and rollout settings.",
+      "pdf_sha256": "116060afcc01ba570581ea1d51e1a1563379cad070855320e16c744af80d68d8",
+      "figures": [
+        {
+          "file": "assets/knowin-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.088,
+            0.088,
+            0.914,
+            0.343
+          ],
+          "size": [
+            1532,
+            612
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.03702v1",
+          "png_sha256": "4229be3c81c53e9b417420f610243ab6dd2da5a7056dad0e9edcb2fa1d84527c"
+        },
+        {
+          "file": "assets/knowin-bench.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.089,
+            0.087,
+            0.913,
+            0.511
+          ],
+          "size": [
+            1529,
+            1017
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.03702v1",
+          "png_sha256": "a6cd3f4065a6582edafa250ec67234a4ae253efa79f8dc3941f7649d8e454158"
+        },
+        {
+          "file": "assets/knowin-train.png",
+          "paper_figure": "Table 3",
+          "page": 12,
+          "crop_normalized": [
+            0.09,
+            0.341,
+            0.914,
+            0.548
+          ],
+          "size": [
+            1528,
+            497
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.03702v1",
+          "png_sha256": "fcd3e12227c05e7343ce5136eecd8117cacb71b52d67fd015ddd08f02cdd36df"
+        },
+        {
+          "file": "assets/knowin-move.png",
+          "paper_figure": "Figure 3",
+          "page": 13,
+          "crop_normalized": [
+            0.089,
+            0.091,
+            0.914,
+            0.48
+          ],
+          "size": [
+            1530,
+            934
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.03702v1",
+          "png_sha256": "95e8d6a0a817615307c543ee714efe3bd6f45f171aece3c220f9d6b26617b0d9"
+        }
+      ],
+      "folder": "VLM/2026-12-06",
+      "aliases": [
+        "arxiv:2612.03702",
+        "doi:10.48550/arxiv.2612.03702",
+        "id:arxiv:2612.03702",
+        "title:knowinbrain15buildinganembodiedvisionlanguagemodelthroughsupervisionandcapabilityintegration",
+        "url:https://arxiv.org/abs/2612.03702",
+        "url:https://doi.org/10.48550/arxiv.2612.03702"
+      ]
+    },
+    {
+      "id": "arxiv:2612.05121",
+      "type": "paper",
+      "arxiv_id": "2612.05121",
+      "doi": "10.48550/arXiv.2612.05121",
+      "title": "MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05121",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.05121",
+        "https://doi.org/10.48550/arXiv.2612.05121"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.05121",
+      "pdf_url": "https://arxiv.org/pdf/2612.05121v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Checked paper and exact-title project/code search. No dedicated public implementation, model weights, or task package verified. AReaL is an upstream training framework, not the paper implementation.",
+      "pdf_sha256": "5ff9a660cbd8e7fc914026546405931d4d6f4cd0995436e76dcd32d4e8052785",
+      "figures": [
+        {
+          "file": "assets/searchart-data.png",
+          "paper_figure": "Figure 3",
+          "page": 10,
+          "crop_normalized": [
+            0.106,
+            0.073,
+            0.894,
+            0.444
+          ],
+          "size": [
+            1461,
+            891
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.05121v1",
+          "png_sha256": "7139876fb39fd70b0feb1273acea3e01c29ccf578b5a25d63dec7e39dc36104f"
+        },
+        {
+          "file": "assets/searchart-method.png",
+          "paper_figure": "Figure 5",
+          "page": 15,
+          "crop_normalized": [
+            0.107,
+            0.073,
+            0.893,
+            0.321
+          ],
+          "size": [
+            1459,
+            595
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.05121v1",
+          "png_sha256": "839cb6f228c31a23df616acb92dd148d330c88ad4623ba61aba02ca5631e9fb0"
+        },
+        {
+          "file": "assets/searchart-qa.png",
+          "paper_figure": "Table 1",
+          "page": 18,
+          "crop_normalized": [
+            0.103,
+            0.067,
+            0.894,
+            0.425
+          ],
+          "size": [
+            1467,
+            859
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.05121v1",
+          "png_sha256": "588dad94980ff30124329d091ef870aa2348c6000309d49fcbfd2d049677c7d0"
+        },
+        {
+          "file": "assets/searchart-research.png",
+          "paper_figure": "Table 2",
+          "page": 19,
+          "crop_normalized": [
+            0.104,
+            0.067,
+            0.893,
+            0.366
+          ],
+          "size": [
+            1464,
+            717
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.05121v1",
+          "png_sha256": "2d1f65e1cee5c78fe15e79b44369ba5f320d91220e67d86415b1a19aa3f7a5eb"
+        },
+        {
+          "file": "assets/searchart-rl.png",
+          "paper_figure": "Figure 7",
+          "page": 21,
+          "crop_normalized": [
+            0.103,
+            0.174,
+            0.894,
+            0.598
+          ],
+          "size": [
+            1467,
+            1017
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.05121v1",
+          "png_sha256": "41996d69101e657ccdb0cb5226bad116371625fd639ace69cda0822659ec0150"
+        }
+      ],
+      "folder": "VLM/2026-12-06",
+      "aliases": [
+        "arxiv:2612.05121",
+        "doi:10.48550/arxiv.2612.05121",
+        "id:arxiv:2612.05121",
+        "title:mmsearcharttrainingunifiedmultimodaldeepresearchagentswithscalablesynthetictaskmixtures",
+        "url:https://arxiv.org/abs/2612.05121",
+        "url:https://doi.org/10.48550/arxiv.2612.05121"
+      ]
+    },
+    {
       "id": "arxiv:2611.41408",
       "type": "paper",
       "arxiv_id": "2611.41408",
@@ -33501,6 +34004,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.04778": "VLM/2026-12-06",
+    "doi:10.48550/arxiv.2612.04778": "VLM/2026-12-06",
+    "id:arxiv:2612.04778": "VLM/2026-12-06",
+    "title:chainofmultimodalthoughtinterleavedtextualandlatentvisualreasoning": "VLM/2026-12-06",
+    "url:https://arxiv.org/abs/2612.04778": "VLM/2026-12-06",
+    "url:https://doi.org/10.48550/arxiv.2612.04778": "VLM/2026-12-06",
+    "arxiv:2612.05871": "VLM/2026-12-06",
+    "doi:10.48550/arxiv.2612.05871": "VLM/2026-12-06",
+    "id:arxiv:2612.05871": "VLM/2026-12-06",
+    "title:genesispibidirectionalattentionandmultiteacherdistillationforembodiedspatialreasoning": "VLM/2026-12-06",
+    "url:https://arxiv.org/abs/2612.05871": "VLM/2026-12-06",
+    "url:https://doi.org/10.48550/arxiv.2612.05871": "VLM/2026-12-06",
+    "arxiv:2612.05643": "VLM/2026-12-06",
+    "doi:10.48550/arxiv.2612.05643": "VLM/2026-12-06",
+    "id:arxiv:2612.05643": "VLM/2026-12-06",
+    "title:referclearlyenablingreferringsegmentationonspecializeddomainswithexpressionsfromreinforcementlearningenhancedvlms": "VLM/2026-12-06",
+    "url:https://arxiv.org/abs/2612.05643": "VLM/2026-12-06",
+    "url:https://doi.org/10.48550/arxiv.2612.05643": "VLM/2026-12-06",
+    "arxiv:2612.03702": "VLM/2026-12-06",
+    "doi:10.48550/arxiv.2612.03702": "VLM/2026-12-06",
+    "id:arxiv:2612.03702": "VLM/2026-12-06",
+    "title:knowinbrain15buildinganembodiedvisionlanguagemodelthroughsupervisionandcapabilityintegration": "VLM/2026-12-06",
+    "url:https://arxiv.org/abs/2612.03702": "VLM/2026-12-06",
+    "url:https://doi.org/10.48550/arxiv.2612.03702": "VLM/2026-12-06",
+    "arxiv:2612.05121": "VLM/2026-12-06",
+    "doi:10.48550/arxiv.2612.05121": "VLM/2026-12-06",
+    "id:arxiv:2612.05121": "VLM/2026-12-06",
+    "title:mmsearcharttrainingunifiedmultimodaldeepresearchagentswithscalablesynthetictaskmixtures": "VLM/2026-12-06",
+    "url:https://arxiv.org/abs/2612.05121": "VLM/2026-12-06",
+    "url:https://doi.org/10.48550/arxiv.2612.05121": "VLM/2026-12-06",
     "arxiv:2611.41408": "VLM/2026-12-05",
     "doi:10.48550/arxiv.2611.41408": "VLM/2026-12-05",
     "id:arxiv:2611.41408": "VLM/2026-12-05",
