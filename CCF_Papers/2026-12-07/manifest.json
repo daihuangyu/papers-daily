@@ -1,0 +1,1256 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "direction": "CCF_Papers",
+  "topic": "预训练资源与 MoE 效率",
+  "selection_year": 2026,
+  "selection_basis": "acceptance_year",
+  "window_start": "2026-01-01",
+  "window_end": "2026-12-31",
+  "window_semantics": "Official 2026 main-conference acceptance; no preprint recency cutoff.",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "composition": {
+    "CCF_A": 4,
+    "CCF_B": 1,
+    "oral": 3,
+    "poster": 2,
+    "spotlight": 0,
+    "unknown": 0
+  },
+  "sources": [
+    {
+      "id": "arxiv:2509.14786",
+      "key": "infinite",
+      "type": "paper",
+      "title": "Pre-training under infinite compute",
+      "authors": [
+        "Konwoo Kim",
+        "Suhas Kotha",
+        "Percy Liang",
+        "Tatsunori Hashimoto"
+      ],
+      "title_aliases": [],
+      "published": "2025-09-18",
+      "original_date": "2025-09-18",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/79682ef54677a2cb3dfb8383b372037f-Abstract-Conference.html",
+      "arxiv_id": "2509.14786",
+      "doi": "10.48550/arXiv.2509.14786",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2509.14786",
+        "https://arxiv.org/abs/2509.14786v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/79682ef54677a2cb3dfb8383b372037f-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/79682ef54677a2cb3dfb8383b372037f-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2509.14786",
+        "https://iclr.cc/virtual/2026/oral/10008474",
+        "https://iclr.cc/virtual/2026/poster/10008473"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2509.14786v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/infinite-first.html",
+        "snapshot_sha256": "1da962ec3ebf2f2101f9e86a8f74ca30d600caac8d135893126dc27c4bc16c90"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-fresh.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/79682ef54677a2cb3dfb8383b372037f-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main-conference proceedings",
+          "snapshot": "assets/official-records/infinite-proceedings.html",
+          "snapshot_sha256": "aff15490ce7b744eeaf37c7c47963d6b45a72032d155bd9b091d88f893121837"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-07",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10008474",
+          "event_id": "10008474",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-fresh-oral.html",
+            "snapshot_sha256": "7efaeae47830d4df1bacba92276a8044db6504221af65f7c9f9ccdda36155adb"
+          },
+          "snapshot": "assets/official-records/infinite-event.html",
+          "snapshot_sha256": "b82083e3bcdd0d3ab5e4d11ac77026ee75ac976739af8e7c9c7716b8369d7663",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10008473"
+        }
+      },
+      "citation_count": {
+        "value": 49,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4417082077",
+        "queried_at": "2026-12-07",
+        "timezone": "Asia/Shanghai",
+        "record_updated_at": "2026-12-06T13:09:03.798945",
+        "match": "arXiv DOI with matching normalized title",
+        "snapshot": "assets/citation-records/infinite-citations.json"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/79682ef54677a2cb3dfb8383b372037f-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "37d55387ef56cb5f0518ef0e3720c453664eb4df08211e9222e88765f0008cb4",
+      "source_pdf_pages": 41,
+      "code_url": "https://github.com/marin-community/marin/tree/suhas/data-efficiency",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read the paper-specific Marin data staging, seed ensembles, generated-text distillation, model settings and extrapolation.",
+        "checked_on": "2026-12-07",
+        "record": "assets/code-reading.json",
+        "commit": "2374743eafba8e8687b05e0ba6ed1fc96a0880a6"
+      },
+      "project_or_author_blog_url": "https://www.konwoo.kim/",
+      "figures": [
+        {
+          "file": "infinite-fig1.png",
+          "paper": "infinite",
+          "figure": "fig1",
+          "physical_pdf_page": 2,
+          "crop_points_from_top_left": [
+            104,
+            77,
+            511,
+            279
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/79682ef54677a2cb3dfb8383b372037f-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "37d55387ef56cb5f0518ef0e3720c453664eb4df08211e9222e88765f0008cb4",
+          "sha256": "ba1052fd69ea388c25ee44cf525e82ac9808845fc9591b6248b63ab935d246b6",
+          "pixels": [
+            1221,
+            606
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1，ICLR 正式 PDF 物理第 2 页。横轴为总参数量，纵轴为同一 200M 种子词元环境中的 DCLM 验证损失；红色为标准方法，紫色为重调正则，蓝绿色为集成，水平虚线为拟合渐近值。右列的数据效率倍率由数据扩展曲线换算，实心点对应有限规模的实验。"
+        },
+        {
+          "file": "infinite-fig5.png",
+          "paper": "infinite",
+          "figure": "fig5",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            105,
+            77,
+            511,
+            210
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/79682ef54677a2cb3dfb8383b372037f-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "37d55387ef56cb5f0518ef0e3720c453664eb4df08211e9222e88765f0008cb4",
+          "sha256": "ce6ebfbce936695a68ec564e0fc76ce1a666eba949c923f340dd27924ef98e84",
+          "pixels": [
+            1218,
+            399
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 5，ICLR 正式 PDF 物理第 6 页。左边同色点对应相同成员规模的多个集成大小；右边把其拟合渐近值再随成员规模扩展，并标出标准训练和单模型正则的参考。5.17 倍是验证损失对齐时，标准方法所需唯一语料与联合方法语料之比，依赖两条数据扩展拟合。主实验含实际有限模型，极限值是外推。"
+        },
+        {
+          "file": "infinite-fig8.png",
+          "paper": "infinite",
+          "figure": "fig8",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            106,
+            82,
+            294,
+            226
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/79682ef54677a2cb3dfb8383b372037f-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "37d55387ef56cb5f0518ef0e3720c453664eb4df08211e9222e88765f0008cb4",
+          "sha256": "0acde74b649d844bc26344919517e61c73528523d8b1644d261682eb56fd7564",
+          "pixels": [
+            564,
+            432
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 8，ICLR 正式 PDF 物理第 8 页。紫点为 300M 级单模型，蓝绿线为 300M 成员集成，粉星为 8 成员教师蒸馏到单模型，绿星为同规模自蒸馏。读纵轴 3.57、3.32、3.36，可用约 (3.57−3.36)/(3.57−3.32)=84% 复算，原文用未四舍五入数报告 83%。附录 F 等处理词元消融下，混真实数据的自蒸馏损失 3.4373，仅用合成数据为 4.0693，教师为 3.7103。"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2506.12119",
+      "key": "equal",
+      "type": "paper",
+      "title": "Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource",
+      "authors": [
+        "Houyi Li",
+        "Ka Man Lo",
+        "Shijie Xuyang",
+        "Ziqi Wang",
+        "Wenzhen Zheng",
+        "Haocheng Zhang",
+        "Zhao Li",
+        "Shuigeng Zhou",
+        "Xiangyu Zhang",
+        "Daxin Jiang"
+      ],
+      "title_aliases": [
+        "Can Mixture-of-Experts Surpass Dense LLMs Under Strictly Equal Resources?"
+      ],
+      "published": "2025-06-13",
+      "original_date": "2025-06-13",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/9cc31843e462534ea65c8edfe85741c2-Abstract-Conference.html",
+      "arxiv_id": "2506.12119",
+      "doi": "10.48550/arXiv.2506.12119",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2506.12119",
+        "https://arxiv.org/abs/2506.12119v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/9cc31843e462534ea65c8edfe85741c2-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/9cc31843e462534ea65c8edfe85741c2-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2506.12119",
+        "https://iclr.cc/virtual/2026/oral/10007429",
+        "https://iclr.cc/virtual/2026/poster/10007428"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2506.12119v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/equal-first.html",
+        "snapshot_sha256": "f9c2f209c9516de62b6b5e2580f17fde0b1c7327a516d18d58b5cbcb55bedd36"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-fresh.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/9cc31843e462534ea65c8edfe85741c2-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main-conference proceedings",
+          "snapshot": "assets/official-records/equal-proceedings.html",
+          "snapshot_sha256": "e659111e2a43da683a0a2cae9d1d35183a6b453d9a0f584a57bcbdf48ecb1d5e"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-07",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10007429",
+          "event_id": "10007429",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-fresh-oral.html",
+            "snapshot_sha256": "7efaeae47830d4df1bacba92276a8044db6504221af65f7c9f9ccdda36155adb"
+          },
+          "snapshot": "assets/official-records/equal-event.html",
+          "snapshot_sha256": "a069e6a34192905aa14e498281ca9ae4aefa49f7831b0d87c6685e589cf11d8a",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10007428"
+        }
+      },
+      "citation_count": {
+        "value": 13,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4415110878",
+        "queried_at": "2026-12-07",
+        "timezone": "Asia/Shanghai",
+        "record_updated_at": "2026-11-30T10:53:49.223530",
+        "match": "arXiv DOI with matching normalized title",
+        "snapshot": "assets/citation-records/equal-citations.json"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9cc31843e462534ea65c8edfe85741c2-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "a2e73131467a3a8ecfefff427a5ea564a8d91bf416911c0cf9c429984be40d51",
+      "source_pdf_pages": 22,
+      "code_url": "https://github.com/Farseer-Scaling-Law/Farseer",
+      "code_availability": {
+        "status": "architecture_analysis_code_reviewed_training_pipeline_unverified",
+        "notes": "Read the author-linked Farseer architecture search and computation estimator. The run-specific internal data and complete training implementation were not verified.",
+        "checked_on": "2026-12-07",
+        "record": "assets/code-reading.json",
+        "commit": "d2198e30fd1b9765598fcec4ea8e321477eb810d"
+      },
+      "project_or_author_blog_url": "https://huggingface.co/kamanphoebe/moe_surpass_dense",
+      "figures": [
+        {
+          "file": "equal-fig1.png",
+          "paper": "equal",
+          "figure": "fig1",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            104,
+            78,
+            511,
+            254
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9cc31843e462534ea65c8edfe85741c2-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "a2e73131467a3a8ecfefff427a5ea564a8d91bf416911c0cf9c429984be40d51",
+          "sha256": "5b18012e22649783064246a27617211139ac7524cb6e048cfe7efe86b6b4945a",
+          "pixels": [
+            1221,
+            528
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1，ICLR 正式 PDF 物理第 6 页。左边看固定训练词元与不同 MoE 激活率导致的曲线，右边固定约 9.1e20 FLOPs，和 2B dense 水平线比较。约 20% 最低，15%–48% 一段胜过同 FLOPs dense，最低点 BPC 低 0.0064，仍高于 1.64e21 FLOPs dense 约 0.0049。此图的最优区间依赖数据量和模型形状。"
+        },
+        {
+          "file": "equal-fig2.png",
+          "paper": "equal",
+          "figure": "fig2",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            104,
+            77,
+            511,
+            255
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9cc31843e462534ea65c8edfe85741c2-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "a2e73131467a3a8ecfefff427a5ea564a8d91bf416911c0cf9c429984be40d51",
+          "sha256": "1a5786d325b39dd9bae8701cb3335c1992616c2417a5f1ca56a4f111af87e66c",
+          "pixels": [
+            1221,
+            534
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2，ICLR 正式 PDF 物理第 7 页。右图把 7B MoE 的固定处理算力点按独特数据、严格复用、宽松两轮分别连线；横轴为非词表参数激活率，纵轴 BPC。约 20% 为优选点，但曲线含不同唯一语料预算。严格式应和唯一语料匹配的 dense 对照核对，图中高预算 dense 不代表严格等算力。"
+        },
+        {
+          "file": "equal-table2.png",
+          "paper": "equal",
+          "figure": "table2",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            122,
+            98,
+            492,
+            310
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9cc31843e462534ea65c8edfe85741c2-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "a2e73131467a3a8ecfefff427a5ea564a8d91bf416911c0cf9c429984be40d51",
+          "sha256": "e71ccdb522a899bf919943b97c7ab934cb8ceda4b1f2087635afc80252d29cd7",
+          "pixels": [
+            1110,
+            636
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 2，ICLR 正式 PDF 物理第 9 页。左列 dense 预训练 5.45e21 FLOPs，中右 MoE 约 2.86e21，右列严格复用。MMLU 三列 31.26、32.92、24.57，而 MUSR 为 35.98、35.58、48.94，任务间方向不一。按行读分数，按列先核对预训练算力和数据口径。"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2506.01732",
+      "key": "common",
+      "type": "paper",
+      "title": "Common Corpus: The Largest Collection of Ethical Data for LLM Pre-Training",
+      "authors": [
+        "Pierre-Carl Langlais",
+        "Pavel Chizhov",
+        "Catherine Arnett",
+        "Carlos Hinostroza",
+        "Mattia Nee",
+        "Eliot Jones",
+        "Irène Girard",
+        "David Mach",
+        "Anastasia Stasenko",
+        "Ivan Yamshchikov"
+      ],
+      "title_aliases": [],
+      "published": "2025-06-02",
+      "original_date": "2025-06-02",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2b5c5689fae6fa9a4883e73e511d52c8-Abstract-Conference.html",
+      "arxiv_id": "2506.01732",
+      "doi": "10.48550/arXiv.2506.01732",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2506.01732",
+        "https://arxiv.org/abs/2506.01732v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2b5c5689fae6fa9a4883e73e511d52c8-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/2b5c5689fae6fa9a4883e73e511d52c8-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2506.01732",
+        "https://iclr.cc/virtual/2026/oral/10011886",
+        "https://iclr.cc/virtual/2026/poster/10011885"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2506.01732v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/common-first.html",
+        "snapshot_sha256": "e0a6596661f37a5598caee2570ba9b7b9de4ceb7676ee2865354f8b0028d70e5"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-fresh.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2b5c5689fae6fa9a4883e73e511d52c8-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main-conference proceedings",
+          "snapshot": "assets/official-records/common-proceedings.html",
+          "snapshot_sha256": "fefb54da312bf085ebda3d70ecf845c7cf4a7138bc42c371a63540958a51e355"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-07",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10011886",
+          "event_id": "10011886",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-fresh-oral.html",
+            "snapshot_sha256": "7efaeae47830d4df1bacba92276a8044db6504221af65f7c9f9ccdda36155adb"
+          },
+          "snapshot": "assets/official-records/common-event.html",
+          "snapshot_sha256": "a344bca3632ba8bf03e173dcfd43d7415b93deb8d30f30dd9742f7904afea9b0",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10011885"
+        }
+      },
+      "citation_count": {
+        "value": 49,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4414898027",
+        "queried_at": "2026-12-07",
+        "timezone": "Asia/Shanghai",
+        "record_updated_at": "2026-12-06T13:09:03.798945",
+        "match": "arXiv DOI with matching normalized title",
+        "snapshot": "assets/citation-records/common-citations.json"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2b5c5689fae6fa9a4883e73e511d52c8-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "c0cc20a3e74f4eaa6fb55a31ff7d3d9e8053599d36f4524d7a3ba2dfe79209f3",
+      "source_pdf_pages": 34,
+      "code_url": "https://github.com/Pleias/open_data_toolkit",
+      "code_availability": {
+        "status": "dataset_and_component_materials_reviewed_full_pipeline_unverified",
+        "notes": "Read the dataset card and authors' open-data toolkit. Component links are available. The exact complete ingestion, filtering and training pipeline for the proceedings version was not verified.",
+        "checked_on": "2026-12-07",
+        "record": "assets/code-reading.json",
+        "commit": "cf397a502a1e9460750b6149fb373753baa5f26f"
+      },
+      "project_or_author_blog_url": "https://huggingface.co/datasets/PleIAs/common_corpus",
+      "figures": [
+        {
+          "file": "common-fig1.png",
+          "paper": "common",
+          "figure": "fig1",
+          "physical_pdf_page": 2,
+          "crop_points_from_top_left": [
+            106,
+            75,
+            510,
+            237
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2b5c5689fae6fa9a4883e73e511d52c8-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "c0cc20a3e74f4eaa6fb55a31ff7d3d9e8053599d36f4524d7a3ba2dfe79209f3",
+          "sha256": "2dcb04a0e01e20f4f9aef05ddcf26f33be2514a1d390768cf6603336509e6430",
+          "pixels": [
+            1212,
+            486
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1，ICLR 正式 PDF 物理第 2 页。按颜色认子库，再读子库内语言标注。矩形面积表示收录词元构成，Open Culture 和 Open Government 占大块；这不是模型性能图，也不能从“Other”推断某个特定小语种的规模。"
+        },
+        {
+          "file": "common-fig4.png",
+          "paper": "common",
+          "figure": "fig4",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            105,
+            76,
+            511,
+            255
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2b5c5689fae6fa9a4883e73e511d52c8-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "c0cc20a3e74f4eaa6fb55a31ff7d3d9e8053599d36f4524d7a3ba2dfe79209f3",
+          "sha256": "df010a2555bd62f786310b911fead3b0ae3a259698b8c394435441beb42206c1",
+          "pixels": [
+            1218,
+            537
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 4，ICLR 正式 PDF 物理第 9 页。30 万抽样文档的六项质量指标按来源堆叠，先认字符重复、类型比例等横轴，再看颜色带的密度。代码语法和政府固定术语会改变分布，不能用统一阈值从图中判定所有低质量文本。论文给构成和质量诊断图，未找到一张把所有处理环节串起来的统一原流程图。"
+        },
+        {
+          "file": "common-table2.png",
+          "paper": "common",
+          "figure": "table2",
+          "physical_pdf_page": 10,
+          "crop_points_from_top_left": [
+            106,
+            273,
+            511,
+            360
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2b5c5689fae6fa9a4883e73e511d52c8-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "c0cc20a3e74f4eaa6fb55a31ff7d3d9e8053599d36f4524d7a3ba2dfe79209f3",
+          "sha256": "d6f2e676d4b3ec7efd6e7491528bc5e5c1bcfc5c7b4dc7ca4c9669dc82adfe1a",
+          "pixels": [
+            1215,
+            261
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 2，ICLR 正式 PDF 物理第 10 页。两组分别为数百 M 与约 1B 的模型，同行同指标比较。MultiBLiMP 中 350M 的 0.774 对 Gemma 3 270M 的 0.762；1.2B 的 0.797 接近 Gemma 3 1B 的 0.799。XStoryCloze 与 XCOPA 上 Gemma 3 的两档均更高。训练量、分词、规模和数据都不同，表 2 不能独立识别去重、OCR、PII 或许可过滤各自对准确率的贡献。"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2512.14080",
+      "key": "sonic",
+      "type": "paper",
+      "title": "SonicMoE: Accelerating MoE with IO and Tile-aware Optimizations",
+      "authors": [
+        "Wentao Guo",
+        "Mayank Mishra",
+        "Xinle Cheng",
+        "Ion Stoica",
+        "Tri Dao"
+      ],
+      "title_aliases": [],
+      "published": "2025-12-16",
+      "original_date": "2025-12-16",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6ed5bf446f59e2c6646d23058c86424b-Abstract-Conference.html",
+      "arxiv_id": "2512.14080",
+      "doi": "10.48550/arXiv.2512.14080",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2512.14080",
+        "https://arxiv.org/abs/2512.14080v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6ed5bf446f59e2c6646d23058c86424b-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/6ed5bf446f59e2c6646d23058c86424b-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2512.14080",
+        "https://iclr.cc/virtual/2026/poster/10010074"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2512.14080v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/sonic-first.html",
+        "snapshot_sha256": "098b2d7eab6175e3826a47721eaaa90d1c6fbd5324ae572260c6c5181feda831"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-fresh.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6ed5bf446f59e2c6646d23058c86424b-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main-conference proceedings",
+          "snapshot": "assets/official-records/sonic-proceedings.html",
+          "snapshot_sha256": "b41273ae176c1578a605795346ba363b7dfdabed4b38b95ae03041a690ce38e8"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-07",
+          "label": "poster",
+          "url": "https://iclr.cc/virtual/2026/poster/10010074",
+          "event_id": "10010074",
+          "program_list": "https://iclr.cc/virtual/2026/events/poster",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-fresh-poster.html",
+            "snapshot_sha256": "46600249117cc67b4498b6d7147f5781ad089ab530dca68276b3ec18fb565ae1"
+          },
+          "snapshot": "assets/official-records/sonic-event.html",
+          "snapshot_sha256": "da4b14ee5b25d26099744a092a9874e5b53569db946b5d6c03155de9153f0239"
+        }
+      },
+      "citation_count": {
+        "value": 31,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4417466279",
+        "queried_at": "2026-12-07",
+        "timezone": "Asia/Shanghai",
+        "record_updated_at": "2026-12-02T15:51:56.393564",
+        "match": "arXiv DOI with matching normalized title",
+        "snapshot": "assets/citation-records/sonic-citations.json"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6ed5bf446f59e2c6646d23058c86424b-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "0ca7a97d016a7c1e894d1e4d5a2a54945fc24ab68820502cee687d9fa4881e7b",
+      "source_pdf_pages": 26,
+      "code_url": "https://github.com/Dao-AILab/sonic-moe",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read the router interface, forward/backward kernels, token-rounding benchmark and author Blackwell implementation notes.",
+        "checked_on": "2026-12-07",
+        "record": "assets/code-reading.json",
+        "commit": "371fcce5752b750b53e856a3f9ac9ed6d61eeaea"
+      },
+      "project_or_author_blog_url": "https://github.com/Dao-AILab/sonic-moe/blob/main/assets/2026-04-22-sonicmoe-blackwell.md",
+      "figures": [
+        {
+          "file": "sonic-fig8.png",
+          "paper": "sonic",
+          "figure": "fig8",
+          "physical_pdf_page": 19,
+          "crop_points_from_top_left": [
+            106,
+            78,
+            511,
+            259
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6ed5bf446f59e2c6646d23058c86424b-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "0ca7a97d016a7c1e894d1e4d5a2a54945fc24ab68820502cee687d9fa4881e7b",
+          "sha256": "c2399191a9b921d8e3ba668b3caf46771348c95142dba84ac4ba73762bd20caf",
+          "pixels": [
+            1215,
+            543
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 8，ICLR 正式 PDF 物理第 19 页。上半从左向右读上投影、下投影、输出聚合，下半从输出梯度处追踪五个反向 kernel。黄色框标 kernel，结合原文算法 2、3、5 区分临时写出和为反传缓存。算法减少按 $`TKd`$ 增长的大缓存，仍有前向暂存和路由索引。"
+        },
+        {
+          "file": "sonic-fig1.png",
+          "paper": "sonic",
+          "figure": "fig1",
+          "physical_pdf_page": 2,
+          "crop_points_from_top_left": [
+            105,
+            315,
+            511,
+            409
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6ed5bf446f59e2c6646d23058c86424b-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "0ca7a97d016a7c1e894d1e4d5a2a54945fc24ab68820502cee687d9fa4881e7b",
+          "sha256": "4f83c6a7d7142905c6ef45b580b86b45b1dbe6891caa5131761fcd0939eec429",
+          "pixels": [
+            1218,
+            282
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1，ICLR 正式 PDF 物理第 2 页。在 30B 条件、H100 环境，横轴改变专家粒度且保持纸面总参数与 FLOPs 量级，左图看单层峰值激活、右图看前向吞吐。对比 ScatterMoE、MoMoE 等时，请读相同粒度处的颜色，不按左、右图各自最高点比较。"
+        },
+        {
+          "file": "sonic-fig6.png",
+          "paper": "sonic",
+          "figure": "fig6",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            104,
+            299,
+            511,
+            610
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6ed5bf446f59e2c6646d23058c86424b-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "0ca7a97d016a7c1e894d1e4d5a2a54945fc24ab68820502cee687d9fa4881e7b",
+          "sha256": "18a34ba5d64810da420778d357f04e883301697a57301b49e870c5c4dc93af7a",
+          "pixels": [
+            1221,
+            933
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 6，ICLR 正式 PDF 物理第 8 页。上为 H100、下为 B300，分别比较前向和反向 TFLOPS。各小图固定模型规模和词元规模，颜色区分内核，横轴是不同的专家配置。部分基线不支持个别细粒度配置。跨设备条形图须先看纵轴尺度，同一时长的优化前后也不可用混合精度不同的指标自行替换。"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2509.26520",
+      "key": "mat",
+      "type": "paper",
+      "title": "Training Matryoshka Mixture-of-Experts for Elastic Inference-Time Expert Utilization",
+      "authors": [
+        "Yaoxiang Wang",
+        "Qingguo Hu",
+        "Yucheng Ding",
+        "Ruizhe Wang",
+        "Yeyun Gong",
+        "Jian Jiao",
+        "Yelong Shen",
+        "Peng Cheng",
+        "Jinsong Su"
+      ],
+      "title_aliases": [],
+      "published": "2025-09-30",
+      "original_date": "2025-09-30",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://aclanthology.org/2026.emnlp-main.1449/",
+      "arxiv_id": "2509.26520",
+      "doi": "10.18653/2026.emnlp-main.1449",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2509.26520",
+        "https://arxiv.org/abs/2509.26520v1",
+        "https://aclanthology.org/2026.emnlp-main.1449/",
+        "https://aclanthology.org/2026.emnlp-main.1449.pdf",
+        "https://doi.org/10.18653/2026.emnlp-main.1449",
+        "https://doi.org/10.48550/arXiv.2509.26520"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2509.26520v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/mat-first.html",
+        "snapshot_sha256": "8011ffb07f88f6cdf8f03815fd7c472e7d5046c8b8a6007ee2d7f49f0e320ccb"
+      },
+      "venue": "EMNLP",
+      "acceptance_year": 2026,
+      "ccf_rank": "B",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 58,
+          "snapshot": "assets/official-records/ccf-fresh.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://aclanthology.org/2026.emnlp-main.1449/",
+          "venue": "EMNLP",
+          "year": 2026,
+          "basis": "Official main-conference proceedings",
+          "snapshot": "assets/official-records/mat-official.html",
+          "snapshot_sha256": "0053bec9196fb10c349e1342e5d9030fe79855852fa1e1f4eb95b8e9a234db70"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-07",
+          "label": "poster",
+          "url": "https://docs.google.com/spreadsheets/d/1aXGTy_7Xeh-OXIs3iJSbDpUsZ6YhbfA76b17kBZH0Yk/edit?gid=943432490#gid=943432490",
+          "row": "4283-MAIN / Session 2 / Poster A / Board 17",
+          "snapshot": "assets/official-records/emnlp-schedule.csv",
+          "snapshot_sha256": "968a4c637f2499ecaaff75f1cd2cab2911750bdd02aacf2eb3fc61cdc612f350"
+        }
+      },
+      "citation_count": {
+        "value": 11,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7084139788",
+        "queried_at": "2026-12-07",
+        "timezone": "Asia/Shanghai",
+        "record_updated_at": "2026-11-25T09:40:18.809321",
+        "match": "arXiv DOI with matching normalized title",
+        "snapshot": "assets/citation-records/mat-citations.json",
+        "conference_doi_match": {
+          "source_url": "https://api.openalex.org/works/https://doi.org/10.18653/2026.emnlp-main.1449",
+          "snapshot": "assets/citation-records/mat-doi-citations.json",
+          "value": 11
+        }
+      },
+      "pdf_url": "https://aclanthology.org/2026.emnlp-main.1449.pdf",
+      "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+      "source_pdf_sha256": "9ee5dab997b97fc2925e6d10660b3a1d5c7af33dd57e2d1615adaff03807d1bf",
+      "source_pdf_pages": 19,
+      "code_url": null,
+      "code_availability": {
+        "status": "no_paper_specific_repository_verified",
+        "notes": "No verified dedicated author code repository or released checkpoint was found. Read the proceedings algorithm and evaluation pseudocode in Appendix C.",
+        "checked_on": "2026-12-07",
+        "record": "assets/code-reading.json",
+        "commit": null
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "file": "mat-fig1.png",
+          "paper": "mat",
+          "figure": "fig1",
+          "physical_pdf_page": 2,
+          "crop_points_from_top_left": [
+            69,
+            64,
+            294,
+            241
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.1449.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "9ee5dab997b97fc2925e6d10660b3a1d5c7af33dd57e2d1615adaff03807d1bf",
+          "sha256": "a4211ff759342dbaef96be66178fd00d30e4f82a136b65f780511967753ad7a1",
+          "pixels": [
+            675,
+            531
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1，EMNLP 正式 PDF 物理第 2 页。横轴为活跃专家数，纵轴为 MMLU；三条曲线分别对应 DeepSeek-V2-Lite、Qwen3-30B-A3B-Base 与 RedNote-Dots.LLM1.Base。虚线指默认的 8 路设置。往左读准确率下降，对照同一条线；这张图用现有模型提出问题，M-MoE 训练的结果在表 1。"
+        },
+        {
+          "file": "mat-table1.png",
+          "paper": "mat",
+          "figure": "table1",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            67,
+            126,
+            530,
+            525
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.1449.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "9ee5dab997b97fc2925e6d10660b3a1d5c7af33dd57e2d1615adaff03807d1bf",
+          "sha256": "3d959ca56ab83200c6fac447d3ec2287fa2a7fee7a6bd11052673ed1f775870c",
+          "pixels": [
+            1389,
+            1197
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 1，EMNLP 正式 PDF 物理第 6 页。从同一基础检查点继续 80B 词元，各行按训练方式和推理 k 列出 7 项任务的得分；带星号是固定模型的原生设置。固定训练 k=6 的 MMLU 由原生 54.32 降到推理 k=1 的 35.52；层级均匀抽样在相同两档为 53.56、51.69。7 项平均在 k=6 是固定模型 57.03、层级均匀 56.72，在 k=1 则应与原生 k=1 的平均 54.23 对比，层级均匀为 54.61。结果说明同一模型可覆盖多档，最宽档仍有可能输给专用基线。"
+        },
+        {
+          "file": "mat-fig2.png",
+          "paper": "mat",
+          "figure": "fig2",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            67,
+            252,
+            530,
+            514
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.1449.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "9ee5dab997b97fc2925e6d10660b3a1d5c7af33dd57e2d1615adaff03807d1bf",
+          "sha256": "48bed2a3333da29436e1bcee2cdd3654fe1bebbadfb813383e0fd03eb20c5806",
+          "pixels": [
+            1389,
+            786
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2，EMNLP 正式 PDF 物理第 7 页。上方为固定训练 k=6，下方为逐层 M-MoE。横轴是层，纵轴为同一 token 用预算 1–5 与 6 对照，颜色亮表示在双方入选专家并集上计算的 Spearman 排名相关性高。该指标比较预算变化造成的排序变化，不能直接从颜色读准确率或某层必然更重要。表 2 将相同平均 2.5 的额外专家拨给前半层时，七任务均值比给后半层高 0.37 分，结果限此模型及任务。"
+        }
+      ],
+      "reproduction_executed": false
+    }
+  ],
+  "auxiliary_sources": [
+    {
+      "title": "Chinchilla",
+      "url": "https://arxiv.org/abs/2203.15556",
+      "type": "background"
+    },
+    {
+      "title": "DCLM",
+      "url": "https://arxiv.org/abs/2406.11794",
+      "type": "background"
+    },
+    {
+      "title": "稀疏门控 MoE",
+      "url": "https://arxiv.org/abs/1701.06538",
+      "type": "background"
+    },
+    {
+      "title": "CUDA 矩阵乘法与算术强度",
+      "url": "https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html",
+      "type": "background"
+    },
+    {
+      "title": "语言模型基础",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "type": "background"
+    }
+  ],
+  "search_log": [
+    {
+      "scope": "CCF official 2026 catalogue, ICLR 2026 official Oral and Poster programs and proceedings; ACL Anthology EMNLP 2026 main track and official schedule",
+      "result": "Searched pretraining scaling, open data, MoE training efficiency and dynamic expert inference. Selected five regular main-track papers by topical fit, official presentation and citable records."
+    },
+    {
+      "scope": "Historical manifests and canonical aliases",
+      "result": "Read and checked 61 manifests and 2107 sources-index aliases."
+    },
+    {
+      "scope": "OpenAlex",
+      "result": "Five DOI/title-matched records retrieved on 2026-12-07 Asia/Shanghai. Publication ages and counts differ across topics."
+    }
+  ],
+  "exclusion_log": [
+    {
+      "id": "arxiv:2610.02140",
+      "reason": "First-issue paper, excluded from recollection."
+    },
+    {
+      "scope": "Optimal Sparsity of Mixture-of-Experts Language Models",
+      "reason": "Already covered in the 2026-11-27 CCF edition."
+    },
+    {
+      "scope": "ICLR companion posters for explicit oral sessions",
+      "reason": "Alternative event URLs for the same papers."
+    },
+    {
+      "scope": "ICLR workshops and EMNLP non-MAIN schedule rows",
+      "reason": "Outside the formally accepted main-track remit."
+    }
+  ],
+  "source_reading": {
+    "formal_pdfs": 5,
+    "full_pdf_pages": 142,
+    "original_figure_crops": 15,
+    "paper_specific_implementation_snapshots": 2,
+    "other_author_material_snapshots": 2,
+    "unverified_dedicated_implementation": 1,
+    "experiments_executed": false
+  },
+  "quick_read": {
+    "jump_targets": [
+      "paper-infinite",
+      "paper-equal",
+      "paper-common",
+      "paper-sonic",
+      "paper-mat"
+    ],
+    "same_content_in_markdown_and_pdf": true
+  },
+  "pdf_quality_check": {
+    "status": "passed",
+    "pages": 16,
+    "visual_review_pages": 16,
+    "missing_lines": [],
+    "font_missing_glyphs": 0,
+    "original_figures_embedded": 15,
+    "pixel_identical_original_images": 15,
+    "total_math_occurrences": 130,
+    "quick_read_jump_links": 5,
+    "markdown_sha256": "f5eedd0fff46bce0556c8288df71112146ecf3264c47d48ad8bc5fef63fe7304",
+    "pdf_sha256": "e6dd298aca116c9bcd36cbb9cce5df96cefc24d092b178013a9f3f4eb9171f01",
+    "record": "assets/pdf-check.json",
+    "summary": "assets/QA.md"
+  },
+  "publication_environment": {
+    "branch": "main",
+    "publication_base_commit": "b1f7d25431787b6e64ef8d1a894372e95ab58ce1",
+    "remote": "git@github.com:daihuangyu/papers-daily.git"
+  },
+  "artifacts": [
+    {
+      "path": "assets/QA.md",
+      "bytes": 948,
+      "sha256": "fb739524034c5d60ef749e0d99b58e3f438eb656926c3485220a98ff3636a54d"
+    },
+    {
+      "path": "assets/SOURCES.md",
+      "bytes": 4088,
+      "sha256": "09d2f7ea6775ce88a9c95d5a60df3e9ecc3f24bc89c7bac80114573ecbfb3cf9"
+    },
+    {
+      "path": "assets/ccf-catalogue-evidence.json",
+      "bytes": 662,
+      "sha256": "c7c4f18e1de273b53ed7fc4226b4f820597ec283bb5572fa32060a7bb3a0d702"
+    },
+    {
+      "path": "assets/citation-records/common-citations.json",
+      "bytes": 24132,
+      "sha256": "b19cb07f6a51839dc05d56390e29a688827cf0db67b21e9ec76e686dae746bff"
+    },
+    {
+      "path": "assets/citation-records/equal-citations.json",
+      "bytes": 23317,
+      "sha256": "b0499505777a536780be7148dc1504d59061f0fb70c74421b2cedf0113026ce1"
+    },
+    {
+      "path": "assets/citation-records/infinite-citations.json",
+      "bytes": 22590,
+      "sha256": "cae3024f70718d5aa81b4f7fc2e7c5c6f4482851f73c269a16e675bc74e0b845"
+    },
+    {
+      "path": "assets/citation-records/mat-citations.json",
+      "bytes": 24830,
+      "sha256": "a1c1941047e732e325fa6962aa734ce2d8fe87e514f0951cfcc2bc758b893bf3"
+    },
+    {
+      "path": "assets/citation-records/mat-doi-citations.json",
+      "bytes": 24830,
+      "sha256": "5094ee86505defdfae907a145a9d603cc34ede5e7ba0f7e5d4200e5790f803e2"
+    },
+    {
+      "path": "assets/citation-records/sonic-citations.json",
+      "bytes": 21260,
+      "sha256": "d3f30a373dd99f376991cbb4600bd36a004e0f6878a3b8641a16d5010ee2e29a"
+    },
+    {
+      "path": "assets/code-reading.json",
+      "bytes": 4698,
+      "sha256": "0caba675eca94b4b36568f28d9d945d9e16db8bc2b429482d9f2582065b7f33a"
+    },
+    {
+      "path": "assets/common-fig1.png",
+      "bytes": 37470,
+      "sha256": "2dcb04a0e01e20f4f9aef05ddcf26f33be2514a1d390768cf6603336509e6430"
+    },
+    {
+      "path": "assets/common-fig4.png",
+      "bytes": 95605,
+      "sha256": "df010a2555bd62f786310b911fead3b0ae3a259698b8c394435441beb42206c1"
+    },
+    {
+      "path": "assets/common-table2.png",
+      "bytes": 57334,
+      "sha256": "d6f2e676d4b3ec7efd6e7491528bc5e5c1bcfc5c7b4dc7ca4c9669dc82adfe1a"
+    },
+    {
+      "path": "assets/dedup-check.json",
+      "bytes": 5890,
+      "sha256": "09e895dd4f244dd51af4bc4bbf13629ad44343ff1f923aa61419f9991b9a3693"
+    },
+    {
+      "path": "assets/emnlp-schedule-evidence.json",
+      "bytes": 856,
+      "sha256": "d568f8a26b43fdc25558e35b33df5a8ead93c719a779a6114f817e5a0565672a"
+    },
+    {
+      "path": "assets/equal-fig1.png",
+      "bytes": 121764,
+      "sha256": "5b18012e22649783064246a27617211139ac7524cb6e048cfe7efe86b6b4945a"
+    },
+    {
+      "path": "assets/equal-fig2.png",
+      "bytes": 98842,
+      "sha256": "1a5786d325b39dd9bae8701cb3335c1992616c2417a5f1ca56a4f111af87e66c"
+    },
+    {
+      "path": "assets/equal-table2.png",
+      "bytes": 162873,
+      "sha256": "e71ccdb522a899bf919943b97c7ab934cb8ceda4b1f2087635afc80252d29cd7"
+    },
+    {
+      "path": "assets/figures.json",
+      "bytes": 16240,
+      "sha256": "41751a1897a6a4665612ad017c61348fb7eec3960e71b260553067d3d15d394e"
+    },
+    {
+      "path": "assets/infinite-fig1.png",
+      "bytes": 90565,
+      "sha256": "ba1052fd69ea388c25ee44cf525e82ac9808845fc9591b6248b63ab935d246b6"
+    },
+    {
+      "path": "assets/infinite-fig5.png",
+      "bytes": 81902,
+      "sha256": "ce6ebfbce936695a68ec564e0fc76ce1a666eba949c923f340dd27924ef98e84"
+    },
+    {
+      "path": "assets/infinite-fig8.png",
+      "bytes": 59820,
+      "sha256": "0acde74b649d844bc26344919517e61c73528523d8b1644d261682eb56fd7564"
+    },
+    {
+      "path": "assets/mat-fig1.png",
+      "bytes": 45606,
+      "sha256": "a4211ff759342dbaef96be66178fd00d30e4f82a136b65f780511967753ad7a1"
+    },
+    {
+      "path": "assets/mat-fig2.png",
+      "bytes": 43268,
+      "sha256": "48bed2a3333da29436e1bcee2cdd3654fe1bebbadfb813383e0fd03eb20c5806"
+    },
+    {
+      "path": "assets/mat-table1.png",
+      "bytes": 375921,
+      "sha256": "3d959ca56ab83200c6fac447d3ec2287fa2a7fee7a6bd11052673ed1f775870c"
+    },
+    {
+      "path": "assets/math-manifest.json",
+      "bytes": 31502,
+      "sha256": "0abcc55d654028b4f63f17ef02d092bb626d63c080241049cff19e8651fafab7"
+    },
+    {
+      "path": "assets/official-records/ccf-announcement.html",
+      "bytes": 84621,
+      "sha256": "3261de1916dc30f09aae6f4a6cb7629424088d5d4c8c849df8fad81b1f2bc8dd"
+    },
+    {
+      "path": "assets/official-records/ccf-fresh.pdf",
+      "bytes": 346777,
+      "sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+    },
+    {
+      "path": "assets/official-records/common-abs.html",
+      "bytes": 44250,
+      "sha256": "2f2e554abb47434cb8ab44daeeb9f4cd6382584e3e67e21889b3503d6126ff99"
+    },
+    {
+      "path": "assets/official-records/common-card.md",
+      "bytes": 11176,
+      "sha256": "4ed3a9d4b42d05bcaf8430ddd09a6dbfc0d31f0937fbb6c67e2ee492373d820c"
+    },
+    {
+      "path": "assets/official-records/common-event.html",
+      "bytes": 82601,
+      "sha256": "a344bca3632ba8bf03e173dcfd43d7415b93deb8d30f30dd9742f7904afea9b0"
+    },
+    {
+      "path": "assets/official-records/common-first.html",
+      "bytes": 42654,
+      "sha256": "e0a6596661f37a5598caee2570ba9b7b9de4ceb7676ee2865354f8b0028d70e5"
+    },
+    {
+      "path": "assets/official-records/common-proceedings.html",
+      "bytes": 10220,
+      "sha256": "fefb54da312bf085ebda3d70ecf845c7cf4a7138bc42c371a63540958a51e355"
+    },
+    {
+      "path": "assets/official-records/emnlp-program.html",
+      "bytes": 20811,
+      "sha256": "e49f3c65412534b126512d32cc808ad89fd272cb98ed3ce78af9795d48d0fa12"
+    },
+    {
+      "path": "assets/official-records/emnlp-schedule.csv",
+      "bytes": 1014140,
+      "sha256": "968a4c637f2499ecaaff75f1cd2cab2911750bdd02aacf2eb3fc61cdc612f350"
+    },
+    {
+      "path": "assets/official-records/equal-abs.html",
+      "bytes": 43655,
+      "sha256": "16d1a600c25153baa12975d323317f1d36226eac9190cc293c10581a47f5f3bb"
+    },
+    {
+      "path": "assets/official-records/equal-event.html",
+      "bytes": 82464,
+      "sha256": "a069e6a34192905aa14e498281ca9ae4aefa49f7831b0d87c6685e589cf11d8a"
+    },
+    {
+      "path": "assets/official-records/equal-first.html",
+      "bytes": 42019,
+      "sha256": "f9c2f209c9516de62b6b5e2580f17fde0b1c7327a516d18d58b5cbcb55bedd36"
+    },
+    {
+      "path": "assets/official-records/equal-proceedings.html",
+      "bytes": 10045,
+      "sha256": "e659111e2a43da683a0a2cae9d1d35183a6b453d9a0f584a57bcbdf48ecb1d5e"
+    },
+    {
+      "path": "assets/official-records/iclr-fresh-oral.html",
+      "bytes": 1093404,
+      "sha256": "7efaeae47830d4df1bacba92276a8044db6504221af65f7c9f9ccdda36155adb"
+    },
+    {
+      "path": "assets/official-records/iclr-fresh-poster.html",
+      "bytes": 758014,
+      "sha256": "46600249117cc67b4498b6d7147f5781ad089ab530dca68276b3ec18fb565ae1"
+    },
+    {
+      "path": "assets/official-records/infinite-abs.html",
+      "bytes": 43194,
+      "sha256": "64d9652a104fd69f1138152ee5031c26a67a76bb01e37800911e855fc2efc90a"
+    },
+    {
+      "path": "assets/official-records/infinite-event.html",
+      "bytes": 82850,
+      "sha256": "b82083e3bcdd0d3ab5e4d11ac77026ee75ac976739af8e7c9c7716b8369d7663"
+    },
+    {
+      "path": "assets/official-records/infinite-first.html",
+      "bytes": 42635,
+      "sha256": "1da962ec3ebf2f2101f9e86a8f74ca30d600caac8d135893126dc27c4bc16c90"
+    },
+    {
+      "path": "assets/official-records/infinite-proceedings.html",
+      "bytes": 9573,
+      "sha256": "aff15490ce7b744eeaf37c7c47963d6b45a72032d155bd9b091d88f893121837"
+    },
+    {
+      "path": "assets/official-records/mat-abs.html",
+      "bytes": 42603,
+      "sha256": "61d2f46ce5855ee35affbf36bd9c9ffa574b2756695497ee3a0f807f7c3d1750"
+    },
+    {
+      "path": "assets/official-records/mat-first.html",
+      "bytes": 42479,
+      "sha256": "8011ffb07f88f6cdf8f03815fd7c472e7d5046c8b8a6007ee2d7f49f0e320ccb"
+    },
+    {
+      "path": "assets/official-records/mat-official.html",
+      "bytes": 47521,
+      "sha256": "0053bec9196fb10c349e1342e5d9030fe79855852fa1e1f4eb95b8e9a234db70"
+    },
+    {
+      "path": "assets/official-records/sonic-abs.html",
+      "bytes": 44228,
+      "sha256": "1d546ef89d92b7b20e7774bf1e05a3786ff14b37702d0e70247c3982b6b039a7"
+    },
+    {
+      "path": "assets/official-records/sonic-event.html",
+      "bytes": 83284,
+      "sha256": "da4b14ee5b25d26099744a092a9874e5b53569db946b5d6c03155de9153f0239"
+    },
+    {
+      "path": "assets/official-records/sonic-first.html",
+      "bytes": 43534,
+      "sha256": "098b2d7eab6175e3826a47721eaaa90d1c6fbd5324ae572260c6c5181feda831"
+    },
+    {
+      "path": "assets/official-records/sonic-proceedings.html",
+      "bytes": 10147,
+      "sha256": "b41273ae176c1578a605795346ba363b7dfdabed4b38b95ae03041a690ce38e8"
+    },
+    {
+      "path": "assets/pdf-check.json",
+      "bytes": 23230,
+      "sha256": "c87ef7f5c96b4961bd234f13fbd198c71d7fd25509ea5393aff1b1daa3351feb"
+    },
+    {
+      "path": "assets/sonic-fig1.png",
+      "bytes": 61713,
+      "sha256": "4f83c6a7d7142905c6ef45b580b86b45b1dbe6891caa5131761fcd0939eec429"
+    },
+    {
+      "path": "assets/sonic-fig6.png",
+      "bytes": 182287,
+      "sha256": "18a34ba5d64810da420778d357f04e883301697a57301b49e870c5c4dc93af7a"
+    },
+    {
+      "path": "assets/sonic-fig8.png",
+      "bytes": 100559,
+      "sha256": "c2399191a9b921d8e3ba668b3caf46771348c95142dba84ac4ba73762bd20caf"
+    },
+    {
+      "path": "report.md",
+      "bytes": 36290,
+      "sha256": "f5eedd0fff46bce0556c8288df71112146ecf3264c47d48ad8bc5fef63fe7304"
+    },
+    {
+      "path": "report.pdf",
+      "bytes": 7262027,
+      "sha256": "e6dd298aca116c9bcd36cbb9cce5df96cefc24d092b178013a9f3f4eb9171f01"
+    }
+  ]
+}

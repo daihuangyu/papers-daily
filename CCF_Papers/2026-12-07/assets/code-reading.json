@@ -1,0 +1,110 @@
+{
+  "infinite": {
+    "notes": "Read the paper-specific Marin data staging, seed ensembles, generated-text distillation, model settings and extrapolation.",
+    "experiments_executed": false,
+    "repository": "https://github.com/marin-community/marin/tree/suhas/data-efficiency",
+    "commit": "2374743eafba8e8687b05e0ba6ed1fc96a0880a6",
+    "archive_sha256": "a9cd25942493f0f667dac538f2146caa0aa0c6476c8a3c927448f0771b1e71c6",
+    "files": [
+      {
+        "path": "experiments/data_efficiency/README.md",
+        "sha256": "2a58d7e515dc48cd23f6a981b5f12676c7fe1b743b46082eb6aae513b5176bfc"
+      },
+      {
+        "path": "experiments/data_efficiency/data.py",
+        "sha256": "d4a9af02bb3fe607c8cb0c1ca002621998af798b0f1603a2925604d9f43143d1"
+      },
+      {
+        "path": "experiments/data_efficiency/distill.py",
+        "sha256": "9227d71c5180d9927dd79b15fc83349f5e45c3d5cc646ca7401d022e5bc1ac5d"
+      },
+      {
+        "path": "experiments/data_efficiency/ensemble_members.py",
+        "sha256": "1260262fb34f76b9c594d33cf2cb0a968b186518001df6061a2e9170d0cb6355"
+      },
+      {
+        "path": "experiments/data_efficiency/models.py",
+        "sha256": "4bdb525e3ba3a40af693f85ff163905201b5728ff415b4ef1fb04882d6fceb7a"
+      },
+      {
+        "path": "experiments/data_efficiency/extrapolate.py",
+        "sha256": "59e36b58fe0797496b34031f79c999da5f23227aab3adf30045518c4593be38f"
+      }
+    ]
+  },
+  "equal": {
+    "notes": "Read the author-linked Farseer architecture search and computation estimator. The run-specific internal data and complete training implementation were not verified.",
+    "experiments_executed": false,
+    "repository": "https://github.com/Farseer-Scaling-Law/Farseer",
+    "commit": "d2198e30fd1b9765598fcec4ea8e321477eb810d",
+    "archive_sha256": "d0dbb227e9747bd14cc1b1e7d10cbb1c2d1720fdf5054c3faa22de3a93f1a050",
+    "files": [
+      {
+        "path": "readme.md",
+        "sha256": "ac5fb32de0e0925f58aa530ad23e06899e840920a2fede6904e2ab2b47f56f36"
+      },
+      {
+        "path": "scalinglaw_utils/architecture_search/llm_architecture_moe.py",
+        "sha256": "4a03bceca9195078acd9983a166d904f029c22881c4179a8c1b9055a37531c94"
+      },
+      {
+        "path": "scalinglaw_utils/architecture_search/llm_architecture_base.py",
+        "sha256": "0372f3d5391447ef4112f9be353eafc9c772429a1b3320ddcc4d7391ebdf25e7"
+      },
+      {
+        "path": "scalinglaw_utils/data_recipe_tools.py",
+        "sha256": "9352825d7b0ad156296c30a937b77c65ce3b4d22bcb268853318340c6e891b26"
+      }
+    ]
+  },
+  "common": {
+    "notes": "Read the dataset card and authors' open-data toolkit. Component links are available. The exact complete ingestion, filtering and training pipeline for the proceedings version was not verified.",
+    "experiments_executed": false,
+    "repository": "https://github.com/Pleias/open_data_toolkit",
+    "commit": "cf397a502a1e9460750b6149fb373753baa5f26f",
+    "archive_sha256": "dc8d642f78eed3b47454136d35d1559d59631a8dd4d249912c41f08f051b74c3",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "8447f78c468833a2115c47669db22d6f9f0482c360b4db6308ac15630bbbdef0"
+      }
+    ]
+  },
+  "sonic": {
+    "notes": "Read the router interface, forward/backward kernels, token-rounding benchmark and author Blackwell implementation notes.",
+    "experiments_executed": false,
+    "repository": "https://github.com/Dao-AILab/sonic-moe",
+    "commit": "371fcce5752b750b53e856a3f9ac9ed6d61eeaea",
+    "archive_sha256": "9de5d3bc1fd439810392de5a79a0c468d0ebdf78477d4e26fc82c275ab956abe",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "fd179da07eb1a62d19fee1a644f02f60e81ffc7338a57ec832320ab32ac5013e"
+      },
+      {
+        "path": "sonicmoe/moe.py",
+        "sha256": "2433ad3f03619dafdeda8a36a294b38ab738e44e859b83505065e1297bc1493d"
+      },
+      {
+        "path": "sonicmoe/functional/forward.py",
+        "sha256": "ab81bd844e862a200cb89beebac021f73b6347906fe970b95a31456a17d7459a"
+      },
+      {
+        "path": "sonicmoe/functional/backward.py",
+        "sha256": "da559f5d342d01bb7f0c3602804d135ccbf273028085795a1f0e1d7e274c2e64"
+      },
+      {
+        "path": "benchmarks/moe-token-rounding.py",
+        "sha256": "cffaa440c8d9a3c1cda1d2350fa2ce03ffabbb981fd268bca1a1d4f1ba47f096"
+      },
+      {
+        "path": "assets/2026-04-22-sonicmoe-blackwell.md",
+        "sha256": "37272ed124e03609a371cdbb6304bdb1dfa5b31460a5a361780481c20654350c"
+      }
+    ]
+  },
+  "mat": {
+    "notes": "No verified dedicated author code repository or released checkpoint was found. Read the proceedings algorithm and evaluation pseudocode in Appendix C.",
+    "experiments_executed": false
+  }
+}
