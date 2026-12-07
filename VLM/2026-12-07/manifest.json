@@ -1,0 +1,586 @@
+{
+  "date": "2026-12-07",
+  "direction": "VLM",
+  "topic": "多模态检索过程奖励、无标注视频自蒸馏、证据裁图、图像视图蒸馏与前提核验",
+  "window_start": "2026-11-07",
+  "window_end": "2026-12-07",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "sources": [
+    {
+      "id": "arxiv:2611.39664",
+      "type": "paper",
+      "arxiv_id": "2611.39664",
+      "doi": "10.48550/arXiv.2611.39664",
+      "title": "RubricSearch: Learning Multimodal Agentic Search from Rubric Rewards and Experience-Conditioned Self-Distillation",
+      "published": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39664",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.39664",
+        "https://doi.org/10.48550/arXiv.2611.39664"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.39664",
+      "pdf_url": "https://arxiv.org/pdf/2611.39664v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": "https://dmmm1997.github.io/",
+      "code_verification": "First author lists the paper and confirms methods. No method-specific training repository, dataset or checkpoint verified. The paper names Slime as upstream infrastructure.",
+      "pdf_sha256": "561316714ac1d10a7b076732e865125aaa628be69df44cf5e0dc0ace558b4d5b",
+      "figures": [
+        {
+          "file": "assets/rubric-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.132,
+            0.103,
+            0.871,
+            0.437
+          ],
+          "size": [
+            1371,
+            802
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.39664v1",
+          "png_sha256": "b8e413f7721931b5495b7b1a7499a0f9b6b45c911026aad5700f75e2d72b693c"
+        },
+        {
+          "file": "assets/rubric-results.png",
+          "paper_figure": "Table 1",
+          "page": 8,
+          "crop_normalized": [
+            0.131,
+            0.101,
+            0.871,
+            0.569
+          ],
+          "size": [
+            1373,
+            1124
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.39664v1",
+          "png_sha256": "875625680c8aa4b5bbda2399f7e78fa30bd2de2cb8645465e702c7b5dd01a5a1"
+        },
+        {
+          "file": "assets/rubric-coverage.png",
+          "paper_figure": "Figure 4",
+          "page": 7,
+          "crop_normalized": [
+            0.131,
+            0.68,
+            0.871,
+            0.871
+          ],
+          "size": [
+            1373,
+            458
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.39664v1",
+          "png_sha256": "52af34bb9410b6ba7151a6a22864fa46e0c70cda8407e854c0352a2a7ade60a5"
+        },
+        {
+          "file": "assets/rubric-ablate.png",
+          "paper_figure": "Tables 2–4",
+          "page": 9,
+          "crop_normalized": [
+            0.132,
+            0.102,
+            0.872,
+            0.626
+          ],
+          "size": [
+            1373,
+            1257
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.39664v1",
+          "png_sha256": "d6e9547dc00698cf9eac101e3c3498804b32b9a7798e6ea328585565010df483"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.40814",
+      "type": "paper",
+      "arxiv_id": "2611.40814",
+      "doi": "10.48550/arXiv.2611.40814",
+      "title": "MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.40814",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.40814",
+        "https://doi.org/10.48550/arXiv.2611.40814"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.40814",
+      "pdf_url": "https://arxiv.org/pdf/2611.40814v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "code_url": "https://github.com/kaist-cvml/MLLM_as_an_Annotator",
+      "project_url": "https://tom919654.github.io/MLLM_as_an_Annotator/",
+      "code_verification": "Author repository README blob 55fd274045c3c3d8da0181c15fba1b2047278f5c and scripts/train_4b.sh blob 5ae50fc9540a8b8adcacdeca3144f69c00118a31 verified. Public project, 4B checkpoint, video inventory and training/evaluation entry points. 8B weights are marked coming soon.",
+      "pdf_sha256": "2d548565e7f391d15a1c90caf6ef378047a558c66eb0b0b6635f9883dc656318",
+      "figures": [
+        {
+          "file": "assets/annotator-method.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.092,
+            0.086,
+            0.913,
+            0.451
+          ],
+          "size": [
+            1523,
+            876
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.40814v1",
+          "png_sha256": "741a1d33759d7885e5ead065031eb5b71f4dbc5490e4c9aa9be3083510433eaa"
+        },
+        {
+          "file": "assets/annotator-motivation.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.092,
+            0.09,
+            0.913,
+            0.433
+          ],
+          "size": [
+            1523,
+            823
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.40814v1",
+          "png_sha256": "19fefd5d01c5c70dcf267a612a378a921c5f69f267ba90e16ef292ce8b198676"
+        },
+        {
+          "file": "assets/annotator-results.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.091,
+            0.085,
+            0.912,
+            0.303
+          ],
+          "size": [
+            1523,
+            523
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.40814v1",
+          "png_sha256": "2c012b048ba80b9c92f7367187796d02cdec05668f70c4614866aa26264ff75f"
+        },
+        {
+          "file": "assets/annotator-ablate.png",
+          "paper_figure": "Table 4",
+          "page": 8,
+          "crop_normalized": [
+            0.512,
+            0.087,
+            0.913,
+            0.328
+          ],
+          "size": [
+            744,
+            578
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.40814v1",
+          "png_sha256": "3e75406813f5f5dff2b7a04cf6cfd594f5a2b7f1f920bb8a48567374ad2d4138"
+        }
+      ],
+      "verified_checkpoint_url": "https://huggingface.co/tom919/MLLM-as-an-Annotator-Qwen3-VL-4B"
+    },
+    {
+      "id": "arxiv:2611.39967",
+      "type": "paper",
+      "arxiv_id": "2611.39967",
+      "doi": "10.48550/arXiv.2611.39967",
+      "title": "ViBES: Learning Budgeted Multimodal Evidence Selection for Agentic Reasoning",
+      "published": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.39967",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.39967",
+        "https://doi.org/10.48550/arXiv.2611.39967"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.39967",
+      "pdf_url": "https://arxiv.org/pdf/2611.39967v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": "https://vibes-lens.github.io/",
+      "code_verification": "Official project site HTTP 200 and author project HTML blob 3af8f36cfa71759c9ef24d542e0c668804c925f5 verified. The project marks Code (soon); dedicated policy, selector weights and training implementation not verified.",
+      "pdf_sha256": "d23988494fe98da99fab52453bcb3a08b88ce15e4cd79146f87b6dd5ab218b4d",
+      "figures": [
+        {
+          "file": "assets/vibes-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.092,
+            0.085,
+            0.913,
+            0.397
+          ],
+          "size": [
+            1523,
+            749
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.39967v1",
+          "png_sha256": "f5b09edfa64313aafe38b18b974e5a59a12d8e745c73388bf774518339bd5676"
+        },
+        {
+          "file": "assets/vibes-results.png",
+          "paper_figure": "Table 2",
+          "page": 6,
+          "crop_normalized": [
+            0.092,
+            0.085,
+            0.912,
+            0.333
+          ],
+          "size": [
+            1521,
+            595
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.39967v1",
+          "png_sha256": "a84151fcc0aa92f6b453ec4acc6cb491fafda7ffabbc25aad19b4be88c09609a"
+        },
+        {
+          "file": "assets/vibes-confidence.png",
+          "paper_figure": "Table 4",
+          "page": 7,
+          "crop_normalized": [
+            0.093,
+            0.502,
+            0.496,
+            0.793
+          ],
+          "size": [
+            747,
+            698
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.39967v1",
+          "png_sha256": "16a6b1cceecd3cc9254aad6ca10fa964a2325dc1fdb909ba05fa586ba41c7898"
+        },
+        {
+          "file": "assets/vibes-usage.png",
+          "paper_figure": "Figure 4",
+          "page": 8,
+          "crop_normalized": [
+            0.093,
+            0.088,
+            0.498,
+            0.447
+          ],
+          "size": [
+            751,
+            862
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.39967v1",
+          "png_sha256": "cb24e1c4d4b424c21188ae48b09d1a9e4acf085a33da1893478d4b3e38056e43"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2611.40644",
+      "type": "paper",
+      "arxiv_id": "2611.40644",
+      "doi": "10.48550/arXiv.2611.40644",
+      "title": "Lost in Reality: Measuring the Form Gap and Distilling Stronger, More Robust VLMs",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.40644",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.40644",
+        "https://doi.org/10.48550/arXiv.2611.40644"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2611.40644",
+      "pdf_url": "https://arxiv.org/pdf/2611.40644v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Read fixed paper, author and exact-title code/project searches; no dedicated REVA source, RealForm download, or trained checkpoint independently verified.",
+      "pdf_sha256": "0fa483503d0dfb5dc33780e66fba95a99b0b1d50b80266d223f2ffc3d27b9ed1",
+      "figures": [
+        {
+          "file": "assets/reva-method.png",
+          "paper_figure": "Figure 4",
+          "page": 5,
+          "crop_normalized": [
+            0.092,
+            0.089,
+            0.913,
+            0.371
+          ],
+          "size": [
+            1523,
+            676
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.40644v1",
+          "png_sha256": "d96f3f2fbb640eb62c7017bedb8d85a0803bb4f7567a0acd021e86dfc3909286"
+        },
+        {
+          "file": "assets/reva-results.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.092,
+            0.086,
+            0.914,
+            0.447
+          ],
+          "size": [
+            1524,
+            867
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.40644v1",
+          "png_sha256": "0c69d9a0f52f6f4f0e1e0deaa8791f1d211b15fb5fc53daefb932812daa9ea8c"
+        },
+        {
+          "file": "assets/reva-robust.png",
+          "paper_figure": "Table 4",
+          "page": 8,
+          "crop_normalized": [
+            0.092,
+            0.086,
+            0.915,
+            0.33
+          ],
+          "size": [
+            1526,
+            586
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.40644v1",
+          "png_sha256": "14f940bb872d9beeb1a7d9e1ac193cc81a1b6422702e9cf04d5ecbdc75cbc9e5"
+        },
+        {
+          "file": "assets/reva-gray.png",
+          "paper_figure": "Figure 6",
+          "page": 8,
+          "crop_normalized": [
+            0.091,
+            0.339,
+            0.488,
+            0.624
+          ],
+          "size": [
+            736,
+            684
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.40644v1",
+          "png_sha256": "15fa08e10e37708b5160683375e53272f493865b7cc34e4f4326e37107068c14"
+        },
+        {
+          "file": "assets/reva-ablate.png",
+          "paper_figure": "Table 5",
+          "page": 8,
+          "crop_normalized": [
+            0.512,
+            0.339,
+            0.913,
+            0.588
+          ],
+          "size": [
+            744,
+            597
+          ],
+          "source_url": "https://arxiv.org/pdf/2611.40644v1",
+          "png_sha256": "71658e6bea002a25f69c788137330ffd21ca123fae84a512426a48c2203ee07b"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.00589",
+      "type": "paper",
+      "arxiv_id": "2612.00589",
+      "doi": "10.48550/arXiv.2612.00589",
+      "title": "VERVE: Verified Visual Search",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.00589",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.00589",
+        "https://doi.org/10.48550/arXiv.2612.00589"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.00589",
+      "pdf_url": "https://arxiv.org/pdf/2612.00589v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/ExplainableML/verve",
+      "project_url": "https://sean-xr.github.io/verve_project/",
+      "code_verification": "Official EasyR1/train_verve.sh blob 195d11f96cae1443efc53dd09f75aa1c040df3b4 and the perception_verify.py reward implementation checked. The repository supplies plain and OPSV modes, model collection, MCQ benchmark, and training data. Public Binary benchmark is marked forthcoming on project page.",
+      "pdf_sha256": "b9a822e58bee1f8478f14ad027e2efe7a292679777df0bb57295a24a2c4963d6",
+      "figures": [
+        {
+          "file": "assets/verve-method.png",
+          "paper_figure": "Figure 4",
+          "page": 5,
+          "crop_normalized": [
+            0.17,
+            0.098,
+            0.829,
+            0.435
+          ],
+          "size": [
+            1223,
+            809
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.00589v1",
+          "png_sha256": "fd6d052e47ca75db196bc61ee11b3b920518fba538661b5c68f5f7dd839e79be"
+        },
+        {
+          "file": "assets/verve-main.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.43,
+            0.178,
+            0.831,
+            0.606
+          ],
+          "size": [
+            744,
+            1027
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.00589v1",
+          "png_sha256": "049ec3a45cc790d9721c716a55a1ac463f3edf66e1d66b29f5ac3e99b6ef13ca"
+        },
+        {
+          "file": "assets/verve-results.png",
+          "paper_figure": "Table 2",
+          "page": 8,
+          "crop_normalized": [
+            0.17,
+            0.095,
+            0.829,
+            0.493
+          ],
+          "size": [
+            1223,
+            955
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.00589v1",
+          "png_sha256": "e1209b600b9ce8366a5719ce1ff15352ccf25e23a9adb5e86203363ae5f09843"
+        },
+        {
+          "file": "assets/verve-ablate.png",
+          "paper_figure": "Tables 4–5",
+          "page": 9,
+          "crop_normalized": [
+            0.169,
+            0.098,
+            0.832,
+            0.271
+          ],
+          "size": [
+            1230,
+            415
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.00589v1",
+          "png_sha256": "0a17615141ff17d032afeb55c00d3a5341adc51bcd9c5abd9a38ff6207bb3d75"
+        },
+        {
+          "file": "assets/verve-cost.png",
+          "paper_figure": "Table 9",
+          "page": 20,
+          "crop_normalized": [
+            0.167,
+            0.215,
+            0.83,
+            0.445
+          ],
+          "size": [
+            1230,
+            552
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.00589v1",
+          "png_sha256": "41d29e087845fbf8641fdb24a09376d6d06cf486e5211c2249791f48756d2dcc"
+        }
+      ],
+      "verified_model_collection": "https://huggingface.co/collections/xiaorui638/verve-models",
+      "verified_training_data": "https://huggingface.co/datasets/xiaorui638/VERVE-Data",
+      "verified_benchmark": "https://huggingface.co/datasets/xiaorui638/VERVE-MCQ"
+    }
+  ],
+  "auxiliary_sources": [
+    "https://arxiv.org/abs/2106.09685",
+    "https://arxiv.org/abs/2506.20670",
+    "https://dmmm1997.github.io/",
+    "https://github.com/ExplainableML/verve",
+    "https://github.com/QwenLM/Qwen3-VL",
+    "https://github.com/THUDM/slime",
+    "https://github.com/kaist-cvml/MLLM_as_an_Annotator",
+    "https://github.com/open-compass/VLMEvalKit",
+    "https://huggingface.co/collections/xiaorui638/verve-models",
+    "https://huggingface.co/datasets/xiaorui638/VERVE-Data",
+    "https://huggingface.co/datasets/xiaorui638/VERVE-MCQ",
+    "https://huggingface.co/docs/trl/en/distillation_trainer",
+    "https://huggingface.co/docs/trl/en/grpo_trainer",
+    "https://huggingface.co/docs/trl/en/sft_trainer",
+    "https://huggingface.co/learn/computer-vision-course/en/unit4/multimodal-models/vlm-intro",
+    "https://huggingface.co/tom919/MLLM-as-an-Annotator-Qwen3-VL-4B",
+    "https://sean-xr.github.io/verve_project/",
+    "https://tom919654.github.io/MLLM_as_an_Annotator/",
+    "https://vibes-lens.github.io/"
+  ],
+  "execution_environment": {
+    "actual": "local macOS fallback, existing authorized SSH",
+    "cloud_schedule": "remote main AUTOMATION.md records paused, pending environment binding verification",
+    "cloud_migration_thread_access": "Read migration thread 6afaf053-3b64-83ec-9e22-28f2cc04d0a2 and remote AUTOMATION.md. Environment inventory shows default runnable configs with no repositories, and no verified scheduled binding. Last confirmed cloud task state remains paused.",
+    "cloud_same_day_report_verified": false,
+    "credentials_copied": false
+  },
+  "search_log": [
+    {
+      "date": "2026-12-07",
+      "official_lists": [
+        "https://arxiv.org/list/cs.CV/recent",
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "unique_feed_ids_before_screening": 4746,
+      "queries": [
+        "multimodal agentic search rubric rewards, experience-conditioned self-distillation",
+        "online video annotation self-distillation, compact Qwen VLM",
+        "budgeted multimodal RAG evidence recall cropping and confidence",
+        "visual form gap and student-view evidence distillation",
+        "visual negative premise and GRPO on-policy self-verification",
+        "full paper titles, formal venue aliases, authors, model and code releases"
+      ],
+      "verification": "Fixed arXiv v1 PDFs and submission histories; checked all directions for base arXiv IDs, DOI aliases, canonical URLs, and normalized titles, with conference-page checks for candidates."
+    },
+    {
+      "candidate": "2611.41501 C2FT",
+      "decision": "ArXiv v1 is 2026-11-30, but official NeurIPS abstract/poster structured metadata records publication on 2026-09-25 and modification on 2026-11-30. No demonstrated substantive novelty over the earlier record; excluded conservatively.",
+      "evidence": "https://neurips.cc/virtual/2026/loc/sydney/poster/151433"
+    },
+    {
+      "candidate": "2611.32147 ARS-VLM",
+      "decision": "Excluded as already covered based on canonical arXiv ID."
+    },
+    {
+      "candidate": "2612.03226 SPARK; 2612.00772 ReX; 2612.06322 Agentic Geometric Perception",
+      "decision": "Primarily fixed-model search, memory, or test-time adaptation; prioritized papers that post-train compact VLM weights."
+    },
+    {
+      "candidate": "2611.36436 Learning to Persist in Visual Search",
+      "decision": "Eligible alternative, deferred to keep only one in-image search paper while covering both indexed and open-web evidence learning."
+    }
+  ],
+  "checks": {
+    "original_figure_crops": 22,
+    "primary_pdfs_downloaded": 5,
+    "primary_pdf_physical_pages": 119,
+    "trained_models": false,
+    "dedup": "All directions; generated index validator checks existing and new report manifests.",
+    "pdf": "See assets/QA.md for text, math, original crop hashes, visual rendition and PDF links.",
+    "evidence_caveats": [
+      "The RubricSearch task construction and reward change together in the sparsity study; token calibration is a detached likelihood correction, not an action-value estimator.",
+      "The video teacher gate measures agreement, not human-level annotation truth. The 4B release is available; 8B remains marked forthcoming.",
+      "ViBES confidence AUROC is evaluated on matched crop-issuing questions and is distinct from accuracy and calibration.",
+      "REVA clean-versus-blank teacher evidence is an operational target; real image results use a limited paired benchmark and one-run standard mean.",
+      "VERVE balanced pair accuracy, general hallucination and cost are reported for distinct protocols. OPSV 9B uses a verification-reward anneal."
+    ]
+  }
+}
