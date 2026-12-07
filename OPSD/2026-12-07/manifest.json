@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-07",
+  "direction": "OPSD",
+  "topic": "跨来源迁移、教师与环境联合蒸馏、扩散轨迹监督",
+  "timezone": "Asia/Shanghai",
+  "window_start": "2026-11-07",
+  "window_end": "2026-12-07",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "search": {
+    "as_of_beijing": "2026-12-07T09:15:00+08:00",
+    "arxiv_query": "(ti:\"on-policy distillation\" OR abs:\"on-policy self-distillation\" OR ti:\"self-distillation\" OR abs:\"on-policy distillation\" OR abs:\"on policy self distillation\") AND submittedDate:[202611061600 TO 202612070115]",
+    "arxiv_api": {
+      "count_retrieved": 156,
+      "count_in_window": 156,
+      "already_indexed": 89,
+      "earlier_publications_revised_in_window": 0,
+      "snapshot_sha256": "09178aacae10b5688e269246f2e8398a49dbb2fd1a140c043082594c4bf188bb"
+    },
+    "arxiv_updated_date_scan": {
+      "count_retrieved": 300,
+      "count_in_window": 221,
+      "already_indexed": 91,
+      "earlier_publications_revised_in_window": 65,
+      "snapshot_sha256": "93dd6661852b4359d21f4ac16344213193bc13f4591704b706b8c6789d774d46"
+    },
+    "scan_basis": "ArXiv metadata sorted by first submission or latest revision; first public announcement verified individually; older paper revisions do not automatically qualify",
+    "compared_global_manifests": 63,
+    "compared_global_records": 310,
+    "eligibility_decisions": [
+      "Discard alias collisions across every direction",
+      "Require on-policy supervision to be an actual contribution or analyzed training stage",
+      "Five verified first public paper announcements were available; routine revisions excluded",
+      "Exclude vision-language centered and off-policy-only candidates"
+    ]
+  },
+  "sources": [
+    {
+      "id": "arxiv:2612.06556",
+      "type": "paper",
+      "title": "What Does Cross-Source On-Policy Distillation Transfer?",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.06556",
+      "arxiv_id": "2612.06556",
+      "doi": "10.48550/arXiv.2612.06556",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.06556",
+        "https://doi.org/10.48550/arXiv.2612.06556"
+      ],
+      "publication_date_basis": "Official arXiv OAI datestamp for the first indexed version, consistent with announcement schedule",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.06556",
+      "listing_category": "cs.CL",
+      "listing_evidence_url": null,
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.06556&metadataPrefix=arXiv"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.06556&metadataPrefix=arXiv": "6a32686db9c5246d09bc9e19aacbfb9078c56528c90064ff916343b642be2ed4"
+      },
+      "publication_evidence_snapshot_sha256": "da1f655d33d010cb164c83bb92b973a6f8edd696dc73b7c94f64234db9d24bb3",
+      "arxiv_v1_submitted_at_utc": "2026-12-03T21:35:11+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-04T05:35:11+08:00",
+      "submission_history": "From: Cen Lu [ view email ] [v1] Thu, 3 Dec 2026 21:35:11 UTC (386 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.06556v1",
+      "read_version": "v1",
+      "source_pdf_pages": 29,
+      "source_pdf_sha256": "9265686fd638e1442e6aaf60e61d47b47a9b91f7932b3adf39f1d6747ec4445d",
+      "code_status": "Dedicated author repository unverified; training, scoring and intervention appendices inspected",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/cross-fig2.png",
+          "arxiv_id": "2612.06556",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.125,
+            0.084,
+            0.877,
+            0.251
+          ],
+          "sha256": "6f19d22f12659d2f525e08fe683f9209a7ed4c52663686410786115d664d2ee7",
+          "source_url": "https://arxiv.org/pdf/2612.06556v1"
+        },
+        {
+          "file": "assets/cross-table2.png",
+          "arxiv_id": "2612.06556",
+          "page": 6,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.11,
+            0.083,
+            0.89,
+            0.335
+          ],
+          "sha256": "e598ec3184ee2f656c561c662c067eefc8d9a4215eaf940e7ed4498de80ffbe5",
+          "source_url": "https://arxiv.org/pdf/2612.06556v1"
+        },
+        {
+          "file": "assets/cross-fig3.png",
+          "arxiv_id": "2612.06556",
+          "page": 6,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.12,
+            0.43,
+            0.883,
+            0.554
+          ],
+          "sha256": "c6846dd5361e2deee8c04cef728995bd17675119cce5011693ed882486df437a",
+          "source_url": "https://arxiv.org/pdf/2612.06556v1"
+        },
+        {
+          "file": "assets/cross-fig6.png",
+          "arxiv_id": "2612.06556",
+          "page": 8,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.118,
+            0.081,
+            0.881,
+            0.263
+          ],
+          "sha256": "f3210956a709650881b200c4d3c4c5f4be3306baeeafd26b59c782dd1ebeb8ba",
+          "source_url": "https://arxiv.org/pdf/2612.06556v1"
+        },
+        {
+          "file": "assets/cross-fig7.png",
+          "arxiv_id": "2612.06556",
+          "page": 8,
+          "paper_figure": "Figure 7",
+          "crop_box_normalized": [
+            0.115,
+            0.349,
+            0.505,
+            0.473
+          ],
+          "sha256": "6a569cbda67a0226f348212c701ae3c53acfa10599905d6dca8eb66252f7d79d",
+          "source_url": "https://arxiv.org/pdf/2612.06556v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.05507",
+      "type": "paper",
+      "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.05507",
+      "arxiv_id": "2612.05507",
+      "doi": "10.48550/arXiv.2612.05507",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.05507",
+        "https://doi.org/10.48550/arXiv.2612.05507"
+      ],
+      "publication_date_basis": "First public arXiv category announcement",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.05507",
+      "listing_category": "cs.CL",
+      "listing_evidence_url": "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+      "date_corroboration_urls": [],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "b9c67050f8dcfea5a7605f6a0a8b4a7d103dcdd7ef8faf81bf3d3252afd28e0d"
+      },
+      "publication_evidence_snapshot_sha256": "5eea850f3bb4ba9113f1d6070a0d9a3da2ae968989580c2aff0ef1288b4062ce",
+      "arxiv_v1_submitted_at_utc": "2026-12-03T11:28:02+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-03T19:28:02+08:00",
+      "submission_history": "From: Khac-Hoai Nam Bui [ view email ] [v1] Thu, 3 Dec 2026 11:28:02 UTC (467 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.05507v1",
+      "read_version": "v1",
+      "source_pdf_pages": 45,
+      "source_pdf_sha256": "52773d5a824f6dca0c2edcf422f4a8a5e9a30933019baa42ac698d7c95ada125",
+      "code_status": "Dedicated VAI-1.3 OPD implementation, weights and data unverified; cited NeMo stack is available",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/vai-fig2.png",
+          "arxiv_id": "2612.05507",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.115,
+            0.079,
+            0.89,
+            0.376
+          ],
+          "sha256": "075645a5f8caa03ac8341e71c30845e1af7633d91f91cada157b92f6ced57dc9",
+          "source_url": "https://arxiv.org/pdf/2612.05507v1"
+        },
+        {
+          "file": "assets/vai-table3.png",
+          "arxiv_id": "2612.05507",
+          "page": 25,
+          "paper_figure": "Table 3",
+          "crop_box_normalized": [
+            0.192,
+            0.073,
+            0.808,
+            0.201
+          ],
+          "sha256": "90c24a5c7280733bf4f6fd274cba3de8f2966f1620290d3b3db43908200b56b7",
+          "source_url": "https://arxiv.org/pdf/2612.05507v1"
+        },
+        {
+          "file": "assets/vai-table5.png",
+          "arxiv_id": "2612.05507",
+          "page": 31,
+          "paper_figure": "Table 5",
+          "crop_box_normalized": [
+            0.112,
+            0.074,
+            0.893,
+            0.274
+          ],
+          "sha256": "a37e236351c85f09a9a773cdb274a460354fc4cd74a143b1135480cd14b13de2",
+          "source_url": "https://arxiv.org/pdf/2612.05507v1"
+        },
+        {
+          "file": "assets/vai-table6.png",
+          "arxiv_id": "2612.05507",
+          "page": 32,
+          "paper_figure": "Table 6",
+          "crop_box_normalized": [
+            0.112,
+            0.073,
+            0.893,
+            0.274
+          ],
+          "sha256": "6955be82060f55167e2fe61570e573355e73ac50e0737d67b5afa20c2f07d96b",
+          "source_url": "https://arxiv.org/pdf/2612.05507v1"
+        }
+      ],
+      "framework_references": [
+        "https://github.com/NVIDIA-NeMo/RL",
+        "https://github.com/NVIDIA-NeMo/Gym"
+      ]
+    },
+    {
+      "id": "arxiv:2611.39838",
+      "type": "paper",
+      "title": "Rethinking On-Policy Distillation in Diffusion Models: Phenomenology and Insights",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2611.39838",
+      "arxiv_id": "2611.39838",
+      "doi": "10.48550/arXiv.2611.39838",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.39838",
+        "https://doi.org/10.48550/arXiv.2611.39838"
+      ],
+      "publication_date_basis": "First public arXiv category announcement",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.39838",
+      "listing_category": "cs.CL",
+      "listing_evidence_url": "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+      "date_corroboration_urls": [],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "b9c67050f8dcfea5a7605f6a0a8b4a7d103dcdd7ef8faf81bf3d3252afd28e0d"
+      },
+      "publication_evidence_snapshot_sha256": "e61fde06271fc7e31ec346fb71deaf1edcabb27c40b3acc033927da9063e13f1",
+      "arxiv_v1_submitted_at_utc": "2026-11-29T16:31:49+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-30T00:31:49+08:00",
+      "submission_history": "From: Wei Chow [ view email ] [v1] Sun, 29 Nov 2026 16:31:49 UTC (4,676 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.39838v1",
+      "read_version": "v1",
+      "source_pdf_pages": 28,
+      "source_pdf_sha256": "3d44f10d4a54a685d4b39ccf293b9625ab9d9e5d652d691c5889e4a1960fa726",
+      "code_status": "Author implementation: route_query_indices, plan_rollout and detached extrapolation; training not rerun",
+      "code_url": "https://github.com/worldbench/Rethinking-OPD-DM/tree/dc654432b9f71da6798baac919f51a05356f9595",
+      "figures": [
+        {
+          "file": "assets/prefix-fig2.png",
+          "arxiv_id": "2611.39838",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.11,
+            0.051,
+            0.897,
+            0.278
+          ],
+          "sha256": "0ab9d912021a67ccbe0fd33756f394277f307e3d1ed7374697c00802eb18fcbc",
+          "source_url": "https://arxiv.org/pdf/2611.39838v1"
+        },
+        {
+          "file": "assets/prefix-fig4.png",
+          "arxiv_id": "2611.39838",
+          "page": 7,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.109,
+            0.07,
+            0.895,
+            0.195
+          ],
+          "sha256": "9976f32594e08669e78ca697ba6f490b8d451e7cc2690fa6c3d69d9b9a6603a8",
+          "source_url": "https://arxiv.org/pdf/2611.39838v1"
+        },
+        {
+          "file": "assets/prefix-fig7.png",
+          "arxiv_id": "2611.39838",
+          "page": 10,
+          "paper_figure": "Figure 7",
+          "crop_box_normalized": [
+            0.109,
+            0.053,
+            0.897,
+            0.276
+          ],
+          "sha256": "cd587be95ccd1921ddde5a0ce9ba91e39df93e982f66ead7f51abf5c0534698b",
+          "source_url": "https://arxiv.org/pdf/2611.39838v1"
+        },
+        {
+          "file": "assets/prefix-table3.png",
+          "arxiv_id": "2611.39838",
+          "page": 11,
+          "paper_figure": "Table 3",
+          "crop_box_normalized": [
+            0.111,
+            0.067,
+            0.894,
+            0.314
+          ],
+          "sha256": "1ef97577e2000579ec19a969063e45f9fecbf06dd4f839f6303bcbc368318f81",
+          "source_url": "https://arxiv.org/pdf/2611.39838v1"
+        }
+      ],
+      "author_page_url": "https://worldbench.github.io/Rethinking-OPD-DM/",
+      "code_revision": "dc654432b9f71da6798baac919f51a05356f9595",
+      "code_inventory_sha256": "280647c1b7bd147f26dcaafe98ef297bd3c95dcf5cd5d7c63be4344a28661f8a",
+      "primary_arxiv_category": "cs.CV",
+      "author_data_url": "https://huggingface.co/datasets/WeiChow/Rethink-Train",
+      "author_model_url": "https://huggingface.co/WeiChow/Rethink-Model"
+    },
+    {
+      "id": "arxiv:2611.31969",
+      "type": "paper",
+      "title": "DexOPD: Dual-Extrapolation On-Policy Distillation for Diffusion Models",
+      "published": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.31969",
+      "arxiv_id": "2611.31969",
+      "doi": "10.48550/arXiv.2611.31969",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.31969",
+        "https://doi.org/10.48550/arXiv.2611.31969"
+      ],
+      "publication_date_basis": "v1 submission plus official arXiv announcement schedule and dated archive",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.31969",
+      "listing_category": "cs.AI",
+      "listing_evidence_url": null,
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://mlsanity.com/paper/2611.31969/"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://mlsanity.com/paper/2611.31969/": "aca45313f1b902093277f1f11a232973291b63270a5b440fe03ec5c6cc5bc674"
+      },
+      "publication_evidence_snapshot_sha256": "f35a95fc7928c14f19ef752ec26b1cec9bb58c583aa1a5ad7167d6ba68657702",
+      "arxiv_v1_submitted_at_utc": "2026-11-24T05:19:50+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-24T13:19:50+08:00",
+      "submission_history": "From: Yunchao Ke [ view email ] [v1] Tue, 24 Nov 2026 05:19:50 UTC (24,808 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.31969v1",
+      "read_version": "v1",
+      "source_pdf_pages": 35,
+      "source_pdf_sha256": "2324dd96e26f1e35fc11cb72cf22c6a5b0e7b5a18657dc951958a8aa134d3c24",
+      "code_status": "Author implementation: endpoint_direction, regression_loss, configs and task data; training not rerun",
+      "code_url": "https://github.com/SJTU-DENG-Lab/DexOPD/tree/7b82092fb4cbd18df81b1ca901000af48a3eee69",
+      "figures": [
+        {
+          "file": "assets/dex-fig3.png",
+          "arxiv_id": "2611.31969",
+          "page": 5,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.102,
+            0.076,
+            0.905,
+            0.296
+          ],
+          "sha256": "ae6494f5d40723b1d7790f060a38fbaed53de88b7c9b1c06f96c99577bb61e83",
+          "source_url": "https://arxiv.org/pdf/2611.31969v1"
+        },
+        {
+          "file": "assets/dex-table1.png",
+          "arxiv_id": "2611.31969",
+          "page": 8,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.115,
+            0.142,
+            0.89,
+            0.426
+          ],
+          "sha256": "5b1e0dd5f2148356e060a68ea75e1dcc907d68c627e07d545e8c62eee93359ad",
+          "source_url": "https://arxiv.org/pdf/2611.31969v1"
+        },
+        {
+          "file": "assets/dex-fig4.png",
+          "arxiv_id": "2611.31969",
+          "page": 9,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.112,
+            0.062,
+            0.894,
+            0.294
+          ],
+          "sha256": "588315d07534890b04133f84b8e067599c1dd7879b61f478bafabbdd123ec0d0",
+          "source_url": "https://arxiv.org/pdf/2611.31969v1"
+        },
+        {
+          "file": "assets/dex-table2.png",
+          "arxiv_id": "2611.31969",
+          "page": 9,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.122,
+            0.484,
+            0.885,
+            0.596
+          ],
+          "sha256": "39730619c325e37cc15015fe0c6962759e0dc6de1709bfbac43f0a7e85194b98",
+          "source_url": "https://arxiv.org/pdf/2611.31969v1"
+        }
+      ],
+      "code_revision": "7b82092fb4cbd18df81b1ca901000af48a3eee69",
+      "code_inventory_sha256": "733239471fb9af9c6bffbca9d10cff20a5487153f7c79fc6ede5c62768e9a80f"
+    },
+    {
+      "id": "arxiv:2611.33937",
+      "type": "paper",
+      "title": "InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS",
+      "published": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.33937",
+      "arxiv_id": "2611.33937",
+      "doi": "10.48550/arXiv.2611.33937",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.33937",
+        "https://doi.org/10.48550/arXiv.2611.33937"
+      ],
+      "publication_date_basis": "v1 submission plus official arXiv announcement schedule and dated archive",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.33937",
+      "listing_category": "cs.LG",
+      "listing_evidence_url": null,
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://mlsanity.com/paper/2611.33937/"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://mlsanity.com/paper/2611.33937/": "c2b12d7dcf6fd76150f86a1196f8fc466d5d049acbcad92e3e4400bdfe79f675"
+      },
+      "publication_evidence_snapshot_sha256": "32e8ab60dc044a8ac0433912077922b5a93ca210a9f4018adbc7749e83c8fff3",
+      "arxiv_v1_submitted_at_utc": "2026-11-25T07:56:16+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-25T15:56:16+08:00",
+      "submission_history": "From: HaiTao Li [ view email ] [v1] Wed, 25 Nov 2026 07:56:16 UTC (287 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.33937v1",
+      "read_version": "v1",
+      "source_pdf_pages": 15,
+      "source_pdf_sha256": "0300b703f279d1487bbe9b3f680a0fa2515a7761b0587f0a0d4cf80e5b1fb521",
+      "code_status": "Author audio demonstration verified; attached model/training code not verified",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/tts-fig1.png",
+          "arxiv_id": "2611.33937",
+          "page": 3,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.173,
+            0.083,
+            0.832,
+            0.252
+          ],
+          "sha256": "d59cfbe062059f67befcd23dc837663c6d5ee7249ddc4f9576b77f5c8f0c4d89",
+          "source_url": "https://arxiv.org/pdf/2611.33937v1"
+        },
+        {
+          "file": "assets/tts-table3.png",
+          "arxiv_id": "2611.33937",
+          "page": 7,
+          "paper_figure": "Table 3",
+          "crop_box_normalized": [
+            0.181,
+            0.159,
+            0.822,
+            0.331
+          ],
+          "sha256": "c7164f55f5dc3fdeaf7fcd9f20ca77cad88334d09155829e1ac78bebe2ac32a1",
+          "source_url": "https://arxiv.org/pdf/2611.33937v1"
+        },
+        {
+          "file": "assets/tts-fig5.png",
+          "arxiv_id": "2611.33937",
+          "page": 9,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.167,
+            0.335,
+            0.838,
+            0.497
+          ],
+          "sha256": "f1cc509932a8e8939b9b94ebec6a7dd98c442159f31be1518bd3514a3bb7ec81",
+          "source_url": "https://arxiv.org/pdf/2611.33937v1"
+        },
+        {
+          "file": "assets/tts-fig6.png",
+          "arxiv_id": "2611.33937",
+          "page": 15,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.189,
+            0.367,
+            0.82,
+            0.565
+          ],
+          "sha256": "75f81fb52868438a038f890cf12333aa5284a4c2d0c250adcad2b114435f5584",
+          "source_url": "https://arxiv.org/pdf/2611.33937v1"
+        }
+      ],
+      "author_page_url": "https://cucl-2.github.io/InstructTTS-OPD/"
+    }
+  ],
+  "auxiliary_sources": [
+    "https://thinkingmachines.ai/blog/on-policy-distillation/",
+    "https://huggingface.co/docs/trl/distillation_trainer",
+    "https://openreview.net/forum?id=3zKtaqxLhW",
+    "https://docs.pytorch.org/docs/stable/generated/torch.nn.KLDivLoss.html",
+    "https://huggingface.co/docs/trl/grpo_trainer",
+    "https://arxiv.org/abs/2210.02747",
+    "https://huggingface.co/docs/diffusers/api/schedulers/flow_match_euler_discrete",
+    "https://stability.ai/news-updates/introducing-stable-diffusion-3-5/",
+    "https://worldbench.github.io/Rethinking-OPD-DM/",
+    "https://cucl-2.github.io/InstructTTS-OPD/"
+  ],
+  "review": {
+    "pages": 14,
+    "prose_code_table_fragments_checked": 236,
+    "original_figures_and_tables": 21,
+    "original_image_pixels_matched": 21,
+    "unique_formulas": 129,
+    "math_occurrences": 147,
+    "display_formula_occurrences": 10,
+    "embedded_cjk_fonts": [
+      "/AAAAAA+STSongti-TC-Bold",
+      "/AAAAAB+STSongti-TC-Bold",
+      "/AAAAAC+STSongti-TC-Bold",
+      "/AAAAAD+STSongti-TC-Bold"
+    ],
+    "quick_read_link_destination_pages": [
+      1,
+      4,
+      6,
+      9,
+      11
+    ],
+    "page_bounds_checked": true,
+    "all_pages_rendered": true,
+    "page_renderer": "PDFium",
+    "markdown_sha256": "1af6de1fbe60a057d02075e103ce1b8c2349918ccff0a87fd5e0b2180a0e8c2c",
+    "pdf_sha256": "a729a04c5dffc4cbdff6af631c44a370f7f76d1b8e8fa2e060d4f4e77aeee40a"
+  },
+  "artifact_sha256": {
+    "assets/QA.md": "24440c86a5d2270b1a71f27a9ba740c42f035aad172a0bbdb2218febfb521107",
+    "assets/SOURCES.md": "96afa2d117f8b723c75245b1af7edc027abc54e8a5ae900e4efb8692cf0eb874",
+    "assets/cross-fig2.png": "6f19d22f12659d2f525e08fe683f9209a7ed4c52663686410786115d664d2ee7",
+    "assets/cross-fig3.png": "c6846dd5361e2deee8c04cef728995bd17675119cce5011693ed882486df437a",
+    "assets/cross-fig6.png": "f3210956a709650881b200c4d3c4c5f4be3306baeeafd26b59c782dd1ebeb8ba",
+    "assets/cross-fig7.png": "6a569cbda67a0226f348212c701ae3c53acfa10599905d6dca8eb66252f7d79d",
+    "assets/cross-table2.png": "e598ec3184ee2f656c561c662c067eefc8d9a4215eaf940e7ed4498de80ffbe5",
+    "assets/dex-fig3.png": "ae6494f5d40723b1d7790f060a38fbaed53de88b7c9b1c06f96c99577bb61e83",
+    "assets/dex-fig4.png": "588315d07534890b04133f84b8e067599c1dd7879b61f478bafabbdd123ec0d0",
+    "assets/dex-table1.png": "5b1e0dd5f2148356e060a68ea75e1dcc907d68c627e07d545e8c62eee93359ad",
+    "assets/dex-table2.png": "39730619c325e37cc15015fe0c6962759e0dc6de1709bfbac43f0a7e85194b98",
+    "assets/math-manifest.json": "135283484f816a18a4b895fee18a77b2d88dc63a3bbcbfbaf77ad3ab833993c2",
+    "assets/prefix-fig2.png": "0ab9d912021a67ccbe0fd33756f394277f307e3d1ed7374697c00802eb18fcbc",
+    "assets/prefix-fig4.png": "9976f32594e08669e78ca697ba6f490b8d451e7cc2690fa6c3d69d9b9a6603a8",
+    "assets/prefix-fig7.png": "cd587be95ccd1921ddde5a0ce9ba91e39df93e982f66ead7f51abf5c0534698b",
+    "assets/prefix-table3.png": "1ef97577e2000579ec19a969063e45f9fecbf06dd4f839f6303bcbc368318f81",
+    "assets/render_report.py": "8ee394656884c2ed984a73fa11ded5f91289cb453c2024298a6b67589456fd22",
+    "assets/tts-fig1.png": "d59cfbe062059f67befcd23dc837663c6d5ee7249ddc4f9576b77f5c8f0c4d89",
+    "assets/tts-fig5.png": "f1cc509932a8e8939b9b94ebec6a7dd98c442159f31be1518bd3514a3bb7ec81",
+    "assets/tts-fig6.png": "75f81fb52868438a038f890cf12333aa5284a4c2d0c250adcad2b114435f5584",
+    "assets/tts-table3.png": "c7164f55f5dc3fdeaf7fcd9f20ca77cad88334d09155829e1ac78bebe2ac32a1",
+    "assets/vai-fig2.png": "075645a5f8caa03ac8341e71c30845e1af7633d91f91cada157b92f6ced57dc9",
+    "assets/vai-table3.png": "90c24a5c7280733bf4f6fd274cba3de8f2966f1620290d3b3db43908200b56b7",
+    "assets/vai-table5.png": "a37e236351c85f09a9a773cdb274a460354fc4cd74a143b1135480cd14b13de2",
+    "assets/vai-table6.png": "6955be82060f55167e2fe61570e573355e73ac50e0737d67b5afa20c2f07d96b",
+    "report.md": "1af6de1fbe60a057d02075e103ce1b8c2349918ccff0a87fd5e0b2180a0e8c2c",
+    "report.pdf": "a729a04c5dffc4cbdff6af631c44a370f7f76d1b8e8fa2e060d4f4e77aeee40a"
+  }
+}
