@@ -20381,6 +20381,995 @@
       ]
     },
     {
+      "id": "arxiv:2509.08755",
+      "key": "gym",
+      "type": "paper",
+      "title": "AgentGym-RL: An Open-Source Framework to Train LLM Agents for Long-Horizon Decision Making via Multi-Turn RL",
+      "authors": [
+        "Zhiheng Xi",
+        "Jixuan Huang",
+        "Chenyang Liao",
+        "Baodai Huang",
+        "Jiaqi Liu",
+        "Honglin Guo",
+        "yajie yang",
+        "Rui Zheng",
+        "Junjie Ye",
+        "Jiazheng Zhang",
+        "Wenxiang Chen",
+        "Wei He",
+        "Yiwen Ding",
+        "Guanyu Li",
+        "Zehui Chen",
+        "Zhengyin Du",
+        "Xuesong Yao",
+        "Yufei Xu",
+        "Jiecao Chen",
+        "Tao Gui",
+        "Zuxuan Wu",
+        "Qi Zhang",
+        "Xuanjing Huang",
+        "Yu-Gang Jiang"
+      ],
+      "title_aliases": [
+        "AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning"
+      ],
+      "published": "2025-09-10",
+      "original_date": "2025-09-10",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/1571ce1ff735be4551db50887043726e-Abstract-Conference.html",
+      "arxiv_id": "2509.08755",
+      "doi": "10.48550/arXiv.2509.08755",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2509.08755",
+        "https://arxiv.org/abs/2509.08755v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/1571ce1ff735be4551db50887043726e-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/1571ce1ff735be4551db50887043726e-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2509.08755",
+        "https://iclr.cc/virtual/2026/oral/10008786",
+        "https://iclr.cc/virtual/2026/poster/10008785"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2509.08755v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/gym-first.html",
+        "snapshot_sha256": "5a47adcb250ba606b9ab88e272530ec999a64037575581922bcdbff5c194b236"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-fresh.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/1571ce1ff735be4551db50887043726e-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main-conference proceedings",
+          "snapshot": "assets/official-records/gym-proceedings.html",
+          "snapshot_sha256": "8e42c3c10aca6effd444e96b90b88c9bd7023cb43b9542f00bdbcde6e658e289"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-08",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10008786",
+          "event_id": "10008786",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-fresh-oral.html",
+            "snapshot_sha256": "5044f954aa867713ba8eefaec39645ac380d9ad205f6e32ca1197bd37152bd76"
+          },
+          "snapshot": "assets/official-records/gym-event.html",
+          "snapshot_sha256": "84ee5d8e598f652f921d53957b71b3b477f4cfb1887eff69b757bdcab7acc5cc",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10008785"
+        }
+      },
+      "citation_count": {
+        "value": 129,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4417070883",
+        "queried_at": "2026-12-08",
+        "timezone": "Asia/Shanghai",
+        "record_updated_at": "2026-12-04T08:57:22.847569",
+        "match": "arXiv DOI with matching normalized title",
+        "snapshot": "assets/citation-records/gym-citations.json"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/1571ce1ff735be4551db50887043726e-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "89830c910882968276cee74b657e10216f8f3691e95190970fe69c95ad5ae213",
+      "source_pdf_pages": 43,
+      "code_url": "https://github.com/WooooDyy/AgentGym-RL",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read the paper's AgentGym-RL package, RL launcher, trajectory grouping and advantage code at a fixed author commit.",
+        "checked_on": "2026-12-08",
+        "record": "assets/code-reading.json",
+        "commit": "82402a99c62a293735a3f412fb8ac9a600673bc0"
+      },
+      "project_or_author_blog_url": "https://agentgym-rl.github.io/",
+      "figures": [
+        {
+          "file": "gym-fig2.png",
+          "paper": "gym",
+          "figure": "fig2",
+          "physical_pdf_page": 3,
+          "crop_points_from_top_left": [
+            105,
+            79,
+            510,
+            305
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/1571ce1ff735be4551db50887043726e-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "89830c910882968276cee74b657e10216f8f3691e95190970fe69c95ad5ae213",
+          "sha256": "4479093832c7375290341ede7acbaa8343acaf8167016debe0bfaa855b4e83c4",
+          "pixels": [
+            1215,
+            678
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2，ICLR 正式 PDF 物理第 3 页。左侧策略根据轨迹生成动作与思考，中间客户端通过环境服务交换观察，右侧是各任务场景，底部显示终局回报返回训练器。只在仿真或作者任务集协议内比较，多环境接口仍需定义有效动作和给分规则。"
+        },
+        {
+          "file": "gym-fig4.png",
+          "paper": "gym",
+          "figure": "fig4",
+          "physical_pdf_page": 5,
+          "crop_points_from_top_left": [
+            138,
+            78,
+            486,
+            184
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/1571ce1ff735be4551db50887043726e-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "89830c910882968276cee74b657e10216f8f3691e95190970fe69c95ad5ae213",
+          "sha256": "dffa276da51fcec0a1ff78283e026fbb0df0af8f3072754601d29ecba43612dd",
+          "pixels": [
+            1044,
+            318
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 4，ICLR 正式 PDF 物理第 5 页。Deep Search 横轴为优化步数；左边看训练回报、右边看实际交互轮数。蓝线起步即固定 10 轮，训练中回报下跌，绿色固定 5 轮较稳，红色分阶段放宽后达到更高回报。右边读的是发生的轮数，和最大允许轮数不同。"
+        },
+        {
+          "file": "gym-table1.png",
+          "paper": "gym",
+          "figure": "table1",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            104,
+            116,
+            510,
+            333
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/1571ce1ff735be4551db50887043726e-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "89830c910882968276cee74b657e10216f8f3691e95190970fe69c95ad5ae213",
+          "sha256": "48a5fb16b2ee0edb36b01b407b0196c8ce70a170586f002705cd5c64b0904041",
+          "pixels": [
+            1218,
+            651
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 1，ICLR 正式 PDF 物理第 7 页。Deep Search 的七项和总体列分开看。7B AgentGym-RL 总体 34.0，ScalingInter-7B 为 38.3，原 Qwen2.5-7B-Instruct 为 18.8；这里 o3 为 49.5。Bamboogle 上课程版为 24.0、固定 7B 为 26.0，增益没有覆盖每个子任务。外部 API 基线与本文模型的预训练、推理成本不相同。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-08",
+      "aliases": [
+        "arxiv:2509.08755",
+        "doi:10.48550/arxiv.2509.08755",
+        "id:arxiv:2509.08755",
+        "title:agentgymrlanopensourceframeworktotrainllmagentsforlonghorizondecisionmakingviamultiturnrl",
+        "title:agentgymrltrainingllmagentsforlonghorizondecisionmakingthroughmultiturnreinforcementlearning",
+        "url:https://arxiv.org/abs/2509.08755",
+        "url:https://doi.org/10.48550/arxiv.2509.08755",
+        "url:https://iclr.cc/virtual/2026/oral/10008786",
+        "url:https://iclr.cc/virtual/2026/poster/10008785",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/1571ce1ff735be4551db50887043726e-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/1571ce1ff735be4551db50887043726e-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2510.24702",
+      "key": "adp",
+      "type": "paper",
+      "title": "Agent Data Protocol: Unifying Datasets for Diverse, Effective Fine-tuning of LLM Agents",
+      "authors": [
+        "Yueqi Song",
+        "Ketan Ramaneti",
+        "Zaid Sheikh",
+        "Ziru Chen",
+        "Boyu Gou",
+        "Tianbao Xie",
+        "Yiheng Xu",
+        "Danyang Zhang",
+        "Apurva Gandhi",
+        "Fan Yang",
+        "Joseph Liu",
+        "Tianyue Ou",
+        "Zhihao Yuan",
+        "Frank F Xu",
+        "Shuyan Zhou",
+        "Xingyao Wang",
+        "Xiang Yue",
+        "Tao Yu",
+        "Huan Sun",
+        "Yu Su",
+        "Graham Neubig"
+      ],
+      "title_aliases": [],
+      "published": "2025-10-28",
+      "original_date": "2025-10-28",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e79c09f39aca8507f527daad3601b3aa-Abstract-Conference.html",
+      "arxiv_id": "2510.24702",
+      "doi": "10.48550/arXiv.2510.24702",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2510.24702",
+        "https://arxiv.org/abs/2510.24702v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e79c09f39aca8507f527daad3601b3aa-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/e79c09f39aca8507f527daad3601b3aa-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2510.24702",
+        "https://iclr.cc/virtual/2026/oral/10006994",
+        "https://iclr.cc/virtual/2026/poster/10006993"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2510.24702v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/adp-first.html",
+        "snapshot_sha256": "78ec2f72f33eb06685d922f5424c4cd93d36957f8f1410e47b1814300fe3c3a5"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-fresh.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e79c09f39aca8507f527daad3601b3aa-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main-conference proceedings",
+          "snapshot": "assets/official-records/adp-proceedings.html",
+          "snapshot_sha256": "6226fe2de43ef864ad2320fbf7b375deb5847e783dd3dba09139f08f4f259d0b"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-08",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10006994",
+          "event_id": "10006994",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-fresh-oral.html",
+            "snapshot_sha256": "5044f954aa867713ba8eefaec39645ac380d9ad205f6e32ca1197bd37152bd76"
+          },
+          "snapshot": "assets/official-records/adp-event.html",
+          "snapshot_sha256": "e7b2c35d542f1911f4f9bc903e228bcaad4a1444142a102a6ac83dc2dba20de4",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10006993"
+        }
+      },
+      "citation_count": {
+        "value": 24,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7102394569",
+        "queried_at": "2026-12-08",
+        "timezone": "Asia/Shanghai",
+        "record_updated_at": "2026-12-06T13:09:03.798945",
+        "match": "arXiv DOI with matching normalized title",
+        "snapshot": "assets/citation-records/adp-citations.json"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e79c09f39aca8507f527daad3601b3aa-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "5b2cd742aa1fa36366fcc4c763264a425e861af97e4893597b50170c679ad48d",
+      "source_pdf_pages": 21,
+      "code_url": "https://github.com/neulab/agent-data-protocol",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read fixed author code for raw-to-ATIF, normalization and harness-specific SFT adapters. The live repository uses a newer ATIF representation than the paper.",
+        "checked_on": "2026-12-08",
+        "record": "assets/code-reading.json",
+        "commit": "040a279b46b2388ae42b43449f8645b9781c7bf7"
+      },
+      "project_or_author_blog_url": "https://www.agentdataprotocol.com/",
+      "figures": [
+        {
+          "file": "adp-fig1.png",
+          "paper": "adp",
+          "figure": "fig1",
+          "physical_pdf_page": 2,
+          "crop_points_from_top_left": [
+            105,
+            79,
+            510,
+            249
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e79c09f39aca8507f527daad3601b3aa-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "5b2cd742aa1fa36366fcc4c763264a425e861af97e4893597b50170c679ad48d",
+          "sha256": "37268623bc1dfe0f2aeeb0c480038d072eeb8b9731f9dd24e7b4661908c38401",
+          "pixels": [
+            1215,
+            510
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1，ICLR 正式 PDF 物理第 2 页。看左列原始轨迹怎样变成中间的 Action 与 Observation，再看右边怎样映射成几个不同框架的 SFT 输入。底部是原始交互到标准对象的例子。它显示表示和转换路径，不是同一权重在三个框架直接通用的实验。"
+        },
+        {
+          "file": "adp-table6.png",
+          "paper": "adp",
+          "figure": "table6",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            105,
+            401,
+            510,
+            594
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e79c09f39aca8507f527daad3601b3aa-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "5b2cd742aa1fa36366fcc4c763264a425e861af97e4893597b50170c679ad48d",
+          "sha256": "0077c87a14ed87b457bbec76a39016f9a66e1a80402735729d5bccaa22d89ad3",
+          "pixels": [
+            1215,
+            579
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 6，ICLR 正式 PDF 物理第 9 页。固定模型与运行框架的多数据混合对任务专用数据对比，阅读同一任务组内的行。Qwen2.5-7B-Instruct 的 WebArena 从 Go-Browse 单训 16.0% 到 ADP 20.1%；Qwen3-8B 的 AgentBench OS 从 21.5% 到 25.7%。不同任务间得分使用各自判定。"
+        },
+        {
+          "file": "adp-table10.png",
+          "paper": "adp",
+          "figure": "table10",
+          "physical_pdf_page": 20,
+          "crop_points_from_top_left": [
+            153,
+            247,
+            458,
+            292
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e79c09f39aca8507f527daad3601b3aa-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "5b2cd742aa1fa36366fcc4c763264a425e861af97e4893597b50170c679ad48d",
+          "sha256": "c1818f2619c8aaa9c5e8edae04435b8d730633e00dce212c0f482878a32c211e",
+          "pixels": [
+            915,
+            135
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 10，ICLR 正式 PDF 物理第 20 页。OpenHands 与 Qwen3-8B 固定，两个模型都用约 30K 个训练样本；上采样 SWE-smith 为 11.0%，ADP 为 16.6%。这是等样本数控制；重复比例、词元数和数据多样性皆可能改变。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-08",
+      "aliases": [
+        "arxiv:2510.24702",
+        "doi:10.48550/arxiv.2510.24702",
+        "id:arxiv:2510.24702",
+        "title:agentdataprotocolunifyingdatasetsfordiverseeffectivefinetuningofllmagents",
+        "url:https://arxiv.org/abs/2510.24702",
+        "url:https://doi.org/10.48550/arxiv.2510.24702",
+        "url:https://iclr.cc/virtual/2026/oral/10006994",
+        "url:https://iclr.cc/virtual/2026/poster/10006993",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/e79c09f39aca8507f527daad3601b3aa-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/e79c09f39aca8507f527daad3601b3aa-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2602.11964",
+      "key": "gaia",
+      "type": "paper",
+      "title": "Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments",
+      "authors": [
+        "Romain Froger",
+        "Pierre Andrews",
+        "Matteo Bettini",
+        "Amar Budhiraja",
+        "Ricardo Cabral",
+        "Virginie Do",
+        "Emilien Garreau",
+        "Jean-Baptiste Gaya",
+        "Hugo Laurençon",
+        "Maxime Lecanu",
+        "Kunal Malkan",
+        "Dheeraj Mekala",
+        "Pierre Ménard",
+        "Gerard Bertran",
+        "Ulyana Piterbarg",
+        "Mikhail Plekhanov",
+        "Mathieu Rita",
+        "Andrey Rusakov",
+        "Vladislav Vorotilov",
+        "Mengjuew Wang",
+        "Ian Yu",
+        "Amine Benhalloum",
+        "Grégoire Mialon",
+        "Thomas Scialom"
+      ],
+      "title_aliases": [],
+      "published": "2026-02-12",
+      "original_date": "2026-02-12",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c26a67e0470774df98c12480ec5d2d7b-Abstract-Conference.html",
+      "arxiv_id": "2602.11964",
+      "doi": "10.48550/arXiv.2602.11964",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2602.11964",
+        "https://arxiv.org/abs/2602.11964v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c26a67e0470774df98c12480ec5d2d7b-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/c26a67e0470774df98c12480ec5d2d7b-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2602.11964",
+        "https://iclr.cc/virtual/2026/oral/10011092",
+        "https://iclr.cc/virtual/2026/poster/10011091"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2602.11964v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/gaia-first.html",
+        "snapshot_sha256": "d19748aef60e20265e3dfeab2e62add6fe2f240ae34fd25a9a28619de2608950"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-fresh.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c26a67e0470774df98c12480ec5d2d7b-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main-conference proceedings",
+          "snapshot": "assets/official-records/gaia-proceedings.html",
+          "snapshot_sha256": "9aeb534e4919372b7297e0b275dcd37135a6731995e99618d4809409e58d83db"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-08",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10011092",
+          "event_id": "10011092",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-fresh-oral.html",
+            "snapshot_sha256": "5044f954aa867713ba8eefaec39645ac380d9ad205f6e32ca1197bd37152bd76"
+          },
+          "snapshot": "assets/official-records/gaia-event.html",
+          "snapshot_sha256": "67e6de2da8fb957ff81002b37c940099719ade4f4d687bfc85ac5773954ab13e",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10011091"
+        }
+      },
+      "citation_count": {
+        "value": 80,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7128799717",
+        "queried_at": "2026-12-08",
+        "timezone": "Asia/Shanghai",
+        "record_updated_at": "2026-12-06T13:09:03.798945",
+        "match": "arXiv DOI with matching normalized title",
+        "snapshot": "assets/citation-records/gaia-citations.json"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c26a67e0470774df98c12480ec5d2d7b-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "5e92400cda2e7d4169857fe7aeef65ad7b192054c9338a881ef9133ec8de3a03",
+      "source_pdf_pages": 32,
+      "code_url": "https://github.com/facebookresearch/meta-agents-research-environments",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read ARE environment, scenario runner, executor and validation tutorial. The paper evaluates pretrained models using its scaffold, no contestant training.",
+        "checked_on": "2026-12-08",
+        "record": "assets/code-reading.json",
+        "commit": "a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4"
+      },
+      "project_or_author_blog_url": "https://facebookresearch.github.io/meta-agents-research-environments/",
+      "figures": [
+        {
+          "file": "gaia-fig2.png",
+          "paper": "gaia",
+          "figure": "fig2",
+          "physical_pdf_page": 3,
+          "crop_points_from_top_left": [
+            133,
+            79,
+            471,
+            207
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c26a67e0470774df98c12480ec5d2d7b-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "5e92400cda2e7d4169857fe7aeef65ad7b192054c9338a881ef9133ec8de3a03",
+          "sha256": "814d2383a960e8848a41dd307c5fe93249cd3498abb586c4bff2b9a23c51d378",
+          "pixels": [
+            1014,
+            384
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2，ICLR 正式 PDF 物理第 3 页。上方场景指定初始状态、事件和验证条件；中间事件队列与循环按时驱动应用；左边用户和智能体分别获得工具与通知线索。按箭头把应用状态更新与智能体发出操作区分开。该图为仿真拓扑。"
+        },
+        {
+          "file": "gaia-table2.png",
+          "paper": "gaia",
+          "figure": "table2",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            105,
+            109,
+            510,
+            241
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c26a67e0470774df98c12480ec5d2d7b-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "5e92400cda2e7d4169857fe7aeef65ad7b192054c9338a881ef9133ec8de3a03",
+          "sha256": "2d0df476eff96f5e8233aee434eaaf0056614195b583564c21c3320fcdb2f826",
+          "pixels": [
+            1215,
+            396
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 2，ICLR 正式 PDF 物理第 7 页。整体列平均各能力 split。GPT-5 high 总体 42.1，检索 79.6、时间 0.0；Claude-4-Sonnet Thinking 总体 37.8、时间 8.5；Kimi-K2 正式表为总体 20.1。按同一列对比；总体强不意味着实时任务也强。"
+        },
+        {
+          "file": "gaia-fig8.png",
+          "paper": "gaia",
+          "figure": "fig8",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            106,
+            78,
+            510,
+            190
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c26a67e0470774df98c12480ec5d2d7b-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "5e92400cda2e7d4169857fe7aeef65ad7b192054c9338a881ef9133ec8de3a03",
+          "sha256": "d9a852668961f6ac6a58757b15d1a52956b75607f2da9af2671fa307cc1a7e4c",
+          "pixels": [
+            1212,
+            336
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 8，ICLR 正式 PDF 物理第 9 页。左侧比较同一模型在默认时间模式与忽略生成时间的 instant 模式的 Time 通过率，右侧把 GPT 系列在执行与时间任务上的取舍放在同图。环境时间和服务响应速度都可能贡献差异。作者还比较 A2A 协作占比，轻量模型可改善，而 Sonnet 未看到相同的单位开销收益。"
+        }
+      ],
+      "reproduction_executed": false,
+      "related_works": [
+        {
+          "id": "arxiv:2509.17158",
+          "title": "ARE: Scaling Up Agent Environments and Evaluations",
+          "url": "https://arxiv.org/abs/2509.17158v1",
+          "published": "2025-09-21",
+          "relationship": "Earlier platform paper already presenting the Gaia2 benchmark. The dedicated, title-matched archival paper has a separate v1 and citation record. Flagged for future overlap review."
+        }
+      ],
+      "folder": "CCF_Papers/2026-12-08",
+      "aliases": [
+        "arxiv:2602.11964",
+        "doi:10.48550/arxiv.2602.11964",
+        "id:arxiv:2602.11964",
+        "title:gaia2benchmarkingllmagentsondynamicandasynchronousenvironments",
+        "url:https://arxiv.org/abs/2602.11964",
+        "url:https://doi.org/10.48550/arxiv.2602.11964",
+        "url:https://iclr.cc/virtual/2026/oral/10011092",
+        "url:https://iclr.cc/virtual/2026/poster/10011091",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/c26a67e0470774df98c12480ec5d2d7b-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/c26a67e0470774df98c12480ec5d2d7b-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2601.21872",
+      "key": "arb",
+      "type": "paper",
+      "title": "WebArbiter: A Generative Reasoning Process Reward Model for Web Agents",
+      "authors": [
+        "Yao Zhang",
+        "Shijie Tang",
+        "Zeyu Li",
+        "Zhen Han",
+        "Volker Tresp"
+      ],
+      "title_aliases": [
+        "WebArbiter: A Principle-Guided Reasoning Process Reward Model for Web Agents"
+      ],
+      "published": "2026-01-29",
+      "original_date": "2026-01-29",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c8bd227b32b458970d3ab01a2c372055-Abstract-Conference.html",
+      "arxiv_id": "2601.21872",
+      "doi": "10.48550/arXiv.2601.21872",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2601.21872",
+        "https://arxiv.org/abs/2601.21872v1",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c8bd227b32b458970d3ab01a2c372055-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/c8bd227b32b458970d3ab01a2c372055-Paper-Conference.pdf",
+        "https://doi.org/10.48550/arXiv.2601.21872",
+        "https://iclr.cc/virtual/2026/poster/10008486"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2601.21872v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/arb-first.html",
+        "snapshot_sha256": "639b980a65788784159d6698fed214e627b6b652044621848c65daac6e937c2f"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 57,
+          "snapshot": "assets/official-records/ccf-fresh.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c8bd227b32b458970d3ab01a2c372055-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main-conference proceedings",
+          "snapshot": "assets/official-records/arb-proceedings.html",
+          "snapshot_sha256": "5cf79241bd81a2386a17f072a935d64eeed2c36fe8d17c2e84cf844384a9b6f1",
+          "camera_ready_title": "WebArbiter: A Principle-Guided Reasoning Process Reward Model for Web Agents"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-08",
+          "label": "poster",
+          "url": "https://iclr.cc/virtual/2026/poster/10008486",
+          "event_id": "10008486",
+          "program_list": "https://iclr.cc/virtual/2026/events/poster",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-fresh-poster.html",
+            "snapshot_sha256": "00c9cf3db51088eba499a7647fdc21b73e0d1b3a008837d2a6ebcb11efed5f98"
+          },
+          "snapshot": "assets/official-records/arb-event.html",
+          "snapshot_sha256": "6322789a6567ac84d98cf4ce84ca0b702438bd77a2b9d6a62de0df10614b2828"
+        }
+      },
+      "citation_count": {
+        "value": 12,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7126199115",
+        "queried_at": "2026-12-08",
+        "timezone": "Asia/Shanghai",
+        "record_updated_at": "2026-12-01T09:48:08.866793",
+        "match": "arXiv DOI with matching normalized title",
+        "snapshot": "assets/citation-records/arb-citations.json"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c8bd227b32b458970d3ab01a2c372055-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "ede27cee3c97b745b0a8ed2709f281de8d125e445c2d544974fac5c5dbcc8673",
+      "source_pdf_pages": 28,
+      "code_url": "https://github.com/YaoZ720/WebArbiterCode",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read pairwise evaluation, reward integration, and an author training configuration. Runtime defaults in the current repository need not equal paper settings.",
+        "checked_on": "2026-12-08",
+        "record": "assets/code-reading.json",
+        "commit": "764ec2670750c50388bac56efb1a3989fd5c1b54"
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "file": "arb-fig2.png",
+          "paper": "arb",
+          "figure": "fig2",
+          "physical_pdf_page": 4,
+          "crop_points_from_top_left": [
+            105,
+            78,
+            510,
+            281
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c8bd227b32b458970d3ab01a2c372055-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "ede27cee3c97b745b0a8ed2709f281de8d125e445c2d544974fac5c5dbcc8673",
+          "sha256": "d3e74195924535e7a888d91318f7d88c134b75711aeb439aff0e77dad1c8953e",
+          "pixels": [
+            1215,
+            609
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2，ICLR 正式 PDF 物理第 4 页。上方输入为同状态的两个动作候选，中下方 Stage 1 学教师理由、Stage 2 按裁决对错给奖励，右列是推理时用状态归纳原则、生成说明和判胜。逐块读可区分动作策略与评分模型。"
+        },
+        {
+          "file": "arb-table2.png",
+          "paper": "arb",
+          "figure": "table2",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            104,
+            124,
+            510,
+            332
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c8bd227b32b458970d3ab01a2c372055-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "ede27cee3c97b745b0a8ed2709f281de8d125e445c2d544974fac5c5dbcc8673",
+          "sha256": "73fb0f72c905101d8dc8f5c7aec460a48c86e5b84053de6740f16c5bb4626a62",
+          "pixels": [
+            1218,
+            624
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 2，ICLR 正式 PDF 物理第 7 页。各任务分别列 Pairwise 与 BoN。7B 平均 BoN 74.60，GPT-5 65.50，WebShepherd-8B 43.28；WebArena 子列中 GPT-5 为 71.64，超过 WebArbiter 68.66。Appendix G 另有 Qwen3-8B 基座平均 76.66，不与主表的 7B 混报。表 3 中不写原则的蒸馏加 RL 为 55.16，冷启 RL 加原则为 58.75，说明主结果的增益来自配方组合。"
+        },
+        {
+          "file": "arb-table5.png",
+          "paper": "arb",
+          "figure": "table5",
+          "physical_pdf_page": 10,
+          "crop_points_from_top_left": [
+            105,
+            125,
+            510,
+            251
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c8bd227b32b458970d3ab01a2c372055-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "ede27cee3c97b745b0a8ed2709f281de8d125e445c2d544974fac5c5dbcc8673",
+          "sha256": "3c37e6e01e3cdf5086409f01b0d0df5d274086571bd45d6dcb1d2d54224b4b09",
+          "pixels": [
+            1215,
+            378
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 5，ICLR 正式 PDF 物理第 10 页。固定策略模型分组读 WebArena-Lite 的成功率和对无搜索参考的差值。GPT-4o 组 WebArbiter-7B 平均 47.01，星号引用来的无轨迹搜索基线为 31.90，WebShepherd-8B 为 40.65；GPT-4o-mini 组为 40.52 对 23.48。搜索额外消耗候选生成和评分预算；个别子域未领先。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-08",
+      "aliases": [
+        "arxiv:2601.21872",
+        "doi:10.48550/arxiv.2601.21872",
+        "id:arxiv:2601.21872",
+        "title:webarbiteragenerativereasoningprocessrewardmodelforwebagents",
+        "title:webarbiteraprincipleguidedreasoningprocessrewardmodelforwebagents",
+        "url:https://arxiv.org/abs/2601.21872",
+        "url:https://doi.org/10.48550/arxiv.2601.21872",
+        "url:https://iclr.cc/virtual/2026/poster/10008486",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/c8bd227b32b458970d3ab01a2c372055-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/c8bd227b32b458970d3ab01a2c372055-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2606.22388",
+      "key": "plan",
+      "type": "paper",
+      "title": "PlanBench-XL: Evaluating Long-Horizon Planning of LLM Tool-Use Agents in Large-Scale Tool Ecosystems",
+      "authors": [
+        "Jiayu Liu",
+        "Qihan Lin",
+        "Cheng Qian",
+        "Rui Wang",
+        "Emre Can Acikgoz",
+        "Xiaocheng Yang",
+        "Qing Zong",
+        "Jiateng Liu",
+        "Zhenhailong Wang",
+        "Xiusi Chen",
+        "Heng Ji",
+        "Dilek Hakkani-Tür"
+      ],
+      "title_aliases": [],
+      "published": "2026-06-21",
+      "original_date": "2026-06-21",
+      "original_date_note": "Earliest verified arXiv v1 public date (UTC).",
+      "url": "https://aclanthology.org/2026.emnlp-main.385/",
+      "arxiv_id": "2606.22388",
+      "doi": "10.18653/2026.emnlp-main.385",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2606.22388",
+        "https://arxiv.org/abs/2606.22388v1",
+        "https://aclanthology.org/2026.emnlp-main.385/",
+        "https://aclanthology.org/2026.emnlp-main.385.pdf",
+        "https://doi.org/10.18653/2026.emnlp-main.385",
+        "https://doi.org/10.48550/arXiv.2606.22388"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2606.22388v1",
+      "first_release_evidence": {
+        "snapshot": "assets/official-records/plan-first.html",
+        "snapshot_sha256": "0a01505a525363e7cd7879f1a61492cc01a7147b832e3d111ed1e359a7df35d0"
+      },
+      "venue": "EMNLP",
+      "acceptance_year": 2026,
+      "ccf_rank": "B",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "catalogue_pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "2026 seventh final edition",
+          "physical_pdf_page": 58,
+          "snapshot": "assets/official-records/ccf-fresh.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://aclanthology.org/2026.emnlp-main.385/",
+          "venue": "EMNLP",
+          "year": 2026,
+          "basis": "Official main-conference proceedings",
+          "snapshot": "assets/official-records/plan-official.html",
+          "snapshot_sha256": "674a9bf40d9ffd0330c307a65fa0952abf6b4c2f2ad85f3dbd736f56c74ef4e8"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-08",
+          "label": "poster",
+          "url": "https://docs.google.com/spreadsheets/d/1aXGTy_7Xeh-OXIs3iJSbDpUsZ6YhbfA76b17kBZH0Yk/edit?gid=943432490#gid=943432490",
+          "row": "1043-MAIN / Session 2 / Poster A / Board 196",
+          "snapshot": "assets/official-records/emnlp-schedule.csv",
+          "snapshot_sha256": "968a4c637f2499ecaaff75f1cd2cab2911750bdd02aacf2eb3fc61cdc612f350"
+        }
+      },
+      "citation_count": {
+        "value": 18,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7165651916",
+        "queried_at": "2026-12-08",
+        "timezone": "Asia/Shanghai",
+        "record_updated_at": "2026-12-07T08:38:52.554165",
+        "match": "arXiv DOI with matching normalized title",
+        "snapshot": "assets/citation-records/plan-citations.json",
+        "conference_doi_match": {
+          "source_url": "https://api.openalex.org/works/https://doi.org/10.18653/2026.emnlp-main.385",
+          "snapshot": "assets/citation-records/plan-doi-citations.json",
+          "value": 18
+        }
+      },
+      "pdf_url": "https://aclanthology.org/2026.emnlp-main.385.pdf",
+      "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+      "source_pdf_sha256": "bdc644cdeaed8b1c1ecd2398c0ef63c6cb8e31a9b57db82ea0f0f16a074053a3",
+      "source_pdf_pages": 48,
+      "code_url": "https://github.com/JiayuJeff/PlanBench-XL",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read the runtime loop, retrieval results, blocker and grounded evaluator in the fixed author release. The work evaluates existing models.",
+        "checked_on": "2026-12-08",
+        "record": "assets/code-reading.json",
+        "commit": "a24bfd5f1a6ad7ad3c5d5204525272c6488225ac"
+      },
+      "project_or_author_blog_url": "https://planbench-xl.github.io/",
+      "figures": [
+        {
+          "file": "plan-fig1.png",
+          "paper": "plan",
+          "figure": "fig1",
+          "physical_pdf_page": 3,
+          "crop_points_from_top_left": [
+            69,
+            71,
+            528,
+            330
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.385.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "bdc644cdeaed8b1c1ecd2398c0ef63c6cb8e31a9b57db82ea0f0f16a074053a3",
+          "sha256": "5899f35bac6deb5c813edf77f1fb5b960e731e8310aba96b5313485933a42655",
+          "pixels": [
+            1377,
+            777
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1，EMNLP 正式 PDF 物理第 3 页。上半从 datatype、工具搭建、后端实例到问题与正确路径；下半从检索到执行、交卷，并在右下展示故障替换。顺左到右看任务怎样生成，再看检索何时暴露工具。图是作者零售仿真的流程示例。"
+        },
+        {
+          "file": "plan-table3.png",
+          "paper": "plan",
+          "figure": "table3",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            85,
+            70,
+            513,
+            207
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.385.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "bdc644cdeaed8b1c1ecd2398c0ef63c6cb8e31a9b57db82ea0f0f16a074053a3",
+          "sha256": "7d14c1eb010b2b422b0eef9c4ba8e0b8459733352634e24042c4b1c3e2d14560",
+          "pixels": [
+            1284,
+            411
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 3，EMNLP 正式 PDF 物理第 7 页。默认有检索噪声但不启用阻断。正式主表中 Gemini-3.1-Pro 98.17%、DeepSeek-V4-Flash 63.08%、GPT-5.4 51.90%、Llama-3.3-70B-Instruct 18.96%。Llama 与 GPT-5.4 的 Mean EDT 为 19.20、20.65，探索广度接近，交卷通过率差很大。模型页的 API 版本差异与开放权重规模也需保留。"
+        },
+        {
+          "file": "plan-fig2.png",
+          "paper": "plan",
+          "figure": "fig2",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            71,
+            67,
+            531,
+            193
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.385.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "bdc644cdeaed8b1c1ecd2398c0ef63c6cb8e31a9b57db82ea0f0f16a074053a3",
+          "sha256": "c57c55bebdff781ecb52ed565a7a4705dc7786b1ec2708868e95c1eb4e09f227",
+          "pixels": [
+            1380,
+            378
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2，EMNLP 正式 PDF 物理第 8 页。左边固定只留一条可行路径，看四种阻断类别；单一干预中静默失败更差。右边逐级缩小可行路径，包含只余一路的最严档。若对照同一颜色，阻断越强，任务通常越难。正文针对只留最长有效路径的细粒度设置中，GPT-5.4 降到略高于 10%，摘要给出最严条件的 11.36%。注意这个值与图 2 各类别的均值是不同条件。"
+        },
+        {
+          "file": "plan-fig3.png",
+          "paper": "plan",
+          "figure": "fig3",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            71,
+            251,
+            531,
+            356
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.385.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "bdc644cdeaed8b1c1ecd2398c0ef63c6cb8e31a9b57db82ea0f0f16a074053a3",
+          "sha256": "45fc2ed4c621b3df2513f6ce75a9c37b5e4809716c3e08373935dc5e81d44559",
+          "pixels": [
+            1380,
+            315
+          ],
+          "modification": "216 dpi raster crop of the original proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 3，EMNLP 正式 PDF 物理第 8 页。横轴为交出错误答案后系统最多追加的继续探索提示数，虚线为不阻断，实线为阻断。主要提升很早趋缓，与默认条件仍有差距。这一干预会利用已知判分告知智能体本轮不正确，不能当成部署时可自动获得的反馈。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-08",
+      "aliases": [
+        "arxiv:2606.22388",
+        "doi:10.18653/2026.emnlp-main.385",
+        "doi:10.48550/arxiv.2606.22388",
+        "id:arxiv:2606.22388",
+        "title:planbenchxlevaluatinglonghorizonplanningofllmtooluseagentsinlargescaletoolecosystems",
+        "url:https://aclanthology.org/2026.emnlp-main.385",
+        "url:https://aclanthology.org/2026.emnlp-main.385.pdf",
+        "url:https://arxiv.org/abs/2606.22388",
+        "url:https://doi.org/10.18653/2026.emnlp-main.385",
+        "url:https://doi.org/10.48550/arxiv.2606.22388"
+      ]
+    },
+    {
       "id": "arxiv:2509.14786",
       "key": "infinite",
       "type": "paper",
@@ -39688,6 +40677,57 @@
     "id:arxiv:2611.12411": "OPSD/2026-11-16",
     "title:physopsdcodeasprivilegeforphysicallyplausiblevideogeneration": "OPSD/2026-11-16",
     "url:https://arxiv.org/abs/2611.12411": "OPSD/2026-11-16",
+    "arxiv:2509.08755": "CCF_Papers/2026-12-08",
+    "doi:10.48550/arxiv.2509.08755": "CCF_Papers/2026-12-08",
+    "id:arxiv:2509.08755": "CCF_Papers/2026-12-08",
+    "title:agentgymrlanopensourceframeworktotrainllmagentsforlonghorizondecisionmakingviamultiturnrl": "CCF_Papers/2026-12-08",
+    "title:agentgymrltrainingllmagentsforlonghorizondecisionmakingthroughmultiturnreinforcementlearning": "CCF_Papers/2026-12-08",
+    "url:https://arxiv.org/abs/2509.08755": "CCF_Papers/2026-12-08",
+    "url:https://doi.org/10.48550/arxiv.2509.08755": "CCF_Papers/2026-12-08",
+    "url:https://iclr.cc/virtual/2026/oral/10008786": "CCF_Papers/2026-12-08",
+    "url:https://iclr.cc/virtual/2026/poster/10008785": "CCF_Papers/2026-12-08",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/1571ce1ff735be4551db50887043726e-Paper-Conference.pdf": "CCF_Papers/2026-12-08",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/1571ce1ff735be4551db50887043726e-Abstract-Conference.html": "CCF_Papers/2026-12-08",
+    "arxiv:2510.24702": "CCF_Papers/2026-12-08",
+    "doi:10.48550/arxiv.2510.24702": "CCF_Papers/2026-12-08",
+    "id:arxiv:2510.24702": "CCF_Papers/2026-12-08",
+    "title:agentdataprotocolunifyingdatasetsfordiverseeffectivefinetuningofllmagents": "CCF_Papers/2026-12-08",
+    "url:https://arxiv.org/abs/2510.24702": "CCF_Papers/2026-12-08",
+    "url:https://doi.org/10.48550/arxiv.2510.24702": "CCF_Papers/2026-12-08",
+    "url:https://iclr.cc/virtual/2026/oral/10006994": "CCF_Papers/2026-12-08",
+    "url:https://iclr.cc/virtual/2026/poster/10006993": "CCF_Papers/2026-12-08",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/e79c09f39aca8507f527daad3601b3aa-Paper-Conference.pdf": "CCF_Papers/2026-12-08",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/e79c09f39aca8507f527daad3601b3aa-Abstract-Conference.html": "CCF_Papers/2026-12-08",
+    "arxiv:2602.11964": "CCF_Papers/2026-12-08",
+    "doi:10.48550/arxiv.2602.11964": "CCF_Papers/2026-12-08",
+    "id:arxiv:2602.11964": "CCF_Papers/2026-12-08",
+    "title:gaia2benchmarkingllmagentsondynamicandasynchronousenvironments": "CCF_Papers/2026-12-08",
+    "url:https://arxiv.org/abs/2602.11964": "CCF_Papers/2026-12-08",
+    "url:https://doi.org/10.48550/arxiv.2602.11964": "CCF_Papers/2026-12-08",
+    "url:https://iclr.cc/virtual/2026/oral/10011092": "CCF_Papers/2026-12-08",
+    "url:https://iclr.cc/virtual/2026/poster/10011091": "CCF_Papers/2026-12-08",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/c26a67e0470774df98c12480ec5d2d7b-Paper-Conference.pdf": "CCF_Papers/2026-12-08",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/c26a67e0470774df98c12480ec5d2d7b-Abstract-Conference.html": "CCF_Papers/2026-12-08",
+    "arxiv:2601.21872": "CCF_Papers/2026-12-08",
+    "doi:10.48550/arxiv.2601.21872": "CCF_Papers/2026-12-08",
+    "id:arxiv:2601.21872": "CCF_Papers/2026-12-08",
+    "title:webarbiteragenerativereasoningprocessrewardmodelforwebagents": "CCF_Papers/2026-12-08",
+    "title:webarbiteraprincipleguidedreasoningprocessrewardmodelforwebagents": "CCF_Papers/2026-12-08",
+    "url:https://arxiv.org/abs/2601.21872": "CCF_Papers/2026-12-08",
+    "url:https://doi.org/10.48550/arxiv.2601.21872": "CCF_Papers/2026-12-08",
+    "url:https://iclr.cc/virtual/2026/poster/10008486": "CCF_Papers/2026-12-08",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/c8bd227b32b458970d3ab01a2c372055-Paper-Conference.pdf": "CCF_Papers/2026-12-08",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/c8bd227b32b458970d3ab01a2c372055-Abstract-Conference.html": "CCF_Papers/2026-12-08",
+    "arxiv:2606.22388": "CCF_Papers/2026-12-08",
+    "doi:10.18653/2026.emnlp-main.385": "CCF_Papers/2026-12-08",
+    "doi:10.48550/arxiv.2606.22388": "CCF_Papers/2026-12-08",
+    "id:arxiv:2606.22388": "CCF_Papers/2026-12-08",
+    "title:planbenchxlevaluatinglonghorizonplanningofllmtooluseagentsinlargescaletoolecosystems": "CCF_Papers/2026-12-08",
+    "url:https://aclanthology.org/2026.emnlp-main.385": "CCF_Papers/2026-12-08",
+    "url:https://aclanthology.org/2026.emnlp-main.385.pdf": "CCF_Papers/2026-12-08",
+    "url:https://arxiv.org/abs/2606.22388": "CCF_Papers/2026-12-08",
+    "url:https://doi.org/10.18653/2026.emnlp-main.385": "CCF_Papers/2026-12-08",
+    "url:https://doi.org/10.48550/arxiv.2606.22388": "CCF_Papers/2026-12-08",
     "arxiv:2509.14786": "CCF_Papers/2026-12-07",
     "doi:10.48550/arxiv.2509.14786": "CCF_Papers/2026-12-07",
     "id:arxiv:2509.14786": "CCF_Papers/2026-12-07",

@@ -8,7 +8,7 @@
 
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
-| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-07 | 预训练资源与 MoE 效率 | [Markdown](CCF_Papers/2026-12-07/report.md) · [PDF](CCF_Papers/2026-12-07/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
+| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-08 | 多轮智能体训练与工具评测 | [Markdown](CCF_Papers/2026-12-08/report.md) · [PDF](CCF_Papers/2026-12-08/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-08 | 低成本在线蒸馏、动作纠偏与分步教师监督 | [Markdown](OPSD/2026-12-08/report.md) · [PDF](OPSD/2026-12-08/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-12-08 | 长度路由视觉自蒸馏、GRPO 同分探针、快速指点、去图 RL 对照与城市场景过程奖励 | [Markdown](VLM/2026-12-08/report.md) · [PDF](VLM/2026-12-08/report.pdf) | [按月浏览](VLM/archive/README.md) |
 

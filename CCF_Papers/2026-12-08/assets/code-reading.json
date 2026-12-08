@@ -1,0 +1,162 @@
+{
+  "gym": {
+    "notes": "Read the paper's AgentGym-RL package, RL launcher, trajectory grouping and advantage code at a fixed author commit.",
+    "experiments_executed": false,
+    "repository": "https://github.com/WooooDyy/AgentGym-RL",
+    "commit": "82402a99c62a293735a3f412fb8ac9a600673bc0",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "c90878180c0bd560a5114227839d918ecb91d0b5d80fdf64f02ea4ea5cbc2b95",
+        "source_url": "https://raw.githubusercontent.com/WooooDyy/AgentGym-RL/82402a99c62a293735a3f412fb8ac9a600673bc0/README.md"
+      },
+      {
+        "path": "AgentGym-RL/verl/agent_trainer/main_ppo.py",
+        "sha256": "137d51f5594e8ff24d294127d718e0ae1b07438514d7f9aa244c399ee6ac575b",
+        "source_url": "https://raw.githubusercontent.com/WooooDyy/AgentGym-RL/82402a99c62a293735a3f412fb8ac9a600673bc0/AgentGym-RL/verl/agent_trainer/main_ppo.py"
+      },
+      {
+        "path": "AgentGym-RL/verl/agent_trainer/ppo/core_algos.py",
+        "sha256": "f343402b65a7ecf92af3ddaa42b03bfd5ceecc823f5ab662a1d30db3b74be693",
+        "source_url": "https://raw.githubusercontent.com/WooooDyy/AgentGym-RL/82402a99c62a293735a3f412fb8ac9a600673bc0/AgentGym-RL/verl/agent_trainer/ppo/core_algos.py"
+      },
+      {
+        "path": "AgentGym-RL/verl/agent_trainer/ppo/ray_trainer.py",
+        "sha256": "f32ba558f1f5f5eedb4042210449e2c0213e7365e442f539cd269ddd61d37410",
+        "source_url": "https://raw.githubusercontent.com/WooooDyy/AgentGym-RL/82402a99c62a293735a3f412fb8ac9a600673bc0/AgentGym-RL/verl/agent_trainer/ppo/ray_trainer.py"
+      },
+      {
+        "path": "AgentGym-RL/verl/agent_trainer/config/ppo_trainer.yaml",
+        "sha256": "15f48186b896e3f752ee7bf6eee1b747821f1006928e81a3941f6406c0bd6758",
+        "source_url": "https://raw.githubusercontent.com/WooooDyy/AgentGym-RL/82402a99c62a293735a3f412fb8ac9a600673bc0/AgentGym-RL/verl/agent_trainer/config/ppo_trainer.yaml"
+      }
+    ]
+  },
+  "adp": {
+    "notes": "Read fixed author code for raw-to-ATIF, normalization and harness-specific SFT adapters. The live repository uses a newer ATIF representation than the paper.",
+    "experiments_executed": false,
+    "repository": "https://github.com/neulab/agent-data-protocol",
+    "commit": "040a279b46b2388ae42b43449f8645b9781c7bf7",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "6cd604d1910f86633374ddc9a6f74f333c3fc3ef4802d6535df694bdb19cdba5",
+        "source_url": "https://raw.githubusercontent.com/neulab/agent-data-protocol/040a279b46b2388ae42b43449f8645b9781c7bf7/README.md"
+      },
+      {
+        "path": "datasets/agenttuning_webshop/raw_to_atif.py",
+        "sha256": "6dca48d4b0722d3efe8bb157f143f2981c58093ff1f2d52c1d6db51ccd2960e5",
+        "source_url": "https://raw.githubusercontent.com/neulab/agent-data-protocol/040a279b46b2388ae42b43449f8645b9781c7bf7/datasets/agenttuning_webshop/raw_to_atif.py"
+      },
+      {
+        "path": "datasets/agenttuning_webshop/atif_to_std.py",
+        "sha256": "a0d2551c423994af2985615ef66e931e1e5bbc6c48fd52140684867824c67bbf",
+        "source_url": "https://raw.githubusercontent.com/neulab/agent-data-protocol/040a279b46b2388ae42b43449f8645b9781c7bf7/datasets/agenttuning_webshop/atif_to_std.py"
+      },
+      {
+        "path": "agents/agentlab/std_to_sft.py",
+        "sha256": "3a5bdac08bdc85465cb01d7d9528531822f3a53d6cae264d072607d14ae30460",
+        "source_url": "https://raw.githubusercontent.com/neulab/agent-data-protocol/040a279b46b2388ae42b43449f8645b9781c7bf7/agents/agentlab/std_to_sft.py"
+      },
+      {
+        "path": "agents/sweagent/std_to_sft.py",
+        "sha256": "6d0575a3e7a84cfd6f5fd0b283ec845e8354d7a62cbf88e0168f818f68c682cb",
+        "source_url": "https://raw.githubusercontent.com/neulab/agent-data-protocol/040a279b46b2388ae42b43449f8645b9781c7bf7/agents/sweagent/std_to_sft.py"
+      }
+    ]
+  },
+  "gaia": {
+    "notes": "Read ARE environment, scenario runner, executor and validation tutorial. The paper evaluates pretrained models using its scaffold, no contestant training.",
+    "experiments_executed": false,
+    "repository": "https://github.com/facebookresearch/meta-agents-research-environments",
+    "commit": "a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "913ac57be8563acaf0511c9e7bd203107586bcc9e3208c61ca06b25e8116f8e1",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/README.md"
+      },
+      {
+        "path": "are/simulation/environment.py",
+        "sha256": "742348ce375a39a88cab123ee25383220781d089814c56afa24e74defd69fc96",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/environment.py"
+      },
+      {
+        "path": "are/simulation/scenario_runner.py",
+        "sha256": "39335f838840989a3b3d0159b0b45ebf0e5ecc5606d4af374fe1fc023d2c5043",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/scenario_runner.py"
+      },
+      {
+        "path": "are/simulation/benchmark/scenario_executor.py",
+        "sha256": "aed31b110ae9b09ac67242265a0d745b6e722fec21b3d4979de26bb913373ff7",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/benchmark/scenario_executor.py"
+      },
+      {
+        "path": "are/simulation/scenarios/scenario_validation_tutorial/scenario.py",
+        "sha256": "5061b6bca7c56cd2851367ecac4d5ebbe650b808dc79409e44f5f9611c3cdfe1",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/meta-agents-research-environments/a9fd2edccb4bc7e22fbf45c8482a5fef30a2a5a4/are/simulation/scenarios/scenario_validation_tutorial/scenario.py"
+      }
+    ]
+  },
+  "arb": {
+    "notes": "Read pairwise evaluation, reward integration, and an author training configuration. Runtime defaults in the current repository need not equal paper settings.",
+    "experiments_executed": false,
+    "repository": "https://github.com/YaoZ720/WebArbiterCode",
+    "commit": "764ec2670750c50388bac56efb1a3989fd5c1b54",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "8c4670d44f0195c9356f09ffb30053318927fbef16eb13ea953df02c65f6e8c8",
+        "source_url": "https://raw.githubusercontent.com/YaoZ720/WebArbiterCode/764ec2670750c50388bac56efb1a3989fd5c1b54/README.md"
+      },
+      {
+        "path": "eval/WebPRMBench/script/evaluate_webprm_vllm.py",
+        "sha256": "96426a7ea96406b100869bd1a1ed138e086bb5ef81ac21f5640712c204981666",
+        "source_url": "https://raw.githubusercontent.com/YaoZ720/WebArbiterCode/764ec2670750c50388bac56efb1a3989fd5c1b54/eval/WebPRMBench/script/evaluate_webprm_vllm.py"
+      },
+      {
+        "path": "webarbiter/llamafactory/examples/train_lora/qwen2_5_7b_instruct_b256_8.0e-4_r128.yaml",
+        "sha256": "4d0901d9a74005bbdf28ecaae7387393e04b17d76525d89f5eb7aa566ab30d01",
+        "source_url": "https://raw.githubusercontent.com/YaoZ720/WebArbiterCode/764ec2670750c50388bac56efb1a3989fd5c1b54/webarbiter/llamafactory/examples/train_lora/qwen2_5_7b_instruct_b256_8.0e-4_r128.yaml"
+      },
+      {
+        "path": "viewer/src/server/core/tools/reward.py",
+        "sha256": "1d7478b270419ba1fe69951a8b23ff7102a8131b7eda605b41a488f3b2478237",
+        "source_url": "https://raw.githubusercontent.com/YaoZ720/WebArbiterCode/764ec2670750c50388bac56efb1a3989fd5c1b54/viewer/src/server/core/tools/reward.py"
+      }
+    ]
+  },
+  "plan": {
+    "notes": "Read the runtime loop, retrieval results, blocker and grounded evaluator in the fixed author release. The work evaluates existing models.",
+    "experiments_executed": false,
+    "repository": "https://github.com/JiayuJeff/PlanBench-XL",
+    "commit": "a24bfd5f1a6ad7ad3c5d5204525272c6488225ac",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "5f2a2391d41b5db6b7a561de9bcc7d1c731d62c690d2f9ba1e414d0e429a13af",
+        "source_url": "https://raw.githubusercontent.com/JiayuJeff/PlanBench-XL/a24bfd5f1a6ad7ad3c5d5204525272c6488225ac/README.md"
+      },
+      {
+        "path": "src/env/runtime/runner.py",
+        "sha256": "38401661b7f3905b2e90576e0cf0fcb6764e26aa237c3c84be83acbb0a329323",
+        "source_url": "https://raw.githubusercontent.com/JiayuJeff/PlanBench-XL/a24bfd5f1a6ad7ad3c5d5204525272c6488225ac/src/env/runtime/runner.py"
+      },
+      {
+        "path": "src/env/events/blocker.py",
+        "sha256": "a621c4c88f04a12dde52ca623f13ba4767b990bdc6f4de0a9d58f7996d250aa6",
+        "source_url": "https://raw.githubusercontent.com/JiayuJeff/PlanBench-XL/a24bfd5f1a6ad7ad3c5d5204525272c6488225ac/src/env/events/blocker.py"
+      },
+      {
+        "path": "src/env/evaluate.py",
+        "sha256": "68da2500ac3f09093fd2dbab2eaa6129e4da96020a2193d0fed615a9cfbaab87",
+        "source_url": "https://raw.githubusercontent.com/JiayuJeff/PlanBench-XL/a24bfd5f1a6ad7ad3c5d5204525272c6488225ac/src/env/evaluate.py"
+      },
+      {
+        "path": "src/env/retriever/hierarchical.py",
+        "sha256": "fd8fabf368e5345b1fc5802a541365fe525b70a883c7be9d2594dc392adc95bb",
+        "source_url": "https://raw.githubusercontent.com/JiayuJeff/PlanBench-XL/a24bfd5f1a6ad7ad3c5d5204525272c6488225ac/src/env/retriever/hierarchical.py"
+      }
+    ]
+  }
+}

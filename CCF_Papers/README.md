@@ -13,10 +13,10 @@
 
 | 日期 | 主题 | 篇数 | 阅读 |
 | --- | --- | ---: | --- |
+| 2026-12-08 | 多轮智能体训练与工具评测 | 5 | [Markdown](2026-12-08/report.md) · [PDF](2026-12-08/report.pdf) |
 | 2026-12-07 | 预训练资源与 MoE 效率 | 5 | [Markdown](2026-12-07/report.md) · [PDF](2026-12-07/report.pdf) |
 | 2026-12-06 | 检索增强与多步推理 | 5 | [Markdown](2026-12-06/report.md) · [PDF](2026-12-06/report.pdf) |
 | 2026-12-05 | 偏好数据与奖励可靠性 | 5 | [Markdown](2026-12-05/report.md) · [PDF](2026-12-05/report.pdf) |
 | 2026-12-04 | 推理时适配与长序列 | 5 | [Markdown](2026-12-04/report.md) · [PDF](2026-12-04/report.pdf) |
 | 2026-12-03 | 语言模型评测与特征可解释性 | 5 | [Markdown](2026-12-03/report.md) · [PDF](2026-12-03/report.pdf) |
 | 2026-12-02 | 高效训练与低秩适配 | 5 | [Markdown](2026-12-02/report.md) · [PDF](2026-12-02/report.pdf) |
-| 2026-12-01 | 扩散模型的训练与并行解码 | 5 | [Markdown](2026-12-01/report.md) · [PDF](2026-12-01/report.pdf) |
