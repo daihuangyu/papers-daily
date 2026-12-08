@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-08",
+  "direction": "VLM",
+  "topic": "长度路由视觉自蒸馏、GRPO 同分探针、快速指点、去图 RL 对照与城市场景过程奖励",
+  "window_start": "2026-11-08",
+  "window_end": "2026-12-08",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "sources": [
+    {
+      "id": "arxiv:2612.07441",
+      "type": "paper",
+      "arxiv_id": "2612.07441",
+      "doi": "10.48550/arXiv.2612.07441",
+      "title": "When the Crop View Becomes Privileged: Length-Routed Teachers for High-Resolution Visual Self-Distillation",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07441",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.07441",
+        "https://doi.org/10.48550/arXiv.2612.07441"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.07441",
+      "pdf_url": "https://arxiv.org/pdf/2612.07441v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Checked fixed PDF and searched exact title and author pages. No dedicated length-router code, weights or training configuration independently verified. Vision-OPD is a separate teacher-view baseline.",
+      "pdf_sha256": "0ab05b919d197ed0766306d8c325abe6513d174baa5ccfb6072279a0d3269312",
+      "figures": [
+        {
+          "file": "assets/crop-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.084,
+            0.064,
+            0.917,
+            0.231
+          ],
+          "size": [
+            1545,
+            400
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.07441v1",
+          "png_sha256": "fb4b5e908afcf6697aa15e9ab86769f10b8d3e9a9393d1f10139aadc21e184bc"
+        },
+        {
+          "file": "assets/crop-results.png",
+          "paper_figure": "Table 1",
+          "page": 3,
+          "crop_normalized": [
+            0.085,
+            0.064,
+            0.913,
+            0.388
+          ],
+          "size": [
+            1536,
+            777
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.07441v1",
+          "png_sha256": "768f5b80ce9d0aec0e3cf0a6a12bfb2fe791269d3aae4747b0b5a6f20fbc5f99"
+        },
+        {
+          "file": "assets/crop-ablate.png",
+          "paper_figure": "Table 2 and Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.087,
+            0.064,
+            0.482,
+            0.475
+          ],
+          "size": [
+            733,
+            986
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.07441v1",
+          "png_sha256": "c2818e139d600144492dfd9e4e662481ab77e312a3574910e892fc65a0fb4ab3"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.06666",
+      "type": "paper",
+      "arxiv_id": "2612.06666",
+      "doi": "10.48550/arXiv.2612.06666",
+      "title": "Break the Loop with Good Attention: Visual-Attention-Based Probes in GRPO Rewards to Mitigate Repetition Collapse",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06666",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.06666",
+        "https://doi.org/10.48550/arXiv.2612.06666"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.06666",
+      "pdf_url": "https://arxiv.org/pdf/2612.06666v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/isabee426/break-the-loop",
+      "project_url": "https://www.isabshapland.me/",
+      "code_verification": "Author repository README blob b9d6144bd63496d94cb8d817144ed602b6c9b348 verified. Provides split manifests, probe fitting, training and evaluation scripts. Fitted probe, repetition-arm estimator and model checkpoints not verified.",
+      "pdf_sha256": "e5d713c9f937927b36aaf6805b797297309ad21ee0c89c8586da9c68daa4cef2",
+      "figures": [
+        {
+          "file": "assets/faith-probe.png",
+          "paper_figure": "Table 1",
+          "page": 2,
+          "crop_normalized": [
+            0.508,
+            0.075,
+            0.892,
+            0.187
+          ],
+          "size": [
+            652,
+            269
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06666v1",
+          "png_sha256": "3ce30b99cdcb7dc1e4ef8648aa1234b347127e12f3dfd921efa054eeb506ccc7"
+        },
+        {
+          "file": "assets/faith-results.png",
+          "paper_figure": "Table 2",
+          "page": 3,
+          "crop_normalized": [
+            0.113,
+            0.054,
+            0.891,
+            0.236
+          ],
+          "size": [
+            1320,
+            436
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06666v1",
+          "png_sha256": "cde9c1711b9455ed7dd4a3c0428bb0f2a1f6f6e2a68962972f04361612120b81"
+        },
+        {
+          "file": "assets/faith-ablate.png",
+          "paper_figure": "Figure 1 and Table 3",
+          "page": 4,
+          "crop_normalized": [
+            0.113,
+            0.081,
+            0.492,
+            0.539
+          ],
+          "size": [
+            643,
+            1100
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06666v1",
+          "png_sha256": "39cc02428daa3f8a92da4c937c574347b403118ccd7213dcea9cefa233b7ebdb"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.06627",
+      "type": "paper",
+      "arxiv_id": "2612.06627",
+      "doi": "10.48550/arXiv.2612.06627",
+      "title": "Low-Cost Post-Training for Faster Pointing in Generalist VLMs",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06627",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.06627",
+        "https://doi.org/10.48550/arXiv.2612.06627"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.06627",
+      "pdf_url": "https://arxiv.org/pdf/2612.06627v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/HindsboNikolaj/two-token-pointing",
+      "project_url": null,
+      "code_verification": "Author README blob 064a1a3ab9a783f89d1a2ad30dad1f555c0fe9a9 verified. Provides data builders, seeded splits, trainer, self-replay and decoder. Some dataset automation remains incomplete; trained adapters not verified.",
+      "pdf_sha256": "f76467e74901ddee35c95114ea577fcebf0f3bf91dc8ceac15d30023e8222857",
+      "figures": [
+        {
+          "file": "assets/point-method.png",
+          "paper_figure": "Figure 1",
+          "page": 1,
+          "crop_normalized": [
+            0.515,
+            0.279,
+            0.914,
+            0.825
+          ],
+          "size": [
+            740,
+            1310
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06627v1",
+          "png_sha256": "7833e81c2bf8b3b3d90966d2c5d8e0033e6ee0bc5dc802128f6147f2d3d703fa"
+        },
+        {
+          "file": "assets/point-results.png",
+          "paper_figure": "Table 3",
+          "page": 5,
+          "crop_normalized": [
+            0.512,
+            0.087,
+            0.909,
+            0.435
+          ],
+          "size": [
+            736,
+            835
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06627v1",
+          "png_sha256": "ecdc3a1ae8154b6b1bc5bc82749b14c9cc7cfefc21a3643670e434132ce51408"
+        },
+        {
+          "file": "assets/point-speed.png",
+          "paper_figure": "Table 4",
+          "page": 6,
+          "crop_normalized": [
+            0.091,
+            0.086,
+            0.489,
+            0.455
+          ],
+          "size": [
+            738,
+            886
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06627v1",
+          "png_sha256": "d5a96d2c55abb5d32092bcd9090ee77c47651b8491081224af608394c3e200f4"
+        },
+        {
+          "file": "assets/point-replay.png",
+          "paper_figure": "Table 5",
+          "page": 7,
+          "crop_normalized": [
+            0.091,
+            0.086,
+            0.91,
+            0.454
+          ],
+          "size": [
+            1519,
+            884
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06627v1",
+          "png_sha256": "3227e0dfb63351fbd31b2c35091f102bd4ba077972bd1c0fb3294bd8d1c3ef4a"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.06700",
+      "type": "paper",
+      "arxiv_id": "2612.06700",
+      "doi": "10.48550/arXiv.2612.06700",
+      "title": "Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06700",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.06700",
+        "https://doi.org/10.48550/arXiv.2612.06700"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.06700",
+      "pdf_url": "https://arxiv.org/pdf/2612.06700v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed paper identifies EasyR1 and VLMEvalKit; no project-specific training or data pipeline or checkpoint verified in author/code search.",
+      "pdf_sha256": "5bf270c88e8b8a39293bf55bcb72ce5c99cd749e30f61c5950d707e72d17a5c3",
+      "figures": [
+        {
+          "file": "assets/blind-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.091,
+            0.086,
+            0.912,
+            0.414
+          ],
+          "size": [
+            1523,
+            788
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06700v1",
+          "png_sha256": "03031ce19f862d3fb98a807df8d83ca35344a4c6d5a388aaf429bef84f6d8ae2"
+        },
+        {
+          "file": "assets/blind-toy.png",
+          "paper_figure": "Table 1",
+          "page": 4,
+          "crop_normalized": [
+            0.516,
+            0.086,
+            0.912,
+            0.303
+          ],
+          "size": [
+            735,
+            521
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06700v1",
+          "png_sha256": "01085934b70fb64e83020f497760f2ec3096a6b5c559189fe6ea2af8747dcad1"
+        },
+        {
+          "file": "assets/blind-results.png",
+          "paper_figure": "Figure 2",
+          "page": 5,
+          "crop_normalized": [
+            0.092,
+            0.087,
+            0.912,
+            0.233
+          ],
+          "size": [
+            1521,
+            350
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06700v1",
+          "png_sha256": "f7cb3625e7884f24cbb27f72c73085d7c2d040714dd267e92d9227c6d0a9218b"
+        },
+        {
+          "file": "assets/blind-priors.png",
+          "paper_figure": "Figure 3 and Table 2",
+          "page": 5,
+          "crop_normalized": [
+            0.092,
+            0.247,
+            0.496,
+            0.693
+          ],
+          "size": [
+            749,
+            1070
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06700v1",
+          "png_sha256": "707504f3c38c61eb5dcd5161e67d6f65bf9146967388fc5fb0377506839c3c6b"
+        },
+        {
+          "file": "assets/blind-repeat.png",
+          "paper_figure": "Figure 5",
+          "page": 7,
+          "crop_normalized": [
+            0.092,
+            0.087,
+            0.911,
+            0.308
+          ],
+          "size": [
+            1519,
+            530
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.06700v1",
+          "png_sha256": "a0f7cde7a80e7d3784bfbf0bc1c42e59be6ffbbe4038f70de6afd4f3b2418713"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.07530",
+      "type": "paper",
+      "arxiv_id": "2612.07530",
+      "doi": "10.48550/arXiv.2612.07530",
+      "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07530",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.07530",
+        "https://doi.org/10.48550/arXiv.2612.07530"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.07530",
+      "pdf_url": "https://arxiv.org/pdf/2612.07530v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed paper states that code and data are planned for public release; no dedicated public repository or checkpoints independently verified.",
+      "pdf_sha256": "054f8f738e0e19032983fa8c0f5ca43f2ac0e3c027849b0133e621c7080d145b",
+      "figures": [
+        {
+          "file": "assets/urban-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.084,
+            0.103,
+            0.924,
+            0.373
+          ],
+          "size": [
+            1558,
+            648
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.07530v1",
+          "png_sha256": "ade01622eee4a33b57acce13efec15884bfda9375970cdccac366e5bb86939c3"
+        },
+        {
+          "file": "assets/urban-results.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.085,
+            0.103,
+            0.914,
+            0.336
+          ],
+          "size": [
+            1537,
+            559
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.07530v1",
+          "png_sha256": "1c25d60eabe2da1a68101d32159ca42af64371c8529a0dba54bd31c97f7b626c"
+        },
+        {
+          "file": "assets/urban-ablations.png",
+          "paper_figure": "Figures 2 and 3",
+          "page": 5,
+          "crop_normalized": [
+            0.519,
+            0.431,
+            0.915,
+            0.806
+          ],
+          "size": [
+            734,
+            900
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.07530v1",
+          "png_sha256": "84091c7847dd6d8ce7f283798bef0f3e2901b6fe51c5812274fe73350dd4b347"
+        },
+        {
+          "file": "assets/urban-transfer.png",
+          "paper_figure": "Figures 4 and 5",
+          "page": 6,
+          "crop_normalized": [
+            0.085,
+            0.102,
+            0.495,
+            0.461
+          ],
+          "size": [
+            760,
+            861
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.07530v1",
+          "png_sha256": "dd22b16d34732f428cd795c15e42c8ded26c3f9b3c6e1cad0989ca8f9f9d4af6"
+        },
+        {
+          "file": "assets/urban-credit.png",
+          "paper_figure": "Table 9",
+          "page": 13,
+          "crop_normalized": [
+            0.086,
+            0.255,
+            0.914,
+            0.384
+          ],
+          "size": [
+            1535,
+            310
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.07530v1",
+          "png_sha256": "d4dfa1339d643786012bdedba8f5b70320be2e3b38f0276a0f9d903b48fe81f9"
+        }
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://arxiv.org/abs/2605.18740",
+    "https://github.com/HindsboNikolaj/two-token-pointing",
+    "https://github.com/QwenLM/Qwen3-VL",
+    "https://github.com/hiyouga/EasyR1",
+    "https://github.com/isabee426/break-the-loop",
+    "https://huggingface.co/docs/trl/en/distillation_trainer",
+    "https://huggingface.co/docs/trl/en/grpo_trainer",
+    "https://huggingface.co/docs/trl/en/sft_trainer",
+    "https://huggingface.co/learn/smol-course/unit3/1",
+    "https://qwen.ai/blog?id=qwen3.5"
+  ],
+  "execution_environment": {
+    "actual": "local macOS fallback, existing authorized SSH",
+    "cloud_schedule": "Cloud task peek confirms paused (disabled), inherited environment, no resolved environments and no previous run",
+    "cloud_migration_thread_access": "Read migration thread 6afaf053-3b64-83ec-9e22-28f2cc04d0a2 and remote AUTOMATION.md. Dedicated automation peek confirms the task remains disabled and no repo-bound execution has been verified.",
+    "cloud_same_day_report_verified": false,
+    "credentials_copied": false
+  },
+  "search_log": [
+    {
+      "date": "2026-12-08",
+      "official_lists": [
+        "https://arxiv.org/list/cs.CV/recent",
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "unique_feed_ids_before_screening": 4245,
+      "queries": [
+        "compact VLM training and post-training in arXiv AI, CL, CV and LG",
+        "visual on-policy self-distillation and crop teacher routing",
+        "visual attention repetition, GRPO ties, and blind RL",
+        "low-cost coordinate alignment and replay SFT",
+        "virtual-tool GRPO, visual process and dynamic allocation",
+        "exact titles, official code, DOI and venue aliases"
+      ],
+      "verification": "Fixed arXiv v1 PDFs and public submission evidence. Cross-checked all directions for IDs, DOI aliases, canonical URLs and normalized titles; searched formal versions as well."
+    },
+    {
+      "candidate": "FMLR",
+      "decision": "Deferred due to topical and methodological proximity to existing CoMT digest."
+    },
+    {
+      "candidate": "AffordHarness / CLEG",
+      "decision": "Fixed VLM or wrapper; prioritized papers that post-train compact VLMs."
+    },
+    {
+      "candidate": "IRIS",
+      "decision": "Mixed image generation and understanding at larger scale; lower fit for compact VLM post-training."
+    }
+  ],
+  "checks": {
+    "original_figure_crops": 20,
+    "primary_pdfs_downloaded": 5,
+    "primary_pdf_physical_pages": 79,
+    "trained_models": false,
+    "dedup": "All directions; generated index validator checks existing and new report manifests.",
+    "pdf": "See assets/QA.md for text, math, original crop hashes, visual rendition and PDF links.",
+    "evidence_caveats": [
+      "The length router selects a view per question, using a mean across rollouts; relations can still lag full-view training at 9B.",
+      "The attention probe measures a proxy for faithful use. Its ranking strength decays under training; order constraints preserve the base reward ranking.",
+      "Coordinate EOS threshold was tuned on PointArena test. Decode latency is H100 serial, distinct from batched throughput.",
+      "Blind RL is trained with no image and evaluated with images restored. Gain retention excludes failing standard-RL runs.",
+      "UrbanAtlas virtual tools are internal operations in the main results. Modality data ablations remove training data, and scores represent benchmark tasks."
+    ]
+  }
+}

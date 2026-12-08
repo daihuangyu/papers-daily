@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-07 | 预训练资源与 MoE 效率 | [Markdown](CCF_Papers/2026-12-07/report.md) · [PDF](CCF_Papers/2026-12-07/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-07 | 跨来源迁移、教师与环境联合蒸馏、扩散轨迹监督 | [Markdown](OPSD/2026-12-07/report.md) · [PDF](OPSD/2026-12-07/report.pdf) | [按月浏览](OPSD/archive/README.md) |
-| [VLM 后训练](VLM/README.md) | 2026-12-07 | 多模态检索过程奖励、无标注视频自蒸馏、证据裁图、图像视图蒸馏与前提核验 | [Markdown](VLM/2026-12-07/report.md) · [PDF](VLM/2026-12-07/report.pdf) | [按月浏览](VLM/archive/README.md) |
+| [VLM 后训练](VLM/README.md) | 2026-12-08 | 长度路由视觉自蒸馏、GRPO 同分探针、快速指点、去图 RL 对照与城市场景过程奖励 | [Markdown](VLM/2026-12-08/report.md) · [PDF](VLM/2026-12-08/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
 
