@@ -10657,6 +10657,548 @@
       ]
     },
     {
+      "id": "arxiv:2612.11322",
+      "type": "paper",
+      "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.11322",
+      "arxiv_id": "2612.11322",
+      "doi": "10.48550/arXiv.2612.11322",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.11322",
+        "https://doi.org/10.48550/arXiv.2612.11322"
+      ],
+      "publication_date_basis": "Official arXiv category announcement, verified against first-version OAI datestamp",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.11322",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.11322&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.11322&metadataPrefix=arXiv": "986cd3f201ade15495a3ed8b3b375b3ad79c6f1dedf24f009449e690be778999",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "c23316274421b016e5f440bad5918486428f8fc87bea4cc4d68f7d7b89d90948"
+      },
+      "publication_evidence_snapshot_sha256": "46299b7c504efb7f8d541c74d36dcc36f38c772e88d73984b251e24a400b2b56",
+      "arxiv_v1_submitted_at_utc": "2026-12-07T15:39:39+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-07T23:39:39+08:00",
+      "submission_history": "From: Mohan Jing [ view email ] [v1] Mon, 7 Dec 2026 15:39:39 UTC (442 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.11322v1",
+      "read_version": "v1",
+      "source_pdf_pages": 12,
+      "source_pdf_sha256": "f5873fe2646109986f796e98732435925918e4d5984d558b615ab23ad270ce8a",
+      "code_status": "Author training scripts and math/code routing variants inspected at a pinned revision; training not rerun",
+      "code_url": "https://github.com/Jmh0527/Not-All-Teachers-Are-Reachable/tree/f665fc8d8f5c44bc98602f045a67167c4fc8fdd3",
+      "figures": [
+        {
+          "file": "assets/reach-fig1.png",
+          "arxiv_id": "2612.11322",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.12,
+            0.091,
+            0.886,
+            0.206
+          ],
+          "sha256": "06a5da382aa3ad8d48b1b12bed55b83804b793fdb4f02fe81983c1c71e9047e0",
+          "source_url": "https://arxiv.org/pdf/2612.11322v1"
+        },
+        {
+          "file": "assets/reach-single.png",
+          "arxiv_id": "2612.11322",
+          "page": 4,
+          "paper_figure": "Figure 2 and Table 1",
+          "crop_box_normalized": [
+            0.506,
+            0.083,
+            0.898,
+            0.561
+          ],
+          "sha256": "981c7ae024a35e3bffb07ab27066c3b9db9e5c18a5592ce08e8a50b8200cf3bf",
+          "source_url": "https://arxiv.org/pdf/2612.11322v1"
+        },
+        {
+          "file": "assets/reach-mix.png",
+          "arxiv_id": "2612.11322",
+          "page": 6,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.116,
+            0.076,
+            0.89,
+            0.336
+          ],
+          "sha256": "c479d8f8086117401491ad123a41e2580c41ca6031255a00212650add38ed8f9",
+          "source_url": "https://arxiv.org/pdf/2612.11322v1"
+        },
+        {
+          "file": "assets/reach-route.png",
+          "arxiv_id": "2612.11322",
+          "page": 8,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.113,
+            0.251,
+            0.496,
+            0.493
+          ],
+          "sha256": "6e5023862f6e7f36b0c8f0845ed95eae23acf8742f106cc4669b8076b1251cc6",
+          "source_url": "https://arxiv.org/pdf/2612.11322v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+      "code_revision": "f665fc8d8f5c44bc98602f045a67167c4fc8fdd3",
+      "code_snapshot_sha256": "d7e34e66bc8acb88b17680562eaccfd409e25f4f7de064d5632b03cdd0b8562e",
+      "folder": "OPSD/2026-12-09",
+      "aliases": [
+        "arxiv:2612.11322",
+        "doi:10.48550/arxiv.2612.11322",
+        "id:arxiv:2612.11322",
+        "title:notallteachersarereachableastatisticalmanifoldviewofonpolicydistillation",
+        "url:https://arxiv.org/abs/2612.11322",
+        "url:https://doi.org/10.48550/arxiv.2612.11322"
+      ]
+    },
+    {
+      "id": "arxiv:2612.09310",
+      "type": "paper",
+      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.09310",
+      "arxiv_id": "2612.09310",
+      "doi": "10.48550/arXiv.2612.09310",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.09310",
+        "https://doi.org/10.48550/arXiv.2612.09310"
+      ],
+      "publication_date_basis": "Official arXiv category announcement, verified against first-version OAI datestamp",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.09310",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.09310&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.09310&metadataPrefix=arXiv": "10f4f12c43eced4026bba6ee62fcbce6d49c361774a82685cdfe8cad56ca5658",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "c23316274421b016e5f440bad5918486428f8fc87bea4cc4d68f7d7b89d90948"
+      },
+      "publication_evidence_snapshot_sha256": "8f902fa49d189718a9ae95af5fcc489d57c01c6788987ac2789982327464f192",
+      "arxiv_v1_submitted_at_utc": "2026-12-06T02:11:37+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-06T10:11:37+08:00",
+      "submission_history": "From: Chengxiang Huang [ view email ] [v1] Sun, 6 Dec 2026 02:11:37 UTC (818 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.09310v1",
+      "read_version": "v1",
+      "source_pdf_pages": 10,
+      "source_pdf_sha256": "8584af0549495d10ca4e47b3dd2536bc672e31458422c7744942495b55b1fb6c",
+      "code_status": "Paper refers to released configurations; prospective GitHub repository returned HTTP 404 and could not be verified",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/ecos-fig2.png",
+          "arxiv_id": "2612.09310",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.11,
+            0.056,
+            0.895,
+            0.254
+          ],
+          "sha256": "e7707b123b03dc2a87330a6a857d576868f89825a3c813579078dcdd535b5630",
+          "source_url": "https://arxiv.org/pdf/2612.09310v1"
+        },
+        {
+          "file": "assets/ecos-fig1.png",
+          "arxiv_id": "2612.09310",
+          "page": 1,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.511,
+            0.263,
+            0.928,
+            0.405
+          ],
+          "sha256": "f5c6b1d2ba65b0f414ad1f5aa179b5bd2178b39c90d6834769795ef352138301",
+          "source_url": "https://arxiv.org/pdf/2612.09310v1"
+        },
+        {
+          "file": "assets/ecos-table1.png",
+          "arxiv_id": "2612.09310",
+          "page": 5,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.164,
+            0.068,
+            0.837,
+            0.366
+          ],
+          "sha256": "b5c15a68f10dea7e0fe9b3d32d67eefd2b2e2b9731e8afff32df62b6a62023ca",
+          "source_url": "https://arxiv.org/pdf/2612.09310v1"
+        },
+        {
+          "file": "assets/ecos-ablation.png",
+          "arxiv_id": "2612.09310",
+          "page": 6,
+          "paper_figure": "Tables 2 and 3",
+          "crop_box_normalized": [
+            0.09,
+            0.066,
+            0.491,
+            0.463
+          ],
+          "sha256": "8838defa3c9e04249d0d0c92a043daf966092ef22a9de7de59eca7dd8426e359",
+          "source_url": "https://arxiv.org/pdf/2612.09310v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+      "unverified_code_candidate": "https://github.com/AMAP-ML/ECOS",
+      "folder": "OPSD/2026-12-09",
+      "aliases": [
+        "arxiv:2612.09310",
+        "doi:10.48550/arxiv.2612.09310",
+        "id:arxiv:2612.09310",
+        "title:ecosexplorationcalibratedonpolicyselfdistillation",
+        "url:https://arxiv.org/abs/2612.09310",
+        "url:https://doi.org/10.48550/arxiv.2612.09310"
+      ]
+    },
+    {
+      "id": "arxiv:2612.08461",
+      "type": "paper",
+      "title": "Causally De-duplicated On-Policy Distillation",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.08461",
+      "arxiv_id": "2612.08461",
+      "doi": "10.48550/arXiv.2612.08461",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.08461",
+        "https://doi.org/10.48550/arXiv.2612.08461"
+      ],
+      "publication_date_basis": "Official arXiv category announcement, verified against first-version OAI datestamp",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.08461",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.08461&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.08461&metadataPrefix=arXiv": "a78d53bbd557ef2d94c3e69184cc912d1cec6722f2ea96320d152ec98b80116a",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "c23316274421b016e5f440bad5918486428f8fc87bea4cc4d68f7d7b89d90948"
+      },
+      "publication_evidence_snapshot_sha256": "0a5b703bfb7b0132787401c4e32054c704225800b1941f336981c172d888ff1a",
+      "arxiv_v1_submitted_at_utc": "2026-12-05T00:56:16+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-05T08:56:16+08:00",
+      "submission_history": "From: Meijia Chen [ view email ] [v1] Sat, 5 Dec 2026 00:56:16 UTC (1,540 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.08461v1",
+      "read_version": "v1",
+      "source_pdf_pages": 23,
+      "source_pdf_sha256": "940cade19a0b65ecdca126d3e8aaf27ba3c6564c692a584aeff5337c94112405",
+      "code_status": "Dedicated code repository unverified; method and solver pseudocode and implementation appendix available",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/cd-fig3.png",
+          "arxiv_id": "2612.08461",
+          "page": 4,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.083,
+            0.062,
+            0.92,
+            0.396
+          ],
+          "sha256": "0037869a8ea2f4edd8fccb4d63ded5719552364a32b7de39576150e23398c5a5",
+          "source_url": "https://arxiv.org/pdf/2612.08461v1"
+        },
+        {
+          "file": "assets/cd-table1.png",
+          "arxiv_id": "2612.08461",
+          "page": 6,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.083,
+            0.063,
+            0.916,
+            0.53
+          ],
+          "sha256": "1db97bba3a6502d830a8ffb9db4d0f670fe027350177eb1c450af608d24ac190",
+          "source_url": "https://arxiv.org/pdf/2612.08461v1"
+        },
+        {
+          "file": "assets/cd-table2.png",
+          "arxiv_id": "2612.08461",
+          "page": 6,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.51,
+            0.556,
+            0.915,
+            0.686
+          ],
+          "sha256": "1e9ac751f9f5aa2df7e3fdea85399a741b78ebed51facc76bbd3561715841739",
+          "source_url": "https://arxiv.org/pdf/2612.08461v1"
+        },
+        {
+          "file": "assets/cd-fig5.png",
+          "arxiv_id": "2612.08461",
+          "page": 7,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.084,
+            0.319,
+            0.496,
+            0.567
+          ],
+          "sha256": "e017d420d4a315559f78ef66b303f2a77d1f6137e1ce83c0da79a675dbe021b0",
+          "source_url": "https://arxiv.org/pdf/2612.08461v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+      "folder": "OPSD/2026-12-09",
+      "aliases": [
+        "arxiv:2612.08461",
+        "doi:10.48550/arxiv.2612.08461",
+        "id:arxiv:2612.08461",
+        "title:causallydeduplicatedonpolicydistillation",
+        "url:https://arxiv.org/abs/2612.08461",
+        "url:https://doi.org/10.48550/arxiv.2612.08461"
+      ]
+    },
+    {
+      "id": "arxiv:2612.10977",
+      "type": "paper",
+      "title": "Hands-on Policy Distillation for Diffusion",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.10977",
+      "arxiv_id": "2612.10977",
+      "doi": "10.48550/arXiv.2612.10977",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.10977",
+        "https://doi.org/10.48550/arXiv.2612.10977"
+      ],
+      "publication_date_basis": "Official arXiv category announcement, verified against first-version OAI datestamp",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.10977",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.10977&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.10977&metadataPrefix=arXiv": "f333edcad64d76119840297e4a10345faffff40bede7b3bf30fb8e4ff69479d5",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "c23316274421b016e5f440bad5918486428f8fc87bea4cc4d68f7d7b89d90948"
+      },
+      "publication_evidence_snapshot_sha256": "0332d40fa3c24cffd141bdfba07ee0137fd4eb5a03fb0b36e765a38c0bcf4d29",
+      "arxiv_v1_submitted_at_utc": "2026-12-07T12:42:04+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-07T20:42:04+08:00",
+      "submission_history": "From: Kuanning Wang [ view email ] [v1] Mon, 7 Dec 2026 12:42:04 UTC (28,424 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.10977v1",
+      "read_version": "v1",
+      "source_pdf_pages": 38,
+      "source_pdf_sha256": "984b3434ca429428bb117c002a8a8100b905985c4fe3bc43dd2e69c00625442e",
+      "code_status": "Author project links to GitHub but repository returned HTTP 404; algorithms and video demonstrations verified",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/hopd-fig2.png",
+          "arxiv_id": "2612.10977",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.11,
+            0.095,
+            0.889,
+            0.287
+          ],
+          "sha256": "4fe1660fe466685c0cec8760e477c4fd57252ad94cb04a2e9680c41d2aecbba6",
+          "source_url": "https://arxiv.org/pdf/2612.10977v1"
+        },
+        {
+          "file": "assets/hopd-fig3.png",
+          "arxiv_id": "2612.10977",
+          "page": 6,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.12,
+            0.078,
+            0.886,
+            0.274
+          ],
+          "sha256": "8c561bfeaf732ff3e6f7ea35f1e7354c03cc6635763f43eed4ca90a1db4e8519",
+          "source_url": "https://arxiv.org/pdf/2612.10977v1"
+        },
+        {
+          "file": "assets/hopd-fig5.png",
+          "arxiv_id": "2612.10977",
+          "page": 10,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.112,
+            0.265,
+            0.89,
+            0.423
+          ],
+          "sha256": "ef3b73f3faa0b16c53f20aad4ecf136a1cfa75464d1bc8f5c957ae94ff9fca84",
+          "source_url": "https://arxiv.org/pdf/2612.10977v1"
+        },
+        {
+          "file": "assets/hopd-fig6.png",
+          "arxiv_id": "2612.10977",
+          "page": 11,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.111,
+            0.103,
+            0.889,
+            0.283
+          ],
+          "sha256": "16d3b78a30fe2657f617fd3092f6c26b5fb1ff0601bb5aad80650569e4b827c3",
+          "source_url": "https://arxiv.org/pdf/2612.10977v1"
+        },
+        {
+          "file": "assets/hopd-table1.png",
+          "arxiv_id": "2612.10977",
+          "page": 8,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.109,
+            0.663,
+            0.895,
+            0.922
+          ],
+          "sha256": "e092f3d9c7241519e2244b151f6ae6f1804e0884600731ad98685e8e96bdf39a",
+          "source_url": "https://arxiv.org/pdf/2612.10977v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+      "author_page_url": "https://sressers.github.io/HOPD/",
+      "author_page_snapshot_sha256": "a5024e9f03f7319fd46f0a22187a8978d6e2e865c57dbb831e74cc3c7e5b0763",
+      "unverified_code_candidate": "https://github.com/SresserS/Hands-on-Policy-Distillation-for-Diffusion",
+      "folder": "OPSD/2026-12-09",
+      "aliases": [
+        "arxiv:2612.10977",
+        "doi:10.48550/arxiv.2612.10977",
+        "id:arxiv:2612.10977",
+        "title:handsonpolicydistillationfordiffusion",
+        "url:https://arxiv.org/abs/2612.10977",
+        "url:https://doi.org/10.48550/arxiv.2612.10977"
+      ]
+    },
+    {
+      "id": "arxiv:2612.09044",
+      "type": "paper",
+      "title": "R-OPSD: Realizable On-Policy Self-Distillation for Diffusion Models",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.09044",
+      "arxiv_id": "2612.09044",
+      "doi": "10.48550/arXiv.2612.09044",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.09044",
+        "https://doi.org/10.48550/arXiv.2612.09044"
+      ],
+      "publication_date_basis": "Official arXiv category announcement, verified against first-version OAI datestamp",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.09044",
+      "listing_category": "cs.CV",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.09044&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.09044&metadataPrefix=arXiv": "c147e3ab4b61f0155601d3fce8d7d4443afb3d0bc84155f448c40189ad2c3f9b",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000": "c11be308e5d9ad61d9baedba5e361017cde187dea4b41aba966607addb620290"
+      },
+      "publication_evidence_snapshot_sha256": "37966f4d1bbfbd1bb04ceb8e15a25551fecd1df17618986c99a92f0b6f281630",
+      "arxiv_v1_submitted_at_utc": "2026-12-05T17:08:23+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-06T01:08:23+08:00",
+      "submission_history": "From: Cheng Wan [ view email ] [v1] Sat, 5 Dec 2026 17:08:23 UTC (23,333 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.09044v1",
+      "read_version": "v1",
+      "source_pdf_pages": 35,
+      "source_pdf_sha256": "fdf6ac5724948be7652a081d004fadefed2f0475376bf1bd59de1138680d87a6",
+      "code_status": "Dedicated implementation unverified; author project, supplement, and public upstream DiffusionOPSD implementation verified",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/ropsd-fig2.png",
+          "arxiv_id": "2612.09044",
+          "page": 2,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.111,
+            0.091,
+            0.891,
+            0.233
+          ],
+          "sha256": "65cd8adf35c4b2208352190b18c586a8c2bc4d62d48da9949ea729b9cccdc440",
+          "source_url": "https://arxiv.org/pdf/2612.09044v1"
+        },
+        {
+          "file": "assets/ropsd-fig5.png",
+          "arxiv_id": "2612.09044",
+          "page": 6,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.111,
+            0.099,
+            0.892,
+            0.233
+          ],
+          "sha256": "ef697351a7811dbc0f82f889887e98d079ec0346dc2f3e45ece7a03179f6a242",
+          "source_url": "https://arxiv.org/pdf/2612.09044v1"
+        },
+        {
+          "file": "assets/ropsd-fig6.png",
+          "arxiv_id": "2612.09044",
+          "page": 7,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.111,
+            0.095,
+            0.892,
+            0.253
+          ],
+          "sha256": "e1b9ebb319dfceb65f30e1fb87b8bd2fdc28074e1288437a0698f472e33125ef",
+          "source_url": "https://arxiv.org/pdf/2612.09044v1"
+        },
+        {
+          "file": "assets/ropsd-ablation.png",
+          "arxiv_id": "2612.09044",
+          "page": 9,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.11,
+            0.088,
+            0.5,
+            0.26
+          ],
+          "sha256": "2594ee3cf1d76f56c0cc1e040c28a11a22ec5fdcbdb6e60d57cea3fe3e5951f4",
+          "source_url": "https://arxiv.org/pdf/2612.09044v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000",
+      "author_page_url": "https://r-opsd.github.io/",
+      "author_page_snapshot_sha256": "6f51dc031421997e1dcd19c21ed53f8beec422b425e9b3c7146c6b1981830f0d",
+      "baseline_code_url": "https://github.com/worldbench/DiffusionOPSD",
+      "base_model_cards": [
+        "https://huggingface.co/stabilityai/stable-diffusion-3.5-medium",
+        "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
+      ],
+      "folder": "OPSD/2026-12-09",
+      "aliases": [
+        "arxiv:2612.09044",
+        "doi:10.48550/arxiv.2612.09044",
+        "id:arxiv:2612.09044",
+        "title:ropsdrealizableonpolicyselfdistillationfordiffusionmodels",
+        "url:https://arxiv.org/abs/2612.09044",
+        "url:https://doi.org/10.48550/arxiv.2612.09044"
+      ]
+    },
+    {
       "id": "arxiv:2612.07748",
       "type": "paper",
       "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts",
@@ -40577,6 +41119,36 @@
     "id:vllm-release:0.33.0": "VLM/2026-11-16",
     "title:vllmv0330release": "VLM/2026-11-16",
     "url:https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "VLM/2026-11-16",
+    "arxiv:2612.11322": "OPSD/2026-12-09",
+    "doi:10.48550/arxiv.2612.11322": "OPSD/2026-12-09",
+    "id:arxiv:2612.11322": "OPSD/2026-12-09",
+    "title:notallteachersarereachableastatisticalmanifoldviewofonpolicydistillation": "OPSD/2026-12-09",
+    "url:https://arxiv.org/abs/2612.11322": "OPSD/2026-12-09",
+    "url:https://doi.org/10.48550/arxiv.2612.11322": "OPSD/2026-12-09",
+    "arxiv:2612.09310": "OPSD/2026-12-09",
+    "doi:10.48550/arxiv.2612.09310": "OPSD/2026-12-09",
+    "id:arxiv:2612.09310": "OPSD/2026-12-09",
+    "title:ecosexplorationcalibratedonpolicyselfdistillation": "OPSD/2026-12-09",
+    "url:https://arxiv.org/abs/2612.09310": "OPSD/2026-12-09",
+    "url:https://doi.org/10.48550/arxiv.2612.09310": "OPSD/2026-12-09",
+    "arxiv:2612.08461": "OPSD/2026-12-09",
+    "doi:10.48550/arxiv.2612.08461": "OPSD/2026-12-09",
+    "id:arxiv:2612.08461": "OPSD/2026-12-09",
+    "title:causallydeduplicatedonpolicydistillation": "OPSD/2026-12-09",
+    "url:https://arxiv.org/abs/2612.08461": "OPSD/2026-12-09",
+    "url:https://doi.org/10.48550/arxiv.2612.08461": "OPSD/2026-12-09",
+    "arxiv:2612.10977": "OPSD/2026-12-09",
+    "doi:10.48550/arxiv.2612.10977": "OPSD/2026-12-09",
+    "id:arxiv:2612.10977": "OPSD/2026-12-09",
+    "title:handsonpolicydistillationfordiffusion": "OPSD/2026-12-09",
+    "url:https://arxiv.org/abs/2612.10977": "OPSD/2026-12-09",
+    "url:https://doi.org/10.48550/arxiv.2612.10977": "OPSD/2026-12-09",
+    "arxiv:2612.09044": "OPSD/2026-12-09",
+    "doi:10.48550/arxiv.2612.09044": "OPSD/2026-12-09",
+    "id:arxiv:2612.09044": "OPSD/2026-12-09",
+    "title:ropsdrealizableonpolicyselfdistillationfordiffusionmodels": "OPSD/2026-12-09",
+    "url:https://arxiv.org/abs/2612.09044": "OPSD/2026-12-09",
+    "url:https://doi.org/10.48550/arxiv.2612.09044": "OPSD/2026-12-09",
     "arxiv:2612.07748": "OPSD/2026-12-08",
     "doi:10.48550/arxiv.2612.07748": "OPSD/2026-12-08",
     "id:arxiv:2612.07748": "OPSD/2026-12-08",
