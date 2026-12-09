@@ -2,6 +2,556 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.10933",
+      "type": "paper",
+      "arxiv_id": "2612.10933",
+      "doi": "10.48550/arXiv.2612.10933",
+      "title": "Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10933",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.10933",
+        "https://doi.org/10.48550/arXiv.2612.10933"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.10933",
+      "pdf_url": "https://arxiv.org/pdf/2612.10933v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/ECNU-RAIL/TROVE",
+      "project_url": null,
+      "code_verification": "Author README c44507f2eee85db1514f8ace6068bb533905e0ea and repository tree verified. Public training entry, Router, evidence injection, virtual update and tests. No trained adapter or independent author blog verified.",
+      "pdf_sha256": "534894232bc6a49d46a0bc5ce3bb61a66759024f2e7ce36122a56db8b030443e",
+      "figures": [
+        {
+          "file": "assets/trove-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.089,
+            0.088,
+            0.912,
+            0.347
+          ],
+          "size": [
+            1527,
+            622
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10933v1",
+          "png_sha256": "1edab454669f827fb1bcac6756bc8aad30799ca550d5fa670aca4937d275e154"
+        },
+        {
+          "file": "assets/trove-results.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.089,
+            0.087,
+            0.917,
+            0.571
+          ],
+          "size": [
+            1536,
+            1161
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10933v1",
+          "png_sha256": "67c107ab49b575778f1769933a582e8612766e36ce5267737e5947d299288d70"
+        },
+        {
+          "file": "assets/trove-ablate.png",
+          "paper_figure": "Tables 2 and 3",
+          "page": 8,
+          "crop_normalized": [
+            0.089,
+            0.086,
+            0.917,
+            0.556
+          ],
+          "size": [
+            1536,
+            1128
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10933v1",
+          "png_sha256": "eac712a5fd66e1a5087e7ae74fd58c42f2669354800b6cadd1d980396b2f2214"
+        },
+        {
+          "file": "assets/trove-router.png",
+          "paper_figure": "Figure 3",
+          "page": 8,
+          "crop_normalized": [
+            0.512,
+            0.574,
+            0.913,
+            0.755
+          ],
+          "size": [
+            744,
+            434
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10933v1",
+          "png_sha256": "90a19b4e3793c7fb9b866711d00d27ca398030d5917b0988ba11be273fcc55bd"
+        }
+      ],
+      "checked_code_blobs": {
+        "verl/trainer/config/trove.yaml": "f105d9c7bb5c7f70e10524ab980f0d8a0ee8b299",
+        "verl/workers/actor/dp_actor.py": "d61ec27b0a94038ef66c2af53d12e9efd4ceb6cc",
+        "verl/models/vision_router.py": "ce890af621638ea601b3b7790063065c337be6ae"
+      },
+      "folder": "VLM/2026-12-09",
+      "aliases": [
+        "arxiv:2612.10933",
+        "doi:10.48550/arxiv.2612.10933",
+        "id:arxiv:2612.10933",
+        "title:metalearningfortokenlevelvisualevidenceselectioninonpolicyselfdistillation",
+        "url:https://arxiv.org/abs/2612.10933",
+        "url:https://doi.org/10.48550/arxiv.2612.10933"
+      ]
+    },
+    {
+      "id": "arxiv:2612.11333",
+      "type": "paper",
+      "arxiv_id": "2612.11333",
+      "doi": "10.48550/arXiv.2612.11333",
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11333",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.11333",
+        "https://doi.org/10.48550/arXiv.2612.11333"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.11333",
+      "pdf_url": "https://arxiv.org/pdf/2612.11333v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/Alexios-hub/StreamAPD",
+      "project_url": "https://alexios-hub.github.io/StreamAPD-Page/",
+      "code_verification": "Author README 7c5292fad9d41dab53454b61e1edf63d4dd87141 and training config/losses paths verified. Authors link 4B, 8B and 9B on Hugging Face and publish a training guide. README describes a prior code release; GitHub public repository metadata gives 2026-12-02. No earlier full paper identified.",
+      "pdf_sha256": "43a304579f527610ec69875aed904e23a8bd6c9ef74f6caa967c5f2685fbb654",
+      "figures": [
+        {
+          "file": "assets/stream-method.png",
+          "paper_figure": "Figure 3",
+          "page": 4,
+          "crop_normalized": [
+            0.109,
+            0.098,
+            0.894,
+            0.579
+          ],
+          "size": [
+            1456,
+            1155
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.11333v1",
+          "png_sha256": "34bd3f7a6c7dc282f08040c0ec587f1c089a2253e9379f2a724d39384b703e81"
+        },
+        {
+          "file": "assets/stream-results.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.109,
+            0.274,
+            0.894,
+            0.671
+          ],
+          "size": [
+            1456,
+            952
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.11333v1",
+          "png_sha256": "32881f54e433f49791113e9265ed5f7100d3ba5ee71ba16e9f5a12d6cb18d44e"
+        },
+        {
+          "file": "assets/stream-ablate.png",
+          "paper_figure": "Table 4",
+          "page": 8,
+          "crop_normalized": [
+            0.509,
+            0.098,
+            0.896,
+            0.271
+          ],
+          "size": [
+            718,
+            415
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.11333v1",
+          "png_sha256": "23dadc41e3fc0cf367adc6fddac267e072db0005941f6642c935a8aceda620f6"
+        },
+        {
+          "file": "assets/stream-speed.png",
+          "paper_figure": "Tables 6 and 7",
+          "page": 10,
+          "crop_normalized": [
+            0.509,
+            0.132,
+            0.898,
+            0.349
+          ],
+          "size": [
+            722,
+            521
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.11333v1",
+          "png_sha256": "36568092b91d6a83c1575112d80e8305ac743e69648c82295ed7a9df8084fd3a"
+        }
+      ],
+      "verified_checkpoint_urls": [
+        "https://huggingface.co/Alexislhb/StreamAPD-4B",
+        "https://huggingface.co/Alexislhb/StreamAPD-8B",
+        "https://huggingface.co/Alexislhb/StreamAPD-9B"
+      ],
+      "huggingface_release_revisions": {
+        "Alexislhb/StreamAPD-4B": "4fb83347ce5b393b9fd6184ceab3a4fdc4242646",
+        "Alexislhb/StreamAPD-8B": "c4c5368bdeaaa8d3b908eb14fdac136125e2d797",
+        "Alexislhb/StreamAPD-9B": "6f521b0b509b365032da679e037849192a27c4bd"
+      },
+      "checked_code_blobs": {
+        "streamapd/training/losses.py": "b13ee62dfb8947479682ce09a844819a6989308b",
+        "streamapd/training/configs/qwen3.5-9b.yaml": "f6bc8b22169cb5eda2e4ef0e20c5b2c3c884ee0e"
+      },
+      "folder": "VLM/2026-12-09",
+      "aliases": [
+        "arxiv:2612.11333",
+        "doi:10.48550/arxiv.2612.11333",
+        "id:arxiv:2612.11333",
+        "title:streamapdselfimprovingofflinevideollmsforonlineinteractionviaagenticpolicydistillation",
+        "url:https://arxiv.org/abs/2612.11333",
+        "url:https://doi.org/10.48550/arxiv.2612.11333"
+      ]
+    },
+    {
+      "id": "arxiv:2612.08398",
+      "type": "paper",
+      "arxiv_id": "2612.08398",
+      "doi": "10.48550/arXiv.2612.08398",
+      "title": "Small Vision-Language Models See More Than They Say: Label-Free Self-Teaching from Their Own Attention",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.08398",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.08398",
+        "https://doi.org/10.48550/arXiv.2612.08398"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.08398",
+      "pdf_url": "https://arxiv.org/pdf/2612.08398v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Checked fixed paper, exact title and author searches. No method-specific repository or vector checkpoint verified.",
+      "pdf_sha256": "39e054cb060996748f5e5bdf6f1c3a42929a911d25bd549dd41923a25f3b5614",
+      "figures": [
+        {
+          "file": "assets/slot-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.092,
+            0.098,
+            0.912,
+            0.361
+          ],
+          "size": [
+            1521,
+            631
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.08398v1",
+          "png_sha256": "7faa81d092f2f82fb0f9422d5635fed0bb770753a6a25c37f9b8bf0d056fccb1"
+        },
+        {
+          "file": "assets/slot-results.png",
+          "paper_figure": "Table 1",
+          "page": 4,
+          "crop_normalized": [
+            0.088,
+            0.087,
+            0.915,
+            0.337
+          ],
+          "size": [
+            1534,
+            600
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.08398v1",
+          "png_sha256": "bcd21bac01fef7de6e56694b08a01495a9859c082d12f07bbcc9611ac5088490"
+        },
+        {
+          "file": "assets/slot-transfer.png",
+          "paper_figure": "Table 2",
+          "page": 5,
+          "crop_normalized": [
+            0.088,
+            0.255,
+            0.925,
+            0.595
+          ],
+          "size": [
+            1553,
+            816
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.08398v1",
+          "png_sha256": "1ea797fee483f74d10a4b90f75ec6fe73416a45adae81709220ce5ecd23e81cf"
+        },
+        {
+          "file": "assets/slot-cost.png",
+          "paper_figure": "Table 3",
+          "page": 6,
+          "crop_normalized": [
+            0.092,
+            0.086,
+            0.912,
+            0.235
+          ],
+          "size": [
+            1521,
+            358
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.08398v1",
+          "png_sha256": "1fe8dcb749c6a45c088daf2670ffdabb1f918d511938ca8412650fcb28529b2d"
+        },
+        {
+          "file": "assets/slot-distance.png",
+          "paper_figure": "Figure 4",
+          "page": 7,
+          "crop_normalized": [
+            0.089,
+            0.096,
+            0.915,
+            0.322
+          ],
+          "size": [
+            1532,
+            543
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.08398v1",
+          "png_sha256": "ca613e49124799b2bc62bd6c09a7dc2e1598e2ca2d07d260fcafdbe3661608f6"
+        }
+      ],
+      "folder": "VLM/2026-12-09",
+      "aliases": [
+        "arxiv:2612.08398",
+        "doi:10.48550/arxiv.2612.08398",
+        "id:arxiv:2612.08398",
+        "title:smallvisionlanguagemodelsseemorethantheysaylabelfreeselfteachingfromtheirownattention",
+        "url:https://arxiv.org/abs/2612.08398",
+        "url:https://doi.org/10.48550/arxiv.2612.08398"
+      ]
+    },
+    {
+      "id": "arxiv:2612.03246",
+      "type": "paper",
+      "arxiv_id": "2612.03246",
+      "doi": "10.48550/arXiv.2612.03246",
+      "title": "Calibrating Answer Preferences with Evidence-Aware Rewards in Video Retrieval-Augmented Generation",
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03246",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.03246",
+        "https://doi.org/10.48550/arXiv.2612.03246"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.03246",
+      "pdf_url": "https://arxiv.org/pdf/2612.03246v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Checked fixed paper, exact title and author code/project searches. No method-specific RL repo or adapters verified. Appendix gives benchmark, judge prompts and training details.",
+      "pdf_sha256": "b5b64fcd0b1aaf3899bbe6e654d2fa45001caea21ecbcd5e3732f851ed395772",
+      "figures": [
+        {
+          "file": "assets/anchor-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.171,
+            0.086,
+            0.829,
+            0.365
+          ],
+          "size": [
+            1221,
+            670
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.03246v1",
+          "png_sha256": "523b033b9ac9cbc9db719efc3858327804f4ff337890c60963049f96a49b4041"
+        },
+        {
+          "file": "assets/anchor-results.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.171,
+            0.097,
+            0.827,
+            0.407
+          ],
+          "size": [
+            1217,
+            744
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.03246v1",
+          "png_sha256": "60c9382c99183e7cd4d476a8575983f7d00467ac24659f6331c874582f6f93e2"
+        },
+        {
+          "file": "assets/anchor-attention.png",
+          "paper_figure": "Figure 4",
+          "page": 8,
+          "crop_normalized": [
+            0.171,
+            0.09,
+            0.828,
+            0.361
+          ],
+          "size": [
+            1219,
+            650
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.03246v1",
+          "png_sha256": "a394cd013eac2de41f00932c8e539eae2673b03fe8a0df41c575995e8c3fc963"
+        },
+        {
+          "file": "assets/anchor-rewards.png",
+          "paper_figure": "Table 3",
+          "page": 9,
+          "crop_normalized": [
+            0.531,
+            0.115,
+            0.83,
+            0.282
+          ],
+          "size": [
+            555,
+            401
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.03246v1",
+          "png_sha256": "d6ac8bc47ba3f51a46b50267c1afe55e320bd3cac794d65ff976b15f7dd642c2"
+        }
+      ],
+      "arxiv_metadata_title": "Calibrating Answer Preferences with Evidence-Aware Rewardsin Video Retrieval-Augmented Generation",
+      "folder": "VLM/2026-12-09",
+      "aliases": [
+        "arxiv:2612.03246",
+        "doi:10.48550/arxiv.2612.03246",
+        "id:arxiv:2612.03246",
+        "title:calibratinganswerpreferenceswithevidenceawarerewardsinvideoretrievalaugmentedgeneration",
+        "url:https://arxiv.org/abs/2612.03246",
+        "url:https://doi.org/10.48550/arxiv.2612.03246"
+      ]
+    },
+    {
+      "id": "arxiv:2612.11154",
+      "type": "paper",
+      "arxiv_id": "2612.11154",
+      "doi": "10.48550/arXiv.2612.11154",
+      "title": "Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11154",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.11154",
+        "https://doi.org/10.48550/arXiv.2612.11154"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.11154",
+      "pdf_url": "https://arxiv.org/pdf/2612.11154v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "code_url": "https://github.com/VoyageWang/SAGE",
+      "project_url": "https://github.com/VoyageWang/SAGE",
+      "code_verification": "Author README 6bc366d6842cfe0d9f29c49acb476dc13db20970 and skill creation/inference tree verified. Publishes SAGE-SFT-8K, 4B/9B weights and skill artifacts. Training and judge-data reproduction still requires upstream data and models. AAAI 2027 acceptance indicated; no earlier public full paper found.",
+      "pdf_sha256": "ac6178824fcb789b93cfdfa689acf37dd0b6063b9ada0fb506f36147cecccf8c",
+      "figures": [
+        {
+          "file": "assets/sage-method.png",
+          "paper_figure": "Figure 2",
+          "page": 2,
+          "crop_normalized": [
+            0.085,
+            0.065,
+            0.92,
+            0.382
+          ],
+          "size": [
+            1549,
+            761
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.11154v1",
+          "png_sha256": "b55af7907dd277f291f17640a2e25008594b60056d8b2448522694c4f346e678"
+        },
+        {
+          "file": "assets/sage-results.png",
+          "paper_figure": "Table 1",
+          "page": 4,
+          "crop_normalized": [
+            0.084,
+            0.066,
+            0.923,
+            0.494
+          ],
+          "size": [
+            1556,
+            1028
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.11154v1",
+          "png_sha256": "e4f94f670e515fb211b97dfa765d1c103a49cb5bbf8aeddd3b6c5b4e3df92b11"
+        },
+        {
+          "file": "assets/sage-factorial.png",
+          "paper_figure": "Table 3",
+          "page": 6,
+          "crop_normalized": [
+            0.082,
+            0.068,
+            0.481,
+            0.2
+          ],
+          "size": [
+            740,
+            317
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.11154v1",
+          "png_sha256": "d35451c736d9394e04ce508df12685cfe2c317e360395bda198cffaf8fa0161a"
+        },
+        {
+          "file": "assets/sage-refine.png",
+          "paper_figure": "Figure 4 and Table 4",
+          "page": 6,
+          "crop_normalized": [
+            0.519,
+            0.066,
+            0.921,
+            0.505
+          ],
+          "size": [
+            745,
+            1054
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.11154v1",
+          "png_sha256": "10b0e0a0b744f3f608d70fc93b63a30023c7c9980894fb883e96a0b1d7743baf"
+        }
+      ],
+      "verified_checkpoint_urls": [
+        "https://huggingface.co/yujl24/SAGE-4B",
+        "https://huggingface.co/yujl24/SAGE-9B"
+      ],
+      "verified_training_data": "https://huggingface.co/datasets/yujl24/SAGE-SFT-8K",
+      "huggingface_release_revisions": {
+        "yujl24/SAGE-4B": "ed6371f072e376fb6d1b1ee11b16a82bb649ff66",
+        "yujl24/SAGE-9B": "b5c45b842064123f7fb6639cc4f75e0505d478ef",
+        "yujl24/SAGE-SFT-8K": "7f7d7c321271581c213e2ae5c1ea161d1660b13a"
+      },
+      "checked_code_blobs": {
+        "sage/skill_creation/rollout_refiner.py": "bb7335653a65bd65b41113002d4b9e933aad2555"
+      },
+      "folder": "VLM/2026-12-09",
+      "aliases": [
+        "arxiv:2612.11154",
+        "doi:10.48550/arxiv.2612.11154",
+        "id:arxiv:2612.11154",
+        "title:skillroutedagenticdelegationfortoolintegratedvisualreasoning",
+        "url:https://arxiv.org/abs/2612.11154",
+        "url:https://doi.org/10.48550/arxiv.2612.11154"
+      ]
+    },
+    {
       "id": "arxiv:2612.07441",
       "type": "paper",
       "arxiv_id": "2612.07441",
@@ -39360,6 +39910,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.10933": "VLM/2026-12-09",
+    "doi:10.48550/arxiv.2612.10933": "VLM/2026-12-09",
+    "id:arxiv:2612.10933": "VLM/2026-12-09",
+    "title:metalearningfortokenlevelvisualevidenceselectioninonpolicyselfdistillation": "VLM/2026-12-09",
+    "url:https://arxiv.org/abs/2612.10933": "VLM/2026-12-09",
+    "url:https://doi.org/10.48550/arxiv.2612.10933": "VLM/2026-12-09",
+    "arxiv:2612.11333": "VLM/2026-12-09",
+    "doi:10.48550/arxiv.2612.11333": "VLM/2026-12-09",
+    "id:arxiv:2612.11333": "VLM/2026-12-09",
+    "title:streamapdselfimprovingofflinevideollmsforonlineinteractionviaagenticpolicydistillation": "VLM/2026-12-09",
+    "url:https://arxiv.org/abs/2612.11333": "VLM/2026-12-09",
+    "url:https://doi.org/10.48550/arxiv.2612.11333": "VLM/2026-12-09",
+    "arxiv:2612.08398": "VLM/2026-12-09",
+    "doi:10.48550/arxiv.2612.08398": "VLM/2026-12-09",
+    "id:arxiv:2612.08398": "VLM/2026-12-09",
+    "title:smallvisionlanguagemodelsseemorethantheysaylabelfreeselfteachingfromtheirownattention": "VLM/2026-12-09",
+    "url:https://arxiv.org/abs/2612.08398": "VLM/2026-12-09",
+    "url:https://doi.org/10.48550/arxiv.2612.08398": "VLM/2026-12-09",
+    "arxiv:2612.03246": "VLM/2026-12-09",
+    "doi:10.48550/arxiv.2612.03246": "VLM/2026-12-09",
+    "id:arxiv:2612.03246": "VLM/2026-12-09",
+    "title:calibratinganswerpreferenceswithevidenceawarerewardsinvideoretrievalaugmentedgeneration": "VLM/2026-12-09",
+    "url:https://arxiv.org/abs/2612.03246": "VLM/2026-12-09",
+    "url:https://doi.org/10.48550/arxiv.2612.03246": "VLM/2026-12-09",
+    "arxiv:2612.11154": "VLM/2026-12-09",
+    "doi:10.48550/arxiv.2612.11154": "VLM/2026-12-09",
+    "id:arxiv:2612.11154": "VLM/2026-12-09",
+    "title:skillroutedagenticdelegationfortoolintegratedvisualreasoning": "VLM/2026-12-09",
+    "url:https://arxiv.org/abs/2612.11154": "VLM/2026-12-09",
+    "url:https://doi.org/10.48550/arxiv.2612.11154": "VLM/2026-12-09",
     "arxiv:2612.07441": "VLM/2026-12-08",
     "doi:10.48550/arxiv.2612.07441": "VLM/2026-12-08",
     "id:arxiv:2612.07441": "VLM/2026-12-08",

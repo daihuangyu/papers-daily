@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-08 | 多轮智能体训练与工具评测 | [Markdown](CCF_Papers/2026-12-08/report.md) · [PDF](CCF_Papers/2026-12-08/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-08 | 低成本在线蒸馏、动作纠偏与分步教师监督 | [Markdown](OPSD/2026-12-08/report.md) · [PDF](OPSD/2026-12-08/report.pdf) | [按月浏览](OPSD/archive/README.md) |
-| [VLM 后训练](VLM/README.md) | 2026-12-08 | 长度路由视觉自蒸馏、GRPO 同分探针、快速指点、去图 RL 对照与城市场景过程奖励 | [Markdown](VLM/2026-12-08/report.md) · [PDF](VLM/2026-12-08/report.pdf) | [按月浏览](VLM/archive/README.md) |
+| [VLM 后训练](VLM/README.md) | 2026-12-09 | 视觉证据元学习、流式视频蒸馏、空间自教学、视频检索奖励与工具委派 | [Markdown](VLM/2026-12-09/report.md) · [PDF](VLM/2026-12-09/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
 
