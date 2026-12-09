@@ -1,0 +1,155 @@
+{
+  "hub": {
+    "notes": "Reviewed GPT-NeoX configuration for both model sizes, standard corpus configuration, and resume constraints. The original experiments used fixed sample order and a separate perturbation workflow.",
+    "experiments_executed": false,
+    "repository": "https://github.com/allegro-lab/hubble",
+    "commit": "f9abf4b7cf75eef99053f9325a94ca1d20628d74",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "037252cac73e4693c7c4b8573fa2f0309106326a73fa6ca7b7ca4fb21554b41e",
+        "source_url": "https://raw.githubusercontent.com/allegro-lab/hubble/f9abf4b7cf75eef99053f9325a94ca1d20628d74/README.md"
+      },
+      {
+        "path": "configs/hubble_1b/src_config.yml",
+        "sha256": "166c25591d77a35887858de35affca06d1dab3b4e15e77896932315e77176f8d",
+        "source_url": "https://raw.githubusercontent.com/allegro-lab/hubble/f9abf4b7cf75eef99053f9325a94ca1d20628d74/configs/hubble_1b/src_config.yml"
+      },
+      {
+        "path": "configs/hubble_8b/src_config.yml",
+        "sha256": "b84a35aac540c443831b4a66186cabb9fea282260b51b5358eb3795d4f18f554",
+        "source_url": "https://raw.githubusercontent.com/allegro-lab/hubble/f9abf4b7cf75eef99053f9325a94ca1d20628d74/configs/hubble_8b/src_config.yml"
+      },
+      {
+        "path": "configs/hubble_1b/local_setup-100b_toks-standard.yml",
+        "sha256": "7efbd178ea95dff4ea8fdd586d3fb32ec231b5aebae327ae07e7633be8a92600",
+        "source_url": "https://raw.githubusercontent.com/allegro-lab/hubble/f9abf4b7cf75eef99053f9325a94ca1d20628d74/configs/hubble_1b/local_setup-100b_toks-standard.yml"
+      },
+      {
+        "path": "docs/resume-training.md",
+        "sha256": "dff55284af39ce52375096a0381af3e9c1cac1e61df1bef7c449381cf67a13fe",
+        "source_url": "https://raw.githubusercontent.com/allegro-lab/hubble/f9abf4b7cf75eef99053f9325a94ca1d20628d74/docs/resume-training.md"
+      }
+    ]
+  },
+  "dna": {
+    "notes": "Reviewed the shared Gaussian projection, probe generator, inference entry point and extracted representation. Classification and routing downstream can still require training.",
+    "experiments_executed": false,
+    "repository": "https://github.com/Xtra-Computing/LLM-DNA",
+    "commit": "86379596c221d696b0e182ababdb7e6ccf71b435",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "8e4d44b5a1e076afce8829076de15459102e47636f85c0b45165deffe6e477b4",
+        "source_url": "https://raw.githubusercontent.com/Xtra-Computing/LLM-DNA/86379596c221d696b0e182ababdb7e6ccf71b435/README.md"
+      },
+      {
+        "path": "src/llm_dna/core/extraction.py",
+        "sha256": "6850edece2b8e0406cd51c0b4a8f8f6c11a3126041005ffa53923d4708efeac0",
+        "source_url": "https://raw.githubusercontent.com/Xtra-Computing/LLM-DNA/86379596c221d696b0e182ababdb7e6ccf71b435/src/llm_dna/core/extraction.py"
+      },
+      {
+        "path": "src/llm_dna/dna/TextDNAExtractor.py",
+        "sha256": "23441ed864c7f98d35fe877f589ecfd60fedb861b52dd35c14bfd1714b6ea81b",
+        "source_url": "https://raw.githubusercontent.com/Xtra-Computing/LLM-DNA/86379596c221d696b0e182ababdb7e6ccf71b435/src/llm_dna/dna/TextDNAExtractor.py"
+      },
+      {
+        "path": "src/llm_dna/data/ProbeGenerator.py",
+        "sha256": "7e27893fc8356bafc4f9a4efcfce326d84eed075df4c9e771d69e7865bf67d62",
+        "source_url": "https://raw.githubusercontent.com/Xtra-Computing/LLM-DNA/86379596c221d696b0e182ababdb7e6ccf71b435/src/llm_dna/data/ProbeGenerator.py"
+      }
+    ]
+  },
+  "fresh": {
+    "notes": "Reviewed public related codebase named by the author for stage sequencing, centroid collection, and linear probes. The author notes that the paper-specific usage is only partially documented.",
+    "experiments_executed": false,
+    "repository": "https://github.com/krasheninnikov/internalization",
+    "commit": "bd9861678ef327a76db97084a112e44466951601",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "2028329e415ffc59ee1f4b212ab536e20b00ce5798eea0754328d678149b4941",
+        "source_url": "https://raw.githubusercontent.com/krasheninnikov/internalization/bd9861678ef327a76db97084a112e44466951601/README.md"
+      },
+      {
+        "path": "centroid_collection_script.py",
+        "sha256": "3a98d8abc6253f20b1154fb0169476764bae314e20d0612b3c7f9db61296649d",
+        "source_url": "https://raw.githubusercontent.com/krasheninnikov/internalization/bd9861678ef327a76db97084a112e44466951601/centroid_collection_script.py"
+      },
+      {
+        "path": "utils/linear_probes.py",
+        "sha256": "dcfc19950109a5d0a04f98132623c9c3d1f3a82c7b9233690ce7126295f93ded",
+        "source_url": "https://raw.githubusercontent.com/krasheninnikov/internalization/bd9861678ef327a76db97084a112e44466951601/utils/linear_probes.py"
+      },
+      {
+        "path": "src/experiment_pipeline.py",
+        "sha256": "14e1d0856d580e3cc59f140bbb97ee1c6296a92a7d4e382851f5d639c7f7203d",
+        "source_url": "https://raw.githubusercontent.com/krasheninnikov/internalization/bd9861678ef327a76db97084a112e44466951601/src/experiment_pipeline.py"
+      },
+      {
+        "path": "configs/current_experiment_fresh_in_memory.yaml",
+        "sha256": "13779cc7d9de87231a57eb73fa1c07c8011a1db1f599f0c52d43bf3341b19f8d",
+        "source_url": "https://raw.githubusercontent.com/krasheninnikov/internalization/bd9861678ef327a76db97084a112e44466951601/configs/current_experiment_fresh_in_memory.yaml"
+      }
+    ]
+  },
+  "fic": {
+    "notes": "Read the main data pipeline, hierarchical document creation, blind QA annotation, and split documentation. The author also links a separate training repository.",
+    "experiments_executed": false,
+    "repository": "https://github.com/jwkirchenbauer/fictionalqa",
+    "commit": "0e5ed8d7d57486bf802e2d7f9c439f3e889efc5b",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "7d0c509468bf668669911ed17d4dfbe2b662fdaf6a016d6476ecd8c066725b9c",
+        "source_url": "https://raw.githubusercontent.com/jwkirchenbauer/fictionalqa/0e5ed8d7d57486bf802e2d7f9c439f3e889efc5b/README.md"
+      },
+      {
+        "path": "pipeline/main.py",
+        "sha256": "57fa23874b3be4113dbe3686c9befadb87f6c8dfcf0a6792c4a941398acb9a3e",
+        "source_url": "https://raw.githubusercontent.com/jwkirchenbauer/fictionalqa/0e5ed8d7d57486bf802e2d7f9c439f3e889efc5b/pipeline/main.py"
+      },
+      {
+        "path": "pipeline/steps/steps_1_3_create_documents_pipeline.py",
+        "sha256": "9f3b779625131fc7b59ec44effbf132664d98b5ec47138d41b49b5879d750f45",
+        "source_url": "https://raw.githubusercontent.com/jwkirchenbauer/fictionalqa/0e5ed8d7d57486bf802e2d7f9c439f3e889efc5b/pipeline/steps/steps_1_3_create_documents_pipeline.py"
+      },
+      {
+        "path": "pipeline/steps/steps_5_6_blind_qa_pipeline.py",
+        "sha256": "91880e28df318d9fb68a6e3d16172b149fb6ecbd042b96794f6cc5526ec914fe",
+        "source_url": "https://raw.githubusercontent.com/jwkirchenbauer/fictionalqa/0e5ed8d7d57486bf802e2d7f9c439f3e889efc5b/pipeline/steps/steps_5_6_blind_qa_pipeline.py"
+      },
+      {
+        "path": "ds_readmes/training_splits.md",
+        "sha256": "9d8d931ce713200773d2e86e7a63353bed4acca4dd476767f30d69e5ddc51ad7",
+        "source_url": "https://raw.githubusercontent.com/jwkirchenbauer/fictionalqa/0e5ed8d7d57486bf802e2d7f9c439f3e889efc5b/ds_readmes/training_splits.md"
+      }
+    ],
+    "additional_implementation": {
+      "repository": "https://github.com/jwkirchenbauer/lit-gpt-dev-fiction",
+      "commit": "a9e3bf38b5eadd48a567df11c75f856740f0273e",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "ab42cddc1d0d613b497398358ed4d4aaeac44fc9f9e9d3f199832955f67afc98",
+          "source_url": "https://raw.githubusercontent.com/jwkirchenbauer/lit-gpt-dev-fiction/a9e3bf38b5eadd48a567df11c75f856740f0273e/README.md"
+        },
+        {
+          "path": "launch_configs/fiction/launch_ft_runs.py",
+          "sha256": "0b150528996ed31eaa13e7510706317c833931b9f587309389ca860be3b6ae47",
+          "source_url": "https://raw.githubusercontent.com/jwkirchenbauer/lit-gpt-dev-fiction/a9e3bf38b5eadd48a567df11c75f856740f0273e/launch_configs/fiction/launch_ft_runs.py"
+        },
+        {
+          "path": "launch_configs/fiction/data_configs/train_val_splits_5pct/tuolumne_doc_split_train_val.json",
+          "sha256": "881ed059437525b2a1732187ce833c25d45f555b6e3b3d426f6db32512bc61f2",
+          "source_url": "https://raw.githubusercontent.com/jwkirchenbauer/lit-gpt-dev-fiction/a9e3bf38b5eadd48a567df11c75f856740f0273e/launch_configs/fiction/data_configs/train_val_splits_5pct/tuolumne_doc_split_train_val.json"
+        }
+      ],
+      "notes": "Read launcher and 5% document-split schedule. Fiction starts at step 50. Cluster dataset paths require local adaptation."
+    }
+  },
+  "comp": {
+    "notes": "No dedicated implementation release was located in the official PDF, arXiv record, or author/project search. The same authors' memorizationstudy repository is linked from their separate 2024 paper, so not counted as the 2026 implementation.",
+    "experiments_executed": false
+  }
+}

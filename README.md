@@ -8,7 +8,7 @@
 
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
-| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-08 | 多轮智能体训练与工具评测 | [Markdown](CCF_Papers/2026-12-08/report.md) · [PDF](CCF_Papers/2026-12-08/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
+| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-09 | 大模型记忆与训练溯源 | [Markdown](CCF_Papers/2026-12-09/report.md) · [PDF](CCF_Papers/2026-12-09/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-09 | 教师可达性、探索校准与扩散轨迹监督 | [Markdown](OPSD/2026-12-09/report.md) · [PDF](OPSD/2026-12-09/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-12-09 | 视觉证据元学习、流式视频蒸馏、空间自教学、视频检索奖励与工具委派 | [Markdown](VLM/2026-12-09/report.md) · [PDF](VLM/2026-12-09/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
