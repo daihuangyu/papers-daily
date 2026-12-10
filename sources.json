@@ -2,6 +2,528 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.07193",
+      "type": "paper",
+      "arxiv_id": "2612.07193",
+      "doi": "10.48550/arXiv.2612.07193",
+      "title": "Learning to Compose Visual Capabilities through Reinforcement Learning",
+      "published": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07193",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.07193",
+        "https://doi.org/10.48550/arXiv.2612.07193"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.07193",
+      "pdf_url": "https://arxiv.org/pdf/2612.07193v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Read fixed paper and supplementary data audit, reward and training details. The paper marks dataset and code as planned upon acceptance. No dedicated public repo or weights verified.",
+      "pdf_sha256": "fe889193ec20ec223756a2a6f75ea34707c0cf8d0c56cc1d183095a9c50d9f72",
+      "figures": [
+        {
+          "file": "assets/compose-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.089,
+            0.088,
+            0.912,
+            0.472
+          ],
+          "size": [
+            1527,
+            922
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.07193v1",
+          "png_sha256": "e8066c5e9b1267ca3318c8241085b1c08122670d3876218cc57ad659628cac2b"
+        },
+        {
+          "file": "assets/compose-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.089,
+            0.088,
+            0.916,
+            0.354
+          ],
+          "size": [
+            1534,
+            639
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.07193v1",
+          "png_sha256": "9a5a703dc223b060a14bd720452bc631e16ca207038bca5a0cb9fe78eb0f3320"
+        },
+        {
+          "file": "assets/compose-cost.png",
+          "paper_figure": "Table 5",
+          "page": 7,
+          "crop_normalized": [
+            0.514,
+            0.45,
+            0.918,
+            0.568
+          ],
+          "size": [
+            750,
+            283
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.07193v1",
+          "png_sha256": "960115d0e7c634d63c9322989a7f824b4b185e6ababd19b120a7f9fd594c791c"
+        },
+        {
+          "file": "assets/compose-budget.png",
+          "paper_figure": "Table 6",
+          "page": 7,
+          "crop_normalized": [
+            0.515,
+            0.786,
+            0.918,
+            0.907
+          ],
+          "size": [
+            748,
+            291
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.07193v1",
+          "png_sha256": "3cb7c49a7d5767d6e9bc78bd85c71bff3da954f23117583ddaf26f1c2c594365"
+        },
+        {
+          "file": "assets/compose-steps.png",
+          "paper_figure": "Figure 3",
+          "page": 8,
+          "crop_normalized": [
+            0.089,
+            0.089,
+            0.915,
+            0.386
+          ],
+          "size": [
+            1532,
+            712
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.07193v1",
+          "png_sha256": "7b97d55e7f96b857f5e4d6aecb11b60d361840ea0f092b9ac61cf4d92a81e313"
+        }
+      ],
+      "folder": "VLM/2026-12-10",
+      "aliases": [
+        "arxiv:2612.07193",
+        "doi:10.48550/arxiv.2612.07193",
+        "id:arxiv:2612.07193",
+        "title:learningtocomposevisualcapabilitiesthroughreinforcementlearning",
+        "url:https://arxiv.org/abs/2612.07193",
+        "url:https://doi.org/10.48550/arxiv.2612.07193"
+      ]
+    },
+    {
+      "id": "arxiv:2612.08163",
+      "type": "paper",
+      "arxiv_id": "2612.08163",
+      "doi": "10.48550/arXiv.2612.08163",
+      "title": "Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs",
+      "published": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.08163",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.08163",
+        "https://doi.org/10.48550/arXiv.2612.08163"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.08163",
+      "pdf_url": "https://arxiv.org/pdf/2612.08163v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Authors report AAAI 2027 acceptance. Exact-title and author searches found no independently verified prior full paper or dedicated public implementation. Vision-OPD and verl are upstream references, not the method code.",
+      "pdf_sha256": "5ecc4b4744c2c003714dd1301737fee9c5b92c992cb802e869cbee82890f903a",
+      "figures": [
+        {
+          "file": "assets/va-method.png",
+          "paper_figure": "Figure 1",
+          "page": 3,
+          "crop_normalized": [
+            0.081,
+            0.069,
+            0.914,
+            0.34
+          ],
+          "size": [
+            1545,
+            650
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.08163v1",
+          "png_sha256": "e558cbe44214c3dfa45e60284b7dd016f36a1e0c9597a7e5df9b998241d5c834"
+        },
+        {
+          "file": "assets/va-main.png",
+          "paper_figure": "Tables 1 and 2",
+          "page": 6,
+          "crop_normalized": [
+            0.082,
+            0.061,
+            0.922,
+            0.544
+          ],
+          "size": [
+            1558,
+            1160
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.08163v1",
+          "png_sha256": "a23ed235038cb5b8167263e03e144a83964b5debcae320de95644951e40bec61"
+        },
+        {
+          "file": "assets/va-spatial.png",
+          "paper_figure": "Figures 3 and 4",
+          "page": 7,
+          "crop_normalized": [
+            0.516,
+            0.061,
+            0.915,
+            0.542
+          ],
+          "size": [
+            740,
+            1155
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.08163v1",
+          "png_sha256": "8b86e5806d19856508ebbb273da382a8528b11d9482cf777eb60401b3da8332d"
+        },
+        {
+          "file": "assets/va-diagnostic.png",
+          "paper_figure": "Figure 5",
+          "page": 14,
+          "crop_normalized": [
+            0.513,
+            0.061,
+            0.918,
+            0.338
+          ],
+          "size": [
+            751,
+            665
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.08163v1",
+          "png_sha256": "9ff76df6920f518165c4142865965802d1f2520b145713f9a985680f672606b5"
+        }
+      ],
+      "folder": "VLM/2026-12-10",
+      "aliases": [
+        "arxiv:2612.08163",
+        "doi:10.48550/arxiv.2612.08163",
+        "id:arxiv:2612.08163",
+        "title:learningwhattolookatvisualadvantageonpolicydistillationformllms",
+        "url:https://arxiv.org/abs/2612.08163",
+        "url:https://doi.org/10.48550/arxiv.2612.08163"
+      ]
+    },
+    {
+      "id": "arxiv:2612.09057",
+      "type": "paper",
+      "arxiv_id": "2612.09057",
+      "doi": "10.48550/arXiv.2612.09057",
+      "title": "Now You See It, Now you Ground It: Temporal Grounding with Vision-Language Models",
+      "published": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.09057",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.09057",
+        "https://doi.org/10.48550/arXiv.2612.09057"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.09057",
+      "pdf_url": "https://arxiv.org/pdf/2612.09057v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": "https://groundanymoment.github.io/",
+      "code_verification": "The official project HTML was fetched successfully and contains author information, original figures and evaluation evidence. GitHub link is aria-disabled and has no href. Dedicated training code, dataset exports and weights not independently verified.",
+      "pdf_sha256": "e570cfe759081ff592563d54dac8c99139baeee0a67b7372093b7f77220b3abc",
+      "figures": [
+        {
+          "file": "assets/gam-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.083,
+            0.085,
+            0.917,
+            0.466
+          ],
+          "size": [
+            1547,
+            914
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.09057v1",
+          "png_sha256": "b01839c2de0f3dc071edc66bc034e8f421c7711ea9fa2c6cb50002393025378c"
+        },
+        {
+          "file": "assets/gam-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.08,
+            0.087,
+            0.921,
+            0.792
+          ],
+          "size": [
+            1560,
+            1692
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.09057v1",
+          "png_sha256": "9ff38ff93818cc42d2fb686c2227b1cad025fb397b1ec0c84f311345b6d63c9b"
+        },
+        {
+          "file": "assets/gam-eff.png",
+          "paper_figure": "Figure 3",
+          "page": 7,
+          "crop_normalized": [
+            0.078,
+            0.087,
+            0.927,
+            0.335
+          ],
+          "size": [
+            1575,
+            595
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.09057v1",
+          "png_sha256": "55e4cc7046b7eca37b8fcb0a54dc1e2d31af124c969fa7f614c3794004ee2951"
+        },
+        {
+          "file": "assets/gam-abl.png",
+          "paper_figure": "Tables 3 and 4",
+          "page": 8,
+          "crop_normalized": [
+            0.079,
+            0.388,
+            0.491,
+            0.622
+          ],
+          "size": [
+            764,
+            562
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.09057v1",
+          "png_sha256": "93d435134ed22bc64de9f8ab19d7d6cb8d1c90ed0f932c8ae0f152f0fdfde2fe"
+        }
+      ],
+      "folder": "VLM/2026-12-10",
+      "aliases": [
+        "arxiv:2612.09057",
+        "doi:10.48550/arxiv.2612.09057",
+        "id:arxiv:2612.09057",
+        "title:nowyouseeitnowyougroundittemporalgroundingwithvisionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.09057",
+        "url:https://doi.org/10.48550/arxiv.2612.09057"
+      ]
+    },
+    {
+      "id": "arxiv:2612.10406",
+      "type": "paper",
+      "arxiv_id": "2612.10406",
+      "doi": "10.48550/arXiv.2612.10406",
+      "title": "Text-Residual Visual Token Pruning for Efficient Vision-Language Models via Reinforcement Learning",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10406",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.10406",
+        "https://doi.org/10.48550/arXiv.2612.10406"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.10406",
+      "pdf_url": "https://arxiv.org/pdf/2612.10406v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/JHW5981/RLTR",
+      "project_url": null,
+      "code_verification": "The author repository link on arXiv resolves. Tree ee2d1df90463484bf7f8b8f2ccc264a6c7a1a425 verified; it contains Qwen3-VL 2B GRPO examples and policy/trainer code. No root README, release checkpoint or exact full-run reproduction verified. The retrieved MME demo uses a fixed 0.2 keep ratio and num_generations=10, which differs from the paper recipe.",
+      "pdf_sha256": "6e4dccae67e299950941234d601cec0d4fe1d1d4b2cb0d681cf9b53911c8f1b0",
+      "figures": [
+        {
+          "file": "assets/rltr-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.087,
+            0.067,
+            0.913,
+            0.455
+          ],
+          "size": [
+            1533,
+            931
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10406v1",
+          "png_sha256": "2e171817dd254780f16005fcb75215810637642af2c4a01e9c3605c26f2ed43d"
+        },
+        {
+          "file": "assets/rltr-frontier.png",
+          "paper_figure": "Figure 3",
+          "page": 4,
+          "crop_normalized": [
+            0.086,
+            0.065,
+            0.917,
+            0.38
+          ],
+          "size": [
+            1541,
+            756
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10406v1",
+          "png_sha256": "f4b791e64a60237f60cba60a30dd7669af3f66b4ac3ef6ce268471eee5454a0a"
+        },
+        {
+          "file": "assets/rltr-main.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.084,
+            0.063,
+            0.917,
+            0.526
+          ],
+          "size": [
+            1545,
+            1111
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10406v1",
+          "png_sha256": "0f69eb5ec6ee25c570988b23beb4fbcd89324fb4f684173d93572055eec6ffde"
+        },
+        {
+          "file": "assets/rltr-ablate.png",
+          "paper_figure": "Tables 2, 3 and 4 and Figure 4",
+          "page": 6,
+          "crop_normalized": [
+            0.083,
+            0.065,
+            0.917,
+            0.541
+          ],
+          "size": [
+            1547,
+            1142
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10406v1",
+          "png_sha256": "17f2f3d97f0648c7624379a15eb0801bec091c5ebbb8fd2606367be4e2124219"
+        }
+      ],
+      "checked_code_blobs": {
+        "recipes/RLTR_Qwen3VL_2B/grpo/config_demo_mme.yaml": "74dee1a835c1883ccbe006227090470efb04a974",
+        "src/open_r1/grpo_trainer.py": "9ad4fa6d1f389b0f867c6134b03620b2cbba9032"
+      },
+      "folder": "VLM/2026-12-10",
+      "aliases": [
+        "arxiv:2612.10406",
+        "doi:10.48550/arxiv.2612.10406",
+        "id:arxiv:2612.10406",
+        "title:textresidualvisualtokenpruningforefficientvisionlanguagemodelsviareinforcementlearning",
+        "url:https://arxiv.org/abs/2612.10406",
+        "url:https://doi.org/10.48550/arxiv.2612.10406"
+      ]
+    },
+    {
+      "id": "arxiv:2612.10223",
+      "type": "paper",
+      "arxiv_id": "2612.10223",
+      "doi": "10.48550/arXiv.2612.10223",
+      "title": "EvoSight: Learning from Self-Verification for Evolving Visual Agents",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10223",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.10223",
+        "https://doi.org/10.48550/arXiv.2612.10223"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.10223",
+      "pdf_url": "https://arxiv.org/pdf/2612.10223v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Exact-title and author searches plus the fixed paper did not verify a dedicated EvoSight repository or released weights/data. The published SWE-Vision repo is the upstream Python tool harness.",
+      "pdf_sha256": "9c24177c29916681416e1d9cc711ab84a7feceb5a481246d8945031b6b102699",
+      "figures": [
+        {
+          "file": "assets/evo-method.png",
+          "paper_figure": "Figure 3",
+          "page": 3,
+          "crop_normalized": [
+            0.084,
+            0.086,
+            0.917,
+            0.473
+          ],
+          "size": [
+            1545,
+            929
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10223v1",
+          "png_sha256": "11bdd6542440e1dcb9f86e06338f06bf8afc06874cd570adab15a1988af70a90"
+        },
+        {
+          "file": "assets/evo-data.png",
+          "paper_figure": "Figure 4",
+          "page": 5,
+          "crop_normalized": [
+            0.084,
+            0.086,
+            0.916,
+            0.34
+          ],
+          "size": [
+            1543,
+            610
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10223v1",
+          "png_sha256": "60c4b71433673288fdc86eb927698e348ff58916f7bbba1720a6cac9f10a1a41"
+        },
+        {
+          "file": "assets/evo-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.084,
+            0.087,
+            0.917,
+            0.431
+          ],
+          "size": [
+            1545,
+            825
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10223v1",
+          "png_sha256": "b468aa68a0f0b7dc1de831214da854df857c3e1d25e8f48f251ab72c6e211bae"
+        },
+        {
+          "file": "assets/evo-ablate.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.515,
+            0.087,
+            0.919,
+            0.42
+          ],
+          "size": [
+            750,
+            799
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10223v1",
+          "png_sha256": "9497f366b9a073001f733e77b8ea63f580e6cbe85eaf5a3bf4abf026814ba205"
+        }
+      ],
+      "upstream_harness": "https://github.com/UniPat-AI/SWE-Vision",
+      "folder": "VLM/2026-12-10",
+      "aliases": [
+        "arxiv:2612.10223",
+        "doi:10.48550/arxiv.2612.10223",
+        "id:arxiv:2612.10223",
+        "title:evosightlearningfromselfverificationforevolvingvisualagents",
+        "url:https://arxiv.org/abs/2612.10223",
+        "url:https://doi.org/10.48550/arxiv.2612.10223"
+      ]
+    },
+    {
       "id": "arxiv:2612.10933",
       "type": "paper",
       "arxiv_id": "2612.10933",
@@ -41400,6 +41922,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.07193": "VLM/2026-12-10",
+    "doi:10.48550/arxiv.2612.07193": "VLM/2026-12-10",
+    "id:arxiv:2612.07193": "VLM/2026-12-10",
+    "title:learningtocomposevisualcapabilitiesthroughreinforcementlearning": "VLM/2026-12-10",
+    "url:https://arxiv.org/abs/2612.07193": "VLM/2026-12-10",
+    "url:https://doi.org/10.48550/arxiv.2612.07193": "VLM/2026-12-10",
+    "arxiv:2612.08163": "VLM/2026-12-10",
+    "doi:10.48550/arxiv.2612.08163": "VLM/2026-12-10",
+    "id:arxiv:2612.08163": "VLM/2026-12-10",
+    "title:learningwhattolookatvisualadvantageonpolicydistillationformllms": "VLM/2026-12-10",
+    "url:https://arxiv.org/abs/2612.08163": "VLM/2026-12-10",
+    "url:https://doi.org/10.48550/arxiv.2612.08163": "VLM/2026-12-10",
+    "arxiv:2612.09057": "VLM/2026-12-10",
+    "doi:10.48550/arxiv.2612.09057": "VLM/2026-12-10",
+    "id:arxiv:2612.09057": "VLM/2026-12-10",
+    "title:nowyouseeitnowyougroundittemporalgroundingwithvisionlanguagemodels": "VLM/2026-12-10",
+    "url:https://arxiv.org/abs/2612.09057": "VLM/2026-12-10",
+    "url:https://doi.org/10.48550/arxiv.2612.09057": "VLM/2026-12-10",
+    "arxiv:2612.10406": "VLM/2026-12-10",
+    "doi:10.48550/arxiv.2612.10406": "VLM/2026-12-10",
+    "id:arxiv:2612.10406": "VLM/2026-12-10",
+    "title:textresidualvisualtokenpruningforefficientvisionlanguagemodelsviareinforcementlearning": "VLM/2026-12-10",
+    "url:https://arxiv.org/abs/2612.10406": "VLM/2026-12-10",
+    "url:https://doi.org/10.48550/arxiv.2612.10406": "VLM/2026-12-10",
+    "arxiv:2612.10223": "VLM/2026-12-10",
+    "doi:10.48550/arxiv.2612.10223": "VLM/2026-12-10",
+    "id:arxiv:2612.10223": "VLM/2026-12-10",
+    "title:evosightlearningfromselfverificationforevolvingvisualagents": "VLM/2026-12-10",
+    "url:https://arxiv.org/abs/2612.10223": "VLM/2026-12-10",
+    "url:https://doi.org/10.48550/arxiv.2612.10223": "VLM/2026-12-10",
     "arxiv:2612.10933": "VLM/2026-12-09",
     "doi:10.48550/arxiv.2612.10933": "VLM/2026-12-09",
     "id:arxiv:2612.10933": "VLM/2026-12-09",
