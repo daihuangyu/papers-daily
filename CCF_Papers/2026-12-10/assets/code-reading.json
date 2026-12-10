@@ -1,0 +1,142 @@
+{
+  "stoch": {
+    "repository": "https://github.com/anyasims/stochastok",
+    "commit": "892b3222ef0bbbadf53b753365fc38e2f200147e",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "d0acef202fdb2747ee712b20cd35f40439a353e23dc2b9b97cf3a79739ff6b0d",
+        "source_url": "https://raw.githubusercontent.com/anyasims/stochastok/892b3222ef0bbbadf53b753365fc38e2f200147e/README.md"
+      },
+      {
+        "path": "stochastok_processor.py",
+        "sha256": "58b5cd35306a884f01997369cef7975cb3a06917a70a0279feb846467b5dd6d5",
+        "source_url": "https://raw.githubusercontent.com/anyasims/stochastok/892b3222ef0bbbadf53b753365fc38e2f200147e/stochastok_processor.py"
+      },
+      {
+        "path": "configs/pretraining.yaml",
+        "sha256": "4c8fa4c8458d688615d186a0d251229bb14bc7740ca16942a90c291d5d1db3b7",
+        "source_url": "https://raw.githubusercontent.com/anyasims/stochastok/892b3222ef0bbbadf53b753365fc38e2f200147e/configs/pretraining.yaml"
+      },
+      {
+        "path": "dataset_preprocessing/stochastok_expand_dataset.py",
+        "sha256": "41ae3c954b62860b8332d5d0024c3879f7c56fcabd504f37c49cef4d5afbde91",
+        "source_url": "https://raw.githubusercontent.com/anyasims/stochastok/892b3222ef0bbbadf53b753365fc38e2f200147e/dataset_preprocessing/stochastok_expand_dataset.py"
+      }
+    ],
+    "notes": "Inspected pretrained-base splitting, vocabulary-based byte recombination, expansion dataset, and original training YAML. A 2025 workshop precursor carries the same title, but the ICLR 2026 full proceedings is the source read for this issue.",
+    "experiments_executed": false
+  },
+  "graph": {
+    "repository": "https://github.com/submissionemnlp26-beep/structpiece-code",
+    "commit": "8292963c3998f46ea6b7bb2a6df62319685b436e",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "03f8653360948e829f439be694bcdcdb125c3a81821e57f9667e0963f32f7200",
+        "source_url": "https://raw.githubusercontent.com/submissionemnlp26-beep/structpiece-code/8292963c3998f46ea6b7bb2a6df62319685b436e/README.md"
+      },
+      {
+        "path": "reproduce/python/pretokenizer.py",
+        "sha256": "b3bc912953fbf8f01e3a37ed4a0bfc6f778150b8f9c90f53bf90d44db3b29983",
+        "source_url": "https://raw.githubusercontent.com/submissionemnlp26-beep/structpiece-code/8292963c3998f46ea6b7bb2a6df62319685b436e/reproduce/python/pretokenizer.py"
+      },
+      {
+        "path": "reproduce/scripts/surgery_init.py",
+        "sha256": "1185a9b260aeb56b3b364f62af039a7d7ed47f8a032f12b533a9c55fe81ed721",
+        "source_url": "https://raw.githubusercontent.com/submissionemnlp26-beep/structpiece-code/8292963c3998f46ea6b7bb2a6df62319685b436e/reproduce/scripts/surgery_init.py"
+      },
+      {
+        "path": "reproduce/scripts/run_continual_pretraining.py",
+        "sha256": "bffb8fdbf0a3657400b7cfb52a80ceaad7b06e9dc41f7829955ef1bf07cab05e",
+        "source_url": "https://raw.githubusercontent.com/submissionemnlp26-beep/structpiece-code/8292963c3998f46ea6b7bb2a6df62319685b436e/reproduce/scripts/run_continual_pretraining.py"
+      }
+    ],
+    "notes": "Inspected the grapheme pretokenizer entry point, trie-based vocabulary surgery initialization, and continual pretraining driver including saved-result verification.",
+    "experiments_executed": false
+  },
+  "cross": {
+    "repository": "https://github.com/truongbuu/cross-tokenizer-scoring",
+    "commit": "850d6619a1162be94b10c26d238caa0ccc8d682a",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "28512d9dbb51d268a47cae547aeb0076991ca439eae0592174c28af8dd80d4b5",
+        "source_url": "https://raw.githubusercontent.com/truongbuu/cross-tokenizer-scoring/850d6619a1162be94b10c26d238caa0ccc8d682a/README.md"
+      },
+      {
+        "path": "src/subvocab_model.py",
+        "sha256": "c7920fc23b9161a5c8f5755d720e5d3559eaada42d9aaab50cd3a8174e0f9c5f",
+        "source_url": "https://raw.githubusercontent.com/truongbuu/cross-tokenizer-scoring/850d6619a1162be94b10c26d238caa0ccc8d682a/src/subvocab_model.py"
+      },
+      {
+        "path": "gemma_distillation.py",
+        "sha256": "df47f9f461b4990d4c0257f58657753e9ee53593cdee3fe3fb3d91f5f467bd2f",
+        "source_url": "https://raw.githubusercontent.com/truongbuu/cross-tokenizer-scoring/850d6619a1162be94b10c26d238caa0ccc8d682a/gemma_distillation.py"
+      },
+      {
+        "path": "src/qwen_truncate_vocab.py",
+        "sha256": "7d0f30fd06103a67bf4411de9bc338a9ba6c22dfa9e617b16d1e40ebf37d4411",
+        "source_url": "https://raw.githubusercontent.com/truongbuu/cross-tokenizer-scoring/850d6619a1162be94b10c26d238caa0ccc8d682a/src/qwen_truncate_vocab.py"
+      },
+      {
+        "path": "run_decode.py",
+        "sha256": "c24fcc6e598bd3ae72bbff1a3f96558777c07d8580803d8b7db1a59bafe28f87",
+        "source_url": "https://raw.githubusercontent.com/truongbuu/cross-tokenizer-scoring/850d6619a1162be94b10c26d238caa0ccc8d682a/run_decode.py"
+      }
+    ],
+    "notes": "Inspected BPE merge truncation, covering trie and sampler states, decoding driver, and partial-label distillation and loss masking.",
+    "experiments_executed": false
+  },
+  "info": {
+    "repository": "https://github.com/YWolfeee/InfoTok",
+    "commit": "042fc5815717ee34d7281e7eb2971ad9c9d76421",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "a3205380671a376a249d40a7765a7b59a3a588e557a98469ed887c8bf5f1e0da",
+        "source_url": "https://raw.githubusercontent.com/YWolfeee/InfoTok/042fc5815717ee34d7281e7eb2971ad9c9d76421/README.md"
+      },
+      {
+        "path": "cosmos_predict1/tokenizer/networks/ours_discrete_video.py",
+        "sha256": "e507c12be82242204de1270d007fd189f1df18f63f649c076467f7f237348921",
+        "source_url": "https://raw.githubusercontent.com/YWolfeee/InfoTok/042fc5815717ee34d7281e7eb2971ad9c9d76421/cosmos_predict1/tokenizer/networks/ours_discrete_video.py"
+      },
+      {
+        "path": "cosmos_predict1/tokenizer/training/configs/experiments/cosmos_tokenize1_vit.py",
+        "sha256": "061954242316f1c24e774a7fbe4552e6589387f048728de96b3f3949867eebbd",
+        "source_url": "https://raw.githubusercontent.com/YWolfeee/InfoTok/042fc5815717ee34d7281e7eb2971ad9c9d76421/cosmos_predict1/tokenizer/training/configs/experiments/cosmos_tokenize1_vit.py"
+      }
+    ],
+    "notes": "Inspected the released reconstruction code, adaptive allocation schedule, MSE and ordered token masks, and experiments config. Paper and code have several mode choices.",
+    "experiments_executed": false
+  },
+  "next": {
+    "repository": "https://github.com/stepfun-ai/NextStep-1",
+    "commit": "a3303b62e11fc7cd473ba0e4b1f32eda73f4acc0",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "c29b2a98b317c4f28cd74ebb1d3307aae3acf8fda27e9f0c28e2216509a111d2",
+        "source_url": "https://raw.githubusercontent.com/stepfun-ai/NextStep-1/a3303b62e11fc7cd473ba0e4b1f32eda73f4acc0/README.md"
+      },
+      {
+        "path": "nextstep/models/nextstep/modeling_nextstep.py",
+        "sha256": "16a8a805d8d5a925c4421df343a06b1353b9d6a20eca14a274bdb1e82848c1cf",
+        "source_url": "https://raw.githubusercontent.com/stepfun-ai/NextStep-1/a3303b62e11fc7cd473ba0e4b1f32eda73f4acc0/nextstep/models/nextstep/modeling_nextstep.py"
+      },
+      {
+        "path": "inference/gen_pipeline.py",
+        "sha256": "2d1b64fc7cc12889de9654651b2ac45e3b776a9c46341649b1894c972edf0aec",
+        "source_url": "https://raw.githubusercontent.com/stepfun-ai/NextStep-1/a3303b62e11fc7cd473ba0e4b1f32eda73f4acc0/inference/gen_pipeline.py"
+      },
+      {
+        "path": "configs/nextstep_qwen14b_512px.py",
+        "sha256": "cd83bb8b9bf639b88161bdafdc3573f2ab976057a2f4a6b6699e6b8e23912c36",
+        "source_url": "https://raw.githubusercontent.com/stepfun-ai/NextStep-1/a3303b62e11fc7cd473ba0e4b1f32eda73f4acc0/configs/nextstep_qwen14b_512px.py"
+      }
+    ],
+    "notes": "Inspected mixture configs, image-head MSE and logit-normal time sampling, per-token flow sampler and inference pipeline; the public repo includes later model variants.",
+    "experiments_executed": false
+  }
+}

@@ -1,0 +1,354 @@
+[
+  {
+    "file": "stoch-fig2.png",
+    "paper": "stoch",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      105,
+      376,
+      506,
+      546
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e00e10efe3ed652b89044687b2f48c71-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "019c73769a1160a7a723aa4e4f7d9cf6c425709237d62a87e324c847bd22aa00",
+    "sha256": "7921b61e16ad5e3d6ad2e57603bf7ae02980072560fcb3d19d67337228cb3076",
+    "pixels": [
+      1203,
+      510
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2，ICLR 正式 PDF 物理第 3 页。三列从同一确定性切分开始，用不同种子选择要展开的位置与分解。先看下划线选中块，再找下一行变粗的两个块。图示是算法过程，与模型准确率无关。"
+  },
+  {
+    "file": "stoch-fig8.png",
+    "paper": "stoch",
+    "figure": "fig8",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      104,
+      598,
+      508,
+      711
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e00e10efe3ed652b89044687b2f48c71-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "019c73769a1160a7a723aa4e4f7d9cf6c425709237d62a87e324c847bd22aa00",
+    "sha256": "f0f5c12a595c77148f031a5ae707e0e22b4b30b129e5e8e70ba32e955ca7b61e",
+    "pixels": [
+      1212,
+      339
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 8，ICLR 正式 PDF 物理第 6 页。按训练及测试切分读多位数加法的验证准确率，对照字符级、确定性 BPE 及随机切分。数据由千以内整数对合成，答案按倒序格式表示。随机方案的高分包含未见过切分的测试，不能由此推断真实数学推理全面改善。"
+  },
+  {
+    "file": "stoch-fig9-10.png",
+    "paper": "stoch",
+    "figure": "fig9-10",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      105,
+      331,
+      510,
+      458
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e00e10efe3ed652b89044687b2f48c71-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "019c73769a1160a7a723aa4e4f7d9cf6c425709237d62a87e324c847bd22aa00",
+    "sha256": "ce806ce46474ece4966a1313e222dc7095648e6bba25e32f249dcf971ab2fb25",
+    "pixels": [
+      1215,
+      381
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 9–10，ICLR 正式 PDF 物理第 7 页。左图是已做确定性预训练的 50M 模型，右图是公开 GPT-2，横轴是后续 LangGame 微调进度，比较随机继续预训练与同数据确定性继续预训练。主文称 50M 继续预训练 2k 步，附录 C.1 写 3k，复现时需锁定检查点；GPT-2 附录给 7k 继续预训练和 2k 下游步。结果由六类四选一拼写任务、CUTE 操作和加法支持，基座通用能力比较仍限于原文小型设置。词内哪些分解可用受旧词表限制，不能直接外推到更大模型或其他书写系统。"
+  },
+  {
+    "file": "graph-fig1.png",
+    "paper": "graph",
+    "figure": "fig1",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      94,
+      61,
+      282,
+      233
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.972.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "e4165abb2e43605d4b785d00a74f2b36bf14a85ce678c97059af391c6e671904",
+    "sha256": "683d57d8c97c42a001ab55edd41de8a2d333f02aa686181dbe3e84fe99f22109",
+    "pixels": [
+      564,
+      516
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1，ACL 正式 PDF 物理第 3 页。对应词缀发现、字素预切分和合并评分三阶段。结合原文图 2 的印地语例子可知，约束禁止 EGC 内断开，跨字素的合并则继续由得分决定。"
+  },
+  {
+    "file": "graph-fig3.png",
+    "paper": "graph",
+    "figure": "fig3",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      69,
+      64,
+      298,
+      133
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.972.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "e4165abb2e43605d4b785d00a74f2b36bf14a85ce678c97059af391c6e671904",
+    "sha256": "faed6bd95506d6fb5eeb77ec2e67d1b73ba97fc2b103047842decfd9292c474c",
+    "pixels": [
+      687,
+      207
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3，ACL 正式 PDF 物理第 4 页。沿 128k 旧矩阵、分解、均值池化和 32k 新矩阵阅读，虚线旁路是未匹配新词元。静态代码中可找到最长前缀 trie、训练与缓存结果入口；运行前要分清实际训练与读取已发布结果。"
+  },
+  {
+    "file": "graph-fig4.png",
+    "paper": "graph",
+    "figure": "fig4",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      303,
+      62,
+      528,
+      208
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.972.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "e4165abb2e43605d4b785d00a74f2b36bf14a85ce678c97059af391c6e671904",
+    "sha256": "a96883e2a2d8d80a3a3f43c1f17e5b9879a187db439c0207d35397bb97417865",
+    "pixels": [
+      675,
+      438
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4，ACL 正式 PDF 物理第 5 页。用虚线找到同语言的三个点。NanoLM 统一 2 层、宽度 256、4 头、4,000 词表，批量 32、窗口 128、500 步共 2,048,000 词元、三种子。相对 SentencePiece BPE/Unigram，StructPiece 往低词元 PPL 和高 BPC 的方向移动。等词元不等原文长度，论文另外做了粒度匹配、组件消融与 50M/100M 词元复核。"
+  },
+  {
+    "file": "graph-table6.png",
+    "paper": "graph",
+    "figure": "table6",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      68,
+      68,
+      298,
+      286
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.972.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "e4165abb2e43605d4b785d00a74f2b36bf14a85ce678c97059af391c6e671904",
+    "sha256": "56cd444ae145d8e328ea9f064405fa4ddd579ab4900f22ba9e6b578a9889b46a",
+    "pixels": [
+      690,
+      654
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 表 6，ACL 正式 PDF 物理第 8 页。固定 LLaMA-3.2-1B 基座、把词表从 128k 减至 32k，在 10k 步、2.6B 适配词元时比较。X-CSQA 三语平均从原基座 39.5% 到 StructPiece 35.3%，恢复率 89.4%，BPE 手术为 30.2% 和 76.4%。这些百分数分别是答对和恢复比例。EGC-only 手术恢复 87.4%，说明词缀加分的增量小于保护字素后的主增量。"
+  },
+  {
+    "file": "cross-fig2.png",
+    "paper": "cross",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      106,
+      81,
+      508,
+      295
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/40d50fe20d5e6922dbb52d7da6de03f1-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "36ce4354825116f476c2291ebe2ff14932dc3d1f76e6d8927c308b7c190280c2",
+    "sha256": "b26f61fa7be6fa5ab2a1af2cde8059005248519028e7a1114723ec3dcf8a4cd4",
+    "pixels": [
+      1206,
+      642
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2，ICLR 正式 PDF 物理第 3 页。左侧纵向是字节字母表和按历史合并加入的词元，右侧给合并与逆拆。应按规则顺序截断，随意删除不构成文中所需的子词表。"
+  },
+  {
+    "file": "cross-fig4-table1.png",
+    "paper": "cross",
+    "figure": "fig4-table1",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      105,
+      76,
+      510,
+      221
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/40d50fe20d5e6922dbb52d7da6de03f1-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "36ce4354825116f476c2291ebe2ff14932dc3d1f76e6d8927c308b7c190280c2",
+    "sha256": "d99e26879115e6d5cc305da7581e1718514bac0a848f6a2b157d35a77d217f98",
+    "pixels": [
+      1215,
+      435
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4 与表 1，ICLR 正式 PDF 物理第 9 页。散点横轴近似概率、纵轴原概率，Qwen2.5-7B-Instruct 返回到自身的 sanity check 中 RMSE 0.015。表右为另一跨模型训练，Qwen2.5-Math-7B 教 Gemma2-2B，GSM8K 五样本准确率 55.6%，ALM+SFT 53.5%，原学生 52.3%，纯 SFT 47.9%。约 7,500 条离线软标签，批量 64、学习率 5e-6、全参数；一般打分约 0.5 秒一个查询词元，约 6 束、每束均长 10。论文表格没有把此耗时标成所有训练的墙钟。"
+  },
+  {
+    "file": "cross-table2.png",
+    "paper": "cross",
+    "figure": "table2",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      305,
+      603,
+      511,
+      693
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/40d50fe20d5e6922dbb52d7da6de03f1-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "36ce4354825116f476c2291ebe2ff14932dc3d1f76e6d8927c308b7c190280c2",
+    "sha256": "d317895269ef0501dce9d8229ab39758c1a74f55d9b21d065963476d01e4e1b9",
+    "pixels": [
+      618,
+      270
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 表 2，ICLR 正式 PDF 物理第 9 页。Qwen2.5-1.5B 的 BF16 32k 词表约 2.53GB，原表 2.88GB，权重口径省约 12%。约 50k Alpaca 一轮热身，数学组再做 GSM8K 两轮，代码组以 OPC 与 Coder 老师蒸馏，离线 top-20。表 3 的 GSM8K 为四样本评估，32k FKL+SFT 63.0%，原始模型 60.2%，两组实验的样本设定不能混用。代码查到 merge 截断、覆盖 trie、离线目标和训练 loss；端到端显存峰值、总训练步数（GSM8K）、硬件、GPU-hours 与费用未披露。长词、不同预切分及遗漏大量概率的领域仍需对照。"
+  },
+  {
+    "file": "info-fig1.png",
+    "paper": "info",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      104,
+      55,
+      509,
+      300
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/432f048a844654ba981953491e6dc80e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "2ad4bc0d0c8e32ba9d420ed56dd717c87766cb395531c7e3647c2e393c7b2def",
+    "sha256": "aa4417f644752a42d2b79dcf3a6c2c2369e0208ab5e915b7f8f10f99ffcde8fb",
+    "pixels": [
+      1215,
+      735
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1，ICLR 正式 PDF 物理第 2 页。上方是长度估计与自适应压缩路径，下方是解压缩与画面恢复。绿色表示沿用的 Cosmos 模块，蓝色是可学习压缩/解压，紫色是预算来源；下排例图说明同一预算可在不同画面上分配不同词元数。"
+  },
+  {
+    "file": "info-table1.png",
+    "paper": "info",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      78,
+      510,
+      221
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/432f048a844654ba981953491e6dc80e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "2ad4bc0d0c8e32ba9d420ed56dd717c87766cb395531c7e3647c2e393c7b2def",
+    "sha256": "8d0ee8d547553be52358701866bd77d08bb1c842ed6544a1e3485982320691e6",
+    "pixels": [
+      1218,
+      429
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 表 1，ICLR 正式 PDF 物理第 7 页。TokenBench 与 DAVIS 都按共同的 256×256 裁剪口径。0.81 BPP16 时 TokenBench 上 InfoTok 的 PSNR 30.08、FVD 49，固定 Cosmos 为 30.01、49 但位率 1.00。0.56 时 InfoTok 为 29.27、70，ElasticTok 同位率 27.34、194。SSIM、LPIPS 与 FVD 是不同质量视角；等位率性能可比，和各基线原论文其他裁剪口径不可直接比。"
+  },
+  {
+    "file": "info-fig4.png",
+    "paper": "info",
+    "figure": "fig4",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      129,
+      258,
+      505,
+      447
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/432f048a844654ba981953491e6dc80e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "2ad4bc0d0c8e32ba9d420ed56dd717c87766cb395531c7e3647c2e393c7b2def",
+    "sha256": "d79ce55e8c4bbe12f2a9e1dbf671c828fdbc42c15159081b2c3445823b98f516",
+    "pixels": [
+      1128,
+      567
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4，ICLR 正式 PDF 物理第 8 页。六个小图以 BPP16 为横轴分别看 PSNR、LPIPS、FVD；越左表示码率越小，质量方向以各纵轴为准。右侧统计额外网络计算次数；论文同样本对比附录给 RTX A5000、33 帧 256×256，Cosmos+InfoTok 1.23 秒、Cosmos+ElasticTok 13.45 秒。搜索上界消融在 0.56 下给 29.39 dB，Flex 29.30 dB；搜索比较不计入训练或 GPU-hours。"
+  },
+  {
+    "file": "next-fig1.png",
+    "paper": "next",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      103,
+      85,
+      514,
+      214
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/974ff7b5bf08dbf9400b5d599a39c77f-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "740ba4740823748f385ea56cfb7bbaa7143f2b280e9aa7ac9987aa51cd0afd57",
+    "sha256": "83d6c099ed76141d0610bd581b672857004d50c6dc85deaa9d8c0d4db1021c23",
+    "pixels": [
+      1233,
+      387
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1，ICLR 正式 PDF 物理第 2 页。左边并入多种模态的训练序列，右边将当前位置的隐藏态传给小头，按条件把噪声变成目标块。读取图像时先走 tokenizer；生成时逐块回填，生成完才整体反变换和 VAE 解码。"
+  },
+  {
+    "file": "next-table2.png",
+    "paper": "next",
+    "figure": "table2",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      104,
+      77,
+      507,
+      414
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/974ff7b5bf08dbf9400b5d599a39c77f-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "740ba4740823748f385ea56cfb7bbaa7143f2b280e9aa7ac9987aa51cd0afd57",
+    "sha256": "28056450439307f18172d6ee07082c4ec9025f29267265fb6d614f4170c01ef3",
+    "pixels": [
+      1209,
+      1011
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 表 2，ICLR 正式 PDF 物理第 6 页。GenEval 为 0.63、Self-CoT 0.73，GenAI-Bench Advanced 为 0.67 和 0.74，DPG-Bench 85.28。对照 Janus-Pro-7B 等自回归模型与 Flux.1-dev 等扩散模型，先用标记对齐是否改写或加推理，骨干、训练语料与预算仍不相同。编辑表 3 用另外的 Edit 模型和 1:1，ImgEdit-Bench 3.71，不能当作基础图文生成得分。"
+  },
+  {
+    "file": "next-fig3.png",
+    "paper": "next",
+    "figure": "fig3",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      105,
+      280,
+      509,
+      551
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/974ff7b5bf08dbf9400b5d599a39c77f-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "740ba4740823748f385ea56cfb7bbaa7143f2b280e9aa7ac9987aa51cd0afd57",
+    "sha256": "ba381348689c70ea44f0a37b419eadbfc80e6413bc362bd47b18123a0c00b09b",
+    "pixels": [
+      1212,
+      813
+    ],
+    "modification": "216 dpi raster crop of the original proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3，ICLR 正式 PDF 物理第 7 页。读每一块采样过程的均值与方差，上行未标准化时高 CFG 产生明显漂移，下行使用标准化后所示范围更稳定。附表 5 只重训 40M、157M、528M 的小头 10k 步，骨干相同，三个头在各指标差异有限且未全面超过基座，结论限于该消融。论文也展示高维潜变量下的块状或全局噪声失败样例。"
+  }
+]
