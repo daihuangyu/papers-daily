@@ -11179,6 +11179,526 @@
       ]
     },
     {
+      "id": "arxiv:2612.13544",
+      "type": "paper",
+      "title": "Recovery, Transfer and Forgetting with On-Policy Distillation",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.13544",
+      "arxiv_id": "2612.13544",
+      "doi": "10.48550/arXiv.2612.13544",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.13544",
+        "https://doi.org/10.48550/arXiv.2612.13544"
+      ],
+      "publication_date_basis": "Official arXiv category announcement, verified against first-version OAI datestamp",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.13544",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.13544&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.13544&metadataPrefix=arXiv": "220b58f4e72a76edca9faf298ef231e795211961fdc926cbea0e982b68047249",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "664d86ce37509f1547368a27d2f2af5065e0210c3e5ad16c6830ae2ea4a719a8"
+      },
+      "publication_evidence_snapshot_sha256": "1446fb2a5b241ee74137d4dfc568395f7b402833ede6f737f5f085699ef4aff7",
+      "arxiv_v1_submitted_at_utc": "2026-12-08T17:20:56+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-09T01:20:56+08:00",
+      "submission_history": "From: Ashutosh Adhikari [ view email ] [v1] Tue, 8 Dec 2026 17:20:56 UTC (1,312 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.13544v1",
+      "read_version": "v1",
+      "source_pdf_pages": 35,
+      "source_pdf_sha256": "f4a02a6d6425b4f65f128980045d49e0e416f1523d3b7e732b8e77893bb8e1ce",
+      "code_status": "No dedicated implementation located; open Qwen3 checkpoints, proprietary NMC-Base and incomplete training pools",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/recovery-fig1.png",
+          "arxiv_id": "2612.13544",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.091,
+            0.083,
+            0.887,
+            0.359
+          ],
+          "sha256": "b5431b6db7f4632ae576433ba1eb14ea5fe35d85a61ff2794c5c8e578fc51e03",
+          "source_url": "https://arxiv.org/pdf/2612.13544v1"
+        },
+        {
+          "file": "assets/recovery-fig2.png",
+          "arxiv_id": "2612.13544",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.095,
+            0.084,
+            0.89,
+            0.328
+          ],
+          "sha256": "1975a36742d6797583327d67ecb934176ae2e0f611e3956a901103d7873f8f64",
+          "source_url": "https://arxiv.org/pdf/2612.13544v1"
+        },
+        {
+          "file": "assets/recovery-fig4.png",
+          "arxiv_id": "2612.13544",
+          "page": 6,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.089,
+            0.082,
+            0.89,
+            0.255
+          ],
+          "sha256": "e4038560aacc75f8ae73fcd483b717f934a606da5ca7c0150ed5fd83a330963e",
+          "source_url": "https://arxiv.org/pdf/2612.13544v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+      "base_model_cards": [
+        "https://huggingface.co/Qwen/Qwen3-30B-A3B-Thinking-2507",
+        "https://cohere.com/blog/north-mini-code"
+      ],
+      "folder": "OPSD/2026-12-10",
+      "aliases": [
+        "arxiv:2612.13544",
+        "doi:10.48550/arxiv.2612.13544",
+        "id:arxiv:2612.13544",
+        "title:recoverytransferandforgettingwithonpolicydistillation",
+        "url:https://arxiv.org/abs/2612.13544",
+        "url:https://doi.org/10.48550/arxiv.2612.13544"
+      ]
+    },
+    {
+      "id": "arxiv:2612.12553",
+      "type": "paper",
+      "title": "Match While Alive: A Survival View of On-Policy Trajectory Distillation",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.12553",
+      "arxiv_id": "2612.12553",
+      "doi": "10.48550/arXiv.2612.12553",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.12553",
+        "https://doi.org/10.48550/arXiv.2612.12553"
+      ],
+      "publication_date_basis": "Official arXiv category announcement, verified against first-version OAI datestamp",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.12553",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.12553&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.12553&metadataPrefix=arXiv": "24e127717cbe68553c40c5912b59fcc77dab3800c10c5a772c59dc6e0135e20c",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "664d86ce37509f1547368a27d2f2af5065e0210c3e5ad16c6830ae2ea4a719a8"
+      },
+      "publication_evidence_snapshot_sha256": "8e4d573b38fdf354d1092b622890370ec19b0905ff86f9bc407e05836e9fb8ef",
+      "arxiv_v1_submitted_at_utc": "2026-12-08T06:29:59+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-08T14:29:59+08:00",
+      "submission_history": "From: Xinyang Liu [ view email ] [v1] Tue, 8 Dec 2026 06:29:59 UTC (1,254 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.12553v1",
+      "read_version": "v1",
+      "source_pdf_pages": 20,
+      "source_pdf_sha256": "a7323348eedb4f358debddeaf7f973625b51dc1d09c1dac30b45951b2d12525f",
+      "code_status": "Author-linked successor repo: public training launchers and exclusive-cumsum Cox weight verified; original paper repository API returned 404",
+      "code_url": "https://github.com/xinyangATK/TrajMatchingAlive/tree/7a9bdf89aeb6a7b81918e4c96617a1082184dea4",
+      "figures": [
+        {
+          "file": "assets/cox-fig1.png",
+          "arxiv_id": "2612.12553",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.108,
+            0.084,
+            0.892,
+            0.26
+          ],
+          "sha256": "6e8f2e6e0ffb641760ee547347e800876ef62f337cdf93bceea00b337e389e84",
+          "source_url": "https://arxiv.org/pdf/2612.12553v1"
+        },
+        {
+          "file": "assets/cox-fig2.png",
+          "arxiv_id": "2612.12553",
+          "page": 5,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.117,
+            0.084,
+            0.885,
+            0.202
+          ],
+          "sha256": "3cbc962016f67838aa82a8ffdc04b2054f7abff88c79de4bc29555e1d95bb945",
+          "source_url": "https://arxiv.org/pdf/2612.12553v1"
+        },
+        {
+          "file": "assets/cox-table1.png",
+          "arxiv_id": "2612.12553",
+          "page": 7,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.162,
+            0.121,
+            0.84,
+            0.332
+          ],
+          "sha256": "c01eeafd3daf86ea797a3f3dabd7574e62f49fd615d42cc37cd88b49d9bd5cd6",
+          "source_url": "https://arxiv.org/pdf/2612.12553v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+      "code_revision": "7a9bdf89aeb6a7b81918e4c96617a1082184dea4",
+      "code_snapshot_sha256": {
+        "algo": "ff0e022ca4891fddacde60db3f899f8c3f50aac8a1ef1339af3894fd87a0ef3f",
+        "single": "9b2bdf4a2523bc7c7ae730eb9c60f12447092bf04d0d21b81b7a04fff8d6b19a",
+        "pipeline": "230bef75779bb860cb5c2a86e2a8469d37c3f0bf33e52d526d0892200e61824b",
+        "tree": "ffde9dd792b736306176e404b014723535ccea76f1c3d361f633d23e98298ea7"
+      },
+      "unavailable_paper_repo": "https://github.com/xinyangATK/opd_verl06",
+      "author_page_url": "https://xinyangatk.github.io/blog/trajectory-matching-while-alive/",
+      "baseline_code_url": "https://github.com/RUCBM/G-OPD",
+      "folder": "OPSD/2026-12-10",
+      "aliases": [
+        "arxiv:2612.12553",
+        "doi:10.48550/arxiv.2612.12553",
+        "id:arxiv:2612.12553",
+        "title:matchwhilealiveasurvivalviewofonpolicytrajectorydistillation",
+        "url:https://arxiv.org/abs/2612.12553",
+        "url:https://doi.org/10.48550/arxiv.2612.12553"
+      ]
+    },
+    {
+      "id": "arxiv:2612.12969",
+      "type": "paper",
+      "title": "SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.12969",
+      "arxiv_id": "2612.12969",
+      "doi": "10.48550/arXiv.2612.12969",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.12969",
+        "https://doi.org/10.48550/arXiv.2612.12969"
+      ],
+      "publication_date_basis": "Official arXiv category announcement, verified against first-version OAI datestamp",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.12969",
+      "listing_category": "cs.AI",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.12969&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.12969&metadataPrefix=arXiv": "5ceeec9eea3759cd117633d68afa2beb5ca6972bb06bd3f27f66d135b06bff07",
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000": "84ba00f3093550cf8eefeea20f6836dc468db029faffc75cd66f0af45a127110"
+      },
+      "publication_evidence_snapshot_sha256": "e35d9549cf27adf4a6fd9389803273a1875b624df9b9f05aeeec2e31c18eacf4",
+      "arxiv_v1_submitted_at_utc": "2026-12-08T11:26:50+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-08T19:26:50+08:00",
+      "submission_history": "From: Qirui Liu [ view email ] [v1] Tue, 8 Dec 2026 11:26:50 UTC (923 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.12969v1",
+      "read_version": "v1",
+      "source_pdf_pages": 14,
+      "source_pdf_sha256": "dc3b0e4c6f7be8dcec8eccacf75fd1c51cf19f5ae1943fd60bc8f95eba9caffd",
+      "code_status": "Appendix E announces release; paper-linked project returned HTTP 404; no public training code independently verified",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/sp-fig2.png",
+          "arxiv_id": "2612.12969",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.094,
+            0.061,
+            0.906,
+            0.352
+          ],
+          "sha256": "f8310a3c9c8672c3510f71c131b29d80277138b6f7ce8eadf11aa787324318e8",
+          "source_url": "https://arxiv.org/pdf/2612.12969v1"
+        },
+        {
+          "file": "assets/sp-table1.png",
+          "arxiv_id": "2612.12969",
+          "page": 6,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.083,
+            0.12,
+            0.92,
+            0.413
+          ],
+          "sha256": "8a0a123a1ffd9eb9aa9d59b7c46b9e6fbbc2a2a06b9221ea96666628777e3e1b",
+          "source_url": "https://arxiv.org/pdf/2612.12969v1"
+        },
+        {
+          "file": "assets/sp-fig3.png",
+          "arxiv_id": "2612.12969",
+          "page": 7,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.085,
+            0.33,
+            0.918,
+            0.452
+          ],
+          "sha256": "3fa55f18aa89714af8b9ae2307a5500844d0ae1a83a59de2700023569b7815bb",
+          "source_url": "https://arxiv.org/pdf/2612.12969v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000",
+      "author_page_url": "https://neuqrui.github.io/SP-OPD-page/",
+      "author_page_http_status": 404,
+      "author_page_snapshot_sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "folder": "OPSD/2026-12-10",
+      "aliases": [
+        "arxiv:2612.12969",
+        "doi:10.48550/arxiv.2612.12969",
+        "id:arxiv:2612.12969",
+        "title:spopdsafetypreservingonpolicydistillationviagradientguidedtokenmasking",
+        "url:https://arxiv.org/abs/2612.12969",
+        "url:https://doi.org/10.48550/arxiv.2612.12969"
+      ]
+    },
+    {
+      "id": "arxiv:2612.12990",
+      "type": "paper",
+      "title": "Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.12990",
+      "arxiv_id": "2612.12990",
+      "doi": "10.48550/arXiv.2612.12990",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.12990",
+        "https://doi.org/10.48550/arXiv.2612.12990"
+      ],
+      "publication_date_basis": "Official arXiv category announcement, verified against first-version OAI datestamp",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.12990",
+      "listing_category": "cs.AI",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.12990&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.12990&metadataPrefix=arXiv": "ad4664e78c4bf927156dd55b66cc1e2d90422a4383e798e6348d59406925fd49",
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000": "84ba00f3093550cf8eefeea20f6836dc468db029faffc75cd66f0af45a127110"
+      },
+      "publication_evidence_snapshot_sha256": "6f7d6bbfa62088274fc4293019fa5201e02604789969b73358c49503304df99f",
+      "arxiv_v1_submitted_at_utc": "2026-12-08T11:40:47+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-08T19:40:47+08:00",
+      "submission_history": "From: Qirui Liu [ view email ] [v1] Tue, 8 Dec 2026 11:40:47 UTC (1,127 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.12990v1",
+      "read_version": "v1",
+      "source_pdf_pages": 13,
+      "source_pdf_sha256": "64521178b9307cbcd8c76f5d47df28e88d800cb7ddf9315dd2ba71ce4bb4fc25",
+      "code_status": "Paper-linked project returned HTTP 404; no public author implementation verified; printed objective detaches the trainable signal",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/visor-fig2.png",
+          "arxiv_id": "2612.12990",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.087,
+            0.064,
+            0.916,
+            0.306
+          ],
+          "sha256": "c3cb7fa0f52b613708073c2a388f34a26d9018101c26a432e21bddd0018dceea",
+          "source_url": "https://arxiv.org/pdf/2612.12990v1"
+        },
+        {
+          "file": "assets/visor-table1.png",
+          "arxiv_id": "2612.12990",
+          "page": 6,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.084,
+            0.166,
+            0.919,
+            0.566
+          ],
+          "sha256": "5c7f5a44c75560189a167e5e26b808dac8c9944aa49a146cab061ff8cda26074",
+          "source_url": "https://arxiv.org/pdf/2612.12990v1"
+        },
+        {
+          "file": "assets/visor-table2.png",
+          "arxiv_id": "2612.12990",
+          "page": 7,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.089,
+            0.148,
+            0.914,
+            0.253
+          ],
+          "sha256": "a3741006c36f0f2b7370a0631404b730cc819b248bb5c43919709229f6d7e41b",
+          "source_url": "https://arxiv.org/pdf/2612.12990v1"
+        },
+        {
+          "file": "assets/visor-fig3.png",
+          "arxiv_id": "2612.12990",
+          "page": 7,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.514,
+            0.566,
+            0.913,
+            0.71
+          ],
+          "sha256": "21e985c7ed5e91a71d974ba1902c9b3e5f49802e5941bbcd91b90f778f8b3119",
+          "source_url": "https://arxiv.org/pdf/2612.12990v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000",
+      "author_page_url": "https://neuqrui.github.io/VISOR-page/",
+      "author_page_http_status": 404,
+      "author_page_snapshot_sha256": "b620507312c5e97566a3c6cfaf99144fefc18a0da7d941401dfa0f5f58fb0368",
+      "folder": "OPSD/2026-12-10",
+      "aliases": [
+        "arxiv:2612.12990",
+        "doi:10.48550/arxiv.2612.12990",
+        "id:arxiv:2612.12990",
+        "title:safetyalignmentforreasoningmodelsviasegmentawarereinforcementlearningwithonpolicyselfreflectivedistillation",
+        "url:https://arxiv.org/abs/2612.12990",
+        "url:https://doi.org/10.48550/arxiv.2612.12990"
+      ]
+    },
+    {
+      "id": "arxiv:2612.12794",
+      "type": "paper",
+      "title": "Unifying Trajectory and Distribution Supervision for Efficient Two-Step Diffusion Generation",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.12794",
+      "arxiv_id": "2612.12794",
+      "doi": "10.48550/arXiv.2612.12794",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.12794",
+        "https://doi.org/10.48550/arXiv.2612.12794"
+      ],
+      "publication_date_basis": "Official arXiv category announcement, verified against first-version OAI datestamp",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.12794",
+      "listing_category": "cs.CV",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.12794&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.12794&metadataPrefix=arXiv": "797d63498a6149ef4c6a9e67aad5a9cd325b54088a5118bf55354fdef06f8aa6",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000": "cb74226322fc892a17706ed20ffa0d55b9e693190e5537ab0577d676f9d3afe8"
+      },
+      "publication_evidence_snapshot_sha256": "e713190b3109261f97c937eca638e07e410d2769e7da1f11b375f35567b560b8",
+      "arxiv_v1_submitted_at_utc": "2026-12-08T09:19:43+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-08T17:19:43+08:00",
+      "submission_history": "From: Yinbo Liu [ view email ] [v1] Tue, 8 Dec 2026 09:19:43 UTC (31,722 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.12794v1",
+      "read_version": "v1",
+      "source_pdf_pages": 31,
+      "source_pdf_sha256": "e2cf3277e53c8f6342f06f5840afc99be800ff4a5024a9192a0dd47c1d8610d1",
+      "code_status": "Public inference code and model files verified; author README says training implementation and configs have yet to be released",
+      "code_url": "https://github.com/PixCtrol/StepBridge/tree/fb50eac0b079b4e9675f6d6c98ede3b66ca78b39",
+      "figures": [
+        {
+          "file": "assets/bridge-fig2.png",
+          "arxiv_id": "2612.12794",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.136,
+            0.089,
+            0.861,
+            0.369
+          ],
+          "sha256": "b5af4967521cde148d7cd8d7e72b723d5d4f43e108eba6deb742addc0c44bb04",
+          "source_url": "https://arxiv.org/pdf/2612.12794v1"
+        },
+        {
+          "file": "assets/bridge-table1.png",
+          "arxiv_id": "2612.12794",
+          "page": 5,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.089,
+            0.119,
+            0.911,
+            0.294
+          ],
+          "sha256": "f4c23a941af9b69e4d028f3ecc3607c6a61f36a9185420b433e5e10b7e6da954",
+          "source_url": "https://arxiv.org/pdf/2612.12794v1"
+        },
+        {
+          "file": "assets/bridge-fig4.png",
+          "arxiv_id": "2612.12794",
+          "page": 6,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.512,
+            0.261,
+            0.906,
+            0.435
+          ],
+          "sha256": "8b649e769132be6c7af8ae384e01b9f2f346d25dad55295fc9236371a9daf5c3",
+          "source_url": "https://arxiv.org/pdf/2612.12794v1"
+        },
+        {
+          "file": "assets/bridge-table3.png",
+          "arxiv_id": "2612.12794",
+          "page": 7,
+          "paper_figure": "Table 3",
+          "crop_box_normalized": [
+            0.514,
+            0.444,
+            0.909,
+            0.55
+          ],
+          "sha256": "900c1d80556a4fe92c0dfe4750420edc6c45c5632f5e8dd383e508aead0b0807",
+          "source_url": "https://arxiv.org/pdf/2612.12794v1"
+        },
+        {
+          "file": "assets/bridge-fig6.png",
+          "arxiv_id": "2612.12794",
+          "page": 8,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.093,
+            0.085,
+            0.489,
+            0.336
+          ],
+          "sha256": "becbd0a7619d0032e0ab3bb348e3288ed4a4cf95de594f7227e4cdf8446a202c",
+          "source_url": "https://arxiv.org/pdf/2612.12794v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000",
+      "code_revision": "fb50eac0b079b4e9675f6d6c98ede3b66ca78b39",
+      "code_snapshot_sha256": {
+        "tree": "ee5bdbd234914e8d3165f5c81188f01fc8dc65626dcc5469af225f6e62bbbc85",
+        "readme": "9b10fcfc6efe5217c7d945eb340ca885545b94d6a39777eac5c7462a35141fd4",
+        "schedule": "ea8ec19a5226c841afc44af6f0299402db7b01d8d666a34b3136e2df4325615c",
+        "infer": "c1533ad15fc3e4a3ab27e3f409bd48bdcd0cc093bc93e8b1f5677f700814c112",
+        "config": "966aac4e4d51721787573f21122d498d30440de74ddc249ac732176ec7d23fb8",
+        "distill-readme": "db59d4b14bce99617b4686c3d938edda376f50d1222585306a479829462c6524"
+      },
+      "weights_url": "https://huggingface.co/VisualGenMi/StepBridge-2step-LoRA",
+      "weights_revision": "7a042e1a192c2421662d08b39b48f604f1c87b8c",
+      "weights_listing_sha256": "be1f7815d706d9cf4163e399b4c63506d1c96191dd667c28fc31f2dfaf5da443",
+      "author_page_url": "https://pixctrol.github.io/StepBridge/",
+      "folder": "OPSD/2026-12-10",
+      "aliases": [
+        "arxiv:2612.12794",
+        "doi:10.48550/arxiv.2612.12794",
+        "id:arxiv:2612.12794",
+        "title:unifyingtrajectoryanddistributionsupervisionforefficienttwostepdiffusiongeneration",
+        "url:https://arxiv.org/abs/2612.12794",
+        "url:https://doi.org/10.48550/arxiv.2612.12794"
+      ]
+    },
+    {
       "id": "arxiv:2612.11322",
       "type": "paper",
       "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
@@ -42619,6 +43139,36 @@
     "id:vllm-release:0.33.0": "VLM/2026-11-16",
     "title:vllmv0330release": "VLM/2026-11-16",
     "url:https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "VLM/2026-11-16",
+    "arxiv:2612.13544": "OPSD/2026-12-10",
+    "doi:10.48550/arxiv.2612.13544": "OPSD/2026-12-10",
+    "id:arxiv:2612.13544": "OPSD/2026-12-10",
+    "title:recoverytransferandforgettingwithonpolicydistillation": "OPSD/2026-12-10",
+    "url:https://arxiv.org/abs/2612.13544": "OPSD/2026-12-10",
+    "url:https://doi.org/10.48550/arxiv.2612.13544": "OPSD/2026-12-10",
+    "arxiv:2612.12553": "OPSD/2026-12-10",
+    "doi:10.48550/arxiv.2612.12553": "OPSD/2026-12-10",
+    "id:arxiv:2612.12553": "OPSD/2026-12-10",
+    "title:matchwhilealiveasurvivalviewofonpolicytrajectorydistillation": "OPSD/2026-12-10",
+    "url:https://arxiv.org/abs/2612.12553": "OPSD/2026-12-10",
+    "url:https://doi.org/10.48550/arxiv.2612.12553": "OPSD/2026-12-10",
+    "arxiv:2612.12969": "OPSD/2026-12-10",
+    "doi:10.48550/arxiv.2612.12969": "OPSD/2026-12-10",
+    "id:arxiv:2612.12969": "OPSD/2026-12-10",
+    "title:spopdsafetypreservingonpolicydistillationviagradientguidedtokenmasking": "OPSD/2026-12-10",
+    "url:https://arxiv.org/abs/2612.12969": "OPSD/2026-12-10",
+    "url:https://doi.org/10.48550/arxiv.2612.12969": "OPSD/2026-12-10",
+    "arxiv:2612.12990": "OPSD/2026-12-10",
+    "doi:10.48550/arxiv.2612.12990": "OPSD/2026-12-10",
+    "id:arxiv:2612.12990": "OPSD/2026-12-10",
+    "title:safetyalignmentforreasoningmodelsviasegmentawarereinforcementlearningwithonpolicyselfreflectivedistillation": "OPSD/2026-12-10",
+    "url:https://arxiv.org/abs/2612.12990": "OPSD/2026-12-10",
+    "url:https://doi.org/10.48550/arxiv.2612.12990": "OPSD/2026-12-10",
+    "arxiv:2612.12794": "OPSD/2026-12-10",
+    "doi:10.48550/arxiv.2612.12794": "OPSD/2026-12-10",
+    "id:arxiv:2612.12794": "OPSD/2026-12-10",
+    "title:unifyingtrajectoryanddistributionsupervisionforefficienttwostepdiffusiongeneration": "OPSD/2026-12-10",
+    "url:https://arxiv.org/abs/2612.12794": "OPSD/2026-12-10",
+    "url:https://doi.org/10.48550/arxiv.2612.12794": "OPSD/2026-12-10",
     "arxiv:2612.11322": "OPSD/2026-12-09",
     "doi:10.48550/arxiv.2612.11322": "OPSD/2026-12-09",
     "id:arxiv:2612.11322": "OPSD/2026-12-09",
