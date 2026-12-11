@@ -1,0 +1,158 @@
+{
+  "finger": {
+    "repository": "https://github.com/eth-sri/robust-llm-fingerprints",
+    "commit": "15bc1929569357130f2dbc0b09f91bbf4f4bd947",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "616bf3a2be22d97de119b81fce544b840cf10d621b06966e9bddded788efbcee",
+        "source_url": "https://raw.githubusercontent.com/eth-sri/robust-llm-fingerprints/15bc1929569357130f2dbc0b09f91bbf4f4bd947/README.md"
+      },
+      {
+        "path": "scripts/compute_decision.py",
+        "sha256": "6b413e9aa4919d40b5cab9006fbfa8fda5f8dc99d1adc2e2bdb6f849d8706a11",
+        "source_url": "https://raw.githubusercontent.com/eth-sri/robust-llm-fingerprints/15bc1929569357130f2dbc0b09f91bbf4f4bd947/scripts/compute_decision.py"
+      },
+      {
+        "path": "configs/embedding/qwen2.5-3B/main/french.yaml",
+        "sha256": "db309f77e92be07e8466ebf6e8c55a1405c62fe4cd21eea12a02266ecfed930d",
+        "source_url": "https://raw.githubusercontent.com/eth-sri/robust-llm-fingerprints/15bc1929569357130f2dbc0b09f91bbf4f4bd947/configs/embedding/qwen2.5-3B/main/french.yaml"
+      },
+      {
+        "path": "src/robust_fp/finetuning/dataset.py",
+        "sha256": "0c59b1e566d24450f33fda6f0ad12be7a753f33b89e29223820e34b91aa8e899",
+        "source_url": "https://raw.githubusercontent.com/eth-sri/robust-llm-fingerprints/15bc1929569357130f2dbc0b09f91bbf4f4bd947/src/robust_fp/finetuning/dataset.py"
+      }
+    ],
+    "notes": "Read the author release, train sample and target-domain config, and the merged-reply statistical detection code.",
+    "experiments_executed": false
+  },
+  "dlm": {
+    "repository": "https://github.com/eth-sri/diffusion-lm-watermark",
+    "commit": "380a4bef75879c28ebcfaf954f1974deb0d54980",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "9fd9ef9fc8b6994b75e58697863fbb5487a2b0928bbb92ebb011f2af01a31e8a",
+        "source_url": "https://raw.githubusercontent.com/eth-sri/diffusion-lm-watermark/380a4bef75879c28ebcfaf954f1974deb0d54980/README.md"
+      },
+      {
+        "path": "src/dlm_watermark/watermarks/diffusion_watermark.py",
+        "sha256": "39c1050691bce4e8cc76849ddbb628682926f7ff4c1aea771b9593f082e87ee3",
+        "source_url": "https://raw.githubusercontent.com/eth-sri/diffusion-lm-watermark/380a4bef75879c28ebcfaf954f1974deb0d54980/src/dlm_watermark/watermarks/diffusion_watermark.py"
+      },
+      {
+        "path": "configs/main/Llada/ourWatermark_llada8b_instruct.yaml",
+        "sha256": "249ebeee3da1caa7ab7cc331d0782b86e3c25b685988254e527b158f84628f8f",
+        "source_url": "https://raw.githubusercontent.com/eth-sri/diffusion-lm-watermark/380a4bef75879c28ebcfaf954f1974deb0d54980/configs/main/Llada/ourWatermark_llada8b_instruct.yaml"
+      },
+      {
+        "path": "src/dlm_watermark/models/llada.py",
+        "sha256": "f706554647589044f1794618337e501f7d9aca1461de7586c05939ddea585e57",
+        "source_url": "https://raw.githubusercontent.com/eth-sri/diffusion-lm-watermark/380a4bef75879c28ebcfaf954f1974deb0d54980/src/dlm_watermark/models/llada.py"
+      }
+    ],
+    "notes": "Read the author release, diffusion watermark processor, LLaDA generation path and fixed-point/top-k configuration.",
+    "experiments_executed": false
+  },
+  "flip": {
+    "repository": "https://github.com/si-mon-jinn/flip-dont-shuffle",
+    "commit": "984efd61ce5e542cba3dea9fa9d5ba14f6d43c63",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "97a85b141cd82ca7d5c5a11b05bdd894a4d17ccd5f216706fee7495fdaaffd98",
+        "source_url": "https://raw.githubusercontent.com/si-mon-jinn/flip-dont-shuffle/984efd61ce5e542cba3dea9fa9d5ba14f6d43c63/README.md"
+      },
+      {
+        "path": "scripts/benchmark_e2e_comparison.py",
+        "sha256": "14e7cbc520694c07f82575ce16a659ea75c5225d44b8a28ac6871cb3d64a431b",
+        "source_url": "https://raw.githubusercontent.com/si-mon-jinn/flip-dont-shuffle/984efd61ce5e542cba3dea9fa9d5ba14f6d43c63/scripts/benchmark_e2e_comparison.py"
+      },
+      {
+        "path": "scripts/compute_null_calibration_table.py",
+        "sha256": "c9d1e79e7cb37ae3abf7ddcd01630a77d9fa05994c830af0866ba72e7a317fd7",
+        "source_url": "https://raw.githubusercontent.com/si-mon-jinn/flip-dont-shuffle/984efd61ce5e542cba3dea9fa9d5ba14f6d43c63/scripts/compute_null_calibration_table.py"
+      }
+    ],
+    "notes": "Read the experiments repository, e2e benchmark, KS test, and the companion SBW library PRF, detector, and vLLM logits processor.",
+    "experiments_executed": false,
+    "related_authored_library": {
+      "url": "https://github.com/si-mon-jinn/sbw",
+      "commit": "657957fbc0e36b239b3d3094295ad090efac6618",
+      "files": [
+        {
+          "path": "sbw/sbw/prf.py",
+          "source_url": "https://raw.githubusercontent.com/si-mon-jinn/sbw/657957fbc0e36b239b3d3094295ad090efac6618/sbw/sbw/prf.py",
+          "sha256": "fcf982ef951dd2857b72c4a64fc740b921e00f64bcb5453cd5cdce9fad982e68"
+        },
+        {
+          "path": "sbw/sbw/detector.py",
+          "source_url": "https://raw.githubusercontent.com/si-mon-jinn/sbw/657957fbc0e36b239b3d3094295ad090efac6618/sbw/sbw/detector.py",
+          "sha256": "55958864bd43f4c5d64652a6969bc965c105bf801b097352ca007d2d63d37c0a"
+        },
+        {
+          "path": "vllm_sbw/vllm_sbw/logits_processor.py",
+          "source_url": "https://raw.githubusercontent.com/si-mon-jinn/sbw/657957fbc0e36b239b3d3094295ad090efac6618/vllm_sbw/vllm_sbw/logits_processor.py",
+          "sha256": "f4de7009cc4c99b47e9162738fef75c1126f1b13ee48ddcb6245b4f7bfc4d11d"
+        }
+      ]
+    }
+  },
+  "sphere": {
+    "repository": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bb97e9a7c811904c9b01f51fde66edcf-Supplemental-Conference.zip",
+    "archive_sha256": "0664f6fc81c67456154ede64046a09cd77e65e8d64c699f29936c949a7562078",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "7f2b5faa11593d6580c0a5a51305aa19938625ea30e214ce7e44a8db1bf9d240"
+      },
+      {
+        "path": "main.py",
+        "sha256": "8b666af609f64f37038f269ac5b9a9c8bfbc8e1c36f9ffd557169143637e2d9d"
+      },
+      {
+        "path": "mapping_method/spherical_watermark.py",
+        "sha256": "c0f3de96ca9819c6f238a0eae4118c899fcef81167ae57550b343ab5439235f0"
+      },
+      {
+        "path": "options/sd2.1.yaml",
+        "sha256": "7c685d093adb0eb445f96f4d502a4ad77d2f276cd162c461721b1b49d40d8e44"
+      },
+      {
+        "path": "options/ours_test.yaml",
+        "sha256": "8d43fa5c78b070542c8e08b73598045977cf3c80ef0c61de3e0a252b554491d8"
+      }
+    ],
+    "notes": "Read the conference-hosted supplemental archive entry point, binary/spherical transforms, and case configuration. No archive code was executed.",
+    "experiments_executed": false
+  },
+  "sgf": {
+    "repository": "https://github.com/MingyuKim87/SGF",
+    "commit": "4bdd287475672c608eadfe32d466cf62b3a527fe",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "ce828c1db68d4b5f8aceb11610f9afe34cbdf9f541f9538cd75cb3c8725cb269",
+        "source_url": "https://raw.githubusercontent.com/MingyuKim87/SGF/4bdd287475672c608eadfe32d466cf62b3a527fe/README.md"
+      },
+      {
+        "path": "diversity_sdv3/configs/data_negation/sgf/sgf.yaml",
+        "sha256": "9621424690cfeb2830b7300847f955343130515d1ce1fe61f90239f855f332f1",
+        "source_url": "https://raw.githubusercontent.com/MingyuKim87/SGF/4bdd287475672c608eadfe32d466cf62b3a527fe/diversity_sdv3/configs/data_negation/sgf/sgf.yaml"
+      },
+      {
+        "path": "diversity_sdv3/README.md",
+        "sha256": "48417f36e88c4968d6c1a833e350c659db06444747a225dbd32b4e08eaecb8f3",
+        "source_url": "https://raw.githubusercontent.com/MingyuKim87/SGF/4bdd287475672c608eadfe32d466cf62b3a527fe/diversity_sdv3/README.md"
+      },
+      {
+        "path": "diversity_sdv3/repellency/repellency_methods_grad_mmd.py",
+        "sha256": "0eb899ed280d47e21e8e30da7cb2d69b8ffd7401894c77f40e10544bfec8bc1d",
+        "source_url": "https://raw.githubusercontent.com/MingyuKim87/SGF/4bdd287475672c608eadfe32d466cf62b3a527fe/diversity_sdv3/repellency/repellency_methods_grad_mmd.py"
+      }
+    ],
+    "notes": "Read the SGF implementation including the RBF MMD step, presets, and documented negative guidance regimes.",
+    "experiments_executed": false
+  }
+}

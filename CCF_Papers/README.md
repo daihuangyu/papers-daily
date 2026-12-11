@@ -13,10 +13,10 @@
 
 | 日期 | 主题 | 篇数 | 阅读 |
 | --- | --- | ---: | --- |
+| 2026-12-11 | 生成水印与安全引导 | 5 | [Markdown](2026-12-11/report.md) · [PDF](2026-12-11/report.pdf) |
 | 2026-12-10 | 重设语言与视觉模型的词元 | 5 | [Markdown](2026-12-10/report.md) · [PDF](2026-12-10/report.pdf) |
 | 2026-12-09 | 大模型记忆与训练溯源 | 5 | [Markdown](2026-12-09/report.md) · [PDF](2026-12-09/report.pdf) |
 | 2026-12-08 | 多轮智能体训练与工具评测 | 5 | [Markdown](2026-12-08/report.md) · [PDF](2026-12-08/report.pdf) |
 | 2026-12-07 | 预训练资源与 MoE 效率 | 5 | [Markdown](2026-12-07/report.md) · [PDF](2026-12-07/report.pdf) |
 | 2026-12-06 | 检索增强与多步推理 | 5 | [Markdown](2026-12-06/report.md) · [PDF](2026-12-06/report.pdf) |
 | 2026-12-05 | 偏好数据与奖励可靠性 | 5 | [Markdown](2026-12-05/report.md) · [PDF](2026-12-05/report.pdf) |
-| 2026-12-04 | 推理时适配与长序列 | 5 | [Markdown](2026-12-04/report.md) · [PDF](2026-12-04/report.pdf) |
