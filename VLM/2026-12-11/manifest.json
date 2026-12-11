@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-11",
+  "direction": "VLM",
+  "topic": "GUI 空间探索、视觉自纠错、规则约束蒸馏、相机几何联合训练、视频模型剪枝恢复",
+  "window_start": "2026-11-11",
+  "window_end": "2026-12-11",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "sources": [
+    {
+      "id": "arxiv:2612.14921",
+      "type": "paper",
+      "arxiv_id": "2612.14921",
+      "doi": "10.48550/arXiv.2612.14921",
+      "title": "SG-GRPO: Spatially Guided Group-Relative Policy Optimization for GUI Agents",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14921",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.14921",
+        "https://doi.org/10.48550/arXiv.2612.14921"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.14921",
+      "pdf_url": "https://arxiv.org/pdf/2612.14921v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed PDF and appendix checked. Authors say code will be released after publication; exact-title searches did not verify a method repository.",
+      "pdf_sha256": "0dc80f1e0b1cf6219fa6420060f1d177a68187f78ea7696f1211af5fc6ce02d4",
+      "figures": [
+        {
+          "file": "assets/sg-method.png",
+          "paper_figure": "Figure 1",
+          "page": 3,
+          "crop_normalized": [
+            0.087,
+            0.0655,
+            0.9152,
+            0.4639
+          ],
+          "size": [
+            1537,
+            956
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14921v1",
+          "png_sha256": "c2b11bf5a2b5975f1bd2226af6983b39be38d2e4e5ac60ec0dbff9fe25d2f785"
+        },
+        {
+          "file": "assets/sg-data.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.08913,
+            0.24874,
+            0.47174,
+            0.50252
+          ],
+          "size": [
+            710,
+            609
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14921v1",
+          "png_sha256": "79ad773b801c5e754d8e584361f01e4d383991dac02476b80b55989f3d3c8aeb"
+        },
+        {
+          "file": "assets/sg-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.08478,
+            0.05882,
+            0.91522,
+            0.33613
+          ],
+          "size": [
+            1541,
+            666
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14921v1",
+          "png_sha256": "00953785bc78c9088a9f86f0a67fc90b51d61550aa34c932fbe44f716cc2e14c"
+        },
+        {
+          "file": "assets/sg-hard.png",
+          "paper_figure": "Table 2 and Figure 3",
+          "page": 7,
+          "crop_normalized": [
+            [
+              0.08695652173913043,
+              0.4890756302521008,
+              0.47391304347826085,
+              0.6521008403361345
+            ],
+            [
+              0.5152173913043478,
+              0.06050420168067227,
+              0.9108695652173913,
+              0.2638655462184874
+            ]
+          ],
+          "size": [
+            1497,
+            508
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14921v1",
+          "png_sha256": "fda976c186093de97252179f14c535c5a49da45adcfd6568972b1dd68c070b1f"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.14444",
+      "type": "paper",
+      "arxiv_id": "2612.14444",
+      "doi": "10.48550/arXiv.2612.14444",
+      "title": "Double Take: Verifiable Perception Data and Multi-Turn GRPO for Visual Self-Reflection",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14444",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.14444",
+        "https://doi.org/10.48550/arXiv.2612.14444"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.14444",
+      "pdf_url": "https://arxiv.org/pdf/2612.14444v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed PDF, appendix and configuration evidence checked. The preprint cites internal commits but a public repository and released VeriPercept-9k were not verified.",
+      "pdf_sha256": "c8306e82c3d7326fe427374379e4bcd000508867e8e6eca6954a386e2b680e21",
+      "figures": [
+        {
+          "file": "assets/double-overview.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.113,
+            0.0874,
+            0.8957,
+            0.2857
+          ],
+          "size": [
+            1452,
+            476
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14444v1",
+          "png_sha256": "0800067d37c3d935d6c79ca7ab6e0e4bec705545dd12b668c3e4e311a9480fd0"
+        },
+        {
+          "file": "assets/double-loop.png",
+          "paper_figure": "Figure 3",
+          "page": 4,
+          "crop_normalized": [
+            0.10652,
+            0.08403,
+            0.91304,
+            0.31933
+          ],
+          "size": [
+            1496,
+            564
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14444v1",
+          "png_sha256": "1da06f42acec7d378ec63d4344125434c2e4b2a604689dd520b0473bbef9823b"
+        },
+        {
+          "file": "assets/double-main.png",
+          "paper_figure": "Table 2",
+          "page": 5,
+          "crop_normalized": [
+            0.10652,
+            0.0958,
+            0.90217,
+            0.5369
+          ],
+          "size": [
+            1476,
+            1059
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14444v1",
+          "png_sha256": "db6b6aa030e46af137214ff4d5b10120db65266a0f9a325efb1062911a19a21a"
+        },
+        {
+          "file": "assets/double-audit.png",
+          "paper_figure": "Figure 4 and Table 3",
+          "page": 6,
+          "crop_normalized": [
+            0.11087,
+            0.08908,
+            0.89565,
+            0.60504
+          ],
+          "size": [
+            1455,
+            1238
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14444v1",
+          "png_sha256": "b72c23951446ddbcc89b482f2d52f751c87ff42c6b7be37e2989cee3ead5fc63"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.15222",
+      "type": "paper",
+      "arxiv_id": "2612.15222",
+      "doi": "10.48550/arXiv.2612.15222",
+      "title": "When a Teacher Contradicts Its Own Rules: Rule-Constrained On-Policy Distillation",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15222",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.15222",
+        "https://doi.org/10.48550/arXiv.2612.15222"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.15222",
+      "pdf_url": "https://arxiv.org/pdf/2612.15222v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed PDF, decision-target controls and cache costs checked. Dedicated implementation and weights were not independently verified.",
+      "pdf_sha256": "16db1fb8d399bf5eae6e9c09cf4a69587a3e375ed1f01004afaa063021f8217f",
+      "figures": [
+        {
+          "file": "assets/rc-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.11522,
+            0.08571,
+            0.90435,
+            0.43529
+          ],
+          "size": [
+            1339,
+            839
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15222v1",
+          "png_sha256": "1bc0b2b0f0fccf290d59e9084f3976c5b14f95b8e0c34c8398a24ddc941182f9"
+        },
+        {
+          "file": "assets/rc-projection.png",
+          "paper_figure": "Figure 3",
+          "page": 4,
+          "crop_normalized": [
+            0.11739,
+            0.08235,
+            0.9087,
+            0.35966
+          ],
+          "size": [
+            1343,
+            665
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15222v1",
+          "png_sha256": "b75906396e9fc477ecf4e4b9daba506d9bdac4202b7fee1f2839f03388d1f3db"
+        },
+        {
+          "file": "assets/rc-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.1196,
+            0.0824,
+            0.887,
+            0.3294
+          ],
+          "size": [
+            1302,
+            593
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15222v1",
+          "png_sha256": "bdfd482b74e36abfd31a96d5435f22f374e6033c6046691888721a5036330a2a"
+        },
+        {
+          "file": "assets/rc-multirule.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.1152,
+            0.0857,
+            0.8913,
+            0.3193
+          ],
+          "size": [
+            1318,
+            560
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15222v1",
+          "png_sha256": "3bfebe741ac28e2524e5b553fd64901cbdbcd9eed92cabe6d70d1de778a63ad9"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.13697",
+      "type": "paper",
+      "arxiv_id": "2612.13697",
+      "doi": "10.48550/arXiv.2612.13697",
+      "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13697",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.13697",
+        "https://doi.org/10.48550/arXiv.2612.13697"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.13697",
+      "pdf_url": "https://arxiv.org/pdf/2612.13697v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed PDF checked. Authors state the code, checkpoints and data are forthcoming; no dedicated release verified.",
+      "pdf_sha256": "071dba42317b0096c7aa24fd32800dcc91e662d01aead7e59ea1d8f6e1afe8a1",
+      "figures": [
+        {
+          "file": "assets/geo-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.1087,
+            0.3479,
+            0.89783,
+            0.66723
+          ],
+          "size": [
+            1463,
+            766
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.13697v1",
+          "png_sha256": "c58472fdf645bc70443218166bddc8be2107a1c9aa5ddad44b102bf5296c63bb"
+        },
+        {
+          "file": "assets/geo-data.png",
+          "paper_figure": "Figure 3",
+          "page": 7,
+          "crop_normalized": [
+            0.11522,
+            0.09412,
+            0.9,
+            0.38655
+          ],
+          "size": [
+            1456,
+            702
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.13697v1",
+          "png_sha256": "a99a51a726b26e38fe02bb31cbfc5e79b2146f9646d8c899f0bafec2e23a9732"
+        },
+        {
+          "file": "assets/geo-geometry.png",
+          "paper_figure": "Table 1",
+          "page": 9,
+          "crop_normalized": [
+            0.10652,
+            0.67227,
+            0.8913,
+            0.87395
+          ],
+          "size": [
+            1455,
+            484
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.13697v1",
+          "png_sha256": "912e813bf608b351862db3def96c5e9cbf76c5ded52443b7ee1ef701d6e2bf1c"
+        },
+        {
+          "file": "assets/geo-main.png",
+          "paper_figure": "Table 2",
+          "page": 10,
+          "crop_normalized": [
+            0.10435,
+            0.43866,
+            0.88913,
+            0.71765
+          ],
+          "size": [
+            1455,
+            669
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.13697v1",
+          "png_sha256": "1b3b452e097b14a0858c1e092a4cf4abd3c867e26aa45d2437c811fd316898a0"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.12571",
+      "type": "paper",
+      "arxiv_id": "2612.12571",
+      "doi": "10.48550/arXiv.2612.12571",
+      "title": "Query-Aware Layer Pruning for On-Device Video VLMs",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12571",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.12571",
+        "https://doi.org/10.48550/arXiv.2612.12571"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.12571",
+      "pdf_url": "https://arxiv.org/pdf/2612.12571v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed PDF and recovery appendix checked. Exact-title searches did not verify dedicated implementation or released pruned weights.",
+      "pdf_sha256": "405cfb4e2e54a5a003554c36d5327f0d25bb67c5b916a71aa676ceaadb4ac9ca",
+      "figures": [
+        {
+          "file": "assets/qure-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.08261,
+            0.08067,
+            0.91522,
+            0.47059
+          ],
+          "size": [
+            1545,
+            935
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.12571v1",
+          "png_sha256": "7b081a887f8f83445515c52e5650cd4a1cbe1a617b86a4839b59913ec0b97ee1"
+        },
+        {
+          "file": "assets/qure-ranking.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.51304,
+            0.08403,
+            0.91739,
+            0.26891
+          ],
+          "size": [
+            750,
+            443
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.12571v1",
+          "png_sha256": "e9e90aa3d0996f32fabc85c48eea7eeb05678f0a1fee11cf447f55422ee1c09c"
+        },
+        {
+          "file": "assets/qure-sweep.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.0891,
+            0.084,
+            0.9,
+            0.3361
+          ],
+          "size": [
+            1505,
+            605
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.12571v1",
+          "png_sha256": "a10baffb394c49d3c81dfebfccc34a2618090fb6001c5ab16eb21515814346f3"
+        },
+        {
+          "file": "assets/qure-efficiency.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.0935,
+            0.084,
+            0.9022,
+            0.2824
+          ],
+          "size": [
+            1501,
+            476
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.12571v1",
+          "png_sha256": "6f0493aa518fe9d305e5e4ccf9ffabad46945fba5952a1f18ac18e6532b1cdc4"
+        },
+        {
+          "file": "assets/qure-recovery.png",
+          "paper_figure": "Table 3",
+          "page": 7,
+          "crop_normalized": [
+            0.08696,
+            0.29748,
+            0.5,
+            0.64034
+          ],
+          "size": [
+            767,
+            823
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.12571v1",
+          "png_sha256": "8d03c07f89cb8be9183136d0e2dfc7891e98919cbeb919681cd4c7fe051aa903"
+        }
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://arxiv.org/abs/2106.09685",
+    "https://arxiv.org/abs/2402.03300",
+    "https://arxiv.org/abs/2409.12917",
+    "https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html",
+    "https://github.com/OpenBMB/MiniCPM-V",
+    "https://github.com/QwenLM/Qwen3-VL",
+    "https://github.com/airockchip/rknn-llm",
+    "https://github.com/facebookresearch/vggt",
+    "https://github.com/verl-project/verl",
+    "https://github.com/zeyofu/BLINK_Benchmark",
+    "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct",
+    "https://huggingface.co/docs/peft/en/developer_guides/lora",
+    "https://huggingface.co/docs/trl/en/distillation_trainer",
+    "https://huggingface.co/docs/trl/en/grpo_trainer",
+    "https://huggingface.co/docs/trl/en/sft_trainer",
+    "https://huggingface.co/learn/llm-course/chapter12/4",
+    "https://huggingface.co/learn/smol-course/unit1/1",
+    "https://vision-x-nyu.github.io/thinking-in-space.github.io/",
+    "https://www.stat.cmu.edu/~cshalizi/754/2006/notes/lecture-28.pdf"
+  ],
+  "execution_environment": {
+    "actual": "local macOS fallback, existing authorized SSH",
+    "cloud_schedule": "Cloud task peek confirms paused (disabled), inherited environment, no resolved environments and no previous run",
+    "cloud_migration_thread_access": "Read migration thread 6afaf053-3b64-83ec-9e22-28f2cc04d0a2 and remote AUTOMATION.md. Dedicated automation peek confirms the task remains disabled and no repo-bound execution has been verified.",
+    "cloud_same_day_report_verified": false,
+    "credentials_copied": false
+  },
+  "search_log": [
+    {
+      "date": "2026-12-11",
+      "official_lists": [
+        "https://arxiv.org/list/cs.CV/recent",
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "unique_feed_ids_before_screening": 4042,
+      "queries": [
+        "new GUI-agent spatial GRPO",
+        "verifiable multi-turn visual reflection",
+        "rule-constrained visual on-policy distillation",
+        "camera-aware small VLM geometry SFT",
+        "video layer pruning followed by recovery SFT",
+        "exact titles and official method code"
+      ],
+      "verification": "Fixed arXiv PDFs and submission histories plus all-repository normalized arXiv, DOI, URL and title checks."
+    }
+  ],
+  "checks": {
+    "original_figure_crops": 21,
+    "primary_pdfs_downloaded": 5,
+    "primary_pdf_physical_pages": 116,
+    "trained_models": false,
+    "dedup": "All directions; generated index validator checks existing and new report manifests.",
+    "pdf": "See assets/QA.md for text, math, original crop hashes, visual rendition and PDF links.",
+    "evidence_caveats": [
+      "SG-GRPO Hard and Random protocols are distinct.",
+      "Double Take revision gains include tag-only repairs.",
+      "RC-OPD training timing excludes cache construction.",
+      "GeoCompass parameter count here refers to the language backbone.",
+      "QuRe comparator sweep and final self-distillation use different teacher settings."
+    ]
+  }
+}
