@@ -1,7 +1,7 @@
 {
   "pages": 13,
   "original_images": 15,
-  "markdown_characters": 19432,
+  "markdown_characters": 19583,
   "text_lines_checked": 127,
   "missing_lines": [],
   "coverage_method": "All non-math lines matched to extracted PDF text. TeX source and render hashes verified. Each inline formula drawing and original crop matched by decoded pixels. Display math SVG path hashes checked. Page review recorded separately.",
@@ -10,26 +10,26 @@
     796,
     1537,
     704,
-    1185,
+    1243,
     964,
     955,
     1213,
     1295,
     712,
-    733,
-    1517,
-    600
+    649,
+    1436,
+    797
   ],
   "out_of_page_characters": [],
   "out_of_bounds_images": [],
   "out_of_bounds_vector_curves": [],
-  "markdown_sha256": "2de516ecc437051e8e9c95ebabf7c7fef8b0787f0d2542b84f64dd1203895f5b",
-  "pdf_sha256": "77df28d016843e4ff1b7d7cb6bcd12ee8c9b0fab8fe88e4390a0a0e191e619b9",
+  "markdown_sha256": "b45104867b7be2f0950656ac3767d1d3383ba8766439d5cb9d60a09d93378636",
+  "pdf_sha256": "8a5c09b02635501e3b231b5406c76d6e48f2c8e27043af71dbb5b3805138d01a",
   "math": {
-    "occurrences": 97,
+    "occurrences": 101,
     "display": 5,
-    "inline": 92,
-    "unique_expressions": 87,
+    "inline": 96,
+    "unique_expressions": 90,
     "render_errors": 0,
     "manifest": "assets/math-manifest.json",
     "checks": [
@@ -82,6 +82,12 @@
         "source_and_render_hash_checked": true
       },
       {
+        "tex": "B_k(T)=[t_k,t_{k+1})",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
         "tex": "D_{ij}^{(f)}=1-\\cos(e_{f,i},e_{f,j})",
         "display": false,
         "occurrences": 1,
@@ -119,6 +125,12 @@
       },
       {
         "tex": "K",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "K=2^b",
         "display": false,
         "occurrences": 1,
         "source_and_render_hash_checked": true
@@ -220,7 +232,7 @@
         "source_and_render_hash_checked": true
       },
       {
-        "tex": "\\begin{aligned}\nQ(x;R,T)&=r_k \\quad (t_k\\le x\\lt t_{k+1}),\\\\\n\\mathcal L(R,T)&=-\\sum_{X\\in\\mathcal X}\\sum_{t\\lt |X|}\n \\log p_\\theta(x_{t+1}\\mid x_{\\le t};Q_{R,T}),\\\\\nG_L&=-\\Delta r_k\\sum_{x\\in W_L}\\frac{\\partial\\ell}{\\partial\\hat x},\n\\qquad\nG_R=-\\Delta r_k\\sum_{x\\in W_R}\\frac{\\partial\\ell}{\\partial\\hat x},\\\\\n\\widehat \\nabla_{t_k}\\mathcal L&=\\max(G_L,0)+\\min(G_R,0).\n\\end{aligned}",
+        "tex": "\\begin{aligned}\nQ(x;R,T)&=\\sum_{k=0}^{K-1}r_k\\,\\mathbf 1\\{x\\in B_k(T)\\},\\\\\n\\mathcal L(R,T)&=-\\sum_{X\\in\\mathcal X}\\sum_{t\\lt |X|}\n \\log p_\\theta(x_{t+1}\\mid x_{\\le t};Q_{R,T}),\\\\\nG_L&=-\\Delta r_k\\sum_{x\\in W_L}\\frac{\\partial\\ell}{\\partial\\hat x},\n\\qquad\nG_R=-\\Delta r_k\\sum_{x\\in W_R}\\frac{\\partial\\ell}{\\partial\\hat x},\\\\\n\\widehat \\nabla_{t_k}\\mathcal L&=\\max(G_L,0)+\\min(G_R,0).\n\\end{aligned}",
         "display": true,
         "occurrences": 1,
         "source_and_render_hash_checked": true
@@ -354,7 +366,7 @@
       {
         "tex": "b",
         "display": false,
-        "occurrences": 1,
+        "occurrences": 2,
         "source_and_render_hash_checked": true
       },
       {
@@ -508,6 +520,12 @@
         "source_and_render_hash_checked": true
       },
       {
+        "tex": "t_K=1",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
         "tex": "t_k",
         "display": false,
         "occurrences": 1,
@@ -567,7 +585,7 @@
       0,
       3073,
       0,
-      5187,
+      5468,
       0,
       0
     ]
@@ -713,7 +731,7 @@
       },
       {
         "file": "beyond-fig7.png",
-        "page": 12,
+        "page": 13,
         "pixel_identical": true,
         "dimensions": [
           675,
@@ -723,7 +741,7 @@
     ],
     "all_originals_pixel_identical": true,
     "all_inline_formula_images_pixel_identical": true,
-    "inline_draw_occurrences": 92
+    "inline_draw_occurrences": 96
   },
   "rendered_pages": [
     {
@@ -744,7 +762,7 @@
     },
     {
       "page": 5,
-      "sha256": "391a7323d453fa2d5ecb09528e4fb045453c6f4b194bf5ff939cc64203567f92"
+      "sha256": "ad4556a18e460b7d9d5dfb1aa22186f95401fa497eb4babf17d0771b69c7244b"
     },
     {
       "page": 6,
@@ -768,15 +786,15 @@
     },
     {
       "page": 11,
-      "sha256": "dea49e04c3ec0b65cb4097f9ae02562d7303bd9e40c63ee9c02f243332b752f5"
+      "sha256": "0c9aedbc680033dc256feea2a038739bdd93607ddd97f9df682eda43a1fe140d"
     },
     {
       "page": 12,
-      "sha256": "5f7aa7556eefb9756789884def5443db7ae5306d7b10283e66483d11a77c9936"
+      "sha256": "ba0adcd4da10614736c29325e8deb3f11e7e505a1dd28e0923830cee481acbe9"
     },
     {
       "page": 13,
-      "sha256": "84d7ea12b24f4b963c86053fdb0f02b33a9722ba86db54c14d898947f6cf8186"
+      "sha256": "43ad7312b5d3df7b88fdf419400aec17815da266dadb3b2a9bf6c7e7027b586a"
     }
   ],
   "visual_inspection_status": "passed",

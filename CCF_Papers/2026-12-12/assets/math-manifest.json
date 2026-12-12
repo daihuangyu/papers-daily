@@ -2,8 +2,8 @@
   "engine": "MathJax 3.2.2 SVG / svglib",
   "display": "vector paths",
   "inline": "transparent 576-DPI PNG, baseline aligned",
-  "source_sha256": "2de516ecc437051e8e9c95ebabf7c7fef8b0787f0d2542b84f64dd1203895f5b",
-  "rendered_occurrences": 97,
+  "source_sha256": "b45104867b7be2f0950656ac3767d1d3383ba8766439d5cb9d60a09d93378636",
+  "rendered_occurrences": 101,
   "expressions": [
     {
       "tex": "(3,4)",
@@ -70,6 +70,14 @@
       "inline_png_sha256": "5e51226b1e325b588307f4d03b1610e129a932a11181ad7ff8486bb95e3f8449"
     },
     {
+      "tex": "B_k(T)=[t_k,t_{k+1})",
+      "display": false,
+      "width_pt": 76.661,
+      "height_pt": 10,
+      "rendered_svg_sha256": "bcf4e8000384e14cbbae36a3f175b966be5286e8f859f9061d4b6ade6f9525af",
+      "inline_png_sha256": "45c7c26fbafa1863b292c8c51db6b54c9cb7802a8fb1e0f722d78ecf205c0805"
+    },
+    {
       "tex": "D_{ij}^{(f)}=1-\\cos(e_{f,i},e_{f,j})",
       "display": false,
       "width_pt": 102.71,
@@ -124,6 +132,14 @@
       "height_pt": 6.83,
       "rendered_svg_sha256": "7f51aa8028652b615ad940492df208dd4c9b0ae3461ca266d16607b238d18b69",
       "inline_png_sha256": "e21882da1cf9b1cac519a6e9a5e100b4c3357fdf1de83c5dd839e633fd9182d1"
+    },
+    {
+      "tex": "K=2^b",
+      "display": false,
+      "width_pt": 31.089,
+      "height_pt": 9.357,
+      "rendered_svg_sha256": "480170f5f5d290bcf90869c67c25e361cfc496dbe8b3d39f78a7baf0fa2225ef",
+      "inline_png_sha256": "a6a51e9b0a48702f7b928c62bfc000a218d8e3e29d277d84db6cd9b03544bfc5"
     },
     {
       "tex": "L-K",
@@ -254,11 +270,11 @@
       "inline_png_sha256": null
     },
     {
-      "tex": "\\begin{aligned}\nQ(x;R,T)&=r_k \\quad (t_k\\le x\\lt t_{k+1}),\\\\\n\\mathcal L(R,T)&=-\\sum_{X\\in\\mathcal X}\\sum_{t\\lt |X|}\n \\log p_\\theta(x_{t+1}\\mid x_{\\le t};Q_{R,T}),\\\\\nG_L&=-\\Delta r_k\\sum_{x\\in W_L}\\frac{\\partial\\ell}{\\partial\\hat x},\n\\qquad\nG_R=-\\Delta r_k\\sum_{x\\in W_R}\\frac{\\partial\\ell}{\\partial\\hat x},\\\\\n\\widehat \\nabla_{t_k}\\mathcal L&=\\max(G_L,0)+\\min(G_R,0).\n\\end{aligned}",
+      "tex": "\\begin{aligned}\nQ(x;R,T)&=\\sum_{k=0}^{K-1}r_k\\,\\mathbf 1\\{x\\in B_k(T)\\},\\\\\n\\mathcal L(R,T)&=-\\sum_{X\\in\\mathcal X}\\sum_{t\\lt |X|}\n \\log p_\\theta(x_{t+1}\\mid x_{\\le t};Q_{R,T}),\\\\\nG_L&=-\\Delta r_k\\sum_{x\\in W_L}\\frac{\\partial\\ell}{\\partial\\hat x},\n\\qquad\nG_R=-\\Delta r_k\\sum_{x\\in W_R}\\frac{\\partial\\ell}{\\partial\\hat x},\\\\\n\\widehat \\nabla_{t_k}\\mathcal L&=\\max(G_L,0)+\\min(G_R,0).\n\\end{aligned}",
       "display": true,
       "width_pt": 288.75480000000005,
-      "height_pt": 99.882,
-      "rendered_svg_sha256": "5344b9fd61a9a0cc25856500ab22192427f3d586c9d56117768eac186f19f04e",
+      "height_pt": 123.86640000000001,
+      "rendered_svg_sha256": "fdb0f0e19a920ebf297a7a98773a2e31f55e6a21fa125e079fac3d69c4654def",
       "inline_png_sha256": null
     },
     {
@@ -636,6 +652,14 @@
       "height_pt": 6.37,
       "rendered_svg_sha256": "5c9a16bf2c0d5483593d627918b0a36c59dd5ac15c383e3158f7fcae1e67c059",
       "inline_png_sha256": "ba4a50f4f5e6fe44dea468fdf6592a5b9f1aa8561fe15cf638fd3b6084b0597c"
+    },
+    {
+      "tex": "t_K=1",
+      "display": false,
+      "width_pt": 29.062,
+      "height_pt": 8.16,
+      "rendered_svg_sha256": "7c448917d0894ccf8edfd89e09add4f8ca57315ba626b8940e6a9e9d6af68c71",
+      "inline_png_sha256": "37032dadf0e1ad67fe2c43b550ef24d729277dd31aea7f3f90273c56edd4ee89"
     },
     {
       "tex": "t_k",
