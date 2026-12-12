@@ -1,0 +1,562 @@
+{
+  "date": "2026-12-12",
+  "direction": "VLM",
+  "topic": "视觉工具节约、弱评审过程奖励、逐词 OCR 定位、自生成课程和交错视觉推理",
+  "window_start": "2026-11-12",
+  "window_end": "2026-12-12",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "sources": [
+    {
+      "id": "arxiv:2612.16930",
+      "type": "paper",
+      "arxiv_id": "2612.16930",
+      "doi": "10.48550/arXiv.2612.16930",
+      "title": "CARTER: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16930",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.16930",
+        "https://doi.org/10.48550/arXiv.2612.16930"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.16930",
+      "pdf_url": "https://arxiv.org/pdf/2612.16930v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed PDF and appendix checked; exact-title search did not verify author code or checkpoint.",
+      "pdf_sha256": "5600a905c09aa2a4ad18081762c2bdb235f29dd52bedefd282d7379502128275",
+      "figures": [
+        {
+          "file": "assets/carter-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.08478,
+            0.08403,
+            0.91739,
+            0.36134
+          ],
+          "size": [
+            1545,
+            665
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16930v1",
+          "png_sha256": "2ac2c438630e84746ffb5616b9ae2e8e74eb2e04dc81b08e9740968c03a52801"
+        },
+        {
+          "file": "assets/carter-perception.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.08478,
+            0.08403,
+            0.92391,
+            0.6
+          ],
+          "size": [
+            1557,
+            1238
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16930v1",
+          "png_sha256": "ef1613172621d260e49c98c03460e8ba4f9796e20a3f88fea03c02f2f0a547fe"
+        },
+        {
+          "file": "assets/carter-frontier.png",
+          "paper_figure": "Figure 3",
+          "page": 8,
+          "crop_normalized": [
+            0.08261,
+            0.08739,
+            0.91522,
+            0.33613
+          ],
+          "size": [
+            1545,
+            597
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16930v1",
+          "png_sha256": "1cf6c0894770e08242fe3f892592c72c8defcc5ac26347176c8dbc4a5b006e72"
+        },
+        {
+          "file": "assets/carter-ablation.png",
+          "paper_figure": "Table 4",
+          "page": 8,
+          "crop_normalized": [
+            0.5087,
+            0.36134,
+            0.91522,
+            0.56807
+          ],
+          "size": [
+            754,
+            496
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16930v1",
+          "png_sha256": "324295fab788eb3478b2a020d5ce63bc0456c45dff3cae7abff091122315e43e"
+        },
+        {
+          "file": "assets/carter-grpo.png",
+          "paper_figure": "Table 5",
+          "page": 12,
+          "crop_normalized": [
+            0.08696,
+            0.08571,
+            0.91304,
+            0.49076
+          ],
+          "size": [
+            1533,
+            972
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16930v1",
+          "png_sha256": "43a32f59a00f9b9d4c8c1e6d334b234422e905dc54a5f3abed42ff9a820961f1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.16666",
+      "type": "paper",
+      "arxiv_id": "2612.16666",
+      "doi": "10.48550/arXiv.2612.16666",
+      "title": "Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16666",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.16666",
+        "https://doi.org/10.48550/arXiv.2612.16666"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.16666",
+      "pdf_url": "https://arxiv.org/pdf/2612.16666v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed PDF and appendix checked; exact-title and method-name search did not verify method code or private data release.",
+      "pdf_sha256": "397ee360126ed6eeca7c4272faa0aca7631c90f34379ac893afae672ba898c36",
+      "figures": [
+        {
+          "file": "assets/wise-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.16957,
+            0.09748,
+            0.83043,
+            0.4605
+          ],
+          "size": [
+            1225,
+            871
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16666v1",
+          "png_sha256": "36f350d22458e6eeb7023a9e02d55ffabe6bf3295d3c801506f299432e06afbf"
+        },
+        {
+          "file": "assets/wise-recovery.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.16739,
+            0.09916,
+            0.83261,
+            0.36471
+          ],
+          "size": [
+            1233,
+            637
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16666v1",
+          "png_sha256": "1e5878fcad0dbe3cfa5f100ca35e828ff2de040fc899d17c122c9cd3dbf09e7f"
+        },
+        {
+          "file": "assets/wise-diagnostic.png",
+          "paper_figure": "Figure 4",
+          "page": 6,
+          "crop_normalized": [
+            0.16957,
+            0.0958,
+            0.8413,
+            0.44706
+          ],
+          "size": [
+            1246,
+            843
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16666v1",
+          "png_sha256": "b912a8f7f45bb3634add932e036ab5ec012303f87d64fe6153af39de38584409"
+        },
+        {
+          "file": "assets/wise-main.png",
+          "paper_figure": "Tables 1 and 2",
+          "page": 7,
+          "crop_normalized": [
+            0.16522,
+            0.09412,
+            0.84565,
+            0.54622
+          ],
+          "size": [
+            1263,
+            1085
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16666v1",
+          "png_sha256": "9c3e30f4544a0235d9da754c0a756f72fc5bcd9f748e32d0ab080cbc13847e44"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.16237",
+      "type": "paper",
+      "arxiv_id": "2612.16237",
+      "doi": "10.48550/arXiv.2612.16237",
+      "title": "WordPin: Putting Words Back on the Page for VLM-Based Document OCR",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16237",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.16237",
+        "https://doi.org/10.48550/arXiv.2612.16237"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.16237",
+      "pdf_url": "https://arxiv.org/pdf/2612.16237v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Appendix announces corpus, benchmark, code and checkpoint; no resolvable author release link independently verified.",
+      "pdf_sha256": "704cbe5cc04df8e251a089bc733c4215f056dd49236f1e91635fec5ab3a6a012",
+      "figures": [
+        {
+          "file": "assets/word-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.08261,
+            0.06555,
+            0.91087,
+            0.3042
+          ],
+          "size": [
+            1537,
+            573
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16237v1",
+          "png_sha256": "b82e31269974d054984820a48c64705e860adc6cdb2c508eb5119830be6d4af1"
+        },
+        {
+          "file": "assets/word-paw.png",
+          "paper_figure": "Figures 3 and 4",
+          "page": 4,
+          "crop_normalized": [
+            0.08261,
+            0.06387,
+            0.92391,
+            0.27899
+          ],
+          "size": [
+            1561,
+            517
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16237v1",
+          "png_sha256": "7cea75e3868ca247dc3a1c52a5eeab0e992463822f414d505b0b91caafaf994c"
+        },
+        {
+          "file": "assets/word-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.08043,
+            0.06387,
+            0.91739,
+            0.27227
+          ],
+          "size": [
+            1553,
+            500
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16237v1",
+          "png_sha256": "b458deb617c62b36bc2a770fa157967e141d39c44c45da4eb8bfdf906aa11fd5"
+        },
+        {
+          "file": "assets/word-quality.png",
+          "paper_figure": "Figure 5",
+          "page": 7,
+          "crop_normalized": [
+            0.08261,
+            0.0605,
+            0.91522,
+            0.38655
+          ],
+          "size": [
+            1545,
+            783
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16237v1",
+          "png_sha256": "37649df06c0f38515885aa562f85a9a1d88daccc98bad8cdd47acd72218b7161"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.15338",
+      "type": "paper",
+      "arxiv_id": "2612.15338",
+      "doi": "10.48550/arXiv.2612.15338",
+      "title": "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15338",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.15338",
+        "https://doi.org/10.48550/arXiv.2612.15338"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.15338",
+      "pdf_url": "https://arxiv.org/pdf/2612.15338v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": "https://shq-ml.github.io/",
+      "code_verification": "Coauthor publication entry points to the paper only; dedicated repository not verified.",
+      "pdf_sha256": "c0642d4309d2b75de531d9b055cbbf26cf2b6047be5ba5972ed4f02bc723736e",
+      "figures": [
+        {
+          "file": "assets/cvis-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.08043,
+            0.09748,
+            0.91739,
+            0.33109
+          ],
+          "size": [
+            1553,
+            561
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15338v1",
+          "png_sha256": "6fba0e430dad6b64216ec99bca606c2d4dabfb8c7899ed0a2de00374b59a87ed"
+        },
+        {
+          "file": "assets/cvis-main.png",
+          "paper_figure": "Table 3",
+          "page": 7,
+          "crop_normalized": [
+            0.08043,
+            0.09244,
+            0.91739,
+            0.69748
+          ],
+          "size": [
+            1553,
+            1452
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15338v1",
+          "png_sha256": "ae1bda8a48c288adb75f20c6e6a224c160075d13e6761027f213922df7b78473"
+        },
+        {
+          "file": "assets/cvis-dynamics.png",
+          "paper_figure": "Table 4 and Figure 3",
+          "page": 8,
+          "crop_normalized": [
+            0.08043,
+            0.08908,
+            0.92174,
+            0.58319
+          ],
+          "size": [
+            1561,
+            1186
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15338v1",
+          "png_sha256": "52bbaf21257cbd0d9b4e8a340f0e6b9aa7ee76b7e7392684e11853048ef03ac1"
+        },
+        {
+          "file": "assets/cvis-ablation.png",
+          "paper_figure": "Tables 5 and 6",
+          "page": 9,
+          "crop_normalized": [
+            0.08261,
+            0.09412,
+            0.91304,
+            0.32269
+          ],
+          "size": [
+            1541,
+            548
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15338v1",
+          "png_sha256": "ecd807e1ee2e667b2a396868c728b5ab5e469a9b665c2552c7d267de79dfb048"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.15131",
+      "type": "paper",
+      "arxiv_id": "2612.15131",
+      "doi": "10.48550/arXiv.2612.15131",
+      "title": "MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15131",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.15131",
+        "https://doi.org/10.48550/arXiv.2612.15131"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.15131",
+      "pdf_url": "https://arxiv.org/pdf/2612.15131v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": "https://kueichun3748.github.io/MIRA-project-page/",
+      "code_verification": "Author site returned HTTP 200. Dedicated code badge is aria-disabled and marked Coming soon; it links to the upstream CoVT repository in its footer.",
+      "pdf_sha256": "a0f9c47d8d5376c4f71973a3168201c1327c22e3cfe5b504617decad8a3ca91a",
+      "figures": [
+        {
+          "file": "assets/mira-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.08913,
+            0.08739,
+            0.91522,
+            0.45042
+          ],
+          "size": [
+            1533,
+            871
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15131v1",
+          "png_sha256": "2e3ef4aa8abfdbca339846e19f24c478a5a3a97874ac7d9b645ed54a128c6b29"
+        },
+        {
+          "file": "assets/mira-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.08261,
+            0.08403,
+            0.91087,
+            0.50588
+          ],
+          "size": [
+            1537,
+            1012
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15131v1",
+          "png_sha256": "74914ef4e13688ef260720ed47bea3656affca4360aa8e1beef479efb0b9a683"
+        },
+        {
+          "file": "assets/mira-cases.png",
+          "paper_figure": "Figure 4",
+          "page": 7,
+          "crop_normalized": [
+            0.08261,
+            0.08403,
+            0.91304,
+            0.44202
+          ],
+          "size": [
+            1541,
+            859
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15131v1",
+          "png_sha256": "bcab8440fc7f010bba9cb3e5dc90666d0714205208517fc79eac61a0b35768ba"
+        },
+        {
+          "file": "assets/mira-ablation.png",
+          "paper_figure": "Tables 3 and 4",
+          "page": 8,
+          "crop_normalized": [
+            [
+              0.08260869565217391,
+              0.08571428571428572,
+              0.9108695652173913,
+              0.3226890756302521
+            ],
+            [
+              0.08478260869565217,
+              0.3277310924369748,
+              0.48695652173913045,
+              0.5445378151260504
+            ]
+          ],
+          "size": [
+            1537,
+            1133
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15131v1",
+          "png_sha256": "f255499376e2f811b3ac3443a793c86894cf9ca31dea8b6ded11ce220f5f1f14"
+        }
+      ],
+      "upstream_code_url": "https://github.com/Wakals/CoVT"
+    }
+  ],
+  "auxiliary_sources": [
+    "https://arxiv.org/abs/2402.03300",
+    "https://arxiv.org/abs/2612.17347",
+    "https://docs.pytorch.org/vision/stable/generated/torchvision.ops.roi_align.html",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linear_sum_assignment.html",
+    "https://github.com/DepthAnything/Depth-Anything-V2",
+    "https://github.com/QwenLM/Qwen3-VL",
+    "https://github.com/Wakals/CoVT",
+    "https://github.com/amazon-science/esci-data",
+    "https://github.com/facebookresearch/dinov2",
+    "https://github.com/facebookresearch/segment-anything",
+    "https://github.com/hiyouga/EasyR1",
+    "https://huggingface.co/docs/trl/en/grpo_trainer",
+    "https://huggingface.co/docs/trl/en/sft_trainer",
+    "https://huggingface.co/learn/llm-course/chapter12/4",
+    "https://huggingface.co/learn/smol-course/unit1/1",
+    "https://huggingface.co/lightonai/LightOnOCR-2-1B",
+    "https://kueichun3748.github.io/MIRA-project-page/",
+    "https://matplotlib.org/stable/tutorials/index.html",
+    "https://shq-ml.github.io/",
+    "https://swift.readthedocs.io/"
+  ],
+  "execution_environment": {
+    "actual": "local macOS fallback, existing authorized SSH",
+    "cloud_schedule": "Cloud task peek confirms paused (disabled), inherited environment, no resolved environments and no previous run",
+    "cloud_migration_thread_access": "Read migration thread 6afaf053-3b64-83ec-9e22-28f2cc04d0a2 and remote AUTOMATION.md. Dedicated automation peek confirms the task remains disabled and no repo-bound execution has been verified.",
+    "cloud_same_day_report_verified": false,
+    "credentials_copied": false
+  },
+  "search_log": [
+    {
+      "date": "2026-12-12",
+      "official_lists": [
+        "https://arxiv.org/list/cs.CV/recent",
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "unique_feed_ids_before_screening": 3938,
+      "queries": [
+        "tool-efficient visual reasoning GRPO",
+        "multimodal weak committee process reward",
+        "OCR word grounding learned reading order",
+        "vision-language autonomous curriculum synthesis",
+        "interleaved visual token reasoning",
+        "exact title and official code checks"
+      ],
+      "verification": "Fixed arXiv PDFs and submission histories plus all-repository normalized arXiv, DOI, URL and title checks; approximate normalized titles were also compared against 380 prior entries (highest similarity 0.55)."
+    },
+    {
+      "candidate": "arxiv:2612.17347 MI-MMSearch",
+      "decision": "Benchmark-only in this comparison; kept as adjacent reading, while CARTER supplies a learned tool-use policy."
+    }
+  ],
+  "checks": {
+    "original_figure_crops": 21,
+    "primary_pdfs_downloaded": 5,
+    "primary_pdf_physical_pages": 94,
+    "trained_models": false,
+    "dedup": "All directions; generated index validator checks existing and new report manifests.",
+    "pdf": "See assets/QA.md for text, math, original crop hashes, visual rendition and PDF links.",
+    "evidence_caveats": [
+      "CARTER tool count excludes variable tool latency.",
+      "WISE-GRPO reports single-seed results and private industrial data.",
+      "WordPin timing excludes producing the transcript and compares API calls against local B200.",
+      "C-Vis uses a seed probe and an externally generated proposer warm start.",
+      "MIRA uses external visual supervision in training and optional visual decoding at inference."
+    ]
+  }
+}
