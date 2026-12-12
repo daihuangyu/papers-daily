@@ -1,0 +1,332 @@
+[
+  {
+    "file": "flash-fig4.png",
+    "paper": "flash",
+    "figure": "fig4",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      105,
+      74,
+      506,
+      234
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0698477f358a6adeab2c2b44f109e5e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "f51724ae759b9805b88523ba72b130f8ab77bc625126b65389e4d478088e53dc",
+    "sha256": "61e0bbd3ffb2abf07692188b593808102b2ba8450b8a722ce3baa483d47e91b9",
+    "pixels": [
+      1203,
+      480
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4，ICLR 正式 PDF 物理第 5 页。右上回到语言模型，左边 ADTS 从单帧保留代表，右边 TSTM 把剩余相邻帧的相似特征接成树。图画的是机制，性能要看同模型、同预算的表格。"
+  },
+  {
+    "file": "flash-table3.png",
+    "paper": "flash",
+    "figure": "table3",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      104,
+      308,
+      510,
+      418
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0698477f358a6adeab2c2b44f109e5e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "f51724ae759b9805b88523ba72b130f8ab77bc625126b65389e4d478088e53dc",
+    "sha256": "028314ca0494b105fbc926eee150fa60ad80e88e70b2a0372ea6b3c8452a1a7f",
+    "pixels": [
+      1218,
+      330
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 表 3，ICLR 正式 PDF 物理第 9 页。Qwen2.5-VL 原版 16 帧平均 52.6，FlashVID 160 帧、10% 保留，均分 57.1、相对指标 108.6。对比同为 160 帧的 VisionZip 55.8、FastVID 55.7。固定的是设定的语言模型 token 预算口径，解码更多原始帧和视觉编码仍有开销。"
+  },
+  {
+    "file": "flash-table6.png",
+    "paper": "flash",
+    "figure": "table6",
+    "physical_pdf_page": 10,
+    "crop_points_from_top_left": [
+      105,
+      260,
+      508,
+      329
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0698477f358a6adeab2c2b44f109e5e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "f51724ae759b9805b88523ba72b130f8ab77bc625126b65389e4d478088e53dc",
+    "sha256": "cf89c69249d4e67b6013e0c28bb03ba0e7d967d036350114c8b77a77c8653b93",
+    "pixels": [
+      1209,
+      207
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 表 6，ICLR 正式 PDF 物理第 10 页。单张 A100，VideoMME 上的 LLaVA-OneVision。FlashVID 相对原版 prefill 从 1220.8 到 193.3 毫秒，首词 2005.8 到 978.3 毫秒。视觉编码仍为 785.0 毫秒。FastVID 用 25% 而 FlashVID 用 10%，适合读相近质量的速度比较。固定保留率下读表 1 的准确率。"
+  },
+  {
+    "file": "lpd-fig3.png",
+    "paper": "lpd",
+    "figure": "fig3",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      103,
+      75,
+      498,
+      169
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/02687e7b22abc64e651be8da74ec610e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "a4aeb7a0d288ba710193487337f339dfda2a9a471cae1283ac9ef17531b20f10",
+    "sha256": "0c93fc81ef91fd38949df3bb79ef95e32f7dbc3719cf411c7ff52f1b3225605a",
+    "pixels": [
+      1185,
+      282
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3，ICLR 正式 PDF 物理第 3 页。左侧光栅顺序一轮一格。右侧 P3、P5 可以同一轮出预测，数字 3、5 在下一轮才成为图像上下文。编码缓存和位置查询合并进一次前向，掩码将同组 query 和旧内容分开处理。"
+  },
+  {
+    "file": "lpd-fig8.png",
+    "paper": "lpd",
+    "figure": "fig8",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      105,
+      73,
+      504,
+      273
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/02687e7b22abc64e651be8da74ec610e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "a4aeb7a0d288ba710193487337f339dfda2a9a471cae1283ac9ef17531b20f10",
+    "sha256": "bbbcd907b2415f0332f49447b4b85a38e16cabe43afbc644bc426289305fb995",
+    "pixels": [
+      1197,
+      600
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 8，ICLR 正式 PDF 物理第 7 页。每行是一种顺序，横向展示 20 轮内的位置增量。同一轮要贴近已有位置，同时别在一个小区域拥挤。随机和 Halton 作为空间分布参照，不代表和本文所有训练设置一致。"
+  },
+  {
+    "file": "lpd-fig9.png",
+    "paper": "lpd",
+    "figure": "fig9",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      106,
+      341,
+      499,
+      458
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/02687e7b22abc64e651be8da74ec610e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "a4aeb7a0d288ba710193487337f339dfda2a9a471cae1283ac9ef17531b20f10",
+    "sha256": "71006514b424274d5c7ac803d031fc201e5841f58e804bb3e44c46cc23f1b702",
+    "pixels": [
+      1179,
+      351
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 9，ICLR 正式 PDF 物理第 9 页。三个面板为 XL、ImageNet 256，左在随机顺序下比较结构，中间比较生成顺序，右分拆贴近上下文和同组远离。32 步的随机 2.11，单用两项分别 2.00 和 2.06，联合 1.92。纵轴 FID 越低越好，轮数减少通常更难。"
+  },
+  {
+    "file": "sana-fig2.png",
+    "paper": "sana",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      103,
+      77,
+      508,
+      238
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/41b93c59da0d0f835907fd661d419db2-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "e1691678d191bcf5b9bf406f296e3f502805f338540c7e84e8682fb3f6631874",
+    "sha256": "15f831a8c067c4be479271d13991b952b2a526e244c139622bab6f887e314692",
+    "pixels": [
+      1215,
+      483
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2，ICLR 正式 PDF 物理第 4 页。上左给不同视频块的噪声时间，下左由自编码器和文本编码器把条件送给 Linear DiT，右侧展开 ReLU、三维 RoPE、线性注意力、空间和时间卷积。训练流水线在不同块使用不同噪声，推理时旧块在去噪完成后进入缓存。"
+  },
+  {
+    "file": "sana-fig4.png",
+    "paper": "sana",
+    "figure": "fig4",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      109,
+      65,
+      496,
+      192
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/41b93c59da0d0f835907fd661d419db2-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "e1691678d191bcf5b9bf406f296e3f502805f338540c7e84e8682fb3f6631874",
+    "sha256": "19509bca5aadda4f41af0016fb5b63fabf0bdf3abf63d63e3aebd96e51b46cbe",
+    "pixels": [
+      1161,
+      381
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4，ICLR 正式 PDF 物理第 6 页。左边对照普通注意力、线性注意力和块因果线性注意力的计算结构，右侧卷积借用上一块最后 latent 帧且在当前块末端补零。注意力缓存和卷积尾帧在各自维度固定，整段输出与解码器仍需内存。"
+  },
+  {
+    "file": "sana-table4.png",
+    "paper": "sana",
+    "figure": "table4",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      105,
+      127,
+      511,
+      326
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/41b93c59da0d0f835907fd661d419db2-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "e1691678d191bcf5b9bf406f296e3f502805f338540c7e84e8682fb3f6631874",
+    "sha256": "c14f4c4fa7c29df1e5b488aba7374d37c4e6268d9fa127cd848c639228244636",
+    "pixels": [
+      1218,
+      597
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 表 4，ICLR 正式 PDF 物理第 8 页。单 H100、BF16、批量 1、480×832×81、各自默认去噪步数。SANA-Video 用 60 秒、文生视频 VBench 总分 83.71，Wan2.1-1.3B 用 103 秒、83.31，14B 用 484 秒、83.69。右侧总分、画质和语义是不同口径。速度包含模型规模、VAE 和各家默认步数影响。"
+  },
+  {
+    "file": "es-fig3.png",
+    "paper": "es",
+    "figure": "fig3",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      105,
+      195,
+      506,
+      396
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6fc63067ef32cfda806afbd8328ab27e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "cb96eb6d79890b70ce4a80c4a978e3d7f943fa8f2a1ba3b75708588be7d1ef96",
+    "sha256": "c5e5b4920cac3e80a0f041c9686bb0958e72cf91986029a2d8cc795a73e677c2",
+    "pixels": [
+      1203,
+      603
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3，ICLR 正式 PDF 物理第 5 页。左侧 vanilla 每轮全算，中间 DualCache 重用块外缓存，右侧 ES-dLLM 在块内指定层后继续缩小活动位置。颜色分已算、缓存、重用与跳过，示意图只画每块四个位置。"
+  },
+  {
+    "file": "es-table1.png",
+    "paper": "es",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      154,
+      464,
+      459,
+      688
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6fc63067ef32cfda806afbd8328ab27e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "cb96eb6d79890b70ce4a80c4a978e3d7f943fa8f2a1ba3b75708588be7d1ef96",
+    "sha256": "d88fa8bd0220d26dae83376ca6a1b264067b02efe3ec2ff9fdc80d47f01427af",
+    "pixels": [
+      915,
+      672
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 表 1，ICLR 正式 PDF 物理第 7 页。相同 LLaDA-8B-Instruct 测试的原实现、DualCache、ES-dLLM。GSM8K 吞吐 8.56、112.15、143.93 TPS，分别配 76.72、76.35、76.95 分。16.8 倍相对原实现，较 DualCache 约 1.28 倍。BBH 的星号是提高刷新频率的变体，吞吐降到 133.48，质量从 54.51 回到 56.66。"
+  },
+  {
+    "file": "es-fig4.png",
+    "paper": "es",
+    "figure": "fig4",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      105,
+      76,
+      504,
+      250
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6fc63067ef32cfda806afbd8328ab27e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "cb96eb6d79890b70ce4a80c4a978e3d7f943fa8f2a1ba3b75708588be7d1ef96",
+    "sha256": "e1f587631d9c4b0a496535695ee46b75a0ef6dcd4e9f8c19d2555f89885137c7",
+    "pixels": [
+      1197,
+      522
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4，ICLR 正式 PDF 物理第 9 页。左右分开扫置信权重与表示类型。五个任务的柱必须在同一基准内比，单用置信度整体较差，单用变化在 MATH 有优势。键值可少存额外 hidden，但精度略有取舍。"
+  },
+  {
+    "file": "beyond-fig1.png",
+    "paper": "beyond",
+    "figure": "fig1",
+    "physical_pdf_page": 1,
+    "crop_points_from_top_left": [
+      304,
+      212,
+      524,
+      462
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.526.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "11a36b2571da53c5443b5a97467ac8b0994aa77a451513c4c2d1b93fc70f3dc5",
+    "sha256": "e7cde1f113f2557fc27689710cf68e2524b6e07bc9e98b7e4aecae0edd141e28",
+    "pixels": [
+      660,
+      750
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1，EMNLP 正式 PDF 物理第 1 页。左边局部重建误差，右边用下一个词的负对数似然通过下游模型更新代表值和阈值。图中回答为作者示意。真实比较读表 3 和部署图 7。"
+  },
+  {
+    "file": "beyond-table3.png",
+    "paper": "beyond",
+    "figure": "table3",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      66,
+      432,
+      291,
+      473
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.526.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "11a36b2571da53c5443b5a97467ac8b0994aa77a451513c4c2d1b93fc70f3dc5",
+    "sha256": "5804e693166a825e86a7d3a281af0bbd3bce0810992eb55d00d1509e0e517d96",
+    "pixels": [
+      675,
+      123
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 表 3，EMNLP 正式 PDF 物理第 8 页。比较同骨干的 Native、未训练硬量化与训练量化，PPL 越低越好。三组 Native 到 Trained 分别为 5.50 到 5.38、6.77 到 6.58、5.31 到 4.94。训练至最终评估的步数与时长为 300／43 分、210／47 分、220／3 小时 44 分。按两卡全时占用粗算为 1.43、1.57、7.47 GPU-hours。实测训练峰值显存和费用未披露。"
+  },
+  {
+    "file": "beyond-fig7.png",
+    "paper": "beyond",
+    "figure": "fig7",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      303,
+      224,
+      528,
+      445
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.526.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "11a36b2571da53c5443b5a97467ac8b0994aa77a451513c4c2d1b93fc70f3dc5",
+    "sha256": "69fef56dcb7ab59f15ee2211875d1c1be94cc8759f7b4f62741767a941d0eee4",
+    "pixels": [
+      675,
+      663
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 7，EMNLP 正式 PDF 物理第 9 页。B300 上图为 FlashAttention-4 除以 Beyond 的解码算子延迟，比较批量 1 和 16，峰值 1.50 倍。下图为同 BF16 主干、冷输入 1024、输出 128、调度预算 8192、关闭前缀缓存的 vLLM 离线吞吐。批量 1536 时 1.17 倍，虚线 OOM 反映该次已测容量边界。两张子图的加速倍率不应混读。"
+  }
+]

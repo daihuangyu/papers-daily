@@ -1,0 +1,152 @@
+{
+  "flash": {
+    "repository": "https://github.com/Fanziyang-v/FlashVID",
+    "commit": "983cce6e30d7a8012442bfc7557d3afa61b3572d",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "bb94cc60bb678c4bf12949cbb34649b6c3470da14915ae9f4b3bc374607f27fe",
+        "source_url": "https://raw.githubusercontent.com/Fanziyang-v/FlashVID/983cce6e30d7a8012442bfc7557d3afa61b3572d/README.md"
+      },
+      {
+        "path": "flashvid/utils.py",
+        "sha256": "e09052b0875b955df64d579a96942a420cf83fccdf85686d60c0c7fe5467cca8",
+        "source_url": "https://raw.githubusercontent.com/Fanziyang-v/FlashVID/983cce6e30d7a8012442bfc7557d3afa61b3572d/flashvid/utils.py"
+      },
+      {
+        "path": "flashvid/token_selection.py",
+        "sha256": "3e06ade454a0f96dfd0498604dd3bd60c14d31f6d0279d1a4cb68e8a3d1d9876",
+        "source_url": "https://raw.githubusercontent.com/Fanziyang-v/FlashVID/983cce6e30d7a8012442bfc7557d3afa61b3572d/flashvid/token_selection.py"
+      },
+      {
+        "path": "flashvid/modeling_qwen2_5_vl.py",
+        "sha256": "6836d02fa3fa2267c1843c0dd99cfd1129df1ce590f913221ae83da5b00f833c",
+        "source_url": "https://raw.githubusercontent.com/Fanziyang-v/FlashVID/983cce6e30d7a8012442bfc7557d3afa61b3572d/flashvid/modeling_qwen2_5_vl.py"
+      },
+      {
+        "path": "scripts/llava_ov.sh",
+        "sha256": "c0245e54a100ebe7316f56cfa2a998ca805f7a5600f1c9808350425da02f7de1",
+        "source_url": "https://raw.githubusercontent.com/Fanziyang-v/FlashVID/983cce6e30d7a8012442bfc7557d3afa61b3572d/scripts/llava_ov.sh"
+      },
+      {
+        "path": "scripts/llava_vid.sh",
+        "sha256": "4d772ecaaf6dde7b409b8b3c3cb77be5ac6ac221d2d733bc5d4810156418d01e",
+        "source_url": "https://raw.githubusercontent.com/Fanziyang-v/FlashVID/983cce6e30d7a8012442bfc7557d3afa61b3572d/scripts/llava_vid.sh"
+      },
+      {
+        "path": "scripts/qwen2_5_vl.sh",
+        "sha256": "15e95ba0b6a7944f8996100cf35e32dbb57d44d54ba27937dee4e1c1418d9d3e",
+        "source_url": "https://raw.githubusercontent.com/Fanziyang-v/FlashVID/983cce6e30d7a8012442bfc7557d3afa61b3572d/scripts/qwen2_5_vl.sh"
+      }
+    ],
+    "notes": "Vision-side attention/diversity selection, adjacent frame cosine search, scatter reduction, original token ordering, and integration with Qwen2.5-VL.",
+    "experiments_executed": false
+  },
+  "lpd": {
+    "repository": "https://github.com/chunyu0208/lpd",
+    "commit": "e3b4a62943fb19e1359d038ded2e8fbe319b12b0",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "9e62523fc3d1bab2379a84f6af934d2e6e8edef8206bb9235a5b7d9bf04be9b6",
+        "source_url": "https://raw.githubusercontent.com/chunyu0208/lpd/e3b4a62943fb19e1359d038ded2e8fbe319b12b0/README.md"
+      },
+      {
+        "path": "orders/lpd_order.py",
+        "sha256": "f49a49b9936a398d9116a86e2489ee3f1d40b6480a1dd0bbd5892e3c82244858",
+        "source_url": "https://raw.githubusercontent.com/chunyu0208/lpd/e3b4a62943fb19e1359d038ded2e8fbe319b12b0/orders/lpd_order.py"
+      },
+      {
+        "path": "models/mask.py",
+        "sha256": "1693bccc37d06cc7b0cc76adfcd26dce3f26611290e0d06a69d466241ee8ccc6",
+        "source_url": "https://raw.githubusercontent.com/chunyu0208/lpd/e3b4a62943fb19e1359d038ded2e8fbe319b12b0/models/mask.py"
+      },
+      {
+        "path": "models/lpd.py",
+        "sha256": "0a3b39680aa4c462f292e2c2c747c913c102bd4d780998ed5b0c6a7c2f9c8d3e",
+        "source_url": "https://raw.githubusercontent.com/chunyu0208/lpd/e3b4a62943fb19e1359d038ded2e8fbe319b12b0/models/lpd.py"
+      }
+    ],
+    "notes": "Cached decoder sampling, same-group query visibility, cross-entropy, precomputed proximity and repulsion schedule with farthest-point fallback.",
+    "experiments_executed": false
+  },
+  "sana": {
+    "repository": "https://github.com/NVlabs/Sana",
+    "commit": "21146e6d9b154bb9e5821d8c8f4f22afec7746d6",
+    "files": [
+      {
+        "path": "asset/docs/sana_video.md",
+        "sha256": "0257f283b20ca5e54039eb7365394f7a9cd1b46a7e16cbb688dd9d1cd9ea5e7e",
+        "source_url": "https://raw.githubusercontent.com/NVlabs/Sana/21146e6d9b154bb9e5821d8c8f4f22afec7746d6/asset/docs/sana_video.md"
+      },
+      {
+        "path": "configs/sana_video_config/Sana_2000M_480px_AdamW_fsdp_chunk.yaml",
+        "sha256": "98041212789f9c52563bbe28b4995940eba2a0e9cfdf8e571dab5b8522d13766",
+        "source_url": "https://raw.githubusercontent.com/NVlabs/Sana/21146e6d9b154bb9e5821d8c8f4f22afec7746d6/configs/sana_video_config/Sana_2000M_480px_AdamW_fsdp_chunk.yaml"
+      },
+      {
+        "path": "diffusion/longsana/model/streaming_sana_long.py",
+        "sha256": "28b38ebacfc470b2e1a4123d1123c96010f7cd45cb472aba0c2493ea2b4f1866",
+        "source_url": "https://raw.githubusercontent.com/NVlabs/Sana/21146e6d9b154bb9e5821d8c8f4f22afec7746d6/diffusion/longsana/model/streaming_sana_long.py"
+      },
+      {
+        "path": "diffusion/longsana/pipeline/sana_inference_pipeline.py",
+        "sha256": "fd8d55067ec6829f09d0ea74c55af225c2dda5cd9cc3ca8ef23c1b0ce41eeefb",
+        "source_url": "https://raw.githubusercontent.com/NVlabs/Sana/21146e6d9b154bb9e5821d8c8f4f22afec7746d6/diffusion/longsana/pipeline/sana_inference_pipeline.py"
+      }
+    ],
+    "notes": "Original generation release docs, block configuration, rolling KV cache, and streaming inference entry points, distinguished from newer v2 branches.",
+    "experiments_executed": false
+  },
+  "es": {
+    "repository": "https://github.com/zhuzj19/ES-dLLM",
+    "commit": "3c5151d44d88354925a2f1b4a75745aee3444f36",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "cfbfa200ca6210cf5fa505b2c1cb93f046ca9b7854744f91f959993f59ac8bc5",
+        "source_url": "https://raw.githubusercontent.com/zhuzj19/ES-dLLM/3c5151d44d88354925a2f1b4a75745aee3444f36/README.md"
+      },
+      {
+        "path": "generate.py",
+        "sha256": "ea84d5305d69acb85df072d39bbb7798780dff37f76c23b7aabf9d4863179515",
+        "source_url": "https://raw.githubusercontent.com/zhuzj19/ES-dLLM/3c5151d44d88354925a2f1b4a75745aee3444f36/generate.py"
+      },
+      {
+        "path": "models/llada_func.py",
+        "sha256": "c241fed425b8249ee301707876ccc8eb6840d1b98c3990d9bfb95e9c85214784",
+        "source_url": "https://raw.githubusercontent.com/zhuzj19/ES-dLLM/3c5151d44d88354925a2f1b4a75745aee3444f36/models/llada_func.py"
+      }
+    ],
+    "notes": "Importance cache initialization, unmasking, per-model forwards, skips and refresh paths. No Python imported from the author repository.",
+    "experiments_executed": false
+  },
+  "beyond": {
+    "repository": "https://github.com/wsxhjnb1/Beyond-KV-Cache",
+    "commit": "33ac1aadd9fe6bf4efd553e8c7f23ac4aef039e7",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "313c1fadbdfdb0929263121e1226171e2eef7b17c5778faae176544992e512e4",
+        "source_url": "https://raw.githubusercontent.com/wsxhjnb1/Beyond-KV-Cache/33ac1aadd9fe6bf4efd553e8c7f23ac4aef039e7/README.md"
+      },
+      {
+        "path": "src/beyond/quantization/layers.py",
+        "sha256": "f66e63f71074bd897baa55f2806af4899b372c91193ea71d3166c0be8563f207",
+        "source_url": "https://raw.githubusercontent.com/wsxhjnb1/Beyond-KV-Cache/33ac1aadd9fe6bf4efd553e8c7f23ac4aef039e7/src/beyond/quantization/layers.py"
+      },
+      {
+        "path": "src/beyond/quantization/training.py",
+        "sha256": "68fb30d098b6c3ec2e060892325633fcdbff29f77f6ffe902d18286b3cc8a907",
+        "source_url": "https://raw.githubusercontent.com/wsxhjnb1/Beyond-KV-Cache/33ac1aadd9fe6bf4efd553e8c7f23ac4aef039e7/src/beyond/quantization/training.py"
+      },
+      {
+        "path": "quant/fa4_cute/beyond_mixed_decode_sm100.py",
+        "sha256": "9d1d55a27eaf6ccf5ae227d3c7bedb2369e59ee5e0bf281b49c06c095368bee7",
+        "source_url": "https://raw.githubusercontent.com/wsxhjnb1/Beyond-KV-Cache/33ac1aadd9fe6bf4efd553e8c7f23ac4aef039e7/quant/fa4_cute/beyond_mixed_decode_sm100.py"
+      }
+    ],
+    "notes": "Hard forward, surrogate threshold backward, frozen-backbone training parameters, and packed SM100 decode path.",
+    "experiments_executed": false
+  }
+}

@@ -24047,6 +24047,942 @@
       ]
     },
     {
+      "id": "arxiv:2602.08024",
+      "key": "flash",
+      "type": "paper",
+      "title": "FlashVID: Efficient Video Large Language Models via Training-free Tree-based Spatiotemporal Token Merging",
+      "authors": [
+        "Ziyang Fan",
+        "Keyu Chen",
+        "Ruilong Xing",
+        "Yulin Li",
+        "Li Jiang",
+        "Zhuotao Tian"
+      ],
+      "title_aliases": [],
+      "published": "2026-02-08",
+      "original_date": "2026-02-08",
+      "original_date_note": "Verified arXiv v1 date (UTC). ICLR submission predates this copy, and its exact first public posting timestamp was unavailable from OpenReview.",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a0698477f358a6adeab2c2b44f109e5e-Abstract-Conference.html",
+      "arxiv_id": "2602.08024",
+      "doi": "10.48550/arXiv.2602.08024",
+      "canonical_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a0698477f358a6adeab2c2b44f109e5e-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0698477f358a6adeab2c2b44f109e5e-Paper-Conference.pdf",
+        "https://iclr.cc/virtual/2026/oral/10010431",
+        "https://openreview.net/forum?id=H6rDX4w6Al",
+        "https://arxiv.org/abs/2602.08024",
+        "https://arxiv.org/abs/2602.08024v1",
+        "https://doi.org/10.48550/arXiv.2602.08024",
+        "https://iclr.cc/virtual/2026/poster/10010430"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2602.08024v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2026-02-08",
+        "arxiv_v1_url": "https://arxiv.org/abs/2602.08024v1",
+        "snapshot": "assets/official-records/flash-first.html",
+        "snapshot_sha256": "537a61266e8716847cfc2922ebb291035815cbc0087ffcae549831dcf87808f9",
+        "earlier_submission_forum": "https://openreview.net/forum?id=H6rDX4w6Al"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-12",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a0698477f358a6adeab2c2b44f109e5e-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/flash-proceedings.html",
+          "snapshot_sha256": "547bf8b83c558eefa321a7847aab18adcbb4d3cbd395063595899301b8d6d0aa"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-12",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10010431",
+          "event_id": "10010431",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-oral-program.html",
+            "snapshot_sha256": "80ac5493f3cfa91bf434b5ab7504ae3e61615a3f4fcb4be988f6c4f4922571a5"
+          },
+          "snapshot": "assets/official-records/flash-event.html",
+          "snapshot_sha256": "83ae7215d45337b4174bad4228b7549d782ce9ff5f39a7bd11e0cdb00eef80db",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10010430"
+        }
+      },
+      "citation_count": {
+        "value": 53,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7128501944",
+        "queried_at": "2026-12-12",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-11T08:11:17.765722",
+        "snapshot": "assets/citation-records/flash-citations.json",
+        "snapshot_sha256": "c39e73e2a97f392545874dd909344f15f3ee7782b916490fff72b1c5a4b5f159"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0698477f358a6adeab2c2b44f109e5e-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "f51724ae759b9805b88523ba72b130f8ab77bc625126b65389e4d478088e53dc",
+      "source_pdf_pages": 30,
+      "code_url": "https://github.com/Fanziyang-v/FlashVID",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Vision-side attention/diversity selection, adjacent frame cosine search, scatter reduction, original token ordering, and integration with Qwen2.5-VL.",
+        "checked_on": "2026-12-12",
+        "record": "assets/code-reading.json",
+        "commit": "983cce6e30d7a8012442bfc7557d3afa61b3572d"
+      },
+      "project_or_author_blog_url": "https://fanziyang-v.github.io/FlashVID/",
+      "figures": [
+        {
+          "file": "flash-fig4.png",
+          "paper": "flash",
+          "figure": "fig4",
+          "physical_pdf_page": 5,
+          "crop_points_from_top_left": [
+            105,
+            74,
+            506,
+            234
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0698477f358a6adeab2c2b44f109e5e-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "f51724ae759b9805b88523ba72b130f8ab77bc625126b65389e4d478088e53dc",
+          "sha256": "61e0bbd3ffb2abf07692188b593808102b2ba8450b8a722ce3baa483d47e91b9",
+          "pixels": [
+            1203,
+            480
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 4，ICLR 正式 PDF 物理第 5 页。右上回到语言模型，左边 ADTS 从单帧保留代表，右边 TSTM 把剩余相邻帧的相似特征接成树。图画的是机制，性能要看同模型、同预算的表格。"
+        },
+        {
+          "file": "flash-table3.png",
+          "paper": "flash",
+          "figure": "table3",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            104,
+            308,
+            510,
+            418
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0698477f358a6adeab2c2b44f109e5e-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "f51724ae759b9805b88523ba72b130f8ab77bc625126b65389e4d478088e53dc",
+          "sha256": "028314ca0494b105fbc926eee150fa60ad80e88e70b2a0372ea6b3c8452a1a7f",
+          "pixels": [
+            1218,
+            330
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 3，ICLR 正式 PDF 物理第 9 页。Qwen2.5-VL 原版 16 帧平均 52.6，FlashVID 160 帧、10% 保留，均分 57.1、相对指标 108.6。对比同为 160 帧的 VisionZip 55.8、FastVID 55.7。固定的是设定的语言模型 token 预算口径，解码更多原始帧和视觉编码仍有开销。"
+        },
+        {
+          "file": "flash-table6.png",
+          "paper": "flash",
+          "figure": "table6",
+          "physical_pdf_page": 10,
+          "crop_points_from_top_left": [
+            105,
+            260,
+            508,
+            329
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0698477f358a6adeab2c2b44f109e5e-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "f51724ae759b9805b88523ba72b130f8ab77bc625126b65389e4d478088e53dc",
+          "sha256": "cf89c69249d4e67b6013e0c28bb03ba0e7d967d036350114c8b77a77c8653b93",
+          "pixels": [
+            1209,
+            207
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 6，ICLR 正式 PDF 物理第 10 页。单张 A100，VideoMME 上的 LLaVA-OneVision。FlashVID 相对原版 prefill 从 1220.8 到 193.3 毫秒，首词 2005.8 到 978.3 毫秒。视觉编码仍为 785.0 毫秒。FastVID 用 25% 而 FlashVID 用 10%，适合读相近质量的速度比较。固定保留率下读表 1 的准确率。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-12",
+      "aliases": [
+        "arxiv:2602.08024",
+        "doi:10.48550/arxiv.2602.08024",
+        "id:arxiv:2602.08024",
+        "title:flashvidefficientvideolargelanguagemodelsviatrainingfreetreebasedspatiotemporaltokenmerging",
+        "url:https://arxiv.org/abs/2602.08024",
+        "url:https://doi.org/10.48550/arxiv.2602.08024",
+        "url:https://iclr.cc/virtual/2026/oral/10010431",
+        "url:https://iclr.cc/virtual/2026/poster/10010430",
+        "url:https://openreview.net/forum?id=H6rDX4w6Al",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/a0698477f358a6adeab2c2b44f109e5e-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/a0698477f358a6adeab2c2b44f109e5e-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2507.01957",
+      "key": "lpd",
+      "type": "paper",
+      "title": "Locality-aware Parallel Decoding for Efficient Autoregressive Image Generation",
+      "authors": [
+        "Zhuoyang Zhang",
+        "Luke Huang",
+        "Chengyue Wu",
+        "Shang Yang",
+        "Kelly Peng",
+        "Yao Lu",
+        "Song Han"
+      ],
+      "title_aliases": [],
+      "published": "2025-07-02",
+      "original_date": "2025-07-02",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/02687e7b22abc64e651be8da74ec610e-Abstract-Conference.html",
+      "arxiv_id": "2507.01957",
+      "doi": "10.48550/arXiv.2507.01957",
+      "canonical_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/02687e7b22abc64e651be8da74ec610e-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/02687e7b22abc64e651be8da74ec610e-Paper-Conference.pdf",
+        "https://iclr.cc/virtual/2026/oral/10008096",
+        "https://openreview.net/forum?id=h06l9w1clt",
+        "https://arxiv.org/abs/2507.01957",
+        "https://arxiv.org/abs/2507.01957v1",
+        "https://doi.org/10.48550/arXiv.2507.01957",
+        "https://iclr.cc/virtual/2026/poster/10008095"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2507.01957v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2025-07-02",
+        "arxiv_v1_url": "https://arxiv.org/abs/2507.01957v1",
+        "snapshot": "assets/official-records/lpd-first.html",
+        "snapshot_sha256": "eb4d0899f2375d989874eab2388d5bcf16c7eacc44596a4f4c5aee8693eb1e40"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-12",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/02687e7b22abc64e651be8da74ec610e-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/lpd-proceedings.html",
+          "snapshot_sha256": "89fadf3a2cfc903723e5a15433016bb02947c35f634cf99cffa72ddaeee60539"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-12",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10008096",
+          "event_id": "10008096",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-oral-program.html",
+            "snapshot_sha256": "80ac5493f3cfa91bf434b5ab7504ae3e61615a3f4fcb4be988f6c4f4922571a5"
+          },
+          "snapshot": "assets/official-records/lpd-event.html",
+          "snapshot_sha256": "b8f4688cec131cb3b69e627ab4a371bfcb2d176684b27f9365348e5bcf211eb2",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10008095"
+        }
+      },
+      "citation_count": {
+        "value": 13,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4417042707",
+        "queried_at": "2026-12-12",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-11T08:11:17.765722",
+        "snapshot": "assets/citation-records/lpd-citations.json",
+        "snapshot_sha256": "bd598740b8c68825638274eea474d2e126b307124807cb06da7cff79fcc51966"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/02687e7b22abc64e651be8da74ec610e-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "a4aeb7a0d288ba710193487337f339dfda2a9a471cae1283ac9ef17531b20f10",
+      "source_pdf_pages": 24,
+      "code_url": "https://github.com/chunyu0208/lpd",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Cached decoder sampling, same-group query visibility, cross-entropy, precomputed proximity and repulsion schedule with farthest-point fallback.",
+        "checked_on": "2026-12-12",
+        "record": "assets/code-reading.json",
+        "commit": "e3b4a62943fb19e1359d038ded2e8fbe319b12b0"
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "file": "lpd-fig3.png",
+          "paper": "lpd",
+          "figure": "fig3",
+          "physical_pdf_page": 3,
+          "crop_points_from_top_left": [
+            103,
+            75,
+            498,
+            169
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/02687e7b22abc64e651be8da74ec610e-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "a4aeb7a0d288ba710193487337f339dfda2a9a471cae1283ac9ef17531b20f10",
+          "sha256": "0c93fc81ef91fd38949df3bb79ef95e32f7dbc3719cf411c7ff52f1b3225605a",
+          "pixels": [
+            1185,
+            282
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 3，ICLR 正式 PDF 物理第 3 页。左侧光栅顺序一轮一格。右侧 P3、P5 可以同一轮出预测，数字 3、5 在下一轮才成为图像上下文。编码缓存和位置查询合并进一次前向，掩码将同组 query 和旧内容分开处理。"
+        },
+        {
+          "file": "lpd-fig8.png",
+          "paper": "lpd",
+          "figure": "fig8",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            105,
+            73,
+            504,
+            273
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/02687e7b22abc64e651be8da74ec610e-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "a4aeb7a0d288ba710193487337f339dfda2a9a471cae1283ac9ef17531b20f10",
+          "sha256": "bbbcd907b2415f0332f49447b4b85a38e16cabe43afbc644bc426289305fb995",
+          "pixels": [
+            1197,
+            600
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 8，ICLR 正式 PDF 物理第 7 页。每行是一种顺序，横向展示 20 轮内的位置增量。同一轮要贴近已有位置，同时别在一个小区域拥挤。随机和 Halton 作为空间分布参照，不代表和本文所有训练设置一致。"
+        },
+        {
+          "file": "lpd-fig9.png",
+          "paper": "lpd",
+          "figure": "fig9",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            106,
+            341,
+            499,
+            458
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/02687e7b22abc64e651be8da74ec610e-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "a4aeb7a0d288ba710193487337f339dfda2a9a471cae1283ac9ef17531b20f10",
+          "sha256": "71006514b424274d5c7ac803d031fc201e5841f58e804bb3e44c46cc23f1b702",
+          "pixels": [
+            1179,
+            351
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 9，ICLR 正式 PDF 物理第 9 页。三个面板为 XL、ImageNet 256，左在随机顺序下比较结构，中间比较生成顺序，右分拆贴近上下文和同组远离。32 步的随机 2.11，单用两项分别 2.00 和 2.06，联合 1.92。纵轴 FID 越低越好，轮数减少通常更难。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-12",
+      "aliases": [
+        "arxiv:2507.01957",
+        "doi:10.48550/arxiv.2507.01957",
+        "id:arxiv:2507.01957",
+        "title:localityawareparalleldecodingforefficientautoregressiveimagegeneration",
+        "url:https://arxiv.org/abs/2507.01957",
+        "url:https://doi.org/10.48550/arxiv.2507.01957",
+        "url:https://iclr.cc/virtual/2026/oral/10008096",
+        "url:https://iclr.cc/virtual/2026/poster/10008095",
+        "url:https://openreview.net/forum?id=h06l9w1clt",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/02687e7b22abc64e651be8da74ec610e-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/02687e7b22abc64e651be8da74ec610e-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2509.24695",
+      "key": "sana",
+      "type": "paper",
+      "title": "SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer",
+      "authors": [
+        "Junsong Chen",
+        "Yuyang Zhao",
+        "Jincheng YU",
+        "Ruihang Chu",
+        "Junyu Chen",
+        "Shuai Yang",
+        "Xianbang Wang",
+        "Yicheng Pan",
+        "Zhou Daquan",
+        "Huan Ling",
+        "Haozhe Liu",
+        "Hongwei Yi",
+        "Hao Zhang",
+        "Muyang Li",
+        "Yukang Chen",
+        "Han Cai",
+        "Sanja Fidler",
+        "Ping Luo",
+        "Song Han",
+        "Enze Xie"
+      ],
+      "title_aliases": [],
+      "published": "2025-09-29",
+      "original_date": "2025-09-29",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/41b93c59da0d0f835907fd661d419db2-Abstract-Conference.html",
+      "arxiv_id": "2509.24695",
+      "doi": "10.48550/arXiv.2509.24695",
+      "canonical_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/41b93c59da0d0f835907fd661d419db2-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/41b93c59da0d0f835907fd661d419db2-Paper-Conference.pdf",
+        "https://iclr.cc/virtual/2026/oral/10007521",
+        "https://openreview.net/forum?id=mzAchylAtf",
+        "https://arxiv.org/abs/2509.24695",
+        "https://arxiv.org/abs/2509.24695v1",
+        "https://doi.org/10.48550/arXiv.2509.24695",
+        "https://iclr.cc/virtual/2026/poster/10007520"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2509.24695v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2025-09-29",
+        "arxiv_v1_url": "https://arxiv.org/abs/2509.24695v1",
+        "snapshot": "assets/official-records/sana-first.html",
+        "snapshot_sha256": "752273b131ebd72f3600544614b4f3efb4f0a7a20c9a8e81ed1e6cd5ce9a34e4"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-12",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/41b93c59da0d0f835907fd661d419db2-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/sana-proceedings.html",
+          "snapshot_sha256": "27145c560a1dd1ae177c39befbaa44931ac1dc8c2a5eadc1aefa9149f48f2dea"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-12",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10007521",
+          "event_id": "10007521",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-oral-program.html",
+            "snapshot_sha256": "80ac5493f3cfa91bf434b5ab7504ae3e61615a3f4fcb4be988f6c4f4922571a5"
+          },
+          "snapshot": "assets/official-records/sana-event.html",
+          "snapshot_sha256": "0ca727c2a59fa4ae648bdf9d9d2ee7b729a1b821bb2b0440cdf6e1e00be61cab",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10007520"
+        }
+      },
+      "citation_count": {
+        "value": 146,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4415337140",
+        "queried_at": "2026-12-12",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-11T08:11:17.765722",
+        "snapshot": "assets/citation-records/sana-citations.json",
+        "snapshot_sha256": "f8547a5171d343e150277e00ff8e223c5d70e124f1403bfb8cdf9f48164f2bd6"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/41b93c59da0d0f835907fd661d419db2-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "e1691678d191bcf5b9bf406f296e3f502805f338540c7e84e8682fb3f6631874",
+      "source_pdf_pages": 25,
+      "code_url": "https://github.com/NVlabs/Sana",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Original generation release docs, block configuration, rolling KV cache, and streaming inference entry points, distinguished from newer v2 branches.",
+        "checked_on": "2026-12-12",
+        "record": "assets/code-reading.json",
+        "commit": "21146e6d9b154bb9e5821d8c8f4f22afec7746d6"
+      },
+      "project_or_author_blog_url": "https://nvlabs.github.io/Sana/Video/",
+      "figures": [
+        {
+          "file": "sana-fig2.png",
+          "paper": "sana",
+          "figure": "fig2",
+          "physical_pdf_page": 4,
+          "crop_points_from_top_left": [
+            103,
+            77,
+            508,
+            238
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/41b93c59da0d0f835907fd661d419db2-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "e1691678d191bcf5b9bf406f296e3f502805f338540c7e84e8682fb3f6631874",
+          "sha256": "15f831a8c067c4be479271d13991b952b2a526e244c139622bab6f887e314692",
+          "pixels": [
+            1215,
+            483
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2，ICLR 正式 PDF 物理第 4 页。上左给不同视频块的噪声时间，下左由自编码器和文本编码器把条件送给 Linear DiT，右侧展开 ReLU、三维 RoPE、线性注意力、空间和时间卷积。训练流水线在不同块使用不同噪声，推理时旧块在去噪完成后进入缓存。"
+        },
+        {
+          "file": "sana-fig4.png",
+          "paper": "sana",
+          "figure": "fig4",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            109,
+            65,
+            496,
+            192
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/41b93c59da0d0f835907fd661d419db2-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "e1691678d191bcf5b9bf406f296e3f502805f338540c7e84e8682fb3f6631874",
+          "sha256": "19509bca5aadda4f41af0016fb5b63fabf0bdf3abf63d63e3aebd96e51b46cbe",
+          "pixels": [
+            1161,
+            381
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 4，ICLR 正式 PDF 物理第 6 页。左边对照普通注意力、线性注意力和块因果线性注意力的计算结构，右侧卷积借用上一块最后 latent 帧且在当前块末端补零。注意力缓存和卷积尾帧在各自维度固定，整段输出与解码器仍需内存。"
+        },
+        {
+          "file": "sana-table4.png",
+          "paper": "sana",
+          "figure": "table4",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            105,
+            127,
+            511,
+            326
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/41b93c59da0d0f835907fd661d419db2-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "e1691678d191bcf5b9bf406f296e3f502805f338540c7e84e8682fb3f6631874",
+          "sha256": "c14f4c4fa7c29df1e5b488aba7374d37c4e6268d9fa127cd848c639228244636",
+          "pixels": [
+            1218,
+            597
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 4，ICLR 正式 PDF 物理第 8 页。单 H100、BF16、批量 1、480×832×81、各自默认去噪步数。SANA-Video 用 60 秒、文生视频 VBench 总分 83.71，Wan2.1-1.3B 用 103 秒、83.31，14B 用 484 秒、83.69。右侧总分、画质和语义是不同口径。速度包含模型规模、VAE 和各家默认步数影响。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-12",
+      "aliases": [
+        "arxiv:2509.24695",
+        "doi:10.48550/arxiv.2509.24695",
+        "id:arxiv:2509.24695",
+        "title:sanavideoefficientvideogenerationwithblocklineardiffusiontransformer",
+        "url:https://arxiv.org/abs/2509.24695",
+        "url:https://doi.org/10.48550/arxiv.2509.24695",
+        "url:https://iclr.cc/virtual/2026/oral/10007521",
+        "url:https://iclr.cc/virtual/2026/poster/10007520",
+        "url:https://openreview.net/forum?id=mzAchylAtf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/41b93c59da0d0f835907fd661d419db2-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/41b93c59da0d0f835907fd661d419db2-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2603.10088",
+      "key": "es",
+      "type": "paper",
+      "title": "ES-dLLM: Efficient Inference for Diffusion Large Language Models by Early-Skipping",
+      "authors": [
+        "Zijian Zhu",
+        "Fei Ren",
+        "Zhanhong Tan",
+        "Kaisheng Ma"
+      ],
+      "title_aliases": [],
+      "published": "2026-03-10",
+      "original_date": "2026-03-10",
+      "original_date_note": "Verified arXiv v1 date (UTC). ICLR submission predates this copy, and its exact first public posting timestamp was unavailable from OpenReview.",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6fc63067ef32cfda806afbd8328ab27e-Abstract-Conference.html",
+      "arxiv_id": "2603.10088",
+      "doi": "10.48550/arXiv.2603.10088",
+      "canonical_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6fc63067ef32cfda806afbd8328ab27e-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/6fc63067ef32cfda806afbd8328ab27e-Paper-Conference.pdf",
+        "https://iclr.cc/virtual/2026/poster/10009817",
+        "https://openreview.net/forum?id=O2WvMkJbws",
+        "https://arxiv.org/abs/2603.10088",
+        "https://arxiv.org/abs/2603.10088v1",
+        "https://doi.org/10.48550/arXiv.2603.10088"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2603.10088v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2026-03-10",
+        "arxiv_v1_url": "https://arxiv.org/abs/2603.10088v1",
+        "snapshot": "assets/official-records/es-first.html",
+        "snapshot_sha256": "92a83f28fad3073d392418784013f26637c31f611cf668269e52b930d418e9a5",
+        "earlier_submission_forum": "https://openreview.net/forum?id=O2WvMkJbws"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-12",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6fc63067ef32cfda806afbd8328ab27e-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/es-proceedings.html",
+          "snapshot_sha256": "d48777cede2c1244b073e4f2479f093343f299fa7ff8a8ba50df3db7c1855490"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-12",
+          "label": "poster",
+          "url": "https://iclr.cc/virtual/2026/poster/10009817",
+          "event_id": "10009817",
+          "program_list": "https://iclr.cc/virtual/2026/events/poster",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-poster-program.html",
+            "snapshot_sha256": "70a82a9090c3cf75c309fa29810b6332a842aa3ea759d6f75b40559961afceec"
+          },
+          "snapshot": "assets/official-records/es-event.html",
+          "snapshot_sha256": "284edbd1a33bfc6896dddc6d3d0652cfda45c4be5482fe08b0ea6f2349de0838"
+        }
+      },
+      "citation_count": {
+        "value": 11,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7135044728",
+        "queried_at": "2026-12-12",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-11T08:11:17.765722",
+        "snapshot": "assets/citation-records/es-citations.json",
+        "snapshot_sha256": "3fb84f8674b99c4291760c0d3fc1d410f004814b172d73a0cff97ad5bdf25bdd"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6fc63067ef32cfda806afbd8328ab27e-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "cb96eb6d79890b70ce4a80c4a978e3d7f943fa8f2a1ba3b75708588be7d1ef96",
+      "source_pdf_pages": 19,
+      "code_url": "https://github.com/zhuzj19/ES-dLLM",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Importance cache initialization, unmasking, per-model forwards, skips and refresh paths. No Python imported from the author repository.",
+        "checked_on": "2026-12-12",
+        "record": "assets/code-reading.json",
+        "commit": "3c5151d44d88354925a2f1b4a75745aee3444f36"
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "file": "es-fig3.png",
+          "paper": "es",
+          "figure": "fig3",
+          "physical_pdf_page": 5,
+          "crop_points_from_top_left": [
+            105,
+            195,
+            506,
+            396
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6fc63067ef32cfda806afbd8328ab27e-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "cb96eb6d79890b70ce4a80c4a978e3d7f943fa8f2a1ba3b75708588be7d1ef96",
+          "sha256": "c5e5b4920cac3e80a0f041c9686bb0958e72cf91986029a2d8cc795a73e677c2",
+          "pixels": [
+            1203,
+            603
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 3，ICLR 正式 PDF 物理第 5 页。左侧 vanilla 每轮全算，中间 DualCache 重用块外缓存，右侧 ES-dLLM 在块内指定层后继续缩小活动位置。颜色分已算、缓存、重用与跳过，示意图只画每块四个位置。"
+        },
+        {
+          "file": "es-table1.png",
+          "paper": "es",
+          "figure": "table1",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            154,
+            464,
+            459,
+            688
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6fc63067ef32cfda806afbd8328ab27e-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "cb96eb6d79890b70ce4a80c4a978e3d7f943fa8f2a1ba3b75708588be7d1ef96",
+          "sha256": "d88fa8bd0220d26dae83376ca6a1b264067b02efe3ec2ff9fdc80d47f01427af",
+          "pixels": [
+            915,
+            672
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 1，ICLR 正式 PDF 物理第 7 页。相同 LLaDA-8B-Instruct 测试的原实现、DualCache、ES-dLLM。GSM8K 吞吐 8.56、112.15、143.93 TPS，分别配 76.72、76.35、76.95 分。16.8 倍相对原实现，较 DualCache 约 1.28 倍。BBH 的星号是提高刷新频率的变体，吞吐降到 133.48，质量从 54.51 回到 56.66。"
+        },
+        {
+          "file": "es-fig4.png",
+          "paper": "es",
+          "figure": "fig4",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            105,
+            76,
+            504,
+            250
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6fc63067ef32cfda806afbd8328ab27e-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "cb96eb6d79890b70ce4a80c4a978e3d7f943fa8f2a1ba3b75708588be7d1ef96",
+          "sha256": "e1f587631d9c4b0a496535695ee46b75a0ef6dcd4e9f8c19d2555f89885137c7",
+          "pixels": [
+            1197,
+            522
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 4，ICLR 正式 PDF 物理第 9 页。左右分开扫置信权重与表示类型。五个任务的柱必须在同一基准内比，单用置信度整体较差，单用变化在 MATH 有优势。键值可少存额外 hidden，但精度略有取舍。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-12",
+      "aliases": [
+        "arxiv:2603.10088",
+        "doi:10.48550/arxiv.2603.10088",
+        "id:arxiv:2603.10088",
+        "title:esdllmefficientinferencefordiffusionlargelanguagemodelsbyearlyskipping",
+        "url:https://arxiv.org/abs/2603.10088",
+        "url:https://doi.org/10.48550/arxiv.2603.10088",
+        "url:https://iclr.cc/virtual/2026/poster/10009817",
+        "url:https://openreview.net/forum?id=O2WvMkJbws",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/6fc63067ef32cfda806afbd8328ab27e-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/6fc63067ef32cfda806afbd8328ab27e-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "doi:10.18653/2026.emnlp-main.526",
+      "key": "beyond",
+      "type": "paper",
+      "title": "Beyond: Better-than-Full-Precision KV Caches via Learnable Non-Uniform Quantization as Implicit Regularization",
+      "authors": [
+        "Yuhao Xie",
+        "Mingjie Lin"
+      ],
+      "title_aliases": [],
+      "published": "2026-10-26",
+      "original_date": "2026-10-26",
+      "original_date_note": "The anthology gives the publication month only. The public conference program verifies the exact poster date; no earlier public preprint has been verified. This is a dated public event, not an asserted earlier manuscript posting date.",
+      "url": "https://aclanthology.org/2026.emnlp-main.526/",
+      "arxiv_id": null,
+      "doi": "10.18653/2026.emnlp-main.526",
+      "canonical_urls": [
+        "https://aclanthology.org/2026.emnlp-main.526/",
+        "https://aclanthology.org/2026.emnlp-main.526.pdf",
+        "https://doi.org/10.18653/2026.emnlp-main.526"
+      ],
+      "publication_evidence_url": "https://docs.google.com/spreadsheets/d/1aXGTy_7Xeh-OXIs3iJSbDpUsZ6YhbfA76b17kBZH0Yk/edit?gid=943432490#gid=943432490",
+      "first_release_evidence": {
+        "earliest_precise_verified_public_event": "2026-10-26",
+        "proceedings_publication_month": "2026-10",
+        "proceedings_url": "https://aclanthology.org/2026.emnlp-main.526/",
+        "snapshot": "assets/official-records/emnlp-schedule.csv",
+        "snapshot_sha256": "968a4c637f2499ecaaff75f1cd2cab2911750bdd02aacf2eb3fc61cdc612f350"
+      },
+      "venue": "EMNLP",
+      "acceptance_year": 2026,
+      "ccf_rank": "B",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-12",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 58
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://aclanthology.org/2026.emnlp-main.526/",
+          "venue": "EMNLP",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/beyond-official.html",
+          "snapshot_sha256": "c0a19e848a1cb9ede49802eb42a9e6f87664482f2e87daaf893a922081db07b5"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-12",
+          "label": "poster",
+          "url": "https://docs.google.com/spreadsheets/d/1aXGTy_7Xeh-OXIs3iJSbDpUsZ6YhbfA76b17kBZH0Yk/edit?gid=943432490#gid=943432490",
+          "row_id": "1357-MAIN",
+          "session": "Session 5: Poster Session C",
+          "board": "183",
+          "room": "Hall H",
+          "snapshot": "assets/official-records/emnlp-schedule.csv",
+          "snapshot_sha256": "968a4c637f2499ecaaff75f1cd2cab2911750bdd02aacf2eb3fc61cdc612f350"
+        }
+      },
+      "citation_count": {
+        "value": 0,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7224546151",
+        "queried_at": "2026-12-12",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-11T08:11:17.765722",
+        "snapshot": "assets/citation-records/beyond-citations.json",
+        "snapshot_sha256": "dbf60c1d4b1fb6a14998723ea13934d17900b970a2acadad9ef4dae84281f6eb"
+      },
+      "pdf_url": "https://aclanthology.org/2026.emnlp-main.526.pdf",
+      "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+      "source_pdf_sha256": "11a36b2571da53c5443b5a97467ac8b0994aa77a451513c4c2d1b93fc70f3dc5",
+      "source_pdf_pages": 24,
+      "code_url": "https://github.com/wsxhjnb1/Beyond-KV-Cache",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Hard forward, surrogate threshold backward, frozen-backbone training parameters, and packed SM100 decode path.",
+        "checked_on": "2026-12-12",
+        "record": "assets/code-reading.json",
+        "commit": "33ac1aadd9fe6bf4efd553e8c7f23ac4aef039e7"
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "file": "beyond-fig1.png",
+          "paper": "beyond",
+          "figure": "fig1",
+          "physical_pdf_page": 1,
+          "crop_points_from_top_left": [
+            304,
+            212,
+            524,
+            462
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.526.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "11a36b2571da53c5443b5a97467ac8b0994aa77a451513c4c2d1b93fc70f3dc5",
+          "sha256": "e7cde1f113f2557fc27689710cf68e2524b6e07bc9e98b7e4aecae0edd141e28",
+          "pixels": [
+            660,
+            750
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1，EMNLP 正式 PDF 物理第 1 页。左边局部重建误差，右边用下一个词的负对数似然通过下游模型更新代表值和阈值。图中回答为作者示意。真实比较读表 3 和部署图 7。"
+        },
+        {
+          "file": "beyond-table3.png",
+          "paper": "beyond",
+          "figure": "table3",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            66,
+            432,
+            291,
+            473
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.526.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "11a36b2571da53c5443b5a97467ac8b0994aa77a451513c4c2d1b93fc70f3dc5",
+          "sha256": "5804e693166a825e86a7d3a281af0bbd3bce0810992eb55d00d1509e0e517d96",
+          "pixels": [
+            675,
+            123
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 表 3，EMNLP 正式 PDF 物理第 8 页。比较同骨干的 Native、未训练硬量化与训练量化，PPL 越低越好。三组 Native 到 Trained 分别为 5.50 到 5.38、6.77 到 6.58、5.31 到 4.94。训练至最终评估的步数与时长为 300／43 分、210／47 分、220／3 小时 44 分。按两卡全时占用粗算为 1.43、1.57、7.47 GPU-hours。实测训练峰值显存和费用未披露。"
+        },
+        {
+          "file": "beyond-fig7.png",
+          "paper": "beyond",
+          "figure": "fig7",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            303,
+            224,
+            528,
+            445
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.526.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "11a36b2571da53c5443b5a97467ac8b0994aa77a451513c4c2d1b93fc70f3dc5",
+          "sha256": "69fef56dcb7ab59f15ee2211875d1c1be94cc8759f7b4f62741767a941d0eee4",
+          "pixels": [
+            675,
+            663
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 7，EMNLP 正式 PDF 物理第 9 页。B300 上图为 FlashAttention-4 除以 Beyond 的解码算子延迟，比较批量 1 和 16，峰值 1.50 倍。下图为同 BF16 主干、冷输入 1024、输出 128、调度预算 8192、关闭前缀缓存的 vLLM 离线吞吐。批量 1536 时 1.17 倍，虚线 OOM 反映该次已测容量边界。两张子图的加速倍率不应混读。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-12",
+      "aliases": [
+        "doi:10.18653/2026.emnlp-main.526",
+        "id:doi:10.18653/2026.emnlp-main.526",
+        "title:beyondbetterthanfullprecisionkvcachesvialearnablenonuniformquantizationasimplicitregularization",
+        "url:https://aclanthology.org/2026.emnlp-main.526",
+        "url:https://aclanthology.org/2026.emnlp-main.526.pdf",
+        "url:https://doi.org/10.18653/2026.emnlp-main.526"
+      ]
+    },
+    {
       "id": "arxiv:2505.16723",
       "key": "finger",
       "type": "paper",
@@ -47364,6 +48300,55 @@
     "id:arxiv:2611.12411": "OPSD/2026-11-16",
     "title:physopsdcodeasprivilegeforphysicallyplausiblevideogeneration": "OPSD/2026-11-16",
     "url:https://arxiv.org/abs/2611.12411": "OPSD/2026-11-16",
+    "arxiv:2602.08024": "CCF_Papers/2026-12-12",
+    "doi:10.48550/arxiv.2602.08024": "CCF_Papers/2026-12-12",
+    "id:arxiv:2602.08024": "CCF_Papers/2026-12-12",
+    "title:flashvidefficientvideolargelanguagemodelsviatrainingfreetreebasedspatiotemporaltokenmerging": "CCF_Papers/2026-12-12",
+    "url:https://arxiv.org/abs/2602.08024": "CCF_Papers/2026-12-12",
+    "url:https://doi.org/10.48550/arxiv.2602.08024": "CCF_Papers/2026-12-12",
+    "url:https://iclr.cc/virtual/2026/oral/10010431": "CCF_Papers/2026-12-12",
+    "url:https://iclr.cc/virtual/2026/poster/10010430": "CCF_Papers/2026-12-12",
+    "url:https://openreview.net/forum?id=H6rDX4w6Al": "CCF_Papers/2026-12-12",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/a0698477f358a6adeab2c2b44f109e5e-Paper-Conference.pdf": "CCF_Papers/2026-12-12",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/a0698477f358a6adeab2c2b44f109e5e-Abstract-Conference.html": "CCF_Papers/2026-12-12",
+    "arxiv:2507.01957": "CCF_Papers/2026-12-12",
+    "doi:10.48550/arxiv.2507.01957": "CCF_Papers/2026-12-12",
+    "id:arxiv:2507.01957": "CCF_Papers/2026-12-12",
+    "title:localityawareparalleldecodingforefficientautoregressiveimagegeneration": "CCF_Papers/2026-12-12",
+    "url:https://arxiv.org/abs/2507.01957": "CCF_Papers/2026-12-12",
+    "url:https://doi.org/10.48550/arxiv.2507.01957": "CCF_Papers/2026-12-12",
+    "url:https://iclr.cc/virtual/2026/oral/10008096": "CCF_Papers/2026-12-12",
+    "url:https://iclr.cc/virtual/2026/poster/10008095": "CCF_Papers/2026-12-12",
+    "url:https://openreview.net/forum?id=h06l9w1clt": "CCF_Papers/2026-12-12",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/02687e7b22abc64e651be8da74ec610e-Paper-Conference.pdf": "CCF_Papers/2026-12-12",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/02687e7b22abc64e651be8da74ec610e-Abstract-Conference.html": "CCF_Papers/2026-12-12",
+    "arxiv:2509.24695": "CCF_Papers/2026-12-12",
+    "doi:10.48550/arxiv.2509.24695": "CCF_Papers/2026-12-12",
+    "id:arxiv:2509.24695": "CCF_Papers/2026-12-12",
+    "title:sanavideoefficientvideogenerationwithblocklineardiffusiontransformer": "CCF_Papers/2026-12-12",
+    "url:https://arxiv.org/abs/2509.24695": "CCF_Papers/2026-12-12",
+    "url:https://doi.org/10.48550/arxiv.2509.24695": "CCF_Papers/2026-12-12",
+    "url:https://iclr.cc/virtual/2026/oral/10007521": "CCF_Papers/2026-12-12",
+    "url:https://iclr.cc/virtual/2026/poster/10007520": "CCF_Papers/2026-12-12",
+    "url:https://openreview.net/forum?id=mzAchylAtf": "CCF_Papers/2026-12-12",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/41b93c59da0d0f835907fd661d419db2-Paper-Conference.pdf": "CCF_Papers/2026-12-12",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/41b93c59da0d0f835907fd661d419db2-Abstract-Conference.html": "CCF_Papers/2026-12-12",
+    "arxiv:2603.10088": "CCF_Papers/2026-12-12",
+    "doi:10.48550/arxiv.2603.10088": "CCF_Papers/2026-12-12",
+    "id:arxiv:2603.10088": "CCF_Papers/2026-12-12",
+    "title:esdllmefficientinferencefordiffusionlargelanguagemodelsbyearlyskipping": "CCF_Papers/2026-12-12",
+    "url:https://arxiv.org/abs/2603.10088": "CCF_Papers/2026-12-12",
+    "url:https://doi.org/10.48550/arxiv.2603.10088": "CCF_Papers/2026-12-12",
+    "url:https://iclr.cc/virtual/2026/poster/10009817": "CCF_Papers/2026-12-12",
+    "url:https://openreview.net/forum?id=O2WvMkJbws": "CCF_Papers/2026-12-12",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/6fc63067ef32cfda806afbd8328ab27e-Paper-Conference.pdf": "CCF_Papers/2026-12-12",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/6fc63067ef32cfda806afbd8328ab27e-Abstract-Conference.html": "CCF_Papers/2026-12-12",
+    "doi:10.18653/2026.emnlp-main.526": "CCF_Papers/2026-12-12",
+    "id:doi:10.18653/2026.emnlp-main.526": "CCF_Papers/2026-12-12",
+    "title:beyondbetterthanfullprecisionkvcachesvialearnablenonuniformquantizationasimplicitregularization": "CCF_Papers/2026-12-12",
+    "url:https://aclanthology.org/2026.emnlp-main.526": "CCF_Papers/2026-12-12",
+    "url:https://aclanthology.org/2026.emnlp-main.526.pdf": "CCF_Papers/2026-12-12",
+    "url:https://doi.org/10.18653/2026.emnlp-main.526": "CCF_Papers/2026-12-12",
     "arxiv:2505.16723": "CCF_Papers/2026-12-11",
     "doi:10.48550/arxiv.2505.16723": "CCF_Papers/2026-12-11",
     "id:arxiv:2505.16723": "CCF_Papers/2026-12-11",

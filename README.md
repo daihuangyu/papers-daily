@@ -8,7 +8,7 @@
 
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
-| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-11 | 生成水印与安全引导 | [Markdown](CCF_Papers/2026-12-11/report.md) · [PDF](CCF_Papers/2026-12-11/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
+| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-12 | 压缩上下文与并行解码 | [Markdown](CCF_Papers/2026-12-12/report.md) · [PDF](CCF_Papers/2026-12-12/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-11 | 代理记忆、反思提示、轨迹采样、信赖域与声学信用分配 | [Markdown](OPSD/2026-12-11/report.md) · [PDF](OPSD/2026-12-11/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-12-12 | 视觉工具节约、弱评审过程奖励、逐词 OCR 定位、自生成课程和交错视觉推理 | [Markdown](VLM/2026-12-12/report.md) · [PDF](VLM/2026-12-12/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
