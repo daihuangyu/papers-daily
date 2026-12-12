@@ -1,0 +1,559 @@
+{
+  "date": "2026-12-12",
+  "direction": "OPSD",
+  "topic": "推理自动化、多教师生成、音频蒸馏、在线模仿与采样漂移",
+  "timezone": "Asia/Shanghai",
+  "window_start": "2026-11-12",
+  "window_end": "2026-12-12",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "search": {
+    "as_of_beijing": "2026-12-12T09:15:00+08:00",
+    "arxiv_query": "(ti:\"on-policy distillation\" OR abs:\"on-policy self-distillation\" OR ti:\"self-distillation\" OR abs:\"on-policy distillation\" OR abs:\"on policy self distillation\" OR abs:\"on-policy knowledge distillation\" OR abs:\"contrastive distillation\") AND submittedDate:[202611111600 TO 202612120115]",
+    "arxiv_api": {
+      "count_retrieved": 188,
+      "count_in_window": 188,
+      "already_indexed": 105,
+      "earlier_publications_revised_in_window": 0,
+      "snapshot_sha256": "a068dda980edf462a73f5d1d1bfac28d319366ac2b67b1ed0808729ac13a65ac"
+    },
+    "arxiv_updated_date_scan": {
+      "count_retrieved": 400,
+      "count_in_window": 262,
+      "already_indexed": 112,
+      "earlier_publications_revised_in_window": 74,
+      "snapshot_sha256": "c9757228c505114d24c27df0c2e00685aab0a4507532d747ba7017c41f571074"
+    },
+    "scan_basis": "ArXiv metadata sorted by first submission or latest revision; first public announcement verified individually; older paper revisions do not automatically qualify",
+    "nearest_historical_title_by_arxiv_id": {
+      "2612.17319": {
+        "similarity": 0.541,
+        "title": "On-policy distillation as a Backdoor Propagation Channel"
+      },
+      "2612.16783": {
+        "similarity": 0.658,
+        "title": "Domain-Routed Delta Optimization for Multi-Teacher On-Policy Distillation"
+      },
+      "2612.16135": {
+        "similarity": 0.458,
+        "title": "Reframe: Observation-Aligned Multi-Teacher On-Policy Distillation for Agentic Visual Reasoning"
+      },
+      "2612.16207": {
+        "similarity": 0.517,
+        "title": "Diverse-Teacher On-Policy Distillation for Generative Recommendation"
+      },
+      "2611.39463": {
+        "similarity": 0.683,
+        "title": "On the Reasoning Abilities of Masked Diffusion Language Models"
+      }
+    },
+    "compared_global_manifests": 78,
+    "compared_global_records": 390,
+    "eligibility_decisions": [
+      "Discard alias collisions across every direction",
+      "Require on-policy supervision to be an actual contribution or analyzed training stage",
+      "Select five first-version papers inside the window with verifiable original full text; routine revisions excluded",
+      "Include DAgger hard action labels at online student states and round-based masked-LM self-training as two distinct mechanisms; exclude off-policy-only and VLM-focused papers"
+    ]
+  },
+  "sources": [
+    {
+      "id": "arxiv:2612.17319",
+      "type": "paper",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.17319",
+      "arxiv_id": "2612.17319",
+      "doi": "10.48550/arXiv.2612.17319",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.17319",
+        "https://doi.org/10.48550/arXiv.2612.17319"
+      ],
+      "publication_date_basis": "Official arXiv category announcement and first indexed OAI record",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.17319",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.17319&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.17319&metadataPrefix=arXiv": "a9e023244199c9f5ce69b7503528b6bd39c500c32d80fcc74108152fc8d5efcf",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "82dd71663425c476c9da9db126a1a75d2de89aedc7fdc01f36291d83ba6c327a"
+      },
+      "publication_evidence_snapshot_sha256": "bcbed88cac062d4587f20e0c1828598913c696ea2edb7f5e0b767275e3e924ec",
+      "arxiv_v1_submitted_at_utc": "2026-12-10T18:57:36+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-11T02:57:36+08:00",
+      "submission_history": "From: Tommaso Green [ view email ] [v1] Thu, 10 Dec 2026 18:57:36 UTC (1,601 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.17319v1",
+      "read_version": "v1",
+      "source_pdf_pages": 40,
+      "source_pdf_sha256": "b41304940279d930b51a17c3acb1435bc24b5e3b19d5795c85358785ff27ddaa",
+      "code_status": "Dedicated public implementation not located; experiment configuration and official TRL implementation inspected.",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/thinking-fig1.png",
+          "arxiv_id": "2612.17319",
+          "page": 4,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.171,
+            0.095,
+            0.826,
+            0.233
+          ],
+          "sha256": "27482499803936232805e9259420b7e7e7a5c2c8e88df380355fa5ab50604d27",
+          "source_url": "https://arxiv.org/pdf/2612.17319v1"
+        },
+        {
+          "file": "assets/thinking-fig5.png",
+          "arxiv_id": "2612.17319",
+          "page": 8,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.171,
+            0.392,
+            0.828,
+            0.579
+          ],
+          "sha256": "69d8e9b4f5b06679d2257e39ee9d478bf7f64ff4de8c3ee4ba93cc3ad29ecdad",
+          "source_url": "https://arxiv.org/pdf/2612.17319v1"
+        },
+        {
+          "file": "assets/thinking-fig6.png",
+          "arxiv_id": "2612.17319",
+          "page": 9,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.17,
+            0.1,
+            0.83,
+            0.266
+          ],
+          "sha256": "e2ad160fc84659597958bc1084942197335b919f92c77a01e6ce425b02faa568",
+          "source_url": "https://arxiv.org/pdf/2612.17319v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+      "related_upstream_code": [
+        "https://huggingface.co/docs/trl/sdft_trainer"
+      ]
+    },
+    {
+      "id": "arxiv:2612.16783",
+      "type": "paper",
+      "title": "CARE-OPD: CAlibrated Reward Extrapolation for Multi-Teacher On-Policy Distillation of Flow-Matching Models",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.16783",
+      "arxiv_id": "2612.16783",
+      "doi": "10.48550/arXiv.2612.16783",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.16783",
+        "https://doi.org/10.48550/arXiv.2612.16783"
+      ],
+      "publication_date_basis": "Official arXiv category announcement and first indexed OAI record",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.16783",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.16783&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.16783&metadataPrefix=arXiv": "2e18285fa709ed294c17386c3e87fb76c1e8fecd97f22a965e4d47acf761e924",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "82dd71663425c476c9da9db126a1a75d2de89aedc7fdc01f36291d83ba6c327a"
+      },
+      "publication_evidence_snapshot_sha256": "24eef85bf8151c244c2511cd6b7a2dab136cb80a1d170ce382810f73fcd1ce2e",
+      "arxiv_v1_submitted_at_utc": "2026-12-10T13:52:21+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-10T21:52:21+08:00",
+      "submission_history": "From: Tiankuo Hou [ view email ] [v1] Thu, 10 Dec 2026 13:52:21 UTC (4,378 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.16783v1",
+      "read_version": "v1",
+      "source_pdf_pages": 21,
+      "source_pdf_sha256": "434246f4203498bdaf6dea3f3ba4e88729e0e106f19bea044a58ba1c982bb089",
+      "code_status": "Paper advertises a repository, but URL returned HTTP 404 during verification; original methods and Appendix checked.",
+      "code_url": "https://github.com/tankuccino/CARE-OPD",
+      "figures": [
+        {
+          "file": "assets/care-fig2.png",
+          "arxiv_id": "2612.16783",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.087,
+            0.083,
+            0.913,
+            0.253
+          ],
+          "sha256": "492f5b7f8b20dccca02317e2c09c72835e4fbe88708d4f078065786f6a16f838",
+          "source_url": "https://arxiv.org/pdf/2612.16783v1"
+        },
+        {
+          "file": "assets/care-table2.png",
+          "arxiv_id": "2612.16783",
+          "page": 6,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.105,
+            0.055,
+            0.889,
+            0.202
+          ],
+          "sha256": "e79c2feccad2be52765b242a6ff313f0f6caff64dbc6ceaea7aec447303c04e8",
+          "source_url": "https://arxiv.org/pdf/2612.16783v1"
+        },
+        {
+          "file": "assets/care-fig7.png",
+          "arxiv_id": "2612.16783",
+          "page": 20,
+          "paper_figure": "Figure 7",
+          "crop_box_normalized": [
+            0.094,
+            0.06,
+            0.482,
+            0.766
+          ],
+          "sha256": "dde7f4b8b09f72350c583d94e29cc81cb5fff634f813cd7cc022b19ef0a7efb5",
+          "source_url": "https://arxiv.org/pdf/2612.16783v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+      "related_upstream_code": [],
+      "code_http_status": 404
+    },
+    {
+      "id": "arxiv:2612.16135",
+      "type": "paper",
+      "title": "AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.16135",
+      "arxiv_id": "2612.16135",
+      "doi": "10.48550/arXiv.2612.16135",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.16135",
+        "https://doi.org/10.48550/arXiv.2612.16135"
+      ],
+      "publication_date_basis": "Official arXiv category announcement and first indexed OAI record",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.16135",
+      "listing_category": "cs.CV",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.16135&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.16135&metadataPrefix=arXiv": "87efa5d8ddcb46d7845d3f603f52f0fa918bffd5175c99615b983a124f8267d1",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000": "e372d13ae65bb8ae09e668664e50916af3fedaa7503d7e802e631b8e25305b9c"
+      },
+      "publication_evidence_snapshot_sha256": "59556b7b0cd4628e5105dd0f0b43c10e0061d4feeedd0da8865576b9fcecc5d0",
+      "arxiv_v1_submitted_at_utc": "2026-12-10T05:08:06+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-10T13:08:06+08:00",
+      "submission_history": "From: Sichen Zhu [ view email ] [v1] Thu, 10 Dec 2026 05:08:06 UTC (162 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.16135v1",
+      "read_version": "v1",
+      "source_pdf_pages": 20,
+      "source_pdf_sha256": "aba7f14e44974409a7bea7e7af377a73093f3fb623121df24000415d093156d2",
+      "code_status": "Project page has samples; dedicated full training implementation not located.",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/audio-fig1.png",
+          "arxiv_id": "2612.16135",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.093,
+            0.088,
+            0.907,
+            0.321
+          ],
+          "sha256": "119a087040bf071becf1d8155910cd2a90ce8e0a53bacb0ab289ed2f2d9c63a4",
+          "source_url": "https://arxiv.org/pdf/2612.16135v1"
+        },
+        {
+          "file": "assets/audio-table2.png",
+          "arxiv_id": "2612.16135",
+          "page": 6,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.089,
+            0.093,
+            0.911,
+            0.287
+          ],
+          "sha256": "12c04292adca336f0175899c3720529ea14745dc0bb000d00e32417ccccc18cd",
+          "source_url": "https://arxiv.org/pdf/2612.16135v1"
+        },
+        {
+          "file": "assets/audio-fig2.png",
+          "arxiv_id": "2612.16135",
+          "page": 7,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.139,
+            0.079,
+            0.851,
+            0.328
+          ],
+          "sha256": "577932cd712c58dae6c2d63ef8ee04a70bd6a9b1f47b96b0e56dfdb155ab52aa",
+          "source_url": "https://arxiv.org/pdf/2612.16135v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000",
+      "related_upstream_code": [
+        "https://github.com/ZeyueT/AudioX",
+        "https://github.com/NVlabs/DiffusionNFT"
+      ],
+      "project_url": "https://sichenzhu.github.io/audiomixdown/",
+      "project_snapshot_sha256": "3f95872e477b4b7c678973faa9ce912b54dfbd52864415a7deb04f6306752a67"
+    },
+    {
+      "id": "arxiv:2612.16207",
+      "type": "paper",
+      "title": "Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.16207",
+      "arxiv_id": "2612.16207",
+      "doi": "10.48550/arXiv.2612.16207",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.16207",
+        "https://doi.org/10.48550/arXiv.2612.16207"
+      ],
+      "publication_date_basis": "Official arXiv category announcement and first indexed OAI record",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.16207",
+      "listing_category": "cs.RO",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.16207&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.RO/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.16207&metadataPrefix=arXiv": "3f30a0b1ac04194835c3e0b4e8dd11ac21ebc45908b63663ca24ee285e9092ff",
+        "https://arxiv.org/list/cs.RO/recent?skip=0&show=2000": "c495acc734c6bafe55afb375b1c874f99dd23fe274fe700c1418bfe696ecd8a4"
+      },
+      "publication_evidence_snapshot_sha256": "d08b6ef03eef96699835959e5c5c894316eabaafbb381701461dfed3cd7e9ea7",
+      "arxiv_v1_submitted_at_utc": "2026-12-10T06:26:41+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-10T14:26:41+08:00",
+      "submission_history": "From: Tongye Xu [ view email ] [v1] Thu, 10 Dec 2026 06:26:41 UTC (11,487 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.16207v1",
+      "read_version": "v1",
+      "source_pdf_pages": 7,
+      "source_pdf_sha256": "c84ed5624c1e2a18122c316a614e62f65654109f602461e4a811ed2eae53e398",
+      "code_status": "Public repository contains README and project documentation; dedicated deploy code, checkpoints and reference libraries are planned releases.",
+      "code_url": "https://github.com/Nangongyeee/Emelia/tree/c05995f3e01d85c84fd265a19b8308add4b2d039",
+      "figures": [
+        {
+          "file": "assets/emelia-fig2.png",
+          "arxiv_id": "2612.16207",
+          "page": 2,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.515,
+            0.066,
+            0.916,
+            0.44
+          ],
+          "sha256": "529e3df2409f14daa47911d9962e834612ab0abd34ecc587e6c1d2378d89f3d3",
+          "source_url": "https://arxiv.org/pdf/2612.16207v1"
+        },
+        {
+          "file": "assets/emelia-fig3.png",
+          "arxiv_id": "2612.16207",
+          "page": 3,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.515,
+            0.058,
+            0.921,
+            0.435
+          ],
+          "sha256": "00fd7e83e7a43af70dd30a09ac2c72080e7f4857f3d9f3eedb9bc5b87c9a171c",
+          "source_url": "https://arxiv.org/pdf/2612.16207v1"
+        },
+        {
+          "file": "assets/emelia-fig5.png",
+          "arxiv_id": "2612.16207",
+          "page": 4,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.505,
+            0.735,
+            0.919,
+            0.876
+          ],
+          "sha256": "9f1a6965f1adb3719447eafeaf4599cb58b6071a3a6f97327af758d91963da6d",
+          "source_url": "https://arxiv.org/pdf/2612.16207v1"
+        },
+        {
+          "file": "assets/emelia-table3.png",
+          "arxiv_id": "2612.16207",
+          "page": 5,
+          "paper_figure": "Table III",
+          "crop_box_normalized": [
+            0.51,
+            0.536,
+            0.712,
+            0.704
+          ],
+          "sha256": "8ef20ac729370728b81f79676e5cbbf4ed16ac2cf0b122d877c330f8eb3b133a",
+          "source_url": "https://arxiv.org/pdf/2612.16207v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.RO/recent?skip=0&show=2000",
+      "related_upstream_code": [],
+      "code_revision": "c05995f3e01d85c84fd265a19b8308add4b2d039",
+      "code_snapshot_sha256": {
+        "emelia-readme.md": "acec67a06bbacecbb4040132fca190f907c2fed6d4ef7c30054eaf377771e939",
+        "emelia-contents.json": "4473a74905a7c6a558b7b3a6859467135841071e2c1f77cd4ef3d01f0c1cea06"
+      },
+      "project_url": "https://nangongyeee.github.io/Emelia/",
+      "project_snapshot_sha256": "961b829d44582b561a874a6904361a624c8cc1eeaff76461895d8ecac118c602"
+    },
+    {
+      "id": "arxiv:2611.39463",
+      "type": "paper",
+      "title": "Sampler Drift and Learning Error in Self-Distilled Masked Diffusion Language Models",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2611.39463",
+      "arxiv_id": "2611.39463",
+      "doi": "10.48550/arXiv.2611.39463",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.39463",
+        "https://doi.org/10.48550/arXiv.2611.39463"
+      ],
+      "publication_date_basis": "Official arXiv OAI datestamp for the first indexed version, consistent with announcement schedule",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.39463",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.39463&metadataPrefix=arXiv"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.39463&metadataPrefix=arXiv": "5e93098192f76127cacea8f4b2e3e8078b2e9a5d0eaa90b2d801af54b0583f34"
+      },
+      "publication_evidence_snapshot_sha256": "a0c67026b1f43b10c175220566a29203a15372e0bdd70196517a12cae6fa7e8c",
+      "arxiv_v1_submitted_at_utc": "2026-11-29T08:58:10+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-29T16:58:10+08:00",
+      "submission_history": "From: Zhong Han [ view email ] [v1] Sun, 29 Nov 2026 08:58:10 UTC (175 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.39463v1",
+      "read_version": "v1",
+      "source_pdf_pages": 33,
+      "source_pdf_sha256": "cb8210f26be846a1a8ac5bb8bfba7b5d6b4eaa21de130edbb8a87b7f6f42a836",
+      "code_status": "Paper-specific training code not located. Public LLaDA/Dream upstream, base generation code links and paper training appendix checked.",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/drift-fig1.png",
+          "arxiv_id": "2611.39463",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.086,
+            0.082,
+            0.904,
+            0.246
+          ],
+          "sha256": "cf704d48f80469f490ab2944e48bac7f40145aa2c9e441546b0f55999af4d2b0",
+          "source_url": "https://arxiv.org/pdf/2611.39463v1"
+        },
+        {
+          "file": "assets/drift-fig2.png",
+          "arxiv_id": "2611.39463",
+          "page": 6,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.086,
+            0.085,
+            0.904,
+            0.24200000000000002
+          ],
+          "sha256": "b4d8155a117de14e9e3480cbbff936f688438ccce8a0ce106adfa496a4af7949",
+          "source_url": "https://arxiv.org/pdf/2611.39463v1"
+        },
+        {
+          "file": "assets/drift-fig3.png",
+          "arxiv_id": "2611.39463",
+          "page": 7,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.086,
+            0.083,
+            0.904,
+            0.24000000000000002
+          ],
+          "sha256": "2fb8e3bc5cd16402a80c7e2bf6f729a8f3aae6a2e2de3283963bd245c2148d8d",
+          "source_url": "https://arxiv.org/pdf/2611.39463v1"
+        }
+      ],
+      "related_upstream_code": [
+        "https://github.com/ML-GSAI/LLaDA",
+        "https://github.com/DreamLM/Dream"
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://thinkingmachines.ai/blog/on-policy-distillation/",
+    "https://proceedings.mlr.press/v235/agarwal24a.html",
+    "https://huggingface.co/docs/trl/distillation_trainer",
+    "https://huggingface.co/docs/trl/sdft_trainer",
+    "https://github.com/NVlabs/DiffusionNFT",
+    "https://huggingface.co/stabilityai/stable-diffusion-3.5-medium",
+    "https://github.com/ZeyueT/AudioX",
+    "https://proceedings.mlr.press/v15/ross11a.html",
+    "https://spinningup.openai.com/en/latest/algorithms/ppo.html",
+    "https://info.arxiv.org/help/availability.html#announcement-schedule"
+  ],
+  "review": {
+    "pages": 15,
+    "prose_code_table_fragments_checked": 255,
+    "original_figures_and_tables": 16,
+    "original_image_pixels_matched": 16,
+    "unique_formulas": 130,
+    "math_occurrences": 162,
+    "display_formula_occurrences": 14,
+    "embedded_cjk_fonts": [
+      "/AAAAAA+STSongti-TC-Bold",
+      "/AAAAAB+STSongti-TC-Bold",
+      "/AAAAAC+STSongti-TC-Bold",
+      "/AAAAAD+STSongti-TC-Bold"
+    ],
+    "quick_read_link_destination_pages": [
+      1,
+      4,
+      6,
+      9,
+      12
+    ],
+    "page_bounds_checked": true,
+    "all_pages_rendered": true,
+    "page_renderer": "PDFium",
+    "markdown_sha256": "2cbf517b82df7c1e66f360a442030a9138300e4df3a40a9eb4f5bdf9688a9857",
+    "pdf_sha256": "7dc7309799971cda45d3c9025b5b9117535e494939dbb98dcdca496dd71aca81"
+  },
+  "artifact_sha256": {
+    "assets/QA.md": "c802d83bce7c39abf484ac6a55eb529b8e1e611e8e15dfaf6d5a4c1b5da722d8",
+    "assets/SOURCES.md": "e7b468ec4de8c8f82af9b6f7da5dd7b15634d02e88aa6fcff5dfee40fd121fba",
+    "assets/audio-fig1.png": "119a087040bf071becf1d8155910cd2a90ce8e0a53bacb0ab289ed2f2d9c63a4",
+    "assets/audio-fig2.png": "577932cd712c58dae6c2d63ef8ee04a70bd6a9b1f47b96b0e56dfdb155ab52aa",
+    "assets/audio-table2.png": "12c04292adca336f0175899c3720529ea14745dc0bb000d00e32417ccccc18cd",
+    "assets/care-fig2.png": "492f5b7f8b20dccca02317e2c09c72835e4fbe88708d4f078065786f6a16f838",
+    "assets/care-fig7.png": "dde7f4b8b09f72350c583d94e29cc81cb5fff634f813cd7cc022b19ef0a7efb5",
+    "assets/care-table2.png": "e79c2feccad2be52765b242a6ff313f0f6caff64dbc6ceaea7aec447303c04e8",
+    "assets/drift-fig1.png": "cf704d48f80469f490ab2944e48bac7f40145aa2c9e441546b0f55999af4d2b0",
+    "assets/drift-fig2.png": "b4d8155a117de14e9e3480cbbff936f688438ccce8a0ce106adfa496a4af7949",
+    "assets/drift-fig3.png": "2fb8e3bc5cd16402a80c7e2bf6f729a8f3aae6a2e2de3283963bd245c2148d8d",
+    "assets/emelia-fig2.png": "529e3df2409f14daa47911d9962e834612ab0abd34ecc587e6c1d2378d89f3d3",
+    "assets/emelia-fig3.png": "00fd7e83e7a43af70dd30a09ac2c72080e7f4857f3d9f3eedb9bc5b87c9a171c",
+    "assets/emelia-fig5.png": "9f1a6965f1adb3719447eafeaf4599cb58b6071a3a6f97327af758d91963da6d",
+    "assets/emelia-table3.png": "8ef20ac729370728b81f79676e5cbbf4ed16ac2cf0b122d877c330f8eb3b133a",
+    "assets/math-manifest.json": "11d85c76333a6b0ccee9dd1b272d0cf2a85a347f8b96adff169892c070ce32d6",
+    "assets/render_report.py": "d27db94b2aba299ed1e3c001d8d36c7cc09988a7875ec99e88ae05f76755b9ff",
+    "assets/thinking-fig1.png": "27482499803936232805e9259420b7e7e7a5c2c8e88df380355fa5ab50604d27",
+    "assets/thinking-fig5.png": "69d8e9b4f5b06679d2257e39ee9d478bf7f64ff4de8c3ee4ba93cc3ad29ecdad",
+    "assets/thinking-fig6.png": "e2ad160fc84659597958bc1084942197335b919f92c77a01e6ce425b02faa568",
+    "report.md": "2cbf517b82df7c1e66f360a442030a9138300e4df3a40a9eb4f5bdf9688a9857",
+    "report.pdf": "7dc7309799971cda45d3c9025b5b9117535e494939dbb98dcdca496dd71aca81"
+  }
+}
