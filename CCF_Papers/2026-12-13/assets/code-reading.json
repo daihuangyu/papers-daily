@@ -1,0 +1,141 @@
+{
+  "pgm": {
+    "repository": "https://github.com/jdeschena/pgm",
+    "commit": "16c431cec8afb74d247e45938c2fb3608bb1d9fd",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "12d990d13e97bb4e7fd17f4ecf7871f985bc58dd2ae62fec92948653fa4331f9",
+        "source_url": "https://raw.githubusercontent.com/jdeschena/pgm/16c431cec8afb74d247e45938c2fb3608bb1d9fd/README.md"
+      },
+      {
+        "path": "algo.py",
+        "branch": "text_pretrain",
+        "commit": "88861937ea7318e89e015a9f51a4cca6ad59e40e",
+        "sha256": "ec81049ace0940c28dc636769669718178154f5e7cbd4df0d90895c54513b21f",
+        "source_url": "https://raw.githubusercontent.com/jdeschena/pgm/88861937ea7318e89e015a9f51a4cca6ad59e40e/algo.py"
+      },
+      {
+        "path": "models/encoder_decoder.py",
+        "branch": "text_pretrain",
+        "commit": "88861937ea7318e89e015a9f51a4cca6ad59e40e",
+        "sha256": "2c5eaf08c98399746447751311a71bdac0ae8fd612f85742dd7c07bad44c652c",
+        "source_url": "https://raw.githubusercontent.com/jdeschena/pgm/88861937ea7318e89e015a9f51a4cca6ad59e40e/models/encoder_decoder.py"
+      },
+      {
+        "path": "configs/algo/partition-mdlm.yaml",
+        "branch": "text_pretrain",
+        "commit": "88861937ea7318e89e015a9f51a4cca6ad59e40e",
+        "sha256": "cdbddbff0fcd0ec69ba54053e7a43bcd8170a27b26edb01547ed0c94d8249b6b",
+        "source_url": "https://raw.githubusercontent.com/jdeschena/pgm/88861937ea7318e89e015a9f51a4cca6ad59e40e/configs/algo/partition-mdlm.yaml"
+      },
+      {
+        "path": "sampler/halton_sampler_pgm.py",
+        "branch": "image_pretrain",
+        "commit": "94b9312f006ee8d911aefcb13cbd6beb18f06ed9",
+        "sha256": "b39e73cb74744c134fba5008f9ece59a6f3c3531ab9cce9ddadce3dc9daafe3a",
+        "source_url": "https://raw.githubusercontent.com/jdeschena/pgm/94b9312f006ee8d911aefcb13cbd6beb18f06ed9/sampler/halton_sampler_pgm.py"
+      },
+      {
+        "path": "core/distill/multi_round_partition.py",
+        "branch": "text_distill_sdtt",
+        "commit": "6da895d284e77a04ec06fca680ed3273117a9b6f",
+        "sha256": "3640a88d6ec62c0d10edcec7782c319d0631a3f1915e839053e0b2e33f6a970a",
+        "source_url": "https://raw.githubusercontent.com/jdeschena/pgm/6da895d284e77a04ec06fca680ed3273117a9b6f/core/distill/multi_round_partition.py"
+      }
+    ],
+    "notes": "Read the released experiment branches, partition model, training objective and sampler.",
+    "experiments_executed": false
+  },
+  "soft": {
+    "repository": "https://github.com/IBM/soft-masked-diffusion-language-models",
+    "commit": "8c3ec65872f6943ad366ffac877a0d6d8cffe29e",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "320f3823ec6cc19c7bc2256ad0ebba48506530ea4d1a0b9758975b10198b2018",
+        "source_url": "https://raw.githubusercontent.com/IBM/soft-masked-diffusion-language-models/8c3ec65872f6943ad366ffac877a0d6d8cffe29e/README.md"
+      },
+      {
+        "path": "language/configs/algo/mdlm_sm.yaml",
+        "sha256": "aa56b6e6eec33701881df43902b55d0c51b2b3451dfd9fb7560aba695ead3ba3",
+        "source_url": "https://raw.githubusercontent.com/IBM/soft-masked-diffusion-language-models/8c3ec65872f6943ad366ffac877a0d6d8cffe29e/language/configs/algo/mdlm_sm.yaml"
+      },
+      {
+        "path": "coding/train/components/trainer.py",
+        "sha256": "00d107c85c6ea6e3bb7be1a56061a82eba3c6b02ab1a4aadc9a6d217eff6ef71",
+        "source_url": "https://raw.githubusercontent.com/IBM/soft-masked-diffusion-language-models/8c3ec65872f6943ad366ffac877a0d6d8cffe29e/coding/train/components/trainer.py"
+      },
+      {
+        "path": "coding/train/components/transparency_head.py",
+        "sha256": "66108c6178e21704cec0780a803b75923362fd0b1d25325f514e42443ea9dda9",
+        "source_url": "https://raw.githubusercontent.com/IBM/soft-masked-diffusion-language-models/8c3ec65872f6943ad366ffac877a0d6d8cffe29e/coding/train/components/transparency_head.py"
+      }
+    ],
+    "notes": "Read the soft masking config, trainable transparency head, and coding trainer.",
+    "experiments_executed": false
+  },
+  "mdm": {
+    "repository": "https://github.com/chen-hao-chao/mdm-prime-v2",
+    "commit": "51c4f637f9ee20215f3799f8de706fd7562af755",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "20e3855b5f5ca815aad17f0a099280912127d7fb2a198521d05a8218cae9022a",
+        "source_url": "https://raw.githubusercontent.com/chen-hao-chao/mdm-prime-v2/51c4f637f9ee20215f3799f8de706fd7562af755/README.md"
+      },
+      {
+        "path": "lit_gpt/subtokenizer/layers.py",
+        "sha256": "a227cf7e00637d581c3d1d23fb4be5845c5edaa8b833f8d47052c8dd3b19866e",
+        "source_url": "https://raw.githubusercontent.com/chen-hao-chao/mdm-prime-v2/51c4f637f9ee20215f3799f8de706fd7562af755/lit_gpt/subtokenizer/layers.py"
+      },
+      {
+        "path": "lit_gpt/pretrain/train_mdm.py",
+        "sha256": "0d7ddb647c2aa63b27bcb1cac094f57a45a5230fb028497be4f2482879ef1ec4",
+        "source_url": "https://raw.githubusercontent.com/chen-hao-chao/mdm-prime-v2/51c4f637f9ee20215f3799f8de706fd7562af755/lit_gpt/pretrain/train_mdm.py"
+      },
+      {
+        "path": "lit_gpt/pretrain_mdm_prime_v2.sh",
+        "sha256": "615228aa7e9d76b042fe007a144fa6f48a1ddf17d122519c73e06ab5b456a59e",
+        "source_url": "https://raw.githubusercontent.com/chen-hao-chao/mdm-prime-v2/51c4f637f9ee20215f3799f8de706fd7562af755/lit_gpt/pretrain_mdm_prime_v2.sh"
+      }
+    ],
+    "notes": "Read the v2 author implementation and configurations, distinct from the 2025 v1 repository.",
+    "experiments_executed": false
+  },
+  "nft": {
+    "repository": "https://github.com/NVlabs/DiffusionNFT",
+    "commit": "cbb14f84b8312b620390dfcbe2fab69c1383b104",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "ea3aff480668173759f95546581058189c699021ce72ff4b2a9e44270831a473",
+        "source_url": "https://raw.githubusercontent.com/NVlabs/DiffusionNFT/cbb14f84b8312b620390dfcbe2fab69c1383b104/README.md"
+      },
+      {
+        "path": "config/nft.py",
+        "sha256": "9da0573398f7f494eb22b28dbee808346697a18d59382b5cb6215da271da37de",
+        "source_url": "https://raw.githubusercontent.com/NVlabs/DiffusionNFT/cbb14f84b8312b620390dfcbe2fab69c1383b104/config/nft.py"
+      },
+      {
+        "path": "scripts/train_nft_sd3.py",
+        "sha256": "a91116f5a0cd873e4ef63c45eb152de43ed071d0c4c872217d326b9597c5a47a",
+        "source_url": "https://raw.githubusercontent.com/NVlabs/DiffusionNFT/cbb14f84b8312b620390dfcbe2fab69c1383b104/scripts/train_nft_sd3.py"
+      }
+    ],
+    "notes": "Read reward normalization, symmetric velocity construction, adaptive weighting and rollout configuration.",
+    "experiments_executed": false
+  },
+  "hyca": {
+    "repository": "https://proceedings.iclr.cc/paper_files/paper/2026/file/666dd0d92a64396e753c691db93493d4-Supplemental-Conference.zip",
+    "archive_sha256": "0b4e089cd2aeaf1622fd4a48f74ec6d598d3d6f171e1d317e13b854e01b41951",
+    "files": [
+      {
+        "path": "HyCa.py",
+        "sha256": "a9dbf7cfaecc6b16fd51d37ce0d0ad338701c54ba5a458ef5c9301317c7413df"
+      }
+    ],
+    "notes": "Read the conference supplemental HyCa.py deriving and clustering dimension descriptors. It imports helper utilities absent from the supplied archive. The author project Code button points to the GitHub homepage. No complete runnable benchmark was found or executed.",
+    "experiments_executed": false
+  }
+}
