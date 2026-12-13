@@ -2,6 +2,539 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.14095",
+      "type": "paper",
+      "arxiv_id": "2612.14095",
+      "doi": "10.48550/arXiv.2612.14095",
+      "title": "VED-OPD: Visual Evidence Direction-driven On-Policy Distillation for Medical Visual Reasoning",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.14095",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.14095",
+        "https://doi.org/10.48550/arXiv.2612.14095"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.14095",
+      "pdf_url": "https://arxiv.org/pdf/2612.14095v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1 and submission history checked; v2 dated 2026-12-10 belongs to the same record. Dedicated code and checkpoint were not independently verified.",
+      "pdf_sha256": "3b6b804dd2fe6842d80e694ac55bbbbbdfe24c42b6932cd0a45fb42bb8c64c1a",
+      "figures": [
+        {
+          "file": "assets/ved-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.08261,
+            0.08571,
+            0.91522,
+            0.56975
+          ],
+          "size": [
+            1545,
+            1161
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14095v1",
+          "png_sha256": "835adde528048741cf091efc60350533b46f1fb127dfb1f092ab58b116f1ba8b"
+        },
+        {
+          "file": "assets/ved-main.png",
+          "paper_figure": "Tables 1 and 2",
+          "page": 5,
+          "crop_normalized": [
+            [
+              0.0891304347826087,
+              0.08739495798319327,
+              0.49130434782608695,
+              0.6033613445378151
+            ],
+            [
+              0.5130434782608696,
+              0.08739495798319327,
+              0.9195652173913044,
+              0.47058823529411764
+            ]
+          ],
+          "size": [
+            1535,
+            1238
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14095v1",
+          "png_sha256": "21e2d1c13d3d4d658c17050faa2e24f81affcfde0c354e58a553e9ba649a752c"
+        },
+        {
+          "file": "assets/ved-tokens.png",
+          "paper_figure": "Figure 3",
+          "page": 6,
+          "crop_normalized": [
+            0.10217,
+            0.09244,
+            0.91087,
+            0.63866
+          ],
+          "size": [
+            1500,
+            1311
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14095v1",
+          "png_sha256": "abc625d8eb41703b98f4e7434738fb4c822586caa72a9f6018d3a0ece76d83cc"
+        },
+        {
+          "file": "assets/ved-tests.png",
+          "paper_figure": "Figure 4",
+          "page": 8,
+          "crop_normalized": [
+            0.09348,
+            0.09076,
+            0.91522,
+            0.33445
+          ],
+          "size": [
+            1525,
+            585
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14095v1",
+          "png_sha256": "c359611fa7e66bc5c0f1692a923e02a7ba801099b52adf70bab4b8e797885296"
+        }
+      ],
+      "folder": "VLM/2026-12-13",
+      "aliases": [
+        "arxiv:2612.14095",
+        "doi:10.48550/arxiv.2612.14095",
+        "id:arxiv:2612.14095",
+        "title:vedopdvisualevidencedirectiondrivenonpolicydistillationformedicalvisualreasoning",
+        "url:https://arxiv.org/abs/2612.14095",
+        "url:https://doi.org/10.48550/arxiv.2612.14095"
+      ]
+    },
+    {
+      "id": "arxiv:2612.14657",
+      "type": "paper",
+      "arxiv_id": "2612.14657",
+      "doi": "10.48550/arXiv.2612.14657",
+      "title": "VEC-TTA: Visual-Evidence-Calibrated Test-Time Adaptation for Compact Multimodal Language Models",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14657",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.14657",
+        "https://doi.org/10.48550/arXiv.2612.14657"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.14657",
+      "pdf_url": "https://arxiv.org/pdf/2612.14657v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1 checked; exact-title searches did not verify an official implementation or project site.",
+      "pdf_sha256": "679028cf8da855063dfa79b5da2d567ef5c30ed3fd9629d314e48e8191b54cc0",
+      "figures": [
+        {
+          "file": "assets/vec-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.16957,
+            0.09916,
+            0.82826,
+            0.37815
+          ],
+          "size": [
+            1221,
+            670
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14657v1",
+          "png_sha256": "abf24bc37bf8db7bab25648c4ea6faaf567e15e5d81da539f95cf4982a1a1297"
+        },
+        {
+          "file": "assets/vec-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.16739,
+            0.09748,
+            0.83261,
+            0.34454
+          ],
+          "size": [
+            1233,
+            593
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14657v1",
+          "png_sha256": "76a21112c6b9dab5267338149f421e943e3dcb6e5d5b62df81d0a19be315cb2b"
+        },
+        {
+          "file": "assets/vec-ablation.png",
+          "paper_figure": "Table 2 and Figure 3",
+          "page": 7,
+          "crop_normalized": [
+            0.16739,
+            0.15798,
+            0.84565,
+            0.49076
+          ],
+          "size": [
+            1258,
+            799
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14657v1",
+          "png_sha256": "23d5350f7f3874196496ff6ffab1d8add37cb38cc9452b7624c9d629a7e4bacd"
+        },
+        {
+          "file": "assets/vec-control.png",
+          "paper_figure": "Table 3",
+          "page": 8,
+          "crop_normalized": [
+            0.16957,
+            0.22521,
+            0.83913,
+            0.43193
+          ],
+          "size": [
+            1242,
+            496
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14657v1",
+          "png_sha256": "e6f2777dd823a079f3d06c0bb0e72faddc5655d45590060c22f413cdf054e9f6"
+        }
+      ],
+      "folder": "VLM/2026-12-13",
+      "aliases": [
+        "arxiv:2612.14657",
+        "doi:10.48550/arxiv.2612.14657",
+        "id:arxiv:2612.14657",
+        "title:vecttavisualevidencecalibratedtesttimeadaptationforcompactmultimodallanguagemodels",
+        "url:https://arxiv.org/abs/2612.14657",
+        "url:https://doi.org/10.48550/arxiv.2612.14657"
+      ]
+    },
+    {
+      "id": "arxiv:2612.14860",
+      "type": "paper",
+      "arxiv_id": "2612.14860",
+      "doi": "10.48550/arXiv.2612.14860",
+      "title": "MoSMaVL: Moving Object Segmentation via Motion-Aware Vision-Language Localization",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14860",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.14860",
+        "https://doi.org/10.48550/arXiv.2612.14860"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.14860",
+      "pdf_url": "https://arxiv.org/pdf/2612.14860v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1, implementation section and supplements checked; dedicated training code, MOS-Instruct release and LoRA checkpoint not verified.",
+      "pdf_sha256": "f486075ebbdbda912b9c57f7e0ea33b2c171c9ea48fd09fd73ee2d0374d8943d",
+      "figures": [
+        {
+          "file": "assets/mos-method.png",
+          "paper_figure": "Figure 1",
+          "page": 3,
+          "crop_normalized": [
+            0.07609,
+            0.06555,
+            0.92609,
+            0.50084
+          ],
+          "size": [
+            1577,
+            1045
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14860v1",
+          "png_sha256": "6614ac160e3925b3234a7d259874058989906d07c6284681cade7796b7fb4d36"
+        },
+        {
+          "file": "assets/mos-data.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.07174,
+            0.05882,
+            0.92826,
+            0.38151
+          ],
+          "size": [
+            1589,
+            775
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14860v1",
+          "png_sha256": "d25694946f7ca65825ad12f192a6471e63adb07456c1085f0a3f7b37d2aebd86"
+        },
+        {
+          "file": "assets/mos-main.png",
+          "paper_figure": "Tables II and III",
+          "page": 8,
+          "crop_normalized": [
+            [
+              0.07391304347826087,
+              0.06890756302521009,
+              0.4934782608695652,
+              0.31932773109243695
+            ],
+            [
+              0.5065217391304347,
+              0.06890756302521009,
+              0.9326086956521739,
+              0.24369747899159663
+            ]
+          ],
+          "size": [
+            1603,
+            601
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14860v1",
+          "png_sha256": "190b39f8518c00195f3e452037c1a8d2b36c3a1e6cd1764c5db98ef14d570bb7"
+        },
+        {
+          "file": "assets/mos-ablation.png",
+          "paper_figure": "Tables V and VI",
+          "page": 9,
+          "crop_normalized": [
+            0.07174,
+            0.72773,
+            0.92609,
+            0.85378
+          ],
+          "size": [
+            1585,
+            302
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14860v1",
+          "png_sha256": "7b34d5f16f7e0781059c8ba108b66bc41ab57aeabef9718ac03f62626b231724"
+        }
+      ],
+      "folder": "VLM/2026-12-13",
+      "aliases": [
+        "arxiv:2612.14860",
+        "doi:10.48550/arxiv.2612.14860",
+        "id:arxiv:2612.14860",
+        "title:mosmavlmovingobjectsegmentationviamotionawarevisionlanguagelocalization",
+        "url:https://arxiv.org/abs/2612.14860",
+        "url:https://doi.org/10.48550/arxiv.2612.14860"
+      ]
+    },
+    {
+      "id": "arxiv:2612.15037",
+      "type": "paper",
+      "arxiv_id": "2612.15037",
+      "doi": "10.48550/arXiv.2612.15037",
+      "title": "Latent Geometry Compression for Spatially Intelligent Multimodal LLMs",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15037",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.15037",
+        "https://doi.org/10.48550/arXiv.2612.15037"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.15037",
+      "pdf_url": "https://arxiv.org/pdf/2612.15037v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1 and supplement checked; neither exact-title nor author search verified a GeoZip-specific code or checkpoint release.",
+      "pdf_sha256": "e580a085c3ac3c50080e66b4e058889531222e25474012415d846d7dac82489d",
+      "figures": [
+        {
+          "file": "assets/geo-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.08478,
+            0.08908,
+            0.91304,
+            0.4521
+          ],
+          "size": [
+            1537,
+            871
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15037v1",
+          "png_sha256": "5bc3c253104384c950eb490079bc8788887cb51344cb48d793f9a4ca1d694c85"
+        },
+        {
+          "file": "assets/geo-main.png",
+          "paper_figure": "Tables 1 and 2",
+          "page": 6,
+          "crop_normalized": [
+            0.08478,
+            0.08571,
+            0.91957,
+            0.66387
+          ],
+          "size": [
+            1549,
+            1387
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15037v1",
+          "png_sha256": "7c40f86e919a5857d39bc1510171b747a8d75addfc78585792bf6c4cac663ce7"
+        },
+        {
+          "file": "assets/geo-ablation.png",
+          "paper_figure": "Table 3 and Figure 3",
+          "page": 7,
+          "crop_normalized": [
+            0.08478,
+            0.08739,
+            0.91739,
+            0.57647
+          ],
+          "size": [
+            1545,
+            1174
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15037v1",
+          "png_sha256": "e8ac4b3b5dd710ff2674cb4f432f5ac144dc3661a15cde6e8dfcd5d06d43d92c"
+        },
+        {
+          "file": "assets/geo-probe.png",
+          "paper_figure": "Figure 4",
+          "page": 8,
+          "crop_normalized": [
+            0.08478,
+            0.09076,
+            0.91957,
+            0.30924
+          ],
+          "size": [
+            1549,
+            524
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.15037v1",
+          "png_sha256": "31fe8bfd77cb2ea9983b1710dfd79da7d498ac1a6d67913cfdccb13908f2e9a5"
+        }
+      ],
+      "folder": "VLM/2026-12-13",
+      "aliases": [
+        "arxiv:2612.15037",
+        "doi:10.48550/arxiv.2612.15037",
+        "id:arxiv:2612.15037",
+        "title:latentgeometrycompressionforspatiallyintelligentmultimodalllms",
+        "url:https://arxiv.org/abs/2612.15037",
+        "url:https://doi.org/10.48550/arxiv.2612.15037"
+      ]
+    },
+    {
+      "id": "arxiv:2612.16321",
+      "type": "paper",
+      "arxiv_id": "2612.16321",
+      "doi": "10.48550/arXiv.2612.16321",
+      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16321",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.16321",
+        "https://doi.org/10.48550/arXiv.2612.16321"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.16321",
+      "pdf_url": "https://arxiv.org/pdf/2612.16321v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1 and author/repository searches checked; no dedicated downloadable training code, retail corpus or 4B checkpoint verified.",
+      "pdf_sha256": "f9e53c5fad1c7a3eb96eb99ee0b2720aca64d4944322d497f0f4bd58baaae515",
+      "figures": [
+        {
+          "file": "assets/joy-model.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.11087,
+            0.11933,
+            0.8913,
+            0.3916
+          ],
+          "size": [
+            1447,
+            654
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16321v1",
+          "png_sha256": "ac5d4ac13df17d6e955dde068644df304693bff5ec93c79a25d1aa35e2015fac"
+        },
+        {
+          "file": "assets/joy-method.png",
+          "paper_figure": "Figure 4",
+          "page": 6,
+          "crop_normalized": [
+            0.1087,
+            0.12269,
+            0.87826,
+            0.48908
+          ],
+          "size": [
+            1427,
+            880
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16321v1",
+          "png_sha256": "f9deefb339e2f80f5e589fe4a0263b7d41535a0956d96f0411e4b782af4d13cb"
+        },
+        {
+          "file": "assets/joy-general.png",
+          "paper_figure": "Tables 3 and 4",
+          "page": 23,
+          "crop_normalized": [
+            0.1087,
+            0.11597,
+            0.89565,
+            0.63697
+          ],
+          "size": [
+            1459,
+            1251
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16321v1",
+          "png_sha256": "a8a750167f19cecc4b1342928e254624e945b31251178cf2f01329edf9e15bb5"
+        },
+        {
+          "file": "assets/joy-frontier.png",
+          "paper_figure": "Figure 10",
+          "page": 24,
+          "crop_normalized": [
+            0.1087,
+            0.12101,
+            0.89565,
+            0.38319
+          ],
+          "size": [
+            1459,
+            630
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16321v1",
+          "png_sha256": "e09ae718fa0856aa3d27be07f7d6e7483d7b720336969d19bfe361a26cd5ecd5"
+        },
+        {
+          "file": "assets/joy-adapt.png",
+          "paper_figure": "Figure 12",
+          "page": 26,
+          "crop_normalized": [
+            0.10435,
+            0.11765,
+            0.89565,
+            0.50588
+          ],
+          "size": [
+            1467,
+            932
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16321v1",
+          "png_sha256": "a8ae2a461d098d78942b909b11f6b96ed181599d5b396f3616c40742f949ee61"
+        }
+      ],
+      "folder": "VLM/2026-12-13",
+      "aliases": [
+        "arxiv:2612.16321",
+        "doi:10.48550/arxiv.2612.16321",
+        "id:arxiv:2612.16321",
+        "title:joyairetailvlecommercenativemultimodalfoundationmodels",
+        "url:https://arxiv.org/abs/2612.16321",
+        "url:https://doi.org/10.48550/arxiv.2612.16321"
+      ]
+    },
+    {
       "id": "arxiv:2612.16930",
       "type": "paper",
       "arxiv_id": "2612.16930",
@@ -47252,6 +47785,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.14095": "VLM/2026-12-13",
+    "doi:10.48550/arxiv.2612.14095": "VLM/2026-12-13",
+    "id:arxiv:2612.14095": "VLM/2026-12-13",
+    "title:vedopdvisualevidencedirectiondrivenonpolicydistillationformedicalvisualreasoning": "VLM/2026-12-13",
+    "url:https://arxiv.org/abs/2612.14095": "VLM/2026-12-13",
+    "url:https://doi.org/10.48550/arxiv.2612.14095": "VLM/2026-12-13",
+    "arxiv:2612.14657": "VLM/2026-12-13",
+    "doi:10.48550/arxiv.2612.14657": "VLM/2026-12-13",
+    "id:arxiv:2612.14657": "VLM/2026-12-13",
+    "title:vecttavisualevidencecalibratedtesttimeadaptationforcompactmultimodallanguagemodels": "VLM/2026-12-13",
+    "url:https://arxiv.org/abs/2612.14657": "VLM/2026-12-13",
+    "url:https://doi.org/10.48550/arxiv.2612.14657": "VLM/2026-12-13",
+    "arxiv:2612.14860": "VLM/2026-12-13",
+    "doi:10.48550/arxiv.2612.14860": "VLM/2026-12-13",
+    "id:arxiv:2612.14860": "VLM/2026-12-13",
+    "title:mosmavlmovingobjectsegmentationviamotionawarevisionlanguagelocalization": "VLM/2026-12-13",
+    "url:https://arxiv.org/abs/2612.14860": "VLM/2026-12-13",
+    "url:https://doi.org/10.48550/arxiv.2612.14860": "VLM/2026-12-13",
+    "arxiv:2612.15037": "VLM/2026-12-13",
+    "doi:10.48550/arxiv.2612.15037": "VLM/2026-12-13",
+    "id:arxiv:2612.15037": "VLM/2026-12-13",
+    "title:latentgeometrycompressionforspatiallyintelligentmultimodalllms": "VLM/2026-12-13",
+    "url:https://arxiv.org/abs/2612.15037": "VLM/2026-12-13",
+    "url:https://doi.org/10.48550/arxiv.2612.15037": "VLM/2026-12-13",
+    "arxiv:2612.16321": "VLM/2026-12-13",
+    "doi:10.48550/arxiv.2612.16321": "VLM/2026-12-13",
+    "id:arxiv:2612.16321": "VLM/2026-12-13",
+    "title:joyairetailvlecommercenativemultimodalfoundationmodels": "VLM/2026-12-13",
+    "url:https://arxiv.org/abs/2612.16321": "VLM/2026-12-13",
+    "url:https://doi.org/10.48550/arxiv.2612.16321": "VLM/2026-12-13",
     "arxiv:2612.16930": "VLM/2026-12-12",
     "doi:10.48550/arxiv.2612.16930": "VLM/2026-12-12",
     "id:arxiv:2612.16930": "VLM/2026-12-12",
