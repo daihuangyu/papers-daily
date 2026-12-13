@@ -9,7 +9,7 @@
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-12 | 压缩上下文与并行解码 | [Markdown](CCF_Papers/2026-12-12/report.md) · [PDF](CCF_Papers/2026-12-12/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
-| [OPD / OPSD](OPSD/README.md) | 2026-12-12 | 推理自动化、多教师生成、音频蒸馏、在线模仿与采样漂移 | [Markdown](OPSD/2026-12-12/report.md) · [PDF](OPSD/2026-12-12/report.pdf) | [按月浏览](OPSD/archive/README.md) |
+| [OPD / OPSD](OPSD/README.md) | 2026-12-13 | 对比蒸馏、单题拒答、少步生成、动作语义与闭环再标注 | [Markdown](OPSD/2026-12-13/report.md) · [PDF](OPSD/2026-12-13/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-12-13 | 视觉证据蒸馏、测试时低秩适配、视频运动分割、空间几何压缩与零售多教师 | [Markdown](VLM/2026-12-13/report.md) · [PDF](VLM/2026-12-13/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。

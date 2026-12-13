@@ -1,0 +1,587 @@
+{
+  "date": "2026-12-13",
+  "direction": "OPSD",
+  "topic": "对比蒸馏、单题拒答、少步生成、动作语义与闭环再标注",
+  "timezone": "Asia/Shanghai",
+  "window_start": "2026-11-13",
+  "window_end": "2026-12-13",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "search": {
+    "as_of_beijing": "2026-12-13T09:15:00+08:00",
+    "arxiv_submitted_queries": {
+      "A": "(ti:\"on-policy distillation\" OR abs:\"on-policy distillation\" OR abs:\"on-policy self-distillation\" OR abs:\"on-policy knowledge distillation\" OR ti:\"self-distillation\" OR abs:\"on policy self distillation\") AND submittedDate:[202611121600 TO 202612130115]",
+      "B": "(abs:\"online distillation\" OR abs:\"online self-distillation\" OR abs:\"rollout distillation\" OR abs:\"on-policy imitation learning\" OR abs:\"DAgger\" OR abs:\"on-policy distill\" OR abs:\"distill on-policy\" OR abs:\"student-generated trajectories\" OR abs:\"loss on student\" OR abs:\"privileged teacher\") AND submittedDate:[202611121600 TO 202612130115]",
+      "C": "(abs:\"student rollouts\" OR abs:\"on-policy supervision\" OR abs:\"teacher logits\" OR abs:\"teacher feedback\" OR abs:\"self-distillation\" OR abs:\"distribution matching\" OR abs:\"diffusion distillation\") AND submittedDate:[202611121600 TO 202612130115]"
+    },
+    "arxiv_api": {
+      "A": {
+        "count_retrieved": 184,
+        "count_in_window": 184,
+        "already_indexed": 108,
+        "earlier_publications_revised_in_window": 0,
+        "snapshot_sha256": "17fde344cef97a498996409d7614f96be6d5cfdf8e0cee3fa4f2b6b04ed90915"
+      },
+      "B": {
+        "count_retrieved": 194,
+        "count_in_window": 194,
+        "already_indexed": 80,
+        "earlier_publications_revised_in_window": 0,
+        "snapshot_sha256": "b11f5bc77c701d6a7ece459da737bec6b442ce699b137f3ef84b57fde153fd02"
+      },
+      "C": {
+        "count_retrieved": 176,
+        "count_in_window": 176,
+        "already_indexed": 48,
+        "earlier_publications_revised_in_window": 0,
+        "snapshot_sha256": "da77031fb11ffba2580a4f1e407333f0bb014534c2b6568ad78390608cdd4cac"
+      }
+    },
+    "arxiv_updated_date_scan": {
+      "count_retrieved": 500,
+      "count_in_window": 255,
+      "already_indexed": 114,
+      "earlier_publications_revised_in_window": 71,
+      "snapshot_sha256": "17e8bf4ee71406d2bb1d7abbfc0e33460f2a8db00c426b825ea6eaea7e94295d"
+    },
+    "scan_basis": "ArXiv metadata sorted by first submission or latest revision; first public announcement verified individually; older paper revisions do not automatically qualify",
+    "nearest_historical_title_by_arxiv_id": {
+      "2612.15491": {
+        "similarity": 0.52,
+        "title": "Contrastive On-Policy Distillation via Dual-Branch Supervision"
+      },
+      "2611.36016": {
+        "similarity": 0.454,
+        "title": "Teaching through Trajectories: Shaping Student Reasoning with On-Policy Distillation"
+      },
+      "2612.15428": {
+        "similarity": 0.405,
+        "title": "Post-Training Agents for Long-Document Reasoning"
+      },
+      "2611.39480": {
+        "similarity": 0.452,
+        "title": "Same Trajectory, Different Knowledge: Information-State-Aware On-Policy Distillation for Search Agents"
+      },
+      "2612.11204": {
+        "similarity": 0.437,
+        "title": "ATI-OPD: Adaptive Teacher Intervention for Stable Long-Sequence On-Policy Distillation"
+      }
+    },
+    "compared_global_manifests": 80,
+    "compared_global_records": 400,
+    "eligibility_decisions": [
+      "Discard alias collisions across every direction",
+      "Require on-policy supervision to be an actual contribution or analyzed training stage",
+      "Select five first-version papers inside the window with verifiable original full text; routine revisions excluded",
+      "Exclude VLM-centered and off-policy-only works; recognize the CRISP on-policy contrastive teacher reward and distinguish pi-squared Flow Stage 1 from fixed-trajectory Stage 2"
+    ]
+  },
+  "sources": [
+    {
+      "id": "arxiv:2612.15491",
+      "type": "paper",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.15491",
+      "arxiv_id": "2612.15491",
+      "doi": "10.48550/arXiv.2612.15491",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.15491",
+        "https://doi.org/10.48550/arXiv.2612.15491"
+      ],
+      "publication_date_basis": "Official arXiv category announcement and first indexed OAI record",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.15491",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.15491&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.15491&metadataPrefix=arXiv": "31ef38bddd254de85e4a3c839f55e243d9f500039599637c86f7927d1a816f1b",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "82dd71663425c476c9da9db126a1a75d2de89aedc7fdc01f36291d83ba6c327a"
+      },
+      "publication_evidence_snapshot_sha256": "8809d8015a9c2a94766aa2aea00530956c1943e41bd8e340282abd91fec484d0",
+      "arxiv_v1_submitted_at_utc": "2026-12-09T18:59:52+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-10T02:59:52+08:00",
+      "submission_history": "From: Yunjae Won [ view email ] [v1] Wed, 9 Dec 2026 18:59:52 UTC (1,106 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.15491v1",
+      "read_version": "v1",
+      "source_pdf_pages": 40,
+      "source_pdf_sha256": "289304314ccbd12b651c9c52aaa2cba0088695064b6bb944b48aadfd54f2d8b2",
+      "code_status": "Dedicated public training code not located; methodology, steering prompts and hyperparameters available in v1.",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/crisp-fig1.png",
+          "arxiv_id": "2612.15491",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.1,
+            0.095,
+            0.9,
+            0.252
+          ],
+          "sha256": "cd5433d7e7186110181faf48da177f1d66daa3857ae01246e546ac481e13d055",
+          "source_url": "https://arxiv.org/pdf/2612.15491v1"
+        },
+        {
+          "file": "assets/crisp-fig3.png",
+          "arxiv_id": "2612.15491",
+          "page": 5,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.1,
+            0.337,
+            0.9,
+            0.529
+          ],
+          "sha256": "dadf2c0edc47f552e52c4ed2de722016419d95c4083e9dcf44831b4e5d1216ec",
+          "source_url": "https://arxiv.org/pdf/2612.15491v1"
+        },
+        {
+          "file": "assets/crisp-fig4.png",
+          "arxiv_id": "2612.15491",
+          "page": 6,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.101,
+            0.191,
+            0.9,
+            0.391
+          ],
+          "sha256": "e6507f5a797f07948a6eb7788edf6e2691afc8a5c2ffd7774306919e4abf76a8",
+          "source_url": "https://arxiv.org/pdf/2612.15491v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000"
+    },
+    {
+      "id": "arxiv:2611.36016",
+      "type": "paper",
+      "title": "AbstentionOPSD: One Example Is Enough to Change When a Reasoning Model Abstains",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.36016",
+      "arxiv_id": "2611.36016",
+      "doi": "10.48550/arXiv.2611.36016",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.36016",
+        "https://doi.org/10.48550/arXiv.2611.36016"
+      ],
+      "publication_date_basis": "Official arXiv OAI datestamp for the first indexed version, consistent with announcement schedule",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.36016",
+      "listing_category": "cs.AI",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.36016&metadataPrefix=arXiv"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.36016&metadataPrefix=arXiv": "0de5decf99aeea2d26a85d36b5daae6f5d91ef05eb294efdf79df92d84326b8c"
+      },
+      "publication_evidence_snapshot_sha256": "ba686f1a26ad1c757997e374595c24984fae72f09caaffd98d402bce2604e0ed",
+      "arxiv_v1_submitted_at_utc": "2026-11-26T12:39:34+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-26T20:39:34+08:00",
+      "submission_history": "From: Jiaxu Li [ view email ] [v1] Thu, 26 Nov 2026 12:39:34 UTC (148 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.36016v1",
+      "read_version": "v1",
+      "source_pdf_pages": 19,
+      "source_pdf_sha256": "beb85ff1e4eadb9b8326cadf48d4f66e72fed561423205d3c644f9a0d953f765",
+      "code_status": "Dedicated author implementation not located; v1 provides system instructions and core configuration.",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/abstain-fig1.png",
+          "arxiv_id": "2611.36016",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.114,
+            0.088,
+            0.892,
+            0.262
+          ],
+          "sha256": "ee702740afad3e15b2fa5067cf89cad9fae7404420678fcee7c96767a662637c",
+          "source_url": "https://arxiv.org/pdf/2611.36016v1"
+        },
+        {
+          "file": "assets/abstain-table1.png",
+          "arxiv_id": "2611.36016",
+          "page": 5,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.11,
+            0.078,
+            0.909,
+            0.282
+          ],
+          "sha256": "0db5aaf076bd8a8d7160f66e878d2bd1896b803fdb18897f81674cf9be954ca8",
+          "source_url": "https://arxiv.org/pdf/2611.36016v1"
+        },
+        {
+          "file": "assets/abstain-fig3.png",
+          "arxiv_id": "2611.36016",
+          "page": 6,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.116,
+            0.389,
+            0.895,
+            0.565
+          ],
+          "sha256": "824a9983c8a14ad0f2f868b47c9320861ecedb1149659422e0ca3019db2475e8",
+          "source_url": "https://arxiv.org/pdf/2611.36016v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.15428",
+      "type": "paper",
+      "title": "π²-Flow: Analyzing and Improving π-Flow",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.15428",
+      "arxiv_id": "2612.15428",
+      "doi": "10.48550/arXiv.2612.15428",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.15428",
+        "https://doi.org/10.48550/arXiv.2612.15428"
+      ],
+      "publication_date_basis": "Official arXiv category announcement and first indexed OAI record",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.15428",
+      "listing_category": "cs.CV",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.15428&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.15428&metadataPrefix=arXiv": "a2b9f4f8fad04c4b10ab82eea42356fe9f31962788e210c268b5efa25c5fd5d1",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000": "e372d13ae65bb8ae09e668664e50916af3fedaa7503d7e802e631b8e25305b9c"
+      },
+      "publication_evidence_snapshot_sha256": "91dfa3bd1d81a92698ea8bd63227ce71c2a5146d0607978818980d3ff1aa4e12",
+      "arxiv_v1_submitted_at_utc": "2026-12-09T18:29:36+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-10T02:29:36+08:00",
+      "submission_history": "From: Yong-Hyun Park [ view email ] [v1] Wed, 9 Dec 2026 18:29:36 UTC (37,048 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.15428v1",
+      "read_version": "v1",
+      "source_pdf_pages": 22,
+      "source_pdf_sha256": "90c0ef91ea6eeec862c5afc0b29c62fb9d1646e4190a4b79ebd15f2630682591",
+      "code_status": "Author project available and explicitly marks code as coming soon.",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/pi2-fig2.png",
+          "arxiv_id": "2612.15428",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.512,
+            0.091,
+            0.908,
+            0.236
+          ],
+          "sha256": "41a50ebef684990d99ae62f17ea1c906555dfdf4cfb5359287e54ee4af0826b4",
+          "source_url": "https://arxiv.org/pdf/2612.15428v1"
+        },
+        {
+          "file": "assets/pi2-fig3.png",
+          "arxiv_id": "2612.15428",
+          "page": 4,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.089,
+            0.092,
+            0.488,
+            0.233
+          ],
+          "sha256": "75109eeab90ad4908c8c16f67f475c20ef680da3921058f7b1b26f8f9e0164d9",
+          "source_url": "https://arxiv.org/pdf/2612.15428v1"
+        },
+        {
+          "file": "assets/pi2-fig4.png",
+          "arxiv_id": "2612.15428",
+          "page": 4,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.513,
+            0.096,
+            0.906,
+            0.278
+          ],
+          "sha256": "82de4f7d1671af3e458eef0f4207c80c6d0da7e2fe42fc90d674cc5810cb130b",
+          "source_url": "https://arxiv.org/pdf/2612.15428v1"
+        },
+        {
+          "file": "assets/pi2-table2.png",
+          "arxiv_id": "2612.15428",
+          "page": 7,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.09,
+            0.139,
+            0.911,
+            0.497
+          ],
+          "sha256": "82cb90c51066709774565ff7e2aa319669f91ac180ea5aef72675e97677eba8c",
+          "source_url": "https://arxiv.org/pdf/2612.15428v1"
+        },
+        {
+          "file": "assets/pi2-fig5.png",
+          "arxiv_id": "2612.15428",
+          "page": 5,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.089,
+            0.093,
+            0.486,
+            0.226
+          ],
+          "sha256": "e09523b8ae50762697e363712cd57a10395a9f34198476ebac3b2d70e0f84b8e",
+          "source_url": "https://arxiv.org/pdf/2612.15428v1"
+        }
+      ],
+      "title_aliases": [
+        "$\\pi^2$-Flow: Analyzing and Improving $\\pi$-Flow",
+        "Pi2-Flow: Analyzing and Improving Pi-Flow",
+        "π^2-Flow: Analyzing and Improving π-Flow"
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000",
+      "project_url": "https://enkeejunior1.github.io/pi2-flow/",
+      "project_snapshot_sha256": "51e206584a3b00f4394c6de9858d42825b82bbc1da391380a2537a2015fd7887"
+    },
+    {
+      "id": "arxiv:2611.39480",
+      "type": "paper",
+      "title": "Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids",
+      "published": "2026-12-01",
+      "url": "https://arxiv.org/abs/2611.39480",
+      "arxiv_id": "2611.39480",
+      "doi": "10.48550/arXiv.2611.39480",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.39480",
+        "https://doi.org/10.48550/arXiv.2611.39480"
+      ],
+      "publication_date_basis": "Official arXiv OAI datestamp for the first indexed version, consistent with announcement schedule",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.39480",
+      "listing_category": "cs.RO",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.39480&metadataPrefix=arXiv"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.39480&metadataPrefix=arXiv": "55d0272e14c8329153a6680ece4e3a8caaf127a84af54908c3a3211b2193db0e"
+      },
+      "publication_evidence_snapshot_sha256": "c800ad007bda8e1b2cbf29f3922983dde0951aa75519cdb9ffc12bf44af47e3a",
+      "arxiv_v1_submitted_at_utc": "2026-11-29T09:19:44+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-29T17:19:44+08:00",
+      "submission_history": "From: Wenshuo Chen [ view email ] [v1] Sun, 29 Nov 2026 09:19:44 UTC (6,304 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.39480v1",
+      "read_version": "v1",
+      "source_pdf_pages": 32,
+      "source_pdf_sha256": "eb1721a186c244f2acb71a52aaf88c007e154a13a88071dc60b2b9e9490f40a7",
+      "code_status": "Paper describes supplementary train/eval code; the public v1 arXiv source archive checked does not contain the described scripts, and no author code URL was located.",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/stride-fig4.png",
+          "arxiv_id": "2611.39480",
+          "page": 4,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.106,
+            0.084,
+            0.897,
+            0.378
+          ],
+          "sha256": "eed2da3660d5940c89ba5292883b5b0dfa93b3fe81f4c81227e6048cb6b1df3a",
+          "source_url": "https://arxiv.org/pdf/2611.39480v1"
+        },
+        {
+          "file": "assets/stride-table2.png",
+          "arxiv_id": "2611.39480",
+          "page": 7,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.109,
+            0.551,
+            0.492,
+            0.757
+          ],
+          "sha256": "b721a3ed201f9e75b676b7fb06492fcffce1cf0a6fcc9632f43558ee96d19cf7",
+          "source_url": "https://arxiv.org/pdf/2611.39480v1"
+        },
+        {
+          "file": "assets/stride-fig6.png",
+          "arxiv_id": "2611.39480",
+          "page": 8,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.509,
+            0.09,
+            0.884,
+            0.286
+          ],
+          "sha256": "b4c97ea7125f15d971624e5d391bec1df3756c4973e8e2f3892476fa7b861a28",
+          "source_url": "https://arxiv.org/pdf/2611.39480v1"
+        }
+      ],
+      "source_archive_url": "https://arxiv.org/src/2611.39480v1",
+      "source_archive_snapshot_sha256": "b067508647e0994fabdaa33196f123585d6938b79c72d335bcf2b0deea581502"
+    },
+    {
+      "id": "arxiv:2612.11204",
+      "type": "paper",
+      "title": "Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.11204",
+      "arxiv_id": "2612.11204",
+      "doi": "10.48550/arXiv.2612.11204",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.11204",
+        "https://doi.org/10.48550/arXiv.2612.11204"
+      ],
+      "publication_date_basis": "Official arXiv OAI datestamp for the first indexed version, consistent with announcement schedule",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.11204",
+      "listing_category": "cs.RO",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.11204&metadataPrefix=arXiv",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.11204&metadataPrefix=arXiv": "ef95092fc6662373aab7dd95ee5cbefbe67ef8f5392ed4abb395a4fde3b1cb0e",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "82dd71663425c476c9da9db126a1a75d2de89aedc7fdc01f36291d83ba6c327a"
+      },
+      "publication_evidence_snapshot_sha256": "1ae21632d337e356d343b8869dfdc51661dec0afb27edee52add72d6dd614c52",
+      "arxiv_v1_submitted_at_utc": "2026-12-07T14:38:40+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-07T22:38:40+08:00",
+      "submission_history": "From: Yuhang Zhang [ view email ] [v1] Mon, 7 Dec 2026 14:38:40 UTC (1,636 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.11204v1",
+      "read_version": "v1",
+      "source_pdf_pages": 9,
+      "source_pdf_sha256": "97c7b32fc19e43238d743cb942c309098ff3653b755eabaea4aa42235167d7e5",
+      "code_status": "Author GitHub repo is publicly accessible but currently contains paper and figures only; README marks code as coming soon.",
+      "code_url": "https://github.com/ZyhNoPanic/Wander/tree/86495e2f51bc37d723dca98e42ae0c05ea213e06",
+      "figures": [
+        {
+          "file": "assets/wander-fig4.png",
+          "arxiv_id": "2612.11204",
+          "page": 4,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.083,
+            0.054,
+            0.918,
+            0.33
+          ],
+          "sha256": "4dea8600a6784165fdf4e7e4eadce1367190d39ad7fbc169d5d0307ee83b66e7",
+          "source_url": "https://arxiv.org/pdf/2612.11204v1"
+        },
+        {
+          "file": "assets/wander-table2.png",
+          "arxiv_id": "2612.11204",
+          "page": 6,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.513,
+            0.266,
+            0.92,
+            0.389
+          ],
+          "sha256": "87cf4526f9cd89d85a11eb7742429daeccabe1f9e7d31363973674b2d00e20b6",
+          "source_url": "https://arxiv.org/pdf/2612.11204v1"
+        },
+        {
+          "file": "assets/wander-fig8.png",
+          "arxiv_id": "2612.11204",
+          "page": 7,
+          "paper_figure": "Figure 8",
+          "crop_box_normalized": [
+            0.511,
+            0.065,
+            0.918,
+            0.282
+          ],
+          "sha256": "7da9c702318c687495bcd0a70d6ffa26c2051b7d87da342da911ba74414caf7d",
+          "source_url": "https://arxiv.org/pdf/2612.11204v1"
+        }
+      ],
+      "listing_evidence_url": "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+      "listing_evidence_category": "cs.LG (cross-list)",
+      "code_revision": "86495e2f51bc37d723dca98e42ae0c05ea213e06",
+      "code_release_status": "documentation_only",
+      "code_snapshot_sha256": {
+        "wander-readme.md": "4ddf7b3670987f558869bb2140b6f1d0da5694b2544cef5d4647bca202e0d129",
+        "wander-tree.json": "c7885820d9c726ae66f81297f93a32c9daaefdfb90430f18e3a7b61556fe1567"
+      },
+      "related_upstream_code": [
+        "https://github.com/ucd-dare/CarDreamer",
+        "https://github.com/danijar/dreamerv3"
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://thinkingmachines.ai/blog/on-policy-distillation/",
+    "https://huggingface.co/docs/trl/distillation_trainer",
+    "https://huggingface.co/docs/trl/sdft_trainer",
+    "https://proceedings.mlr.press/v15/ross11a.html",
+    "https://proceedings.mlr.press/v235/agarwal24a.html",
+    "https://arxiv.org/abs/2210.02747",
+    "https://github.com/Wan-Video/Wan2.1",
+    "https://github.com/ucd-dare/CarDreamer",
+    "https://github.com/danijar/dreamerv3"
+  ],
+  "review": {
+    "pages": 15,
+    "prose_code_table_fragments_checked": 241,
+    "original_figures_and_tables": 17,
+    "original_image_pixels_matched": 17,
+    "unique_formulas": 139,
+    "math_occurrences": 149,
+    "display_formula_occurrences": 12,
+    "embedded_cjk_fonts": [
+      "/AAAAAA+STSongti-TC-Bold",
+      "/AAAAAB+STSongti-TC-Bold",
+      "/AAAAAC+STSongti-TC-Bold",
+      "/AAAAAD+STSongti-TC-Bold"
+    ],
+    "quick_read_link_destination_pages": [
+      1,
+      4,
+      6,
+      9,
+      12
+    ],
+    "page_bounds_checked": true,
+    "all_pages_rendered": true,
+    "page_renderer": "PDFium",
+    "markdown_sha256": "4b325a4be8a1180f5fae3bfbfe8e98b1bc35694d4c13dd67b8b2ace97819850e",
+    "pdf_sha256": "ced7b9014b6a07e51f80cb0368b9b0e6b850a810b166d385890fb57b36b8339d"
+  },
+  "artifact_sha256": {
+    "assets/QA.md": "10a768ce05a1a9e7043e69084d41527aa808f5cd37d06e0a52fa1ada1a0a4c3e",
+    "assets/SOURCES.md": "203e5187bf7cc8ca77726c042dd0a8b859d828aa175e5d101d896e03240cf656",
+    "assets/abstain-fig1.png": "ee702740afad3e15b2fa5067cf89cad9fae7404420678fcee7c96767a662637c",
+    "assets/abstain-fig3.png": "824a9983c8a14ad0f2f868b47c9320861ecedb1149659422e0ca3019db2475e8",
+    "assets/abstain-table1.png": "0db5aaf076bd8a8d7160f66e878d2bd1896b803fdb18897f81674cf9be954ca8",
+    "assets/crisp-fig1.png": "cd5433d7e7186110181faf48da177f1d66daa3857ae01246e546ac481e13d055",
+    "assets/crisp-fig3.png": "dadf2c0edc47f552e52c4ed2de722016419d95c4083e9dcf44831b4e5d1216ec",
+    "assets/crisp-fig4.png": "e6507f5a797f07948a6eb7788edf6e2691afc8a5c2ffd7774306919e4abf76a8",
+    "assets/math-manifest.json": "97445798552cb0113a3cb6d44d62fbb87b1cc0463238e07da59e74adbf88aca1",
+    "assets/pi2-fig2.png": "41a50ebef684990d99ae62f17ea1c906555dfdf4cfb5359287e54ee4af0826b4",
+    "assets/pi2-fig3.png": "75109eeab90ad4908c8c16f67f475c20ef680da3921058f7b1b26f8f9e0164d9",
+    "assets/pi2-fig4.png": "82de4f7d1671af3e458eef0f4207c80c6d0da7e2fe42fc90d674cc5810cb130b",
+    "assets/pi2-fig5.png": "e09523b8ae50762697e363712cd57a10395a9f34198476ebac3b2d70e0f84b8e",
+    "assets/pi2-table2.png": "82cb90c51066709774565ff7e2aa319669f91ac180ea5aef72675e97677eba8c",
+    "assets/render_report.py": "127f26e28007a3b921b6a249e036bb9b21197d7113062be96d9ad3042bd3e51c",
+    "assets/stride-fig4.png": "eed2da3660d5940c89ba5292883b5b0dfa93b3fe81f4c81227e6048cb6b1df3a",
+    "assets/stride-fig6.png": "b4c97ea7125f15d971624e5d391bec1df3756c4973e8e2f3892476fa7b861a28",
+    "assets/stride-table2.png": "b721a3ed201f9e75b676b7fb06492fcffce1cf0a6fcc9632f43558ee96d19cf7",
+    "assets/wander-fig4.png": "4dea8600a6784165fdf4e7e4eadce1367190d39ad7fbc169d5d0307ee83b66e7",
+    "assets/wander-fig8.png": "7da9c702318c687495bcd0a70d6ffa26c2051b7d87da342da911ba74414caf7d",
+    "assets/wander-table2.png": "87cf4526f9cd89d85a11eb7742429daeccabe1f9e7d31363973674b2d00e20b6",
+    "report.md": "4b325a4be8a1180f5fae3bfbfe8e98b1bc35694d4c13dd67b8b2ace97819850e",
+    "report.pdf": "ced7b9014b6a07e51f80cb0368b9b0e6b850a810b166d385890fb57b36b8339d"
+  }
+}
