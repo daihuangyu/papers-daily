@@ -1,0 +1,562 @@
+{
+  "date": "2026-12-14",
+  "direction": "VLM",
+  "topic": "视觉自奖励、递归层后训练、视频编解码自蒸馏、对象记忆适配与工具代理校准",
+  "window_start": "2026-11-14",
+  "window_end": "2026-12-14",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "sources": [
+    {
+      "id": "arxiv:2612.14308",
+      "type": "paper",
+      "arxiv_id": "2612.14308",
+      "doi": "10.48550/arXiv.2612.14308",
+      "title": "Consensus Is Not Evidence: Rethinking Self-Reward for Test-Time VLM Improvement",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14308",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.14308",
+        "https://doi.org/10.48550/arXiv.2612.14308"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.14308",
+      "pdf_url": "https://arxiv.org/pdf/2612.14308v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/mingsiliu557/PROVE",
+      "project_url": null,
+      "code_verification": "Author repository tree edf5af21c1bebe363f3c7f32a8ff7b92100bbead contains README and Supplementary.pdf only. Training code and weights not verified.",
+      "pdf_sha256": "67c0fca63d79eb5022a5ce905622a7b33092249af93ced031012d03f76d7e75c",
+      "figures": [
+        {
+          "file": "assets/prove-diagnosis.png",
+          "paper_figure": "Figure 1",
+          "page": 3,
+          "crop_normalized": [
+            0.07282608695652176,
+            0.060504201680672276,
+            0.5032608695652175,
+            0.20672268907563027
+          ],
+          "size": [
+            799,
+            351
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14308v1",
+          "png_sha256": "912892bca700b6e60aa8eb43a2d1dd3c2c810763b883cb98aa97e5aa245fdf00"
+        },
+        {
+          "file": "assets/prove-method.png",
+          "paper_figure": "Figure 2",
+          "page": 5,
+          "crop_normalized": [
+            0.08,
+            0.06625,
+            0.9166666666666666,
+            0.32625
+          ],
+          "size": [
+            1552,
+            624
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14308v1",
+          "png_sha256": "9d56f6126ee6dedc04c68ff4a0be3b33d19f5eda721b0d12636f0a3971b9025b"
+        },
+        {
+          "file": "assets/prove-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.08260869565217405,
+            0.06806722689075631,
+            0.9108695652173915,
+            0.4058823529411765
+          ],
+          "size": [
+            1537,
+            811
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14308v1",
+          "png_sha256": "8d5deeddbc86ed9fb08b253304d8a4d54b6f5a80b81a0c23e9db100839b90024"
+        },
+        {
+          "file": "assets/prove-ablation.png",
+          "paper_figure": "Table 3 and Figure 3",
+          "page": 7,
+          "crop_normalized": [
+            [
+              0.07934782608695666,
+              0.06554621848739496,
+              0.9141304347826089,
+              0.18655462184873953
+            ],
+            [
+              0.07934782608695666,
+              0.2420168067226891,
+              0.4967391304347828,
+              0.38067226890756306
+            ]
+          ],
+          "size": [
+            1549,
+            656
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14308v1",
+          "png_sha256": "2fc925059514ad4670d04243fe7aa8a71b8703785cf41368a651476d8fad3509"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.11435",
+      "type": "paper",
+      "arxiv_id": "2612.11435",
+      "doi": "10.48550/arXiv.2612.11435",
+      "title": "Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11435",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.11435",
+        "https://doi.org/10.48550/arXiv.2612.11435"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.11435",
+      "pdf_url": "https://arxiv.org/pdf/2612.11435v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1 and Appendix F checked; no dedicated author repository or weights verified.",
+      "pdf_sha256": "e33cc389f043605738e056abb6caef6609afdcfe072de6e13880532327073687",
+      "figures": [
+        {
+          "file": "assets/recur-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.06956521739130436,
+            0.0957983193277311,
+            0.9271739130434783,
+            0.22941176470588237
+          ],
+          "size": [
+            1591,
+            321
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.11435v1",
+          "png_sha256": "e955540d398608b3003460a046cc29e1a07eeaf94733886f8140d7bf64b1a472"
+        },
+        {
+          "file": "assets/recur-budget.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.17,
+            0.10125,
+            0.8333333333333334,
+            0.375
+          ],
+          "size": [
+            1231,
+            657
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.11435v1",
+          "png_sha256": "ac496900260ff2ba3db89a88ebccc9b4ba17a12725e8c446ff0453c7593d4681"
+        },
+        {
+          "file": "assets/recur-main.png",
+          "paper_figure": "Table 2",
+          "page": 8,
+          "crop_normalized": [
+            0.08586956521739143,
+            0.18907563025210086,
+            0.9141304347826089,
+            0.3504201680672269
+          ],
+          "size": [
+            1537,
+            387
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.11435v1",
+          "png_sha256": "f769dd8c4a5308f7754a361320dc3757ad953c7d5fe69b26df5a2a470305e4fd"
+        },
+        {
+          "file": "assets/recur-transfer.png",
+          "paper_figure": "Figure 6",
+          "page": 9,
+          "crop_normalized": [
+            0.1282608695652179,
+            0.09831932773109245,
+            0.8130434782608702,
+            0.3201680672268908
+          ],
+          "size": [
+            1270,
+            532
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.11435v1",
+          "png_sha256": "ecbacf56cee49f1eec080c63f79525d6be59660dc11f02bedad160d5133104e3"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.10616",
+      "type": "paper",
+      "arxiv_id": "2612.10616",
+      "doi": "10.48550/arXiv.2612.10616",
+      "title": "JoyInside-Perception-VL: Two-Stage Predictive-Encoder Self-Distillation for Codec-Based Video-Language Models",
+      "published": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10616",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.10616",
+        "https://doi.org/10.48550/arXiv.2612.10616"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.10616",
+      "pdf_url": "https://arxiv.org/pdf/2612.10616v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1 and Appendices A–D checked; dedicated implementation, adapter weights and internal corpus not verified.",
+      "pdf_sha256": "3b3da4b552a6d8668ccbd5820b41bbb51458f495cad2703ea66d03155951fbe5",
+      "figures": [
+        {
+          "file": "assets/codec-method.png",
+          "paper_figure": "Figure 2",
+          "page": 5,
+          "crop_normalized": [
+            0.11847826086956524,
+            0.1008403361344538,
+            0.8489130434782609,
+            0.6478991596638656
+          ],
+          "size": [
+            1355,
+            1313
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10616v1",
+          "png_sha256": "e6084a77133bcd4b65ee4bf209a7b3ff54ffe75ec3e8100773d24945d9d6a272"
+        },
+        {
+          "file": "assets/codec-main.png",
+          "paper_figure": "Table 1",
+          "page": 10,
+          "crop_normalized": [
+            0.10666666666666667,
+            0.4025,
+            0.89,
+            0.785
+          ],
+          "size": [
+            1453,
+            918
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10616v1",
+          "png_sha256": "b8413f3825acbb288e38702e18fa2dad404a7329c8fa319daf4e16538c298b65"
+        },
+        {
+          "file": "assets/codec-efficiency.png",
+          "paper_figure": "Figure 4",
+          "page": 11,
+          "crop_normalized": [
+            0.11521739130434797,
+            0.26218487394957984,
+            0.8489130434782611,
+            0.4663865546218488
+          ],
+          "size": [
+            1361,
+            490
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10616v1",
+          "png_sha256": "fd596420a3b83fddea904be2b43bd44c82c537435ffe2f3e75d8d1686a23fdcc"
+        },
+        {
+          "file": "assets/codec-control.png",
+          "paper_figure": "Tables 2 and 3",
+          "page": 12,
+          "crop_normalized": [
+            [
+              0.10666666666666667,
+              0.1725,
+              0.89,
+              0.39375
+            ],
+            [
+              0.3333333333333333,
+              0.6775,
+              0.6666666666666666,
+              0.7975
+            ]
+          ],
+          "size": [
+            1453,
+            851
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.10616v1",
+          "png_sha256": "6828bedf27642ecac11fe8385e509898373eb2bc6c925cb6ecfe8310e74c0bca"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.16148",
+      "type": "paper",
+      "arxiv_id": "2612.16148",
+      "doi": "10.48550/arXiv.2612.16148",
+      "title": "Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16148",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.16148",
+        "https://doi.org/10.48550/arXiv.2612.16148"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.16148",
+      "pdf_url": "https://arxiv.org/pdf/2612.16148v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/18180000/AMaSa2VA",
+      "project_url": null,
+      "code_verification": "Author tree d8aa810b13b60c7a9a47c04c2c727c1e37fdeafb includes integration, memory adapter/fusion and evaluation modules. Weights and training execution not verified.",
+      "pdf_sha256": "3d58ff4c3512e8d069727d7a1e7da6b70ea93a553d1a5d0cdfd5ed89042cb176",
+      "figures": [
+        {
+          "file": "assets/memory-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.0956521739130435,
+            0.07058823529411766,
+            0.8945652173913043,
+            0.3831932773109244
+          ],
+          "size": [
+            1482,
+            751
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16148v1",
+          "png_sha256": "77df8ea5c7971d5c6f6dcaf732ab90f57ff4bf4094e0a2610cc05d2de4167dc3"
+        },
+        {
+          "file": "assets/memory-merge.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.11666666666666667,
+            0.0775,
+            0.45666666666666667,
+            0.19375
+          ],
+          "size": [
+            631,
+            279
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16148v1",
+          "png_sha256": "348ae76180ad5e2936ad7c4bc08d07f69ed736c058edc4683c378086a5de59a5"
+        },
+        {
+          "file": "assets/memory-main.png",
+          "paper_figure": "Tables I, II and III",
+          "page": 7,
+          "crop_normalized": [
+            [
+              0.07666666666666666,
+              0.07,
+              0.9233333333333333,
+              0.32375
+            ],
+            [
+              0.5066666666666667,
+              0.34,
+              0.9233333333333333,
+              0.66
+            ]
+          ],
+          "size": [
+            1571,
+            1409
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16148v1",
+          "png_sha256": "e0600d82a7d93b51178e3eca8e396cb729ea2e4ade52685dc4aad4b93bfacd44"
+        },
+        {
+          "file": "assets/memory-cost.png",
+          "paper_figure": "Table V",
+          "page": 9,
+          "crop_normalized": [
+            0.5166666666666667,
+            0.06875,
+            0.9066666666666666,
+            0.17625
+          ],
+          "size": [
+            724,
+            258
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.16148v1",
+          "png_sha256": "4a5058fb5336a7a0338ed07c677bdfba0f48bb0ab4ec6c10ee494b512b79bb41"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.14475",
+      "type": "paper",
+      "arxiv_id": "2612.14475",
+      "doi": "10.48550/arXiv.2612.14475",
+      "title": "FociAgent: A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs",
+      "published": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14475",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.14475",
+        "https://doi.org/10.48550/arXiv.2612.14475"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.14475",
+      "pdf_url": "https://arxiv.org/pdf/2612.14475v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1, methodology and evaluation checked; dedicated code, NodeGround distribution and LoRA release not verified.",
+      "pdf_sha256": "f154c56b54140e38116619925e5ebb3f6b4692269dd2a3a5ab0753d6149efb40",
+      "figures": [
+        {
+          "file": "assets/foci-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.08782608695652172,
+            0.0826890756302521,
+            0.917391304347826,
+            0.3710924369747899
+          ],
+          "size": [
+            1539,
+            693
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14475v1",
+          "png_sha256": "41b63f521bf9edd13d0ee79bb67c3ef58419169130b3c98788d136d2f201d439"
+        },
+        {
+          "file": "assets/foci-example.png",
+          "paper_figure": "Figure 3",
+          "page": 6,
+          "crop_normalized": [
+            0.5104347826086955,
+            0.10487394957983193,
+            0.914782608695652,
+            0.3448739495798319
+          ],
+          "size": [
+            750,
+            576
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14475v1",
+          "png_sha256": "4dcf63707ae7f3161575f1cfee345bf96a41f782a67c00aa25df35e6818b7c27"
+        },
+        {
+          "file": "assets/foci-main.png",
+          "paper_figure": "Tables 2 and 3",
+          "page": 7,
+          "crop_normalized": [
+            0.08782608695652164,
+            0.15327731092436975,
+            0.9173913043478259,
+            0.5747899159663865
+          ],
+          "size": [
+            1539,
+            1011
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14475v1",
+          "png_sha256": "62ff611d29f32fe2653bee831fb27ac9384dd277a9018de223db7d0e39b4858d"
+        },
+        {
+          "file": "assets/foci-ablation.png",
+          "paper_figure": "Table 5 and Figure 4",
+          "page": 8,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.27625,
+            0.9166666666666666,
+            0.4625
+          ],
+          "size": [
+            1545,
+            447
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.14475v1",
+          "png_sha256": "55610a164dcbf705be2dc05a17e8450ebc1534ede8770a4eb548425c53a2e563"
+        }
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://ai.meta.com/blog/segment-anything-2/",
+    "https://arxiv.org/abs/1503.02531",
+    "https://arxiv.org/abs/2507.18071",
+    "https://camelyon16.grand-challenge.org/",
+    "https://docs.pytorch.org/tutorials/beginner/knowledge_distillation_tutorial.html",
+    "https://github.com/18180000/AMaSa2VA/tree/d8aa810b13b60c7a9a47c04c2c727c1e37fdeafb",
+    "https://github.com/OpenGVLab/InternVL",
+    "https://github.com/QwenLM/Qwen3-VL",
+    "https://github.com/QwenLM/Qwen3.5",
+    "https://github.com/magic-research/Sa2VA",
+    "https://github.com/mingsiliu557/PROVE/tree/edf5af21c1bebe363f3c7f32a8ff7b92100bbead",
+    "https://huggingface.co/docs/peft/main/en/conceptual_guides/lora",
+    "https://huggingface.co/docs/trl/grpo_trainer"
+  ],
+  "execution_environment": {
+    "actual": "local macOS fallback, existing authorized SSH",
+    "cloud_schedule": "Cloud task peek confirms paused (disabled), inherited environment, no resolved environments and no previous run",
+    "cloud_migration_thread_access": "Read migration thread 6afaf053-3b64-83ec-9e22-28f2cc04d0a2 and remote AUTOMATION.md. Dedicated automation peek confirms the task remains disabled and no repo-bound execution has been verified.",
+    "cloud_same_day_report_verified": false,
+    "credentials_copied": false
+  },
+  "search_log": [
+    {
+      "date": "2026-12-14",
+      "official_lists": [
+        "https://arxiv.org/list/cs.CV/recent",
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "unique_feed_ids_before_screening": 3938,
+      "queries": [
+        "VLM visual reliance and test-time self-reward",
+        "small multimodal GSPO and layer recursion",
+        "video codec predictive encoder hybrid self-distillation",
+        "object memory video segmentation adapter distillation",
+        "visual tool verification LoRA and pixel-grounded programs",
+        "exact titles and author repositories"
+      ],
+      "verification": "Fixed arXiv PDFs, submission dates and canonical publication history checked. All repository manifests and sources.json checked using alias normalization."
+    },
+    {
+      "candidate": "arxiv:2612.17174 MM-SkillRouter",
+      "decision": "Same title as ACM DOI 10.1145/3841452.3841490; Crossref confirms online publication 2026-11-09, before the window.",
+      "evidence": "https://api.crossref.org/works/10.1145/3841452.3841490"
+    },
+    {
+      "candidate": "arxiv:2612.11472 Visual Resurgence",
+      "decision": "Traffic-control multimodal RL; excluded from the VLM post-training selection."
+    },
+    {
+      "candidate": "arxiv:2612.16979 FigArchitect",
+      "decision": "Inference framework rather than VLM post-training."
+    }
+  ],
+  "checks": {
+    "original_figure_crops": 20,
+    "primary_pdfs_downloaded": 5,
+    "primary_pdf_physical_pages": 90,
+    "trained_models": false,
+    "dedup": "All directions; generated index validator checks existing and new report manifests.",
+    "pdf": "See assets/QA.md for text, math, original crop hashes, visual rendition and PDF links.",
+    "evidence_caveats": [
+      "PROVE benchmark adaptation is transductive and requires extra score passes.",
+      "Rec. GSPO has different computation from standard GSPO and gains concentrate on category-specific models.",
+      "JoyInside token reduction and H200 latency are separate eval protocols.",
+      "AMaSa2VA QA gains come from a separate inference-only branch.",
+      "FociAgent thresholds and results are scoped to research datasets."
+    ]
+  }
+}
