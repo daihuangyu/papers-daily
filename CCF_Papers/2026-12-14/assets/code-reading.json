@@ -1,0 +1,152 @@
+{
+  "flow": {
+    "repository": "https://github.com/lupantech/AgentFlow",
+    "commit": "b94006436b8712ab8682846fb0d886a5f174f2d4",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "2f9ef131b0d6cb6819ab7118a46bb5ee52d8345fe9514982b3885e6e877aed41",
+        "source_url": "https://raw.githubusercontent.com/lupantech/AgentFlow/b94006436b8712ab8682846fb0d886a5f174f2d4/README.md"
+      },
+      {
+        "path": "train/config.yaml",
+        "sha256": "5093c217174a04f0b510096aa4f4634eeb4d202af9fd80c4ee601a64607b53e1",
+        "source_url": "https://raw.githubusercontent.com/lupantech/AgentFlow/b94006436b8712ab8682846fb0d886a5f174f2d4/train/config.yaml"
+      },
+      {
+        "path": "train/rollout.py",
+        "sha256": "81c4da3052804ee448ea9a4d3f263b3a6c87e1a1825cbeb402f18873c59d8477",
+        "source_url": "https://raw.githubusercontent.com/lupantech/AgentFlow/b94006436b8712ab8682846fb0d886a5f174f2d4/train/rollout.py"
+      },
+      {
+        "path": "agentflow/reward.py",
+        "sha256": "24299912bc811b2929a67e6302286c0966d0d7105e9dc8e1b6997c932e83ad41",
+        "source_url": "https://raw.githubusercontent.com/lupantech/AgentFlow/b94006436b8712ab8682846fb0d886a5f174f2d4/agentflow/reward.py"
+      },
+      {
+        "path": "agentflow/agentflow/models/planner.py",
+        "sha256": "aff8f0de55e1bad912e2d92773316ca905153919912132d4b0cb63f7f0f4ea69",
+        "source_url": "https://raw.githubusercontent.com/lupantech/AgentFlow/b94006436b8712ab8682846fb0d886a5f174f2d4/agentflow/agentflow/models/planner.py"
+      }
+    ],
+    "notes": "Reviewed planner, rollout, reward and configuration in the authors’ repository.",
+    "experiments_executed": false
+  },
+  "mc": {
+    "repository": "https://github.com/YennNing/MC-Search",
+    "commit": "da9fe096592ec3555b3d3c9afe284c939c257458",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "8857a8114c5be955fd9dbd4d0400644a545c2c41dc43cbd42da90eaaedc44521",
+        "source_url": "https://raw.githubusercontent.com/YennNing/MC-Search/da9fe096592ec3555b3d3c9afe284c939c257458/README.md"
+      },
+      {
+        "path": "src/qwenvl/mc_search_agent.py",
+        "sha256": "59c1656b6203f061b00135b1b5bdf22663cde4b7c4a4fb57f4732a31960b6f8c",
+        "source_url": "https://raw.githubusercontent.com/YennNing/MC-Search/da9fe096592ec3555b3d3c9afe284c939c257458/src/qwenvl/mc_search_agent.py"
+      },
+      {
+        "path": "src/qwenvl/mc_search_evaluate.py",
+        "sha256": "a33eef5929efbda153afd2e6aa63ee312f7ef40228fddce83b97835f6e513aa1",
+        "source_url": "https://raw.githubusercontent.com/YennNing/MC-Search/da9fe096592ec3555b3d3c9afe284c939c257458/src/qwenvl/mc_search_evaluate.py"
+      },
+      {
+        "path": "src/qwenvl/agent_local_retrieval_qwen_multi.py",
+        "sha256": "f2ffcb2d92793b54af34c1e1b7c9085d101a7b532e46a81813e246e5f553fa74",
+        "source_url": "https://raw.githubusercontent.com/YennNing/MC-Search/da9fe096592ec3555b3d3c9afe284c939c257458/src/qwenvl/agent_local_retrieval_qwen_multi.py"
+      },
+      {
+        "path": "src/llm_as_judge/judge.py",
+        "sha256": "cb68eb638d4094b9083e8b16eef4dc0f0f6b1d0de161fe40a16855e70ea47355",
+        "source_url": "https://raw.githubusercontent.com/YennNing/MC-Search/da9fe096592ec3555b3d3c9afe284c939c257458/src/llm_as_judge/judge.py"
+      }
+    ],
+    "notes": "Reviewed Qwen-VL retrieval, step loop and evaluation code and the judge. The final paper specifies the LLaMA-Factory alignment training configuration.",
+    "experiments_executed": false
+  },
+  "visual": {
+    "repository": "https://github.com/yix8/VisualPlanning",
+    "commit": "081e67ca6926318623a73b279d45cf0f7dc2b8fa",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "5644be3b9bbb35aa228979da06e463bf912bf839164728ca033e9be909894066",
+        "source_url": "https://raw.githubusercontent.com/yix8/VisualPlanning/081e67ca6926318623a73b279d45cf0f7dc2b8fa/README.md"
+      },
+      {
+        "path": "train_sft.py",
+        "sha256": "ffa643dc965a690bc465c11c7ce5a147bfda03492e44d529aabdcf0ae8436c28",
+        "source_url": "https://raw.githubusercontent.com/yix8/VisualPlanning/081e67ca6926318623a73b279d45cf0f7dc2b8fa/train_sft.py"
+      },
+      {
+        "path": "train_rl_frozen.py",
+        "sha256": "d9ac20741a7aa6b433d98fc8cc4ba9d28c3b6e4f9d937de1a0d0bc4bdbb67274",
+        "source_url": "https://raw.githubusercontent.com/yix8/VisualPlanning/081e67ca6926318623a73b279d45cf0f7dc2b8fa/train_rl_frozen.py"
+      },
+      {
+        "path": "CustomGRPO.py",
+        "sha256": "a04828ad3a54c251cbf88d885b1f6430a9cc648d76a90d0e7b5b22e90ead67c5",
+        "source_url": "https://raw.githubusercontent.com/yix8/VisualPlanning/081e67ca6926318623a73b279d45cf0f7dc2b8fa/CustomGRPO.py"
+      },
+      {
+        "path": "evaluation/visual_planning_evaluator.py",
+        "sha256": "ee8184fa4a4e92c6743e5463d8300978bb5fcdddbce954779beb48646b19eb3b",
+        "source_url": "https://raw.githubusercontent.com/yix8/VisualPlanning/081e67ca6926318623a73b279d45cf0f7dc2b8fa/evaluation/visual_planning_evaluator.py"
+      }
+    ],
+    "notes": "Reviewed the Stage 1/2 entry points, reward parser, custom GRPO and evaluation implementation.",
+    "experiments_executed": false
+  },
+  "fold": {
+    "repository": "https://github.com/Alibaba-NLP/DeepResearch",
+    "commit": "f72f75d8c3eb842f2bbbab096a12206ff66e270f",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "4b453a820810d95071a8be84ca0a9f41500984b44a379220081d38d779b7c667",
+        "source_url": "https://raw.githubusercontent.com/Alibaba-NLP/DeepResearch/f72f75d8c3eb842f2bbbab096a12206ff66e270f/README.md"
+      },
+      {
+        "path": "inference/react_agent.py",
+        "sha256": "c9b7f64eb6b870c56ddc3d3e43fd54d6ffb2f75f97b174ac699b36871fe879eb",
+        "source_url": "https://raw.githubusercontent.com/Alibaba-NLP/DeepResearch/f72f75d8c3eb842f2bbbab096a12206ff66e270f/inference/react_agent.py"
+      }
+    ],
+    "notes": "Reviewed the paper-linked DeepResearch repository and the released AgentFold checkpoint. Scope of AgentFold-specific release is recorded in the report.",
+    "experiments_executed": false,
+    "checkpoint_card": {
+      "snapshot": "assets/official-records/fold-model.md",
+      "snapshot_sha256": "3718836cb55f581d399d04cb03d618ac11f3af9a1789211337e72b83a17e6833"
+    },
+    "checkpoint_url": "https://modelscope.cn/models/iic/AgentFold-30B-A3B-Preview"
+  },
+  "uma": {
+    "repository": "https://github.com/ictnlp/unified-memory-agent",
+    "commit": "90f8d900481bf16693d17d9bc7f4dcc76c7afd4b",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "577bf737e639153cee77a8decc146e2898209e13752e7e1cee12c682c7953ecd",
+        "source_url": "https://raw.githubusercontent.com/ictnlp/unified-memory-agent/90f8d900481bf16693d17d9bc7f4dcc76c7afd4b/README.md"
+      },
+      {
+        "path": "agents/verl_agent.py",
+        "sha256": "e45b78ae66c32a6e77d42412b06a8b288a2193d92d32d043897dcfa663396fea",
+        "source_url": "https://raw.githubusercontent.com/ictnlp/unified-memory-agent/90f8d900481bf16693d17d9bc7f4dcc76c7afd4b/agents/verl_agent.py"
+      },
+      {
+        "path": "evaluate_async.py",
+        "sha256": "27f2ae44709170183e9d416009ab5093df3803f4c7bdcc9bdcdfa4e49d12b89a",
+        "source_url": "https://raw.githubusercontent.com/ictnlp/unified-memory-agent/90f8d900481bf16693d17d9bc7f4dcc76c7afd4b/evaluate_async.py"
+      },
+      {
+        "path": "prompt_template.yaml",
+        "sha256": "d3c6401bc0124f70958deaf5a1637eab0c0e4ace2f0b4a8eccb4362b9288eb40",
+        "source_url": "https://raw.githubusercontent.com/ictnlp/unified-memory-agent/90f8d900481bf16693d17d9bc7f4dcc76c7afd4b/prompt_template.yaml"
+      }
+    ],
+    "notes": "Reviewed the released UMA agent, evaluation and prompt templates. The final paper supplies the exact Task-Stratified GRPO description and experimental setup.",
+    "experiments_executed": false
+  }
+}

@@ -1,0 +1,332 @@
+[
+  {
+    "file": "flow-fig2.png",
+    "paper": "flow",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      102,
+      64,
+      511,
+      196
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/52c4a736cd63b3c7bf52011a1f66f3f6-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "2280257546463f5b2194e1638ca6979cbdd509e23f0df1ff96f400782a9842f6",
+    "sha256": "e3c4820e1235e111e75e8bdcd608896252240cba512aa5f17bbd9ef43cd6a8da",
+    "pixels": [
+      1227,
+      396
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-1（原 Fig. 2，正式 PDF 物理第 3 页）。从左读共享记忆和模块循环，右图把一轮展开为子目标、工具选取与结果核验。图中可训练模块是规划器，另外三个模块在主设置中冻结。"
+  },
+  {
+    "file": "flow-fig4.png",
+    "paper": "flow",
+    "figure": "fig4",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      102,
+      74,
+      511,
+      188
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/52c4a736cd63b3c7bf52011a1f66f3f6-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "2280257546463f5b2194e1638ca6979cbdd509e23f0df1ff96f400782a9842f6",
+    "sha256": "fc2b6ae5cce1d4eb553b71936ac57ca1263effdd9faa70eec3f58f5c4d03a712",
+    "pixels": [
+      1227,
+      342
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-2（原 Fig. 4，物理第 5 页）。同一问题产生多条由工具结果改变状态的轨迹，末答评分后回到组内计算。浅色模块代表冻结组件，比较时应看规划器动作的概率。"
+  },
+  {
+    "file": "flow-table1.png",
+    "paper": "flow",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      102,
+      65,
+      511,
+      260
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/52c4a736cd63b3c7bf52011a1f66f3f6-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "2280257546463f5b2194e1638ca6979cbdd509e23f0df1ff96f400782a9842f6",
+    "sha256": "6e624d7150dc1729e0297b94cf8172619118c263917b58ae7d7d5000c465801d",
+    "pixels": [
+      1227,
+      585
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-3（原 Table 1，物理第 7 页）。对照底部的冻结 AgentFlow 和 Flow-GRPO 行。四项搜索平均 47.2 → 57.3，GAIA 文字子集 17.2 → 33.1。采用同一 7B 指令骨干的 AutoGen 对应为 42.4 与 6.3。作者对部分搜索和计算基线统一工具。"
+  },
+  {
+    "file": "mc-fig2.png",
+    "paper": "mc",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      102,
+      75,
+      511,
+      309
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0d46e6f166d05ce51bad7fa42ad9cdd5-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "42c4878251519404c976ae058cc71eeab6f7765634cb25bdf21a40913648fe66",
+    "sha256": "5b77265792e59b5bf9bf212b091081d102f70144e8fbf477f663d48f6858e2a3",
+    "pixels": [
+      1227,
+      702
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-1（原 Fig. 2，物理第 3 页）。左侧五种拓扑进 HAVE，右侧是模型查询、局部证据、再次规划和最终作答。看底部预测链与标注链的配对，避免把答对等同于每一步都找到证据。"
+  },
+  {
+    "file": "mc-table3.png",
+    "paper": "mc",
+    "figure": "table3",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      80,
+      511,
+      587
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0d46e6f166d05ce51bad7fa42ad9cdd5-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "42c4878251519404c976ae058cc71eeab6f7765634cb25bdf21a40913648fe66",
+    "sha256": "3d1a1817d740e0d5a66586d8c45cc0d4e66770c20215ef7d4d17fb7eedbf42dd",
+    "pixels": [
+      1221,
+      1521
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-2（原 Table 3，物理第 7 页）。模型共享检索器、提示与查询轮次上限，局部库每跳只取 top-1。图起始 Qwen2.5-VL-7B 的 F1 26.30 → 45.70、HPS 16.51 → 33.59、RD 4.04 → 0.70。纯文本链里 InternVL 的 F1 上升而 HPS 下降，说明指标可能分离。"
+  },
+  {
+    "file": "mc-fig7.png",
+    "paper": "mc",
+    "figure": "fig7",
+    "physical_pdf_page": 25,
+    "crop_points_from_top_left": [
+      143,
+      194,
+      510,
+      356
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0d46e6f166d05ce51bad7fa42ad9cdd5-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "42c4878251519404c976ae058cc71eeab6f7765634cb25bdf21a40913648fe66",
+    "sha256": "b88fdf9c25934d05826af7771fce8496d44fd3c63d66b93418113f0e41110508",
+    "pixels": [
+      1101,
+      486
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-3（原 Fig. 7，物理第 25 页）。同一 InternVL3.5-8B 前后，有模态错配的样本占比 65.75% → 34.72%，遗漏步骤 86.15% → 73.66%。各类允许重叠，比例不应相加。标签来自外部模型判读。"
+  },
+  {
+    "file": "visual-fig2.png",
+    "paper": "visual",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      102,
+      49,
+      511,
+      262
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3de60dc2ff7ac8866e805bbf457e2291-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "07fabcffc8a710f6a8fa19cc56e35db4d98734532dd604158ea34899771c8293",
+    "sha256": "e0d9f2bfe2b37fa7a1b7d85dac7250a12d1be53dc9bb521b3dc7351af2832f18",
+    "pixels": [
+      1227,
+      639
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-1（原 Fig. 2，物理第 4 页）。从左侧输入读到右侧候选帧。先看解释器是否得到合法动作，再看候选属于前进、有效但未前进还是非法。图中的策略更新使用这些候选的相对奖励。"
+  },
+  {
+    "file": "visual-table1.png",
+    "paper": "visual",
+    "figure": "table1",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      102,
+      85,
+      512,
+      298
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3de60dc2ff7ac8866e805bbf457e2291-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "07fabcffc8a710f6a8fa19cc56e35db4d98734532dd604158ea34899771c8293",
+    "sha256": "6273f0753908b8093b352bd0080aac699a46e8c894a8effd4bb3122f268ab75e",
+    "pixels": [
+      1230,
+      639
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-2（原 Table 1，物理第 6 页）。同一 LVM-7B 上，VPFT 和 VPRL 平均 EM 为 56.1% 与 80.6%，PR 为 65.2% 与 84.9%。Qwen2.5-VL-Instruct-7B 文字 SFT 平均 EM 53.6%。跨模型对照也受预训练和输出表示差异影响。"
+  },
+  {
+    "file": "visual-fig5.png",
+    "paper": "visual",
+    "figure": "fig5",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      102,
+      66,
+      309,
+      226
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3de60dc2ff7ac8866e805bbf457e2291-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "07fabcffc8a710f6a8fa19cc56e35db4d98734532dd604158ea34899771c8293",
+    "sha256": "67757828520555eee18e1feae3c6b11256aa108c5d07a78f8c4046a61a0ec73b",
+    "pixels": [
+      621,
+      480
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-3（原 Fig. 5，物理第 9 页）。冰湖从 3×3 到 6×6，VPRL 的 EM 由 97.6% 到 82.4%，Gemini 2.5 Pro 由 98.0% 到 38.8%。柱形按该图分组，扩大网格的额外评估见附录 F。"
+  },
+  {
+    "file": "fold-fig2.png",
+    "paper": "fold",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      102,
+      48,
+      512,
+      184
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/fa948624dfde013671e72c1a7ca4aebc-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "54276c9d66f0bd03073c58d669464f8cbefe3225fc6a4cf70fb6ff1c9725bfe7",
+    "sha256": "84eb81cf01903d5d7b0d2625eeafdcd241e3eb28a72de7dcfe43037c5dc764cb",
+    "pixels": [
+      1230,
+      408
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-1（原 Fig. 2，物理第 4 页）。左侧含过去摘要和最近交互，两条箭头分别展示逐轮压缩与深度合并。多步方案同时替换此前多个摘要，紧邻新查询的结果仍然单独保留一轮。"
+  },
+  {
+    "file": "fold-table1.png",
+    "paper": "fold",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      102,
+      76,
+      511,
+      351
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/fa948624dfde013671e72c1a7ca4aebc-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "54276c9d66f0bd03073c58d669464f8cbefe3225fc6a4cf70fb6ff1c9725bfe7",
+    "sha256": "81609870ee85adecdf3d1c3fc0bfe807c4df10c0f0d1f6b49b8fddaa3e8f62ab",
+    "pixels": [
+      1227,
+      825
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-2（原 Table 1，物理第 7 页）。BrowseComp 36.2、中文 47.3、WideSearch-en Item-F1 62.1、GAIA 文字子集 67.0。DeepSeek-V3.1 对应有结果的 BrowseComp 30.0、中文 49.2、GAIA 63.1。部分对照来自公开报告或榜单，工具和预算存在差异。"
+  },
+  {
+    "file": "fold-fig3.png",
+    "paper": "fold",
+    "figure": "fig3",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      102,
+      66,
+      511,
+      203
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/fa948624dfde013671e72c1a7ca4aebc-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "54276c9d66f0bd03073c58d669464f8cbefe3225fc6a4cf70fb6ff1c9725bfe7",
+    "sha256": "5440131548fbfb9a6c767dfa54d5b348bd4917939ef5ee86a6ecb50e08004eee",
+    "pixels": [
+      1227,
+      411
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-3（原 Fig. 3，物理第 8 页）。BrowseComp 随机取 200 条轨迹，蓝线为继续运行的样本的平均 token 数或块数，灰柱为存活计数。token 均值约从 3.5k 到 7k，追加式 ReAct 的参考块数随轮次线性增长。样本构成因提前结束而改变。"
+  },
+  {
+    "file": "uma-fig2.png",
+    "paper": "uma",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      69,
+      56,
+      543,
+      270
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1299.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "d13b4037b9dc84c364928e089c8f50bbb29cc4c2fb2020d3300d9c0518ad4994",
+    "sha256": "df52b2cc2be1507aff90fab638f0bc333aa8d3122feea3b90cd446a1c9ee4b17",
+    "pixels": [
+      1422,
+      642
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-1（原 Fig. 2，物理第 3 页）。左边随长上下文逐块更新，右边多个问题共享最终记忆。答题可以查询结构化库和原文，左侧的记忆构建发生在问题进入之前。"
+  },
+  {
+    "file": "uma-fig3.png",
+    "paper": "uma",
+    "figure": "fig3",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      69,
+      54,
+      543,
+      354
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1299.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "d13b4037b9dc84c364928e089c8f50bbb29cc4c2fb2020d3300d9c0518ad4994",
+    "sha256": "15e1d35a38f1800ba41b92a30c24971a238e4f2edf76918c3e445e52548edd50",
+    "pixels": [
+      1422,
+      900
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-2（原 Fig. 3，物理第 4 页）。先生成多条完整记忆路线，再用相同问题测每个版本。右侧按题分 QA 池，另建写入池。图下部箭头是答题结果回传，工具反馈仍留在原会话。"
+  },
+  {
+    "file": "uma-fig4.png",
+    "paper": "uma",
+    "figure": "fig4",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      69,
+      170,
+      298,
+      343
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1299.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "d13b4037b9dc84c364928e089c8f50bbb29cc4c2fb2020d3300d9c0518ad4994",
+    "sha256": "70b61d94b47e40cb1adb5aa548d07f4dcda6dfe1abb0a011e7bdd3d90779c5ba",
+    "pixels": [
+      687,
+      519
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-3（原 Fig. 4，物理第 8 页）。横轴是对话会话数，纵轴为裁判分。500 会话处 Specialist 25.00、按题维护的 MemAgent 11.54、RAG 5.77。逐题重读和预先建立复用状态的访问协议有区别。"
+  }
+]
