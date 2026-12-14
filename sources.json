@@ -13287,6 +13287,480 @@
       ]
     },
     {
+      "id": "arxiv:2611.19787",
+      "type": "paper",
+      "title": "Rethinking Post-Training for Expressive Zero-Shot Text-to-Speech",
+      "published": "2026-11-17",
+      "url": "https://arxiv.org/abs/2611.19787",
+      "arxiv_id": "2611.19787",
+      "doi": "10.48550/arXiv.2611.19787",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.19787",
+        "https://doi.org/10.48550/arXiv.2611.19787"
+      ],
+      "publication_date_basis": "Official arXiv OAI datestamp for the first indexed version, consistent with announcement schedule",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.19787",
+      "listing_category": "eess.AS",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.19787&metadataPrefix=arXiv"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.19787&metadataPrefix=arXiv": "6461fe57ac0a9607e3bfd883670faad48267de47c6426d5926d7ed7b30f6ec11"
+      },
+      "publication_evidence_snapshot_sha256": "29a1eead25ba5ab1af7b4b552972f566841d0396dd23a87fba5b5dd16be42e3a",
+      "arxiv_v1_submitted_at_utc": "2026-11-15T04:26:37+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-15T12:26:37+08:00",
+      "submission_history": "From: Jingbin Hu [ view email ] [v1] Sun, 15 Nov 2026 04:26:37 UTC (1,226 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.19787v1",
+      "read_version": "v1",
+      "source_pdf_pages": 5,
+      "source_pdf_sha256": "445b9e3337a978e536d138bd5add7aabaf91ca9531ed59476ee845fe3bb00afc",
+      "code_status": "Author samples publicly accessible; dedicated training implementation and preference data not located.",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/tts-fig1.png",
+          "arxiv_id": "2611.19787",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.1,
+            0.089,
+            0.914,
+            0.2
+          ],
+          "sha256": "6adc4c1b713d0bd72110d0ba3acd64fa9ed84977d9e634dc26dcd5b829b8e89b",
+          "source_url": "https://arxiv.org/pdf/2611.19787v1"
+        },
+        {
+          "file": "assets/tts-table1.png",
+          "arxiv_id": "2611.19787",
+          "page": 3,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.082,
+            0.099,
+            0.919,
+            0.289
+          ],
+          "sha256": "df561e65659581fec6a45929b8a00d80322f958d4b19f57b0a29d3c4662a33f0",
+          "source_url": "https://arxiv.org/pdf/2611.19787v1"
+        },
+        {
+          "file": "assets/tts-fig2.png",
+          "arxiv_id": "2611.19787",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.094,
+            0.601,
+            0.485,
+            0.801
+          ],
+          "sha256": "32de31120761bb50dff985273b652237f0b202d258c4b7bea77f46a01daed739",
+          "source_url": "https://arxiv.org/pdf/2611.19787v1"
+        }
+      ],
+      "project_url": "https://hujingbin1.github.io/TTS-Post-Train/",
+      "project_snapshot_sha256": "decb51a2f5c92078a30a96a99a4034ffe7305b35ace6d3fbf431dd9f847dc511",
+      "related_upstream_code": [
+        "https://github.com/QwenLM/Qwen3-TTS"
+      ],
+      "folder": "OPSD/2026-12-14",
+      "aliases": [
+        "arxiv:2611.19787",
+        "doi:10.48550/arxiv.2611.19787",
+        "id:arxiv:2611.19787",
+        "title:rethinkingposttrainingforexpressivezeroshottexttospeech",
+        "url:https://arxiv.org/abs/2611.19787",
+        "url:https://doi.org/10.48550/arxiv.2611.19787"
+      ]
+    },
+    {
+      "id": "arxiv:2612.01483",
+      "type": "paper",
+      "title": "RISE-DMD: Reward-Improved Self-Evolving Distribution Matching Distillation for Black-Box Reward Optimization",
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.01483",
+      "arxiv_id": "2612.01483",
+      "doi": "10.48550/arXiv.2612.01483",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.01483",
+        "https://doi.org/10.48550/arXiv.2612.01483"
+      ],
+      "publication_date_basis": "Verified v1 submission in arXivRaw; arXiv announcement schedule places first public listing on 2 December (Beijing), corroborated by a dated category mirror. The OAI day of 8 December reflects v2.",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.01483",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.01483&metadataPrefix=arXiv",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.01483&metadataPrefix=arXivRaw",
+        "https://arxiv.org/list/cs.LG/2026-12?skip=0&show=2000",
+        "https://arxivsignals.io/papers?cat=cs.LG&date=2026-12-02&page=2"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.01483&metadataPrefix=arXiv": "fbf77a9c8eb15efa2cc065e4fc99397d836ffb6a38c69c61ed4597fa62c8b6a7",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.01483&metadataPrefix=arXivRaw": "e5efce50826ac152909eac5c04297b1e808f451836cc1acf63ab67d59971f8ea",
+        "https://arxiv.org/list/cs.LG/2026-12?skip=0&show=2000": "ede0cfe7e9d69392b2e96ec72ef2998037370a7b1e94190276165021bb859359"
+      },
+      "publication_evidence_snapshot_sha256": "88477935df7c8b9c535948d5387f1cecbb2bcfea2a9bbf576b4fbf0b707f624f",
+      "arxiv_v1_submitted_at_utc": "2026-12-01T10:26:23+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-01T18:26:23+08:00",
+      "submission_history": "From: Yixiang Zhou [ view email ] [v1] Tue, 1 Dec 2026 10:26:23 UTC (25,922 KB) [v2] Sun, 6 Dec 2026 06:11:42 UTC (25,922 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.01483v1",
+      "read_version": "v1",
+      "source_pdf_pages": 25,
+      "source_pdf_sha256": "0fd002693354445574e71b9c53e49463c9262e314ffc7af0fdf626ffbe484647",
+      "code_status": "Checked the pinned training repository, loss implementation and released model links.",
+      "code_url": "https://github.com/LiHuaMao0810/RISE-DMD-open/tree/47e9e45b5c98beb2e0becd9d8c25beff3779d76c",
+      "figures": [
+        {
+          "file": "assets/rise-fig2.png",
+          "arxiv_id": "2612.01483",
+          "page": 5,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.193,
+            0.099,
+            0.815,
+            0.302
+          ],
+          "sha256": "ab064cd07501c108fca1b67cee5fb8a088e4c73388be497df379a53b8d049629",
+          "source_url": "https://arxiv.org/pdf/2612.01483v1"
+        },
+        {
+          "file": "assets/rise-table1.png",
+          "arxiv_id": "2612.01483",
+          "page": 7,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.168,
+            0.109,
+            0.837,
+            0.256
+          ],
+          "sha256": "a7faae91d35a9e43008f75e98186c11fdb5cd00533fba29305f8620eeb4da5b8",
+          "source_url": "https://arxiv.org/pdf/2612.01483v1"
+        },
+        {
+          "file": "assets/rise-fig5.png",
+          "arxiv_id": "2612.01483",
+          "page": 10,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.186,
+            0.391,
+            0.812,
+            0.577
+          ],
+          "sha256": "5440e5790db6afcaf89e0758b3431a90439621633a14fd48150bf2d34aceef3d",
+          "source_url": "https://arxiv.org/pdf/2612.01483v1"
+        }
+      ],
+      "code_revision": "47e9e45b5c98beb2e0becd9d8c25beff3779d76c",
+      "code_files_checked": [
+        "rise_dmd/losses.py"
+      ],
+      "code_snapshot_sha256": {
+        "rise-readme.md": "cfe2e1a029afc06dd51390b12dcd7102050e6f5cd45fa2c7a73717cff57376b8",
+        "rise-head.json": "7ef40f185dbc4de0166028ef7960da803d441abf9505dbec67d73b0ad7446d32",
+        "rise-tree.json": "2c85d8b8e48b95401296e1c87dd92e531471e2025686da183059350c14266ff5",
+        "rise-losses.py": "85421d66b1502dbd4f8bc86b4818036fce49e38f507ea7d76d7f0ae739f294c6"
+      },
+      "folder": "OPSD/2026-12-14",
+      "aliases": [
+        "arxiv:2612.01483",
+        "doi:10.48550/arxiv.2612.01483",
+        "id:arxiv:2612.01483",
+        "title:risedmdrewardimprovedselfevolvingdistributionmatchingdistillationforblackboxrewardoptimization",
+        "url:https://arxiv.org/abs/2612.01483",
+        "url:https://doi.org/10.48550/arxiv.2612.01483"
+      ]
+    },
+    {
+      "id": "arxiv:2611.30534",
+      "type": "paper",
+      "title": "DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies",
+      "published": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.30534",
+      "arxiv_id": "2611.30534",
+      "doi": "10.48550/arXiv.2611.30534",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.30534",
+        "https://doi.org/10.48550/arXiv.2611.30534"
+      ],
+      "publication_date_basis": "Official arXiv OAI datestamp for the first indexed version, consistent with announcement schedule",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.30534",
+      "listing_category": "cs.RO",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.30534&metadataPrefix=arXiv"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.30534&metadataPrefix=arXiv": "17f7af1ef2aba690d9817a097729636dd0b183f4e2c4220c46f22d67b63d7965"
+      },
+      "publication_evidence_snapshot_sha256": "1854f5b4a7c4eb96840d105ccc21178f8c6d7b2b5dfff45d148d4aeb32626977",
+      "arxiv_v1_submitted_at_utc": "2026-11-23T11:43:32+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-23T19:43:32+08:00",
+      "submission_history": "From: Hyeonjae Kim [ view email ] [v1] Mon, 23 Nov 2026 11:43:32 UTC (2,558 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.30534v1",
+      "read_version": "v1",
+      "source_pdf_pages": 24,
+      "source_pdf_sha256": "aae5eadbcd0e978182bb948a7efa583ba99ea7bd2d8b33ccf5f8411e8580d48b",
+      "code_status": "Checked the pinned collection and distillation objective files; several checkpoints are not publicly released.",
+      "code_url": "https://github.com/present091/DelayOPSD/tree/5766075fdc419325271694160450fd5845afffd4",
+      "figures": [
+        {
+          "file": "assets/delay-fig2.png",
+          "arxiv_id": "2611.30534",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.09,
+            0.09,
+            0.916,
+            0.259
+          ],
+          "sha256": "f782b6d33e99bd904379ae52f7df9c8f02ea87d2ea40de07882e4b0bd12e076b",
+          "source_url": "https://arxiv.org/pdf/2611.30534v1"
+        },
+        {
+          "file": "assets/delay-fig3.png",
+          "arxiv_id": "2611.30534",
+          "page": 6,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.091,
+            0.091,
+            0.476,
+            0.277
+          ],
+          "sha256": "fb6ebbed91eadea552e36f946cee2a457951a58a9e2e532d50429144ff6f772f",
+          "source_url": "https://arxiv.org/pdf/2611.30534v1"
+        },
+        {
+          "file": "assets/delay-table5.png",
+          "arxiv_id": "2611.30534",
+          "page": 8,
+          "paper_figure": "Table 5",
+          "crop_box_normalized": [
+            0.092,
+            0.568,
+            0.494,
+            0.738
+          ],
+          "sha256": "b1819f6ec356a06caa4d3dd6b45922a5e2e98bc5381b36fe95a4a973a04d15b8",
+          "source_url": "https://arxiv.org/pdf/2611.30534v1"
+        }
+      ],
+      "code_revision": "5766075fdc419325271694160450fd5845afffd4",
+      "code_files_checked": [
+        "delayopsd/collect.py",
+        "delayopsd/objective.py"
+      ],
+      "code_snapshot_sha256": {
+        "delay-readme.md": "f8d9078dd65f5c57986c16ed577e846a2a1ac89329f0f9b7100480ff8b924951",
+        "delay-head.json": "d7a5a43b65f3c601242b0d3f41557f0adc54d888793692247e87efe5665dd81c",
+        "delay-tree.json": "498848d44f0896b77310c9e92e16dfeba061b0182817b806f20c94e6d2da5ead",
+        "delay-collect.py": "224302ce6464cd16dacbea01509045c5cfde2dc1f40b82497a375eeaa6937930",
+        "delay-objective.py": "0d94c313e64decd3aa713245544e6f1d521657caf6a19578f6e59e575f06b9a5"
+      },
+      "folder": "OPSD/2026-12-14",
+      "aliases": [
+        "arxiv:2611.30534",
+        "doi:10.48550/arxiv.2611.30534",
+        "id:arxiv:2611.30534",
+        "title:delayopsdonpolicyselfdistillationfromasynchronousteacherforrealtimeasynchronouspolicies",
+        "url:https://arxiv.org/abs/2611.30534",
+        "url:https://doi.org/10.48550/arxiv.2611.30534"
+      ]
+    },
+    {
+      "id": "arxiv:2611.25197",
+      "type": "paper",
+      "title": "From Self-Play RL to Constrained Control: Distilling DiffMPC Students with DAgger",
+      "published": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.25197",
+      "arxiv_id": "2611.25197",
+      "doi": "10.48550/arXiv.2611.25197",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.25197",
+        "https://doi.org/10.48550/arXiv.2611.25197"
+      ],
+      "publication_date_basis": "Official arXiv OAI datestamp for the first indexed version, consistent with announcement schedule",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.25197",
+      "listing_category": "cs.RO",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.25197&metadataPrefix=arXiv"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.25197&metadataPrefix=arXiv": "82dedf33f757d9975d98df295762bf0205d63ca99544369236735afcb6d1a65d"
+      },
+      "publication_evidence_snapshot_sha256": "4278470dfc0ec742f0a32c0d6411fb425170ce27601992a0fc31b44759ad3b88",
+      "arxiv_v1_submitted_at_utc": "2026-11-18T21:17:04+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-19T05:17:04+08:00",
+      "submission_history": "From: Luca M. Hartmann [ view email ] [v1] Wed, 18 Nov 2026 21:17:04 UTC (87 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.25197v1",
+      "read_version": "v1",
+      "source_pdf_pages": 18,
+      "source_pdf_sha256": "219e4bbf5669fd14ff9187ecf0cc7d23ba3f3bdcb8c617defdc4f2b66db8af61",
+      "code_status": "Checked the pinned student training script and DAgger distillation buffer.",
+      "code_url": "https://github.com/lucahart/selfplay-to-mpc/tree/d327a951a2d3eb0ecbdd3b4c5952fcb5a593caae",
+      "figures": [
+        {
+          "file": "assets/mpc-fig1.png",
+          "arxiv_id": "2611.25197",
+          "page": 6,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.14,
+            0.125,
+            0.855,
+            0.301
+          ],
+          "sha256": "bd07440df8a2120197eb19e4d629a43655d9c2cf67a2738ea2b86b8b42b1320a",
+          "source_url": "https://arxiv.org/pdf/2611.25197v1"
+        },
+        {
+          "file": "assets/mpc-table1.png",
+          "arxiv_id": "2611.25197",
+          "page": 9,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.17,
+            0.109,
+            0.831,
+            0.276
+          ],
+          "sha256": "f89fd83fdd69a00701ef4e11aed92edf3de0226f50984718d2cf66700e7a96c5",
+          "source_url": "https://arxiv.org/pdf/2611.25197v1"
+        },
+        {
+          "file": "assets/mpc-table7.png",
+          "arxiv_id": "2611.25197",
+          "page": 18,
+          "paper_figure": "Table 7",
+          "crop_box_normalized": [
+            0.162,
+            0.302,
+            0.855,
+            0.455
+          ],
+          "sha256": "e3939920ec0eb5e1c4cd2354384a94efd3108243b7a7fd5f2cd03ca8cd1389b5",
+          "source_url": "https://arxiv.org/pdf/2611.25197v1"
+        }
+      ],
+      "code_revision": "d327a951a2d3eb0ecbdd3b4c5952fcb5a593caae",
+      "code_files_checked": [
+        "pufferlib/distill/buffer.py",
+        "scripts/paper/train_student.sh"
+      ],
+      "code_snapshot_sha256": {
+        "mpc-readme.md": "5cb74f574498c09076725f951d9c273e2c9134fc88e4604bf0e7c32c4044bc9b",
+        "mpc-head.json": "3ff487799a499efc05b8421675cd0833b869ec695835e5535b2d1cdd264fd0e9",
+        "mpc-tree.json": "0a576fee0db09518d1a18a678e36c02227c5c6172dcaeb2035477497f3b9733e",
+        "mpc-buffer.py": "b1d206385709951c2aa7a69f09fe70ecfc8ba91fb4385601d6a296559e4b82c5",
+        "mpc-train_student.sh": "5114351388c95356421eff33f7bd9b3469284903265180989ffdffc99962e230"
+      },
+      "folder": "OPSD/2026-12-14",
+      "aliases": [
+        "arxiv:2611.25197",
+        "doi:10.48550/arxiv.2611.25197",
+        "id:arxiv:2611.25197",
+        "title:fromselfplayrltoconstrainedcontroldistillingdiffmpcstudentswithdagger",
+        "url:https://arxiv.org/abs/2611.25197",
+        "url:https://doi.org/10.48550/arxiv.2611.25197"
+      ]
+    },
+    {
+      "id": "arxiv:2611.37390",
+      "type": "paper",
+      "title": "Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.37390",
+      "arxiv_id": "2611.37390",
+      "doi": "10.48550/arXiv.2611.37390",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2611.37390",
+        "https://doi.org/10.48550/arXiv.2611.37390"
+      ],
+      "publication_date_basis": "Official arXiv OAI datestamp for the first indexed version, consistent with announcement schedule",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.37390",
+      "listing_category": "cs.AI",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.37390&metadataPrefix=arXiv"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2611.37390&metadataPrefix=arXiv": "5f54756091f43d189498867fee2842fc1a804c23ad103b87356065484136ca6b"
+      },
+      "publication_evidence_snapshot_sha256": "5a8f94486420ccec480a7b390aae0a370ce8c09c6f312245e0e0a3733ccc6d4e",
+      "arxiv_v1_submitted_at_utc": "2026-11-27T12:55:44+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-11-27T20:55:44+08:00",
+      "submission_history": "From: Kelvin Koa [ view email ] [v1] Fri, 27 Nov 2026 12:55:44 UTC (839 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2611.37390v1",
+      "read_version": "v1",
+      "source_pdf_pages": 9,
+      "source_pdf_sha256": "a430ddbc4e24628f73d4db2a0c9588509faca0fe6247c899ba48f254236e8551",
+      "code_status": "Dedicated author code not located in the public paper, arXiv page, or targeted searches.",
+      "code_url": null,
+      "figures": [
+        {
+          "file": "assets/role-fig3.png",
+          "arxiv_id": "2611.37390",
+          "page": 3,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.086,
+            0.101,
+            0.888,
+            0.447
+          ],
+          "sha256": "ab454700d4a9a41edf4822f5c7e256cc678f21984e510b1a5402b766ca66f8c4",
+          "source_url": "https://arxiv.org/pdf/2611.37390v1"
+        },
+        {
+          "file": "assets/role-table3.png",
+          "arxiv_id": "2611.37390",
+          "page": 6,
+          "paper_figure": "Table 3",
+          "crop_box_normalized": [
+            0.549,
+            0.103,
+            0.875,
+            0.225
+          ],
+          "sha256": "e85b9a8d6aae41849304775b5f310a6dd3cf79d5279e41cace02e442038445c1",
+          "source_url": "https://arxiv.org/pdf/2611.37390v1"
+        },
+        {
+          "file": "assets/role-fig6.png",
+          "arxiv_id": "2611.37390",
+          "page": 7,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.085,
+            0.641,
+            0.482,
+            0.802
+          ],
+          "sha256": "2c4d96c7f36bbf401d1490760c343e1470eaf71800c86893693413814e11fffb",
+          "source_url": "https://arxiv.org/pdf/2611.37390v1"
+        }
+      ],
+      "folder": "OPSD/2026-12-14",
+      "aliases": [
+        "arxiv:2611.37390",
+        "doi:10.48550/arxiv.2611.37390",
+        "id:arxiv:2611.37390",
+        "title:dontmodelthepricemodeltheinvestorspriceforecastingthroughagentrolelearningwithonpolicydistillation",
+        "url:https://arxiv.org/abs/2611.37390",
+        "url:https://doi.org/10.48550/arxiv.2611.37390"
+      ]
+    },
+    {
       "id": "arxiv:2612.15491",
       "type": "paper",
       "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
@@ -50551,6 +51025,36 @@
     "id:vllm-release:0.33.0": "VLM/2026-11-16",
     "title:vllmv0330release": "VLM/2026-11-16",
     "url:https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "VLM/2026-11-16",
+    "arxiv:2611.19787": "OPSD/2026-12-14",
+    "doi:10.48550/arxiv.2611.19787": "OPSD/2026-12-14",
+    "id:arxiv:2611.19787": "OPSD/2026-12-14",
+    "title:rethinkingposttrainingforexpressivezeroshottexttospeech": "OPSD/2026-12-14",
+    "url:https://arxiv.org/abs/2611.19787": "OPSD/2026-12-14",
+    "url:https://doi.org/10.48550/arxiv.2611.19787": "OPSD/2026-12-14",
+    "arxiv:2612.01483": "OPSD/2026-12-14",
+    "doi:10.48550/arxiv.2612.01483": "OPSD/2026-12-14",
+    "id:arxiv:2612.01483": "OPSD/2026-12-14",
+    "title:risedmdrewardimprovedselfevolvingdistributionmatchingdistillationforblackboxrewardoptimization": "OPSD/2026-12-14",
+    "url:https://arxiv.org/abs/2612.01483": "OPSD/2026-12-14",
+    "url:https://doi.org/10.48550/arxiv.2612.01483": "OPSD/2026-12-14",
+    "arxiv:2611.30534": "OPSD/2026-12-14",
+    "doi:10.48550/arxiv.2611.30534": "OPSD/2026-12-14",
+    "id:arxiv:2611.30534": "OPSD/2026-12-14",
+    "title:delayopsdonpolicyselfdistillationfromasynchronousteacherforrealtimeasynchronouspolicies": "OPSD/2026-12-14",
+    "url:https://arxiv.org/abs/2611.30534": "OPSD/2026-12-14",
+    "url:https://doi.org/10.48550/arxiv.2611.30534": "OPSD/2026-12-14",
+    "arxiv:2611.25197": "OPSD/2026-12-14",
+    "doi:10.48550/arxiv.2611.25197": "OPSD/2026-12-14",
+    "id:arxiv:2611.25197": "OPSD/2026-12-14",
+    "title:fromselfplayrltoconstrainedcontroldistillingdiffmpcstudentswithdagger": "OPSD/2026-12-14",
+    "url:https://arxiv.org/abs/2611.25197": "OPSD/2026-12-14",
+    "url:https://doi.org/10.48550/arxiv.2611.25197": "OPSD/2026-12-14",
+    "arxiv:2611.37390": "OPSD/2026-12-14",
+    "doi:10.48550/arxiv.2611.37390": "OPSD/2026-12-14",
+    "id:arxiv:2611.37390": "OPSD/2026-12-14",
+    "title:dontmodelthepricemodeltheinvestorspriceforecastingthroughagentrolelearningwithonpolicydistillation": "OPSD/2026-12-14",
+    "url:https://arxiv.org/abs/2611.37390": "OPSD/2026-12-14",
+    "url:https://doi.org/10.48550/arxiv.2611.37390": "OPSD/2026-12-14",
     "arxiv:2612.15491": "OPSD/2026-12-13",
     "doi:10.48550/arxiv.2612.15491": "OPSD/2026-12-13",
     "id:arxiv:2612.15491": "OPSD/2026-12-13",
