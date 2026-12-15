@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-14 | 长程智能体的规划、检索与记忆 | [Markdown](CCF_Papers/2026-12-14/report.md) · [PDF](CCF_Papers/2026-12-14/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-14 | 语音韵律、自演化扩散、异步执行、约束控制与角色蒸馏 | [Markdown](OPSD/2026-12-14/report.md) · [PDF](OPSD/2026-12-14/report.pdf) | [按月浏览](OPSD/archive/README.md) |
-| [VLM 后训练](VLM/README.md) | 2026-12-14 | 视觉自奖励、递归层后训练、视频编解码自蒸馏、对象记忆适配与工具代理校准 | [Markdown](VLM/2026-12-14/report.md) · [PDF](VLM/2026-12-14/report.pdf) | [按月浏览](VLM/archive/README.md) |
+| [VLM 后训练](VLM/README.md) | 2026-12-15 | 流式视觉采样、视频记忆工具、文档证据、工业缺陷先验与跨实体检索 | [Markdown](VLM/2026-12-15/report.md) · [PDF](VLM/2026-12-15/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
 

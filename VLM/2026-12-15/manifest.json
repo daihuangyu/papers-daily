@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-15",
+  "direction": "VLM",
+  "topic": "流式视觉采样、视频记忆工具、文档证据、工业缺陷先验与跨实体检索",
+  "window_start": "2026-11-15",
+  "window_end": "2026-12-15",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "sources": [
+    {
+      "id": "arxiv:2612.18710",
+      "type": "paper",
+      "arxiv_id": "2612.18710",
+      "doi": "10.48550/arXiv.2612.18710",
+      "title": "Adaptive Frame-Rate for Real-Time Streaming Vision-Language Models",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18710",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.18710",
+        "https://doi.org/10.48550/arXiv.2612.18710"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.18710",
+      "pdf_url": "https://arxiv.org/pdf/2612.18710v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "code_url": "https://github.com/axelera-ai/research.stream-oda",
+      "project_url": null,
+      "code_verification": "Author URL is printed on p. 1; GitHub page and Git tree API returned HTTP 404 on 2026-12-15. Source files or weights cannot be verified.",
+      "pdf_sha256": "378131c9d0bf5cc15421bec9b3a26daef13120d55929f031402ba8fd3e6a49a8",
+      "figures": [
+        {
+          "file": "assets/oda-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.0625,
+            0.9033333333333333,
+            0.25125
+          ],
+          "size": [
+            1521,
+            453
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.18710v1",
+          "png_sha256": "e4889d63fbcbb506a45a517d2025e0b0d306308fd52e6cd43590d7c61e80db23"
+        },
+        {
+          "file": "assets/oda-main.png",
+          "paper_figure": "Tables 1–3",
+          "page": 6,
+          "crop_normalized": [
+            [
+              0.13,
+              0.06125,
+              0.8633333333333333,
+              0.23875
+            ],
+            [
+              0.16333333333333333,
+              0.2825,
+              0.8333333333333334,
+              0.44875
+            ],
+            [
+              0.1,
+              0.50875,
+              0.4866666666666667,
+              0.62125
+            ]
+          ],
+          "size": [
+            1360,
+            1139
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.18710v1",
+          "png_sha256": "218904618b4319dc9b74f9d59f890f9ac61345236d41b515164ac17dc4c2bba5"
+        },
+        {
+          "file": "assets/oda-efficiency.png",
+          "paper_figure": "Figure 4",
+          "page": 7,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.065,
+            0.91,
+            0.2725
+          ],
+          "size": [
+            1515,
+            498
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.18710v1",
+          "png_sha256": "6cb979f8ee4c8e65bd6d989060222a77db2080d5a100c5f150f0fabf078e0656"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.18304",
+      "type": "paper",
+      "arxiv_id": "2612.18304",
+      "doi": "10.48550/arXiv.2612.18304",
+      "title": "StrataMem: Heterogeneous Memory Abstractions for Efficient Streaming Video Reasoning",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18304",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.18304",
+        "https://doi.org/10.48550/arXiv.2612.18304"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.18304",
+      "pdf_url": "https://arxiv.org/pdf/2612.18304v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Paper appendix describes released rows and contamination manifest. Exact-title and dataset searches did not verify a download, code or checkpoint.",
+      "pdf_sha256": "49f6c32894e935e48dfc2cbba537d4b4f5d2f2aaaac412033c66ac11f352594f",
+      "figures": [
+        {
+          "file": "assets/strata-method.png",
+          "paper_figure": "Figure 3",
+          "page": 3,
+          "crop_normalized": [
+            0.11666666666666667,
+            0.0675,
+            0.8866666666666667,
+            0.52
+          ],
+          "size": [
+            1429,
+            1086
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.18304v1",
+          "png_sha256": "625af9c0e19c1056655a3c32cb64fdc47d16448eb1e4695a6fb6eb0c19826f63"
+        },
+        {
+          "file": "assets/strata-main.png",
+          "paper_figure": "Table 2",
+          "page": 5,
+          "crop_normalized": [
+            0.07666666666666666,
+            0.0625,
+            0.92,
+            0.5275
+          ],
+          "size": [
+            1565,
+            1116
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.18304v1",
+          "png_sha256": "ce60f208638240313cdc363a4d58f52f3d2ecdd4c0bf9224a84ea88594ed8c1e"
+        },
+        {
+          "file": "assets/strata-ablation.png",
+          "paper_figure": "Figure 4 and Table 6",
+          "page": 7,
+          "crop_normalized": [
+            [
+              0.08,
+              0.06875,
+              0.92,
+              0.25625
+            ],
+            [
+              0.52,
+              0.3375,
+              0.92,
+              0.40875
+            ]
+          ],
+          "size": [
+            1559,
+            643
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.18304v1",
+          "png_sha256": "ff96dd20d819c14cdcf6933d29e3bd1d52b3358c75a47128c1b404e5ccfac3ef"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.17785",
+      "type": "paper",
+      "arxiv_id": "2612.17785",
+      "doi": "10.48550/arXiv.2612.17785",
+      "title": "READ: Evidence-Grounded Memorization Mitigation in Vision-Language Models",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17785",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.17785",
+        "https://doi.org/10.48550/arXiv.2612.17785"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.17785",
+      "pdf_url": "https://arxiv.org/pdf/2612.17785v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Paper and supplement checked. Dedicated implementation, acceptance logs and weights could not be independently verified.",
+      "pdf_sha256": "ab67de5a41bd278fe7ef6c7450458ec7f78ee96461217b01d2127cecd3a0a329",
+      "figures": [
+        {
+          "file": "assets/read-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.075,
+            0.9133333333333333,
+            0.3775
+          ],
+          "size": [
+            1539,
+            726
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.17785v1",
+          "png_sha256": "522a6d8cfbe51561c7a4750568edda3125daab9ffc49971793cb0c9d2099f7df"
+        },
+        {
+          "file": "assets/read-main.png",
+          "paper_figure": "Tables 1–2",
+          "page": 6,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.06375,
+            0.9166666666666666,
+            0.43625
+          ],
+          "size": [
+            1545,
+            894
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.17785v1",
+          "png_sha256": "43b376869653dab7d7169fc3d48c3d9e1965a64544b039ebae7a93920404c80c"
+        },
+        {
+          "file": "assets/read-ablation.png",
+          "paper_figure": "Table 3",
+          "page": 7,
+          "crop_normalized": [
+            0.09,
+            0.12375,
+            0.4766666666666667,
+            0.23
+          ],
+          "size": [
+            717,
+            255
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.17785v1",
+          "png_sha256": "e02253eae610a749d67f5e9c8a362f970e2d88a8c5a207116bd219aa27c2447f"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.18297",
+      "type": "paper",
+      "arxiv_id": "2612.18297",
+      "doi": "10.48550/arXiv.2612.18297",
+      "title": "ViPDA: Harness Pre-trained Visual Priors with Dual-Path Adaptation for Improved VLM Industrial Anomaly Detection",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18297",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.18297",
+        "https://doi.org/10.48550/arXiv.2612.18297"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.18297",
+      "pdf_url": "https://arxiv.org/pdf/2612.18297v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/guangpintao/ViPDA",
+      "project_url": null,
+      "code_verification": "Author URL is printed on p. 1; GitHub page and Git tree API returned HTTP 404 on 2026-12-15. Source files or weights cannot be verified.",
+      "pdf_sha256": "7f07fc8dcedd7ebecef2d3778da85e896aefd60e2f4695a9b88c3a8864e898a9",
+      "figures": [
+        {
+          "file": "assets/vipda-method.png",
+          "paper_figure": "Figure 3",
+          "page": 3,
+          "crop_normalized": [
+            0.1,
+            0.0625,
+            0.9033333333333333,
+            0.4
+          ],
+          "size": [
+            1490,
+            810
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.18297v1",
+          "png_sha256": "1308ea4f2652f5b20afd549ff0f1e7c86405c94f357b12f3e4b832b8a8e54103"
+        },
+        {
+          "file": "assets/vipda-main.png",
+          "paper_figure": "Tables 1–2",
+          "page": 5,
+          "crop_normalized": [
+            0.08,
+            0.0625,
+            0.92,
+            0.45125
+          ],
+          "size": [
+            1559,
+            933
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.18297v1",
+          "png_sha256": "80e4ca7351fdb94800648f54bcd7016112e142d3f96a44b14b9833567d4e8ab3"
+        },
+        {
+          "file": "assets/vipda-ablation.png",
+          "paper_figure": "Table 5, Table 6 and Figure 5",
+          "page": 7,
+          "crop_normalized": [
+            [
+              0.07666666666666666,
+              0.0625,
+              0.92,
+              0.23125
+            ],
+            [
+              0.09333333333333334,
+              0.2625,
+              0.5,
+              0.4425
+            ],
+            [
+              0.5266666666666666,
+              0.2625,
+              0.9166666666666666,
+              0.43
+            ]
+          ],
+          "size": [
+            1565,
+            859
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.18297v1",
+          "png_sha256": "2d5145574e55e861f24c9b6bdee1a45dd7c6e940712fc03a0ef4ebd15071f34a"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.18101",
+      "type": "paper",
+      "arxiv_id": "2612.18101",
+      "doi": "10.48550/arXiv.2612.18101",
+      "title": "CEMA: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP",
+      "published": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18101",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.18101",
+        "https://doi.org/10.48550/arXiv.2612.18101"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.18101",
+      "pdf_url": "https://arxiv.org/pdf/2612.18101v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Paper and author searches checked; dedicated code, weights and AMAP production data were not independently verified. Open Location Code is auxiliary.",
+      "pdf_sha256": "7bc67de0ef427822d6424e5261e7d8651c8416f41a5fd25aff2722d4d2df6682",
+      "figures": [
+        {
+          "file": "assets/cema-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.06875,
+            0.92,
+            0.41
+          ],
+          "size": [
+            1552,
+            819
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.18101v1",
+          "png_sha256": "febbadd87cfbcd5273d3191777bfedc57bd62fb1dfe38f892c621558eb417d3f"
+        },
+        {
+          "file": "assets/cema-main.png",
+          "paper_figure": "Table II",
+          "page": 5,
+          "crop_normalized": [
+            0.07333333333333333,
+            0.06125,
+            0.9233333333333333,
+            0.40875
+          ],
+          "size": [
+            1577,
+            834
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.18101v1",
+          "png_sha256": "04fe6cd2a300c5ebdf808721c707aa0f6e3dc0fb94e75055a5de55ab0405229c"
+        },
+        {
+          "file": "assets/cema-ablation.png",
+          "paper_figure": "Table III and Figures 3–4",
+          "page": 6,
+          "crop_normalized": [
+            [
+              0.08,
+              0.0675,
+              0.49333333333333335,
+              0.29
+            ],
+            [
+              0.08333333333333333,
+              0.50375,
+              0.49333333333333335,
+              0.65875
+            ],
+            [
+              0.07666666666666666,
+              0.71,
+              0.49333333333333335,
+              0.81125
+            ]
+          ],
+          "size": [
+            1562,
+            637
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.18101v1",
+          "png_sha256": "7734522380f58276b24610aa488dbf07f481ce3b963029708c31fb791cabe3e6"
+        }
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://arxiv.org/abs/1807.03748",
+    "https://github.com/QwenLM/Qwen3-VL",
+    "https://github.com/axelera-ai/research.stream-oda",
+    "https://github.com/facebookresearch/faiss/wiki/Getting-started",
+    "https://github.com/google/open-location-code",
+    "https://github.com/guangpintao/ViPDA",
+    "https://huggingface.co/docs/peft/main/en/conceptual_guides/lora",
+    "https://huggingface.co/docs/trl/sft_trainer",
+    "https://lightgbm.readthedocs.io/en/stable/",
+    "https://openai.com/index/clip/",
+    "https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html"
+  ],
+  "execution_environment": {
+    "actual": "local macOS fallback, existing authorized SSH",
+    "cloud_schedule": "Cloud task peek confirms paused (disabled), inherited environment, no resolved environments and no previous run",
+    "cloud_migration_thread_access": "Read migration thread 6afaf053-3b64-83ec-9e22-28f2cc04d0a2 and remote AUTOMATION.md. Dedicated automation peek confirms the task remains disabled and no repo-bound execution has been verified.",
+    "cloud_same_day_report_verified": false,
+    "credentials_copied": false
+  },
+  "search_log": [
+    {
+      "date": "2026-12-15",
+      "official_lists": [
+        "https://arxiv.org/list/cs.CV/recent",
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "unique_feed_ids_before_screening": 3964,
+      "queries": [
+        "adaptive frame-rate control token supervised tuning",
+        "streaming causal video memory and tool trajectory SFT",
+        "document counterfactual adaptation and risk-routed corroboration",
+        "industrial anomaly visual residual and frozen VLM adapter",
+        "vision language local-life retrieval contrastive alignment",
+        "exact titles, authors and code repositories"
+      ],
+      "verification": "Checked fixed v1 and first-publication metadata. New Monday announcement included Friday submissions. All 85 prior manifests and sources.json (425 entries) were checked with normalized arXiv, DOI, title and URL aliases. The closest normalized-title similarity, 0.657, was READ versus the unrelated visual-memory paper Read Before You Use."
+    },
+    {
+      "candidate": "arxiv:2612.17452 Who Said What?",
+      "decision": "First submission metadata is 2026-09-26 and the paper is an analysis rather than post-training.",
+      "evidence": "https://arxiv.org/abs/2612.17452"
+    },
+    {
+      "candidate": "arxiv:2612.18988 Looking Without Seeing",
+      "decision": "Diagnostic intervention on frozen VLMs; today prioritized explicit trainable post-training pipelines.",
+      "evidence": "https://arxiv.org/abs/2612.18988"
+    },
+    {
+      "candidate": "arxiv:2612.18134 From Critique to Credit",
+      "decision": "VLM judges image-editing outputs; the optimization target is the image editor.",
+      "evidence": "https://arxiv.org/abs/2612.18134"
+    },
+    {
+      "candidate": "arxiv:2612.18487 Q3DPress",
+      "decision": "Prioritized VLM post-training and learned tool/adapter pathways over visual inference compression.",
+      "evidence": "https://arxiv.org/abs/2612.18487"
+    }
+  ],
+  "checks": {
+    "original_figure_crops": 15,
+    "primary_pdfs_downloaded": 5,
+    "primary_pdf_physical_pages": 68,
+    "trained_models": false,
+    "dedup": "All directions; generated index validator checks existing and new report manifests.",
+    "pdf": "See assets/QA.md for text, math, original crop hashes, visual rendition and PDF links.",
+    "evidence_caveats": [
+      "StreamODA labels see future during offline construction; the model runs causally.",
+      "StrataMem tool routing costs latency and can lose repeated events.",
+      "READ selective metrics exclude abstention and corroboration can correlate.",
+      "ViPDA uses matched reference images and a multiple-choice protocol.",
+      "CEMA relevance is defined by logs; domain data are unavailable."
+    ]
+  }
+}
