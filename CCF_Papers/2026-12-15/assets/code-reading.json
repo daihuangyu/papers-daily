@@ -1,0 +1,127 @@
+{
+  "vc": {
+    "repository": "https://github.com/zhiyupan42/VC-STaR",
+    "commit": "b436f89e2c7fa75ff9c9fa63fdc5b3560a679f90",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "bd8c160c31eaf6c7033d19792fb8c1cb7ee78b2cb9d57afb7a47337877337166",
+        "source_url": "https://raw.githubusercontent.com/zhiyupan42/VC-STaR/b436f89e2c7fa75ff9c9fa63fdc5b3560a679f90/README.md"
+      }
+    ],
+    "notes": "Read author instructions, data construction and training invocation. Public linked checkout provides documentation and assets; no full project-specific implementation in that checkout.",
+    "experiments_executed": false
+  },
+  "omni": {
+    "repository": "https://github.com/Cominclip/OmniVerifier",
+    "commit": "17576cab611133603f8c4d25209cd6ffb0a3a980",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "095fc2ccefd9373b84fda9880e6159b6cd1d75b0338e680b07d90b0654d91953",
+        "source_url": "https://raw.githubusercontent.com/Cominclip/OmniVerifier/17576cab611133603f8c4d25209cd6ffb0a3a980/README.md"
+      },
+      {
+        "path": "sequential_omniverifier_tts.py",
+        "sha256": "61f0b7fb1edfd0073279352a998beba27eac5e90e2f95d1fe4a0c6b598656739",
+        "source_url": "https://raw.githubusercontent.com/Cominclip/OmniVerifier/17576cab611133603f8c4d25209cd6ffb0a3a980/sequential_omniverifier_tts.py"
+      },
+      {
+        "path": "viverbench_eval_rule_based.py",
+        "sha256": "fa7896d03e72fee4f100654ba4b92033d48a846f33738c70779822a0a3c09b27",
+        "source_url": "https://raw.githubusercontent.com/Cominclip/OmniVerifier/17576cab611133603f8c4d25209cd6ffb0a3a980/viverbench_eval_rule_based.py"
+      },
+      {
+        "path": "examples/reward_function/omniverifier_v2_rule_based.py",
+        "sha256": "9558287f0d10095c7a972d6b4c219fc81b620e2b1ed06513a21fe92c509523fe",
+        "source_url": "https://raw.githubusercontent.com/Cominclip/OmniVerifier/17576cab611133603f8c4d25209cd6ffb0a3a980/examples/reward_function/omniverifier_v2_rule_based.py"
+      }
+    ],
+    "notes": "Read benchmark scoring, rule-based reward implementation and sequential reranking. Some recent repository variants postdate the proceedings; the report uses the official version.",
+    "experiments_executed": false
+  },
+  "cam": {
+    "repository": "https://github.com/Vegetebird/CA-MLLM",
+    "commit": "b59a219add30b268f9e9850580330233315363b1",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "9db8c49c3a8d7444c8b2ec20abf62f42cff17fe2e6a62e2f00a6796b127abcb0",
+        "source_url": "https://raw.githubusercontent.com/Vegetebird/CA-MLLM/b59a219add30b268f9e9850580330233315363b1/README.md"
+      },
+      {
+        "path": "src/qwen_vl/data/camera_utils.py",
+        "sha256": "b93da45f39014db000d78df8eea4486575f9cadff9180048d98817b0c76424a1",
+        "source_url": "https://raw.githubusercontent.com/Vegetebird/CA-MLLM/b59a219add30b268f9e9850580330233315363b1/src/qwen_vl/data/camera_utils.py"
+      },
+      {
+        "path": "src/qwen_vl/train/train_qwen.py",
+        "sha256": "8195e5c7c497bea707e331990b875d40edcf27c998f1f3e966b1402cad558984",
+        "source_url": "https://raw.githubusercontent.com/Vegetebird/CA-MLLM/b59a219add30b268f9e9850580330233315363b1/src/qwen_vl/train/train_qwen.py"
+      },
+      {
+        "path": "scripts/train/train_sr.sh",
+        "sha256": "06e23950b55be1a53f454be52cf9cb1444257e78a6857a130b9652197dd22ebd",
+        "source_url": "https://raw.githubusercontent.com/Vegetebird/CA-MLLM/b59a219add30b268f9e9850580330233315363b1/scripts/train/train_sr.sh"
+      }
+    ],
+    "notes": "Read camera preprocessing and training code, geometry-aware paths and spatial reasoning training launcher.",
+    "experiments_executed": false
+  },
+  "mss": {
+    "repository": "https://github.com/gyj155/mssr",
+    "commit": "1989f5191f32436ef925df174aff77ce18a44fbb",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "a29c8b009dbe2a1c6aab560499c56029ccc10327fa862b8f4cd62295d02742cc",
+        "source_url": "https://raw.githubusercontent.com/gyj155/mssr/1989f5191f32436ef925df174aff77ce18a44fbb/README.md"
+      },
+      {
+        "path": "src/runner_2agents.py",
+        "sha256": "d6d445420b8fcdd320b3e556f3e3fb09b8658bbf8c985cb5c51b7bfb2e9ae571",
+        "source_url": "https://raw.githubusercontent.com/gyj155/mssr/1989f5191f32436ef925df174aff77ce18a44fbb/src/runner_2agents.py"
+      },
+      {
+        "path": "src/agents/agents.py",
+        "sha256": "53678f06e23861712a511fd6da93da8e5517e85141d7b625d4ece1a9e52237d8",
+        "source_url": "https://raw.githubusercontent.com/gyj155/mssr/1989f5191f32436ef925df174aff77ce18a44fbb/src/agents/agents.py"
+      },
+      {
+        "path": "src/engine/predefined_modules.py",
+        "sha256": "2b662d7c942da9a816ea54a5eed028e8e1260e574b1c2dcf3dd71ae3343ff122",
+        "source_url": "https://raw.githubusercontent.com/gyj155/mssr/1989f5191f32436ef925df174aff77ce18a44fbb/src/engine/predefined_modules.py"
+      }
+    ],
+    "notes": "Read the agent loop, model roles and perception modules in the paper-specific release.",
+    "experiments_executed": false
+  },
+  "vdrop": {
+    "repository": "https://github.com/MyLittleChange/VDrop",
+    "commit": "a12622dcca5ffe6705390fd357fb71bab3247c0a",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "1b7858c60865cdf04eb5abb27caa1387a8ba3917c917d3081e7a597f51e92956",
+        "source_url": "https://raw.githubusercontent.com/MyLittleChange/VDrop/a12622dcca5ffe6705390fd357fb71bab3247c0a/README.md"
+      },
+      {
+        "path": "train/pretrain_unified_navit_bridge_masked.py",
+        "sha256": "d26c13a2218955c810d9a0991085f7b48f5459f0684e75b766820f4931c069af",
+        "source_url": "https://raw.githubusercontent.com/MyLittleChange/VDrop/a12622dcca5ffe6705390fd357fb71bab3247c0a/train/pretrain_unified_navit_bridge_masked.py"
+      },
+      {
+        "path": "data/interleave_datasets/bridge_masked_dataset.py",
+        "sha256": "2c9af6653e561a996122661f7243e1b5414107a894efb79ca1ae377e2efe3164",
+        "source_url": "https://raw.githubusercontent.com/MyLittleChange/VDrop/a12622dcca5ffe6705390fd357fb71bab3247c0a/data/interleave_datasets/bridge_masked_dataset.py"
+      },
+      {
+        "path": "inference/eval_mmsi_bench.py",
+        "sha256": "4a434746bac6b03021e29216aab914d19bbee68b3c27ce38bae76c25ebea5613",
+        "source_url": "https://raw.githubusercontent.com/MyLittleChange/VDrop/a12622dcca5ffe6705390fd357fb71bab3247c0a/inference/eval_mmsi_bench.py"
+      }
+    ],
+    "notes": "Read the bridge-mask sample representation, trainer, evaluation and document conventions for training and inference.",
+    "experiments_executed": false
+  }
+}

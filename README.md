@@ -8,7 +8,7 @@
 
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
-| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-14 | 长程智能体的规划、检索与记忆 | [Markdown](CCF_Papers/2026-12-14/report.md) · [PDF](CCF_Papers/2026-12-14/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
+| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-15 | 如何让视觉推理真正用上证据 | [Markdown](CCF_Papers/2026-12-15/report.md) · [PDF](CCF_Papers/2026-12-15/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-15 | 黑盒提示蒸馏、后训练合并、波形监督与视频生成 | [Markdown](OPSD/2026-12-15/report.md) · [PDF](OPSD/2026-12-15/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-12-15 | 流式视觉采样、视频记忆工具、文档证据、工业缺陷先验与跨实体检索 | [Markdown](VLM/2026-12-15/report.md) · [PDF](VLM/2026-12-15/report.pdf) | [按月浏览](VLM/archive/README.md) |
 

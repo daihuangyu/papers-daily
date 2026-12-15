@@ -1,0 +1,332 @@
+[
+  {
+    "file": "vc-fig3.png",
+    "paper": "vc",
+    "figure": "fig3",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      103,
+      75,
+      510,
+      175
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a3de07848adb9a0df1c6d4ba5cdbfa88-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "49bd5ee484b40738756b28ab1bdafedec669b71e6ea9e7552d213615a82ec282",
+    "sha256": "480c2df4cad6800ebbbf9cbf92c6eeb62d6f0feaa17b1d16e56b1cf73711036f",
+    "pixels": [
+      1221,
+      300
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-1（原 Fig. 3，正式 PDF 物理第 5 页）。从左至右看来源、双嵌入近邻和难度过滤。相似度阈值筛配对，随后使用模型表现筛难度，两个判断针对不同属性。"
+  },
+  {
+    "file": "vc-fig4.png",
+    "paper": "vc",
+    "figure": "fig4",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      103,
+      221,
+      510,
+      384
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a3de07848adb9a0df1c6d4ba5cdbfa88-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "49bd5ee484b40738756b28ab1bdafedec669b71e6ea9e7552d213615a82ec282",
+    "sha256": "f593f6a816e393c0631a118a85f9019b9f9a7676ca216c21707139c416942605",
+    "pixels": [
+      1221,
+      489
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-2（原 Fig. 4，物理第 5 页）。沿 Think、Contrast、Rethink 三条路径看读书与看风景怎么区分。两张图的比较用于训练数据生成，正式答题可以只给目标图。"
+  },
+  {
+    "file": "vc-table1.png",
+    "paper": "vc",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      102,
+      78,
+      510,
+      369
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a3de07848adb9a0df1c6d4ba5cdbfa88-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "49bd5ee484b40738756b28ab1bdafedec669b71e6ea9e7552d213615a82ec282",
+    "sha256": "6de473574091193dac1ab8366716cc3cf0146c3a84a396e41ae53ceeab28d931",
+    "pixels": [
+      1224,
+      873
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-3（原 Table 1，物理第 7 页）。同底座比较六项均值 55.5 → 58.1。MMVP 70.0 → 75.7，Hallusion 53.1 → 56.3。STaR 与 Feedback 对照也从相同样本生成理由，表内最佳外部数据方法 LPT 为 56.9。正文写平均提升 2.4，表中这两行相减为 2.6，本篇以表值为准。"
+  },
+  {
+    "file": "omni-fig2.png",
+    "paper": "omni",
+    "figure": "fig2",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      103,
+      61,
+      511,
+      201
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b174dca3b7b903bc578ef3e515d2d790-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "e27ff5470d3735367d5d7d60e90e7b77394a859f52545f904f0d943470bc5cbf",
+    "sha256": "e3bfc824f2b426f09f1ba1fc6d528bea85dcdf3f4877f56d29a7a0709307e7ac",
+    "pixels": [
+      1224,
+      420
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-1（原 Fig. 2，物理第 6 页）。上方的复杂图片库进入两种真负配对方式。读图时区分改提示的文字事实与改图的局部像素，负例对应可检查的错误。"
+  },
+  {
+    "file": "omni-fig5.png",
+    "paper": "omni",
+    "figure": "fig5",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      103,
+      64,
+      511,
+      179
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b174dca3b7b903bc578ef3e515d2d790-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "e27ff5470d3735367d5d7d60e90e7b77394a859f52545f904f0d943470bc5cbf",
+    "sha256": "4427ca87b96ad3a88f2a8b34bfe2394886b0fe04e3ee684530d1bbdb23686e0e",
+    "pixels": [
+      1224,
+      345
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-2（原 Fig. 5，物理第 8 页）。先看验证器如何指出不一致，再跟随反馈箭头读生成器局部编辑与停止条件。主对照评估最多 10 步。并行基线的图必须独立生成，再用验证器筛选。"
+  },
+  {
+    "file": "omni-table2.png",
+    "paper": "omni",
+    "figure": "table2",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      102,
+      530,
+      511,
+      641
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b174dca3b7b903bc578ef3e515d2d790-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "e27ff5470d3735367d5d7d60e90e7b77394a859f52545f904f0d943470bc5cbf",
+    "sha256": "d774073fe45f34ab92911ef1a6451ba1f73df45144d19b79daf85e415c9d3722",
+    "pixels": [
+      1227,
+      333
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-3（原 Table 2，物理第 9 页）。同一 Qwen-Image 从 T2I-ReasonBench 55.5、GenEval++ 0.675，变为 59.2、0.718。用未训练 Qwen2.5-VL 做验证器分别只有 57.4、0.682。两个指标量纲不同，分别读对应 Overall。"
+  },
+  {
+    "file": "cam-fig4.png",
+    "paper": "cam",
+    "figure": "fig4",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      260,
+      74,
+      511,
+      321
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/aa5a581a221f1e431fcad9d7ccfedaa2-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "cdfa06d1e7bcc2c66560c932cfe0591fb02396567ff68b07c8cc7199b3d56376",
+    "sha256": "8173f7afbc5a7c10160f18f06fb68add4386d719502934a8bbf1e48e5d82722b",
+    "pixels": [
+      753,
+      741
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-1（原 Fig. 4，物理第 6 页）。GAVE 示意图分别追踪 2D 图像、相机射线和 UniDepth 点云如何进入视觉表征，然后投到语言模型。图中不是先把图像采样到同一镜头。"
+  },
+  {
+    "file": "cam-fig6.png",
+    "paper": "cam",
+    "figure": "fig6",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      103,
+      72,
+      510,
+      186
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/aa5a581a221f1e431fcad9d7ccfedaa2-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "cdfa06d1e7bcc2c66560c932cfe0591fb02396567ff68b07c8cc7199b3d56376",
+    "sha256": "822d5c62712ad32abdc461f547be77c26dada2f2b0a342622aa5091214810d26",
+    "pixels": [
+      1221,
+      342
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-2（原 Fig. 6，物理第 7 页）。横轴是对 ScanNet 验证图的缩放，纵轴分别是定位任务指标。对照采用同样的混源训练来源，曲线在原尺度接近时，应继续观察偏离原尺度后的下降幅度。"
+  },
+  {
+    "file": "cam-table5.png",
+    "paper": "cam",
+    "figure": "table5",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      285,
+      149,
+      512,
+      289
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/aa5a581a221f1e431fcad9d7ccfedaa2-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "cdfa06d1e7bcc2c66560c932cfe0591fb02396567ff68b07c8cc7199b3d56376",
+    "sha256": "5bbf8d934c7d3b83f7802496a6d215f0174407588c4c05a2eb8ebff49b01acf3",
+    "pixels": [
+      681,
+      420
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-3（原 Table 5，物理第 9 页）。ScanNet 验证图按 1.2 放大裁切，基线 3D 检测 F1@0.25 为 39.1，射线单项 41.2，增强单项 42.0，几何先验单项 43.1，三项合用 52.1。"
+  },
+  {
+    "file": "mss-fig2.png",
+    "paper": "mss",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      102,
+      74,
+      511,
+      300
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c4ff64d68ba491b9048f00d25690d363-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "73cb190ed6ab8c9b30cf80dac88204561d20e4299ec6c3ff5c8a9a0f7c7adc50",
+    "sha256": "47213c77cd2188dd4573d319801224f12613e5b9a63afd67049852f9e618b985",
+    "pixels": [
+      1227,
+      678
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-1（原 Fig. 2，物理第 3 页）。上半图展示原图通往不同的视觉模块，下半图是收集、筛选、补查循环。从询问人物视角关系的例子看，回答前保持统一坐标参考尤其重要。"
+  },
+  {
+    "file": "mss-fig4.png",
+    "paper": "mss",
+    "figure": "fig4",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      103,
+      75,
+      511,
+      199
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c4ff64d68ba491b9048f00d25690d363-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "73cb190ed6ab8c9b30cf80dac88204561d20e4299ec6c3ff5c8a9a0f7c7adc50",
+    "sha256": "f5f86b141caccee7c13b17a5f9ab56c4887f8eed4359b506509970d57e442617",
+    "pixels": [
+      1224,
+      372
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-2（原 Fig. 4，物理第 6 页）。从左到右是粗选、合成补充视角并细选。查看不同箭头是否重叠，双视角可降低远近投影造成的方向重合。"
+  },
+  {
+    "file": "mss-table1.png",
+    "paper": "mss",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      102,
+      73,
+      511,
+      361
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c4ff64d68ba491b9048f00d25690d363-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "73cb190ed6ab8c9b30cf80dac88204561d20e4299ec6c3ff5c8a9a0f7c7adc50",
+    "sha256": "354e7f7e28065c7a6f0df421b52d40962130ea3cbb2c3ed542a97e6f258292ff",
+    "pixels": [
+      1227,
+      864
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-3（原 Table 1，物理第 7 页）。MMSI-Bench、ViewSpatial-Bench 分别 49.5、51.8。用作骨干的 GPT-4o 直接回答为 30.3、35.0，o3 为 41.0、51.1。阅读时注意代理版多次请求并依赖外部几何输入，额外资源并未与一次解码基线匹配。"
+  },
+  {
+    "file": "vdrop-fig2.png",
+    "paper": "vdrop",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      304,
+      44,
+      526,
+      171
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1404.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "9a1630dcb18cab452b1f52395732486fdd86fc7b73947840b7c52c908677a814",
+    "sha256": "c75f421b05c86037abdbab2f77d477cc8de562248e16aa3222c950c0cc1a2adc",
+    "pixels": [
+      666,
+      381
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-1（原 Fig. 2，物理第 4 页）。红色小块表示答题禁止直读的矩形源位置。看生成中间图对应的行仍能访问两张照片，答题行有缺口。掩码发生在训练，而盲化对照另发生在测试。"
+  },
+  {
+    "file": "vdrop-table2.png",
+    "paper": "vdrop",
+    "figure": "table2",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      69,
+      59,
+      529,
+      225
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1404.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "9a1630dcb18cab452b1f52395732486fdd86fc7b73947840b7c52c908677a814",
+    "sha256": "e4722906cfe14900296faa56fcf118a906872807be3c96c6c5b26403fd872d7d",
+    "pixels": [
+      1380,
+      498
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-2（原 Table 2，物理第 6 页）。比较成对 BAGEL 全景行，五个域外基准平均 37.6 → 40.0，域内 85.2 → 84.0。不能把平均结果解释成每个切片都变好，MindCube 的全景 36.9 → 34.1。No-Think 同域外均值 35.1。"
+  },
+  {
+    "file": "vdrop-fig3.png",
+    "paper": "vdrop",
+    "figure": "fig3",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      302,
+      183,
+      527,
+      303
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1404.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "9a1630dcb18cab452b1f52395732486fdd86fc7b73947840b7c52c908677a814",
+    "sha256": "381fa948014fbc1427ab39103b7d34f7b5ded37463276a0f292347bdbf0a28a8",
+    "pixels": [
+      675,
+      360
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-3（原 Fig. 3，物理第 7 页）。横轴为四个域外任务，纵轴比较能看和看不到中间图时的准确率差。模型仍生成该图，读取原始图和题目。多数任务中 VDrop 的差值更大。注意力占比额外作支持，而非单凭注意力断言因果。"
+  }
+]
