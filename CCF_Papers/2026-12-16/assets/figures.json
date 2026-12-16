@@ -1,0 +1,332 @@
+[
+  {
+    "file": "rlr-fig4.png",
+    "paper": "rlr",
+    "figure": "fig4",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      106,
+      67,
+      507,
+      188
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/53fe824f289060ce705ed7c01dae59d2-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "304f9b8a27bcc2232bf612cfc5f2962e7beaf252481568f518408bbd3da25865",
+    "sha256": "122e3df171e09ac1d610c96553903c01ab7cbea1ec0aa3a8ab8fab31a149ee3b",
+    "pixels": [
+      1203,
+      363
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-1（原 Fig. 4，正式 PDF 物理第 3 页）。从噪声到成图的同一链上找三种颜色，分别对应参数扰动、局部梯度、可微评分直传。整条生成路径仍需前向。"
+  },
+  {
+    "file": "rlr-table2.png",
+    "paper": "rlr",
+    "figure": "table2",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      106,
+      412,
+      507,
+      566
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/53fe824f289060ce705ed7c01dae59d2-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "304f9b8a27bcc2232bf612cfc5f2962e7beaf252481568f518408bbd3da25865",
+    "sha256": "facb9a76eeb3c36924e33b9fc4d95c59b2f4084b05f8c76bee4adbd2d19601ad",
+    "pixels": [
+      1203,
+      462
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-2（原 Table 2，物理第 6 页）。分底座和训练目标读行。SD 1.4 右半组 RLR HPSv2 29.22、AlignProp 27.02、DDPO 22.79。VBench 加权分在另一张表，RLR 84.63、VADER 83.45，动态程度权重为 0.5，不直接拿来对比图像分。"
+  },
+  {
+    "file": "rlr-table9.png",
+    "paper": "rlr",
+    "figure": "table9",
+    "physical_pdf_page": 22,
+    "crop_points_from_top_left": [
+      106,
+      250,
+      507,
+      390
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/53fe824f289060ce705ed7c01dae59d2-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "304f9b8a27bcc2232bf612cfc5f2962e7beaf252481568f518408bbd3da25865",
+    "sha256": "278b6d766b8869d4ac552a6027af57d48db1c6dd6a994179b65889157848a206",
+    "pixels": [
+      1203,
+      420
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-3（原 Table 9，物理第 22 页）。$`h=2`$ 的 ImageReward 76.55、记录的内存 22.4GB、每步 1.61 分钟。$`h=3`$ 为 76.62、32.6GB、5.65 分钟。性能边际收益和资源增长应一起看，表中的内存口径直接沿用原文。"
+  },
+  {
+    "file": "neon-fig2.png",
+    "paper": "neon",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      106,
+      72,
+      506,
+      189
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a9456f2962b306f99be4a0f99448df4b-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "5c1f03d4c5ccdd0b85fbbba3fafc43810fba4483ddbec5aa29f155a9a6096292",
+    "sha256": "e7e711c87a4422d723344cfbfae63151b19e8a7f8d4b26be84db092028e146e1",
+    "pixels": [
+      1200,
+      351
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-1（原 Fig. 2，物理第 4 页）。二维高斯玩具实验依两条由数据短训得到的方向扫描。横向看由合成退化反向累加，另一轴是真实数据增量的对照，颜色是对真实分布的距离而非图像 FID。"
+  },
+  {
+    "file": "neon-fig3.png",
+    "paper": "neon",
+    "figure": "fig3",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      105,
+      80,
+      507,
+      189
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a9456f2962b306f99be4a0f99448df4b-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "5c1f03d4c5ccdd0b85fbbba3fafc43810fba4483ddbec5aa29f155a9a6096292",
+    "sha256": "77ed5151e3e45e4b42f37122a8e6f3a3a9f7bedd103ae7bf9e46dd16a511cb66",
+    "pixels": [
+      1206,
+      327
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-2（原 Fig. 3，物理第 6 页）。横轴是短训看过的样本预算，颜色区分合成集合大小，每点 FID 已对外推系数搜索。EDM 在 CIFAR-10 为 1.78 到 1.38，FFHQ-64 为 2.39 到 1.12，后者约 18k 合成图与原训练预算的 0.85%。"
+  },
+  {
+    "file": "neon-fig4.png",
+    "paper": "neon",
+    "figure": "fig4",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      106,
+      75,
+      507,
+      172
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a9456f2962b306f99be4a0f99448df4b-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "5c1f03d4c5ccdd0b85fbbba3fafc43810fba4483ddbec5aa29f155a9a6096292",
+    "sha256": "bfac6acdfc5d3df5c4f5b33c97aed1c02d4f3249f99b75704103cf50dafeeead",
+    "pixels": [
+      1203,
+      291
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-3（原 Fig. 4，物理第 7 页）。EDM-VP 的 CIFAR-10 变化随外推强度展开。与原权重点比较，部分区域 FID 下降来自召回率改善，同时精确率下降，体现质量与覆盖的取舍。"
+  },
+  {
+    "file": "imb-fig2.png",
+    "paper": "imb",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      106,
+      79,
+      507,
+      205
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/75c411b0a06fa9e78f2a516b57b2ce62-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "fa26fe7830652e6a139fb30e11d40561f1044287d8fff519a592b0010b494b22",
+    "sha256": "acf5d8ef3fd787750d9ea28396e5632e4b49e9b4b0702a5304260d39cfd36c96",
+    "pixels": [
+      1203,
+      378
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-1（原 Fig. 2，物理第 4 页）。查看右图同一样本进入通用与合并支路的分叉，各类权重调节两条支路输出差。生成阶段的显式权重合并消除双前向。"
+  },
+  {
+    "file": "imb-table2.png",
+    "paper": "imb",
+    "figure": "table2",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      106,
+      86,
+      507,
+      313
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/75c411b0a06fa9e78f2a516b57b2ce62-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "fa26fe7830652e6a139fb30e11d40561f1044287d8fff519a592b0010b494b22",
+    "sha256": "5b84a2c62d7f5fb14cffd056ebda4468e5092a591527c0831b724139b5aec52a",
+    "pixels": [
+      1203,
+      681
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-2（原 Table 2，物理第 7 页）。IR=100 时 CIFAR-10 的 FID 7.727，DDPM 10.697、CBDM 8.233。CIFAR-100 对应 7.519、10.163、10.051。一起看 FID、KID、召回率和 IS，分清两个不平衡比。"
+  },
+  {
+    "file": "imb-fig4.png",
+    "paper": "imb",
+    "figure": "fig4",
+    "physical_pdf_page": 10,
+    "crop_points_from_top_left": [
+      106,
+      78,
+      507,
+      180
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/75c411b0a06fa9e78f2a516b57b2ce62-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "fa26fe7830652e6a139fb30e11d40561f1044287d8fff519a592b0010b494b22",
+    "sha256": "ed9e120f0593d32d1e899b305360600ade9c8cd59d7ecea1f6acd4c47bb4f45b",
+    "pixels": [
+      1203,
+      306
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-3（原 Fig. 4，物理第 10 页）。先读与不同训练基线组合的变化，再看训练超参数对结果的影响。比较应在同数据与指标下进行。"
+  },
+  {
+    "file": "blend-fig1.png",
+    "paper": "blend",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      106,
+      77,
+      507,
+      200
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/54093759b45e92c1f68ccfc655820464-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "6aacdfea92b4dff5db6a2a938757e666d13b26fcdf0456f80a27a50adcc19264",
+    "sha256": "43ee9e10d8f8ce770a024f7e7179607390d7d3b06378a35d5871443c4a9abd7b",
+    "pixels": [
+      1203,
+      369
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-1（原 Fig. 1，物理第 2 页）。先看左侧如何得到各奖励的微调模型，再看右侧在同一去噪状态上调整方向。各个模型的预测在每步合并。"
+  },
+  {
+    "file": "blend-table1.png",
+    "paper": "blend",
+    "figure": "table1",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      106,
+      545,
+      507,
+      655
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/54093759b45e92c1f68ccfc655820464-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "6aacdfea92b4dff5db6a2a938757e666d13b26fcdf0456f80a27a50adcc19264",
+    "sha256": "b23877fa2a73690296f0d401c32abec4e529993869c16150446f5a2452f0bef6",
+    "pixels": [
+      1203,
+      330
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-2（原 Table 1，物理第 8 页）。1,000 条留出提示，KL 权重 0.1。偏好权重 0.5 时，DB-MPA 两项原始得分 0.27／0.21、DB-MPA-LS 为 0.31／0.14、重训的 MORL 为 0.34／0.14。最后一行记录每图 11.11、5.64 和 5.46 秒。比较论文正文的相对提升时应先确认是否有减去基线水平，和直接加权的原始值口径不同。"
+  },
+  {
+    "file": "blend-fig5.png",
+    "paper": "blend",
+    "figure": "fig5",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      105,
+      515,
+      301,
+      666
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/54093759b45e92c1f68ccfc655820464-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "6aacdfea92b4dff5db6a2a938757e666d13b26fcdf0456f80a27a50adcc19264",
+    "sha256": "9bd6ad6879d80d3e3306588e1caf62a7121f15340988260d5feab14c4035cc94",
+    "pixels": [
+      588,
+      453
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-3（原 Fig. 5，物理第 9 页）。700 个 GenEval 留出提示上同时看图文匹配和审美，曲线右上侧较好。逐点比较 DB-MPA、轻量版、随机选一种偏好及树状／多候选基线，不把不同权重对应的点当成同一实验条件。"
+  },
+  {
+    "file": "lfpo-fig1.png",
+    "paper": "lfpo",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      67,
+      62,
+      528,
+      252
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1910.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "589ae96c0a89ee4ccd593f701511e23f04807b4c9c755e608a6f6c84b2ae6c6e",
+    "sha256": "f5808fbb317975f10fc06d33541b130e1d500fae6d69120192c3c38027def96e",
+    "pixels": [
+      1383,
+      570
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-1（原 Fig. 1，物理第 2 页）。按从左到右的顺序看分层采样、成功／失败的词元目标和分块更新，参考分支提供慢变化的预测。"
+  },
+  {
+    "file": "lfpo-table2.png",
+    "paper": "lfpo",
+    "figure": "table2",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      67,
+      260,
+      527,
+      429
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1910.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "589ae96c0a89ee4ccd593f701511e23f04807b4c9c755e608a6f6c84b2ae6c6e",
+    "sha256": "92d7ca8c2e09911f73cc84b5d4d373e2c6a11fa615c24901b8e3e6d950fa3ca9",
+    "pixels": [
+      1380,
+      507
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-2（原 Table 2，物理第 7 页）。LLaDA 8B、同解码协议。LFPO 在 GSM8K 为 79.6±0.3，AGRPO 为 78.3±1.3，六项平均 67.1±0.2 比 66.6±1.0。GPQA、WinoGrande 的 LFPO 点估计稍低。± 项为五个随机种子的标准差，附录对主要比较给出的 95% 置信区间跨零。"
+  },
+  {
+    "file": "lfpo-fig3.png",
+    "paper": "lfpo",
+    "figure": "fig3",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      67,
+      254,
+      527,
+      384
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1910.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "589ae96c0a89ee4ccd593f701511e23f04807b4c9c755e608a6f6c84b2ae6c6e",
+    "sha256": "2ffc525e6a18323dbfa1e05f02c16a39688b1099cd6924a6ceae941558ea20ea",
+    "pixels": [
+      1380,
+      390
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-3（原 Fig. 3，物理第 8 页）。横轴是同硬件的训练小时，虚线是 AGRPO 最终准确率。论文的 HumanEval 和 MATH 约 8 倍说的是到达这条虚线的时间。另在附录 GSM8K 的总训时口径中，AGRPO 152 小时、LFPO 约 42 小时，JustGRPO 的约 153 小时含外推。"
+  }
+]

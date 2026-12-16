@@ -28404,6 +28404,945 @@
       ]
     },
     {
+      "id": "arxiv:2502.00639",
+      "key": "rlr",
+      "type": "paper",
+      "title": "Half-order Fine-Tuning for Diffusion Model: A Recursive Likelihood Ratio Optimizer",
+      "authors": [
+        "Tao Ren",
+        "Zishi Zhang",
+        "Jinyang Jiang",
+        "Zehao Li",
+        "Shentao Qin",
+        "Yi Zheng",
+        "Guanghao Li",
+        "Qianyou Sun",
+        "Yan Li",
+        "Jiafeng Liang",
+        "Xinping Li",
+        "Yijie Peng"
+      ],
+      "title_aliases": [],
+      "published": "2025-02-02",
+      "original_date": "2025-02-02",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/53fe824f289060ce705ed7c01dae59d2-Abstract-Conference.html",
+      "arxiv_id": "2502.00639",
+      "doi": "10.48550/arXiv.2502.00639",
+      "canonical_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/53fe824f289060ce705ed7c01dae59d2-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/53fe824f289060ce705ed7c01dae59d2-Paper-Conference.pdf",
+        "https://iclr.cc/virtual/2026/oral/10011023",
+        "https://openreview.net/forum?id=AZ6lqcvHLX",
+        "https://arxiv.org/abs/2502.00639",
+        "https://arxiv.org/abs/2502.00639v1",
+        "https://doi.org/10.48550/arXiv.2502.00639",
+        "https://iclr.cc/virtual/2026/poster/10011022"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2502.00639v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2025-02-02",
+        "arxiv_v1_url": "https://arxiv.org/abs/2502.00639v1",
+        "snapshot": "assets/official-records/rlr-first.html",
+        "snapshot_sha256": "d4eaff12475d6827c6c11c611b0edf45f017e7e2012b4516c0f77b3573e22b65"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-16",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/53fe824f289060ce705ed7c01dae59d2-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/rlr-proceedings.html",
+          "snapshot_sha256": "2f546aeb4be4c5b23f8e4f98acee3257fe914a4de216650e2990c3ef05712bb1"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-16",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10011023",
+          "event_id": "10011023",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-oral-program.html",
+            "snapshot_sha256": "8eeebb23c7930343f583b23fa2f6d4873589c603da1eb52748c553102b792926"
+          },
+          "snapshot": "assets/official-records/rlr-event.html",
+          "snapshot_sha256": "af5593bc996945209d15494526adcda7a1210f2d3481efda8cf93b1e52d37c70",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10011022"
+        }
+      },
+      "citation_count": {
+        "value": 10,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4407123918",
+        "queried_at": "2026-12-16",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-15T07:48:57.085620",
+        "snapshot": "assets/citation-records/rlr-citation.json",
+        "snapshot_sha256": "c9ed171b7bf2c90b63a77a0ab13ba8f3ef6b218a7060a85c3faf59d56d05eae0"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/53fe824f289060ce705ed7c01dae59d2-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "304f9b8a27bcc2232bf612cfc5f2962e7beaf252481568f518408bbd3da25865",
+      "source_pdf_pages": 27,
+      "code_url": "https://github.com/RTkenny/RLR-Optimizer",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read recursive trainer, reward loss and public configuration entry point.",
+        "checked_on": "2026-12-16",
+        "record": "assets/code-reading.json",
+        "commit": "296485caaf41109df0c64e23c1c5846e7109985e"
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "file": "rlr-fig4.png",
+          "paper": "rlr",
+          "figure": "fig4",
+          "physical_pdf_page": 3,
+          "crop_points_from_top_left": [
+            106,
+            67,
+            507,
+            188
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/53fe824f289060ce705ed7c01dae59d2-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "304f9b8a27bcc2232bf612cfc5f2962e7beaf252481568f518408bbd3da25865",
+          "sha256": "122e3df171e09ac1d610c96553903c01ab7cbea1ec0aa3a8ab8fab31a149ee3b",
+          "pixels": [
+            1203,
+            363
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1-1（原 Fig. 4，正式 PDF 物理第 3 页）。从噪声到成图的同一链上找三种颜色，分别对应参数扰动、局部梯度、可微评分直传。整条生成路径仍需前向。"
+        },
+        {
+          "file": "rlr-table2.png",
+          "paper": "rlr",
+          "figure": "table2",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            106,
+            412,
+            507,
+            566
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/53fe824f289060ce705ed7c01dae59d2-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "304f9b8a27bcc2232bf612cfc5f2962e7beaf252481568f518408bbd3da25865",
+          "sha256": "facb9a76eeb3c36924e33b9fc4d95c59b2f4084b05f8c76bee4adbd2d19601ad",
+          "pixels": [
+            1203,
+            462
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1-2（原 Table 2，物理第 6 页）。分底座和训练目标读行。SD 1.4 右半组 RLR HPSv2 29.22、AlignProp 27.02、DDPO 22.79。VBench 加权分在另一张表，RLR 84.63、VADER 83.45，动态程度权重为 0.5，不直接拿来对比图像分。"
+        },
+        {
+          "file": "rlr-table9.png",
+          "paper": "rlr",
+          "figure": "table9",
+          "physical_pdf_page": 22,
+          "crop_points_from_top_left": [
+            106,
+            250,
+            507,
+            390
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/53fe824f289060ce705ed7c01dae59d2-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "304f9b8a27bcc2232bf612cfc5f2962e7beaf252481568f518408bbd3da25865",
+          "sha256": "278b6d766b8869d4ac552a6027af57d48db1c6dd6a994179b65889157848a206",
+          "pixels": [
+            1203,
+            420
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1-3（原 Table 9，物理第 22 页）。$`h=2`$ 的 ImageReward 76.55、记录的内存 22.4GB、每步 1.61 分钟。$`h=3`$ 为 76.62、32.6GB、5.65 分钟。性能边际收益和资源增长应一起看，表中的内存口径直接沿用原文。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-16",
+      "aliases": [
+        "arxiv:2502.00639",
+        "doi:10.48550/arxiv.2502.00639",
+        "id:arxiv:2502.00639",
+        "title:halforderfinetuningfordiffusionmodelarecursivelikelihoodratiooptimizer",
+        "url:https://arxiv.org/abs/2502.00639",
+        "url:https://doi.org/10.48550/arxiv.2502.00639",
+        "url:https://iclr.cc/virtual/2026/oral/10011023",
+        "url:https://iclr.cc/virtual/2026/poster/10011022",
+        "url:https://openreview.net/forum?id=AZ6lqcvHLX",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/53fe824f289060ce705ed7c01dae59d2-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/53fe824f289060ce705ed7c01dae59d2-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2510.03597",
+      "key": "neon",
+      "type": "paper",
+      "title": "Neon: Negative Extrapolation From Self-Training Improves Image Generation",
+      "authors": [
+        "sina alemohammad",
+        "Zhangyang Wang",
+        "Richard Baraniuk"
+      ],
+      "title_aliases": [],
+      "published": "2025-10-04",
+      "original_date": "2025-10-04",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a9456f2962b306f99be4a0f99448df4b-Abstract-Conference.html",
+      "arxiv_id": "2510.03597",
+      "doi": "10.48550/arXiv.2510.03597",
+      "canonical_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a9456f2962b306f99be4a0f99448df4b-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/a9456f2962b306f99be4a0f99448df4b-Paper-Conference.pdf",
+        "https://iclr.cc/virtual/2026/oral/10007747",
+        "https://openreview.net/forum?id=kpLRYtPGt3",
+        "https://arxiv.org/abs/2510.03597",
+        "https://arxiv.org/abs/2510.03597v1",
+        "https://doi.org/10.48550/arXiv.2510.03597",
+        "https://iclr.cc/virtual/2026/poster/10007746"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2510.03597v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2025-10-04",
+        "arxiv_v1_url": "https://arxiv.org/abs/2510.03597v1",
+        "snapshot": "assets/official-records/neon-first.html",
+        "snapshot_sha256": "0c4ee8f0c87e8d5b9d58b0c42093e594df011251e7d6f38af44e26b26cd2587d"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-16",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a9456f2962b306f99be4a0f99448df4b-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/neon-proceedings.html",
+          "snapshot_sha256": "9e884b4d9c1713caae9a7a0478c846bc7be8b52bdb13ef5d6f23062f7e9c927c"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-16",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10007747",
+          "event_id": "10007747",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-oral-program.html",
+            "snapshot_sha256": "8eeebb23c7930343f583b23fa2f6d4873589c603da1eb52748c553102b792926"
+          },
+          "snapshot": "assets/official-records/neon-event.html",
+          "snapshot_sha256": "a7abf26bf126a14bbf27416ceff61a7ef20f47f212ee5b7ce9c62c98587c2642",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10007746"
+        }
+      },
+      "citation_count": {
+        "value": 8,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4416372976",
+        "queried_at": "2026-12-16",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-13T07:27:06.082647",
+        "snapshot": "assets/citation-records/neon-citation.json",
+        "snapshot_sha256": "c93e466067be84e41c8d8dc0ec9c6cb810e207cfbd6fd9305149f05ee7f6eea8"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a9456f2962b306f99be4a0f99448df4b-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "5c1f03d4c5ccdd0b85fbbba3fafc43810fba4483ddbec5aa29f155a9a6096292",
+      "source_pdf_pages": 57,
+      "code_url": "https://github.com/VITA-Group/Neon",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read self-training and sampling instructions with EDM and xAR training entry points.",
+        "checked_on": "2026-12-16",
+        "record": "assets/code-reading.json",
+        "commit": "754f12ba7cf4f6a1e72827848e09cea9a0bd14ae"
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "file": "neon-fig2.png",
+          "paper": "neon",
+          "figure": "fig2",
+          "physical_pdf_page": 4,
+          "crop_points_from_top_left": [
+            106,
+            72,
+            506,
+            189
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a9456f2962b306f99be4a0f99448df4b-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "5c1f03d4c5ccdd0b85fbbba3fafc43810fba4483ddbec5aa29f155a9a6096292",
+          "sha256": "e7e711c87a4422d723344cfbfae63151b19e8a7f8d4b26be84db092028e146e1",
+          "pixels": [
+            1200,
+            351
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2-1（原 Fig. 2，物理第 4 页）。二维高斯玩具实验依两条由数据短训得到的方向扫描。横向看由合成退化反向累加，另一轴是真实数据增量的对照，颜色是对真实分布的距离而非图像 FID。"
+        },
+        {
+          "file": "neon-fig3.png",
+          "paper": "neon",
+          "figure": "fig3",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            105,
+            80,
+            507,
+            189
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a9456f2962b306f99be4a0f99448df4b-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "5c1f03d4c5ccdd0b85fbbba3fafc43810fba4483ddbec5aa29f155a9a6096292",
+          "sha256": "77ed5151e3e45e4b42f37122a8e6f3a3a9f7bedd103ae7bf9e46dd16a511cb66",
+          "pixels": [
+            1206,
+            327
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2-2（原 Fig. 3，物理第 6 页）。横轴是短训看过的样本预算，颜色区分合成集合大小，每点 FID 已对外推系数搜索。EDM 在 CIFAR-10 为 1.78 到 1.38，FFHQ-64 为 2.39 到 1.12，后者约 18k 合成图与原训练预算的 0.85%。"
+        },
+        {
+          "file": "neon-fig4.png",
+          "paper": "neon",
+          "figure": "fig4",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            106,
+            75,
+            507,
+            172
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a9456f2962b306f99be4a0f99448df4b-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "5c1f03d4c5ccdd0b85fbbba3fafc43810fba4483ddbec5aa29f155a9a6096292",
+          "sha256": "bfac6acdfc5d3df5c4f5b33c97aed1c02d4f3249f99b75704103cf50dafeeead",
+          "pixels": [
+            1203,
+            291
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2-3（原 Fig. 4，物理第 7 页）。EDM-VP 的 CIFAR-10 变化随外推强度展开。与原权重点比较，部分区域 FID 下降来自召回率改善，同时精确率下降，体现质量与覆盖的取舍。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-16",
+      "aliases": [
+        "arxiv:2510.03597",
+        "doi:10.48550/arxiv.2510.03597",
+        "id:arxiv:2510.03597",
+        "title:neonnegativeextrapolationfromselftrainingimprovesimagegeneration",
+        "url:https://arxiv.org/abs/2510.03597",
+        "url:https://doi.org/10.48550/arxiv.2510.03597",
+        "url:https://iclr.cc/virtual/2026/oral/10007747",
+        "url:https://iclr.cc/virtual/2026/poster/10007746",
+        "url:https://openreview.net/forum?id=kpLRYtPGt3",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/a9456f2962b306f99be4a0f99448df4b-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/a9456f2962b306f99be4a0f99448df4b-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "openreview:wSGle6ag5I",
+      "key": "imb",
+      "type": "paper",
+      "title": "Improving Diffusion Models for Class-imbalanced Training Data via Capacity Manipulation",
+      "authors": [
+        "Feng Hong",
+        "Jiangchao Yao",
+        "Yifei Shen",
+        "Dongsheng Li",
+        "Ya Zhang",
+        "Yanfeng Wang"
+      ],
+      "title_aliases": [],
+      "published": "2025-11-11",
+      "original_date": "2025-11-11",
+      "original_date_note": "ICLR public review/discussion opening date (conference timetable, not a verified per-paper timestamp). OpenReview record wSGle6ag5I. No earlier arXiv version found.",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/75c411b0a06fa9e78f2a516b57b2ce62-Abstract-Conference.html",
+      "arxiv_id": null,
+      "doi": null,
+      "canonical_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/75c411b0a06fa9e78f2a516b57b2ce62-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/75c411b0a06fa9e78f2a516b57b2ce62-Paper-Conference.pdf",
+        "https://iclr.cc/virtual/2026/oral/10006729",
+        "https://openreview.net/forum?id=wSGle6ag5I",
+        "https://iclr.cc/virtual/2026/poster/10006728"
+      ],
+      "publication_evidence_url": "https://iclr.cc/Conferences/2026/AuthorGuide",
+      "first_release_evidence": {
+        "date": "2025-11-11",
+        "source_url": "https://iclr.cc/Conferences/2026/AuthorGuide",
+        "basis": "ICLR public review/discussion opening date (conference timetable, not a verified per-paper timestamp). OpenReview record wSGle6ag5I. No earlier arXiv version found.",
+        "snapshot": "assets/official-records/iclr-author-guide.html",
+        "snapshot_sha256": "4bb2c8a2e80854106014d9d00f563aa1565b784013b9ba83cc88821d89cdf1cf"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-16",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/75c411b0a06fa9e78f2a516b57b2ce62-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/imb-proceedings.html",
+          "snapshot_sha256": "ae3712bac6e3d67ad8e2bfbb47fc062f5bdc17af938757937cd39f4acc72d52f"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-16",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10006729",
+          "event_id": "10006729",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-oral-program.html",
+            "snapshot_sha256": "8eeebb23c7930343f583b23fa2f6d4873589c603da1eb52748c553102b792926"
+          },
+          "snapshot": "assets/official-records/imb-event.html",
+          "snapshot_sha256": "ca731fe6b6751bc0b43484a2ac1af81f58e4d01462b9931fecd7327ef5e94e1a",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10006728"
+        }
+      },
+      "citation_count": {
+        "value": 7,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7236521266",
+        "queried_at": "2026-12-16",
+        "timezone": "Asia/Shanghai",
+        "match": "Official proceedings URL and normalized author list and title",
+        "record_updated_at": "2026-12-13T07:27:06.082647",
+        "snapshot": "assets/citation-records/imb-citation.json",
+        "snapshot_sha256": "738c380eadbb5ee0abdaf00edd82ff554ae790d75c57b3fc7dc0b72c9b79dfb2"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/75c411b0a06fa9e78f2a516b57b2ce62-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "fa26fe7830652e6a139fb30e11d40561f1044287d8fff519a592b0010b494b22",
+      "source_pdf_pages": 40,
+      "code_url": "https://github.com/Feng-Hong/ImbDiff-CM",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read capacity-mask training launchers and sampling code.",
+        "checked_on": "2026-12-16",
+        "record": "assets/code-reading.json",
+        "commit": "04262d7efc4130fda551fa1a1a22d8d5af636899"
+      },
+      "project_or_author_blog_url": "https://www.microsoft.com/en-us/research/publication/improving-diffusion-models-for-class-imbalanced-training-data-via-capacity-manipulation/",
+      "figures": [
+        {
+          "file": "imb-fig2.png",
+          "paper": "imb",
+          "figure": "fig2",
+          "physical_pdf_page": 4,
+          "crop_points_from_top_left": [
+            106,
+            79,
+            507,
+            205
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/75c411b0a06fa9e78f2a516b57b2ce62-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "fa26fe7830652e6a139fb30e11d40561f1044287d8fff519a592b0010b494b22",
+          "sha256": "acf5d8ef3fd787750d9ea28396e5632e4b49e9b4b0702a5304260d39cfd36c96",
+          "pixels": [
+            1203,
+            378
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 3-1（原 Fig. 2，物理第 4 页）。查看右图同一样本进入通用与合并支路的分叉，各类权重调节两条支路输出差。生成阶段的显式权重合并消除双前向。"
+        },
+        {
+          "file": "imb-table2.png",
+          "paper": "imb",
+          "figure": "table2",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            106,
+            86,
+            507,
+            313
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/75c411b0a06fa9e78f2a516b57b2ce62-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "fa26fe7830652e6a139fb30e11d40561f1044287d8fff519a592b0010b494b22",
+          "sha256": "5b84a2c62d7f5fb14cffd056ebda4468e5092a591527c0831b724139b5aec52a",
+          "pixels": [
+            1203,
+            681
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 3-2（原 Table 2，物理第 7 页）。IR=100 时 CIFAR-10 的 FID 7.727，DDPM 10.697、CBDM 8.233。CIFAR-100 对应 7.519、10.163、10.051。一起看 FID、KID、召回率和 IS，分清两个不平衡比。"
+        },
+        {
+          "file": "imb-fig4.png",
+          "paper": "imb",
+          "figure": "fig4",
+          "physical_pdf_page": 10,
+          "crop_points_from_top_left": [
+            106,
+            78,
+            507,
+            180
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/75c411b0a06fa9e78f2a516b57b2ce62-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "fa26fe7830652e6a139fb30e11d40561f1044287d8fff519a592b0010b494b22",
+          "sha256": "ed9e120f0593d32d1e899b305360600ade9c8cd59d7ecea1f6acd4c47bb4f45b",
+          "pixels": [
+            1203,
+            306
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 3-3（原 Fig. 4，物理第 10 页）。先读与不同训练基线组合的变化，再看训练超参数对结果的影响。比较应在同数据与指标下进行。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-16",
+      "aliases": [
+        "id:openreview:wsgle6ag5i",
+        "title:improvingdiffusionmodelsforclassimbalancedtrainingdataviacapacitymanipulation",
+        "url:https://iclr.cc/virtual/2026/oral/10006729",
+        "url:https://iclr.cc/virtual/2026/poster/10006728",
+        "url:https://openreview.net/forum?id=wSGle6ag5I",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/75c411b0a06fa9e78f2a516b57b2ce62-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/75c411b0a06fa9e78f2a516b57b2ce62-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2505.18547",
+      "key": "blend",
+      "type": "paper",
+      "title": "Diffusion Blend: Inference-Time Multi-Preference Alignment for Diffusion Models",
+      "authors": [
+        "Min Cheng",
+        "Fatemeh Doudi",
+        "Dileep Kalathil",
+        "Mohammad Ghavamzadeh",
+        "Panganamala Kumar"
+      ],
+      "title_aliases": [],
+      "published": "2025-05-24",
+      "original_date": "2025-05-24",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/54093759b45e92c1f68ccfc655820464-Abstract-Conference.html",
+      "arxiv_id": "2505.18547",
+      "doi": "10.48550/arXiv.2505.18547",
+      "canonical_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/54093759b45e92c1f68ccfc655820464-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/54093759b45e92c1f68ccfc655820464-Paper-Conference.pdf",
+        "https://iclr.cc/virtual/2026/poster/10009983",
+        "https://openreview.net/forum?id=M2DXbwO8le",
+        "https://arxiv.org/abs/2505.18547",
+        "https://arxiv.org/abs/2505.18547v1",
+        "https://doi.org/10.48550/arXiv.2505.18547"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2505.18547v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2025-05-24",
+        "arxiv_v1_url": "https://arxiv.org/abs/2505.18547v1",
+        "snapshot": "assets/official-records/blend-first.html",
+        "snapshot_sha256": "8f929135db7de3b514e59c8c93f3b55b02c00b07401dd2779c3b106421acf845"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-16",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/54093759b45e92c1f68ccfc655820464-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/blend-proceedings.html",
+          "snapshot_sha256": "d695e426b9b93c6ddcbc3f7d6a88b5eaf414b5856cd6891ae19633d410bd6f2c"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-16",
+          "label": "poster",
+          "url": "https://iclr.cc/virtual/2026/poster/10009983",
+          "event_id": "10009983",
+          "program_list": "https://iclr.cc/virtual/2026/events/poster",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-poster-program.html",
+            "snapshot_sha256": "d8babfd55423fd7a1c34d6a582863262d27dc0ad8e07e06262fdd1e124a042e8"
+          },
+          "snapshot": "assets/official-records/blend-event.html",
+          "snapshot_sha256": "5a4a1cb737102213cc8548845e28c04d98d75841ee27c5f550f6e74521ef251d"
+        }
+      },
+      "citation_count": {
+        "value": 14,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W6929495755",
+        "queried_at": "2026-12-16",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-13T07:27:06.082647",
+        "snapshot": "assets/citation-records/blend-citation.json",
+        "snapshot_sha256": "2a2ae0c3ab35a0a1c72e394e1d8f20baa398b1f989bf52a9345495fab063c5f9"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/54093759b45e92c1f68ccfc655820464-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "6aacdfea92b4dff5db6a2a938757e666d13b26fcdf0456f80a27a50adcc19264",
+      "source_pdf_pages": 31,
+      "code_url": "https://github.com/bluewoods127/DB-2025",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read the test-time blend, online policy fine-tuning and latent-score distillation entries.",
+        "checked_on": "2026-12-16",
+        "record": "assets/code-reading.json",
+        "commit": "fac2d3575f374486f4143c2e00f7bf0ee4e2b91c"
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "file": "blend-fig1.png",
+          "paper": "blend",
+          "figure": "fig1",
+          "physical_pdf_page": 2,
+          "crop_points_from_top_left": [
+            106,
+            77,
+            507,
+            200
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/54093759b45e92c1f68ccfc655820464-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "6aacdfea92b4dff5db6a2a938757e666d13b26fcdf0456f80a27a50adcc19264",
+          "sha256": "43ee9e10d8f8ce770a024f7e7179607390d7d3b06378a35d5871443c4a9abd7b",
+          "pixels": [
+            1203,
+            369
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 4-1（原 Fig. 1，物理第 2 页）。先看左侧如何得到各奖励的微调模型，再看右侧在同一去噪状态上调整方向。各个模型的预测在每步合并。"
+        },
+        {
+          "file": "blend-table1.png",
+          "paper": "blend",
+          "figure": "table1",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            106,
+            545,
+            507,
+            655
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/54093759b45e92c1f68ccfc655820464-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "6aacdfea92b4dff5db6a2a938757e666d13b26fcdf0456f80a27a50adcc19264",
+          "sha256": "b23877fa2a73690296f0d401c32abec4e529993869c16150446f5a2452f0bef6",
+          "pixels": [
+            1203,
+            330
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 4-2（原 Table 1，物理第 8 页）。1,000 条留出提示，KL 权重 0.1。偏好权重 0.5 时，DB-MPA 两项原始得分 0.27／0.21、DB-MPA-LS 为 0.31／0.14、重训的 MORL 为 0.34／0.14。最后一行记录每图 11.11、5.64 和 5.46 秒。比较论文正文的相对提升时应先确认是否有减去基线水平，和直接加权的原始值口径不同。"
+        },
+        {
+          "file": "blend-fig5.png",
+          "paper": "blend",
+          "figure": "fig5",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            105,
+            515,
+            301,
+            666
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/54093759b45e92c1f68ccfc655820464-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "6aacdfea92b4dff5db6a2a938757e666d13b26fcdf0456f80a27a50adcc19264",
+          "sha256": "9bd6ad6879d80d3e3306588e1caf62a7121f15340988260d5feab14c4035cc94",
+          "pixels": [
+            588,
+            453
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 4-3（原 Fig. 5，物理第 9 页）。700 个 GenEval 留出提示上同时看图文匹配和审美，曲线右上侧较好。逐点比较 DB-MPA、轻量版、随机选一种偏好及树状／多候选基线，不把不同权重对应的点当成同一实验条件。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-16",
+      "aliases": [
+        "arxiv:2505.18547",
+        "doi:10.48550/arxiv.2505.18547",
+        "id:arxiv:2505.18547",
+        "title:diffusionblendinferencetimemultipreferencealignmentfordiffusionmodels",
+        "url:https://arxiv.org/abs/2505.18547",
+        "url:https://doi.org/10.48550/arxiv.2505.18547",
+        "url:https://iclr.cc/virtual/2026/poster/10009983",
+        "url:https://openreview.net/forum?id=M2DXbwO8le",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/54093759b45e92c1f68ccfc655820464-Paper-Conference.pdf",
+        "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/54093759b45e92c1f68ccfc655820464-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "arxiv:2603.01563",
+      "key": "lfpo",
+      "type": "paper",
+      "title": "Efficient Token-Level Policy Optimization for Masked Diffusion Models via Velocity Alignment",
+      "authors": [
+        "Chenxing Wei",
+        "Jiazhen Kang",
+        "Hong Wang",
+        "Jianqing Zhang",
+        "Hao Jiang",
+        "Xuxiaolong",
+        "Ningyuan Sun",
+        "Ying He",
+        "Fei Yu",
+        "Yao Shu",
+        "Bo Jiang"
+      ],
+      "title_aliases": [
+        "LFPO: Likelihood-Free Policy Optimization for Masked Diffusion Models"
+      ],
+      "published": "2026-03-02",
+      "original_date": "2026-03-02",
+      "original_date_note": "Verified arXiv v1 date (UTC) and ACL Anthology version.",
+      "url": "https://aclanthology.org/2026.emnlp-main.1910/",
+      "arxiv_id": "2603.01563",
+      "doi": "10.18653/2026.emnlp-main.1910",
+      "canonical_urls": [
+        "https://aclanthology.org/2026.emnlp-main.1910/",
+        "https://aclanthology.org/2026.emnlp-main.1910.pdf",
+        "https://doi.org/10.18653/2026.emnlp-main.1910",
+        "https://arxiv.org/abs/2603.01563",
+        "https://arxiv.org/abs/2603.01563v1",
+        "https://doi.org/10.48550/arXiv.2603.01563"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2603.01563v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2026-03-02",
+        "arxiv_v1_url": "https://arxiv.org/abs/2603.01563v1",
+        "snapshot": "assets/official-records/lfpo-first.html",
+        "snapshot_sha256": "f9dc0b579ff031b200c306ebe8d150676f62c6e2bfc15ee2ff7b8b6f27283f96"
+      },
+      "venue": "EMNLP",
+      "acceptance_year": 2026,
+      "ccf_rank": "B",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-16",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 58
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://aclanthology.org/2026.emnlp-main.1910/",
+          "venue": "EMNLP",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/lfpo-event.html",
+          "snapshot_sha256": "2176b191c0e64c8165676bf5529d7a012d9a03b26ae35236376ebea6735ba381",
+          "bibtex": {
+            "snapshot": "assets/official-records/lfpo-official.bib",
+            "snapshot_sha256": "0576937841b9fc579485dfa8b758a028997abcb213e4616ad3fa20927fb9a66d"
+          }
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-16",
+          "label": "poster",
+          "url": "https://docs.google.com/spreadsheets/d/1aXGTy_7Xeh-OXIs3iJSbDpUsZ6YhbfA76b17kBZH0Yk/edit?gid=943432490#gid=943432490",
+          "row_id": "5957-MAIN",
+          "session": "Session 11: Poster Session G",
+          "board": "120",
+          "room": "Hall H",
+          "snapshot": "assets/official-records/emnlp-schedule.csv",
+          "snapshot_sha256": "968a4c637f2499ecaaff75f1cd2cab2911750bdd02aacf2eb3fc61cdc612f350"
+        }
+      },
+      "citation_count": {
+        "value": 4,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7133329671",
+        "queried_at": "2026-12-16",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-13T07:27:06.082647",
+        "snapshot": "assets/citation-records/lfpo-citation.json",
+        "snapshot_sha256": "3ef04afdb8b0048d1fc3ff5e129bf23225bc7d426f8eaade13a28965a0a44e8b"
+      },
+      "pdf_url": "https://aclanthology.org/2026.emnlp-main.1910.pdf",
+      "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+      "source_pdf_sha256": "589ae96c0a89ee4ccd593f701511e23f04807b4c9c755e608a6f6c84b2ae6c6e",
+      "source_pdf_pages": 21,
+      "code_url": null,
+      "code_availability": {
+        "status": "not_located",
+        "notes": "No official implementation found in the ACL release, arXiv record or exact-title/code search; reviewed the full algorithm and appendix. No third-party implementation treated as author code.",
+        "checked_on": "2026-12-16",
+        "record": "assets/code-reading.json",
+        "commit": null
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "file": "lfpo-fig1.png",
+          "paper": "lfpo",
+          "figure": "fig1",
+          "physical_pdf_page": 2,
+          "crop_points_from_top_left": [
+            67,
+            62,
+            528,
+            252
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.1910.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "589ae96c0a89ee4ccd593f701511e23f04807b4c9c755e608a6f6c84b2ae6c6e",
+          "sha256": "f5808fbb317975f10fc06d33541b130e1d500fae6d69120192c3c38027def96e",
+          "pixels": [
+            1383,
+            570
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 5-1（原 Fig. 1，物理第 2 页）。按从左到右的顺序看分层采样、成功／失败的词元目标和分块更新，参考分支提供慢变化的预测。"
+        },
+        {
+          "file": "lfpo-table2.png",
+          "paper": "lfpo",
+          "figure": "table2",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            67,
+            260,
+            527,
+            429
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.1910.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "589ae96c0a89ee4ccd593f701511e23f04807b4c9c755e608a6f6c84b2ae6c6e",
+          "sha256": "92d7ca8c2e09911f73cc84b5d4d373e2c6a11fa615c24901b8e3e6d950fa3ca9",
+          "pixels": [
+            1380,
+            507
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 5-2（原 Table 2，物理第 7 页）。LLaDA 8B、同解码协议。LFPO 在 GSM8K 为 79.6±0.3，AGRPO 为 78.3±1.3，六项平均 67.1±0.2 比 66.6±1.0。GPQA、WinoGrande 的 LFPO 点估计稍低。± 项为五个随机种子的标准差，附录对主要比较给出的 95% 置信区间跨零。"
+        },
+        {
+          "file": "lfpo-fig3.png",
+          "paper": "lfpo",
+          "figure": "fig3",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            67,
+            254,
+            527,
+            384
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.1910.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "589ae96c0a89ee4ccd593f701511e23f04807b4c9c755e608a6f6c84b2ae6c6e",
+          "sha256": "2ffc525e6a18323dbfa1e05f02c16a39688b1099cd6924a6ceae941558ea20ea",
+          "pixels": [
+            1380,
+            390
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 5-3（原 Fig. 3，物理第 8 页）。横轴是同硬件的训练小时，虚线是 AGRPO 最终准确率。论文的 HumanEval 和 MATH 约 8 倍说的是到达这条虚线的时间。另在附录 GSM8K 的总训时口径中，AGRPO 152 小时、LFPO 约 42 小时，JustGRPO 的约 153 小时含外推。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-16",
+      "aliases": [
+        "arxiv:2603.01563",
+        "doi:10.18653/2026.emnlp-main.1910",
+        "doi:10.48550/arxiv.2603.01563",
+        "id:arxiv:2603.01563",
+        "title:efficienttokenlevelpolicyoptimizationformaskeddiffusionmodelsviavelocityalignment",
+        "title:lfpolikelihoodfreepolicyoptimizationformaskeddiffusionmodels",
+        "url:https://aclanthology.org/2026.emnlp-main.1910",
+        "url:https://aclanthology.org/2026.emnlp-main.1910.pdf",
+        "url:https://arxiv.org/abs/2603.01563",
+        "url:https://doi.org/10.18653/2026.emnlp-main.1910",
+        "url:https://doi.org/10.48550/arxiv.2603.01563"
+      ]
+    },
+    {
       "id": "arxiv:2603.02556",
       "key": "vc",
       "type": "paper",
@@ -55760,6 +56699,56 @@
     "id:arxiv:2611.12411": "OPSD/2026-11-16",
     "title:physopsdcodeasprivilegeforphysicallyplausiblevideogeneration": "OPSD/2026-11-16",
     "url:https://arxiv.org/abs/2611.12411": "OPSD/2026-11-16",
+    "arxiv:2502.00639": "CCF_Papers/2026-12-16",
+    "doi:10.48550/arxiv.2502.00639": "CCF_Papers/2026-12-16",
+    "id:arxiv:2502.00639": "CCF_Papers/2026-12-16",
+    "title:halforderfinetuningfordiffusionmodelarecursivelikelihoodratiooptimizer": "CCF_Papers/2026-12-16",
+    "url:https://arxiv.org/abs/2502.00639": "CCF_Papers/2026-12-16",
+    "url:https://doi.org/10.48550/arxiv.2502.00639": "CCF_Papers/2026-12-16",
+    "url:https://iclr.cc/virtual/2026/oral/10011023": "CCF_Papers/2026-12-16",
+    "url:https://iclr.cc/virtual/2026/poster/10011022": "CCF_Papers/2026-12-16",
+    "url:https://openreview.net/forum?id=AZ6lqcvHLX": "CCF_Papers/2026-12-16",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/53fe824f289060ce705ed7c01dae59d2-Paper-Conference.pdf": "CCF_Papers/2026-12-16",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/53fe824f289060ce705ed7c01dae59d2-Abstract-Conference.html": "CCF_Papers/2026-12-16",
+    "arxiv:2510.03597": "CCF_Papers/2026-12-16",
+    "doi:10.48550/arxiv.2510.03597": "CCF_Papers/2026-12-16",
+    "id:arxiv:2510.03597": "CCF_Papers/2026-12-16",
+    "title:neonnegativeextrapolationfromselftrainingimprovesimagegeneration": "CCF_Papers/2026-12-16",
+    "url:https://arxiv.org/abs/2510.03597": "CCF_Papers/2026-12-16",
+    "url:https://doi.org/10.48550/arxiv.2510.03597": "CCF_Papers/2026-12-16",
+    "url:https://iclr.cc/virtual/2026/oral/10007747": "CCF_Papers/2026-12-16",
+    "url:https://iclr.cc/virtual/2026/poster/10007746": "CCF_Papers/2026-12-16",
+    "url:https://openreview.net/forum?id=kpLRYtPGt3": "CCF_Papers/2026-12-16",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/a9456f2962b306f99be4a0f99448df4b-Paper-Conference.pdf": "CCF_Papers/2026-12-16",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/a9456f2962b306f99be4a0f99448df4b-Abstract-Conference.html": "CCF_Papers/2026-12-16",
+    "id:openreview:wsgle6ag5i": "CCF_Papers/2026-12-16",
+    "title:improvingdiffusionmodelsforclassimbalancedtrainingdataviacapacitymanipulation": "CCF_Papers/2026-12-16",
+    "url:https://iclr.cc/virtual/2026/oral/10006729": "CCF_Papers/2026-12-16",
+    "url:https://iclr.cc/virtual/2026/poster/10006728": "CCF_Papers/2026-12-16",
+    "url:https://openreview.net/forum?id=wSGle6ag5I": "CCF_Papers/2026-12-16",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/75c411b0a06fa9e78f2a516b57b2ce62-Paper-Conference.pdf": "CCF_Papers/2026-12-16",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/75c411b0a06fa9e78f2a516b57b2ce62-Abstract-Conference.html": "CCF_Papers/2026-12-16",
+    "arxiv:2505.18547": "CCF_Papers/2026-12-16",
+    "doi:10.48550/arxiv.2505.18547": "CCF_Papers/2026-12-16",
+    "id:arxiv:2505.18547": "CCF_Papers/2026-12-16",
+    "title:diffusionblendinferencetimemultipreferencealignmentfordiffusionmodels": "CCF_Papers/2026-12-16",
+    "url:https://arxiv.org/abs/2505.18547": "CCF_Papers/2026-12-16",
+    "url:https://doi.org/10.48550/arxiv.2505.18547": "CCF_Papers/2026-12-16",
+    "url:https://iclr.cc/virtual/2026/poster/10009983": "CCF_Papers/2026-12-16",
+    "url:https://openreview.net/forum?id=M2DXbwO8le": "CCF_Papers/2026-12-16",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/file/54093759b45e92c1f68ccfc655820464-Paper-Conference.pdf": "CCF_Papers/2026-12-16",
+    "url:https://proceedings.iclr.cc/paper_files/paper/2026/hash/54093759b45e92c1f68ccfc655820464-Abstract-Conference.html": "CCF_Papers/2026-12-16",
+    "arxiv:2603.01563": "CCF_Papers/2026-12-16",
+    "doi:10.18653/2026.emnlp-main.1910": "CCF_Papers/2026-12-16",
+    "doi:10.48550/arxiv.2603.01563": "CCF_Papers/2026-12-16",
+    "id:arxiv:2603.01563": "CCF_Papers/2026-12-16",
+    "title:efficienttokenlevelpolicyoptimizationformaskeddiffusionmodelsviavelocityalignment": "CCF_Papers/2026-12-16",
+    "title:lfpolikelihoodfreepolicyoptimizationformaskeddiffusionmodels": "CCF_Papers/2026-12-16",
+    "url:https://aclanthology.org/2026.emnlp-main.1910": "CCF_Papers/2026-12-16",
+    "url:https://aclanthology.org/2026.emnlp-main.1910.pdf": "CCF_Papers/2026-12-16",
+    "url:https://arxiv.org/abs/2603.01563": "CCF_Papers/2026-12-16",
+    "url:https://doi.org/10.18653/2026.emnlp-main.1910": "CCF_Papers/2026-12-16",
+    "url:https://doi.org/10.48550/arxiv.2603.01563": "CCF_Papers/2026-12-16",
     "arxiv:2603.02556": "CCF_Papers/2026-12-15",
     "doi:10.48550/arxiv.2603.02556": "CCF_Papers/2026-12-15",
     "id:arxiv:2603.02556": "CCF_Papers/2026-12-15",

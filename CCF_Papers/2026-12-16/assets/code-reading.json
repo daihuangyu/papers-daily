@@ -1,0 +1,116 @@
+{
+  "rlr": {
+    "repository": "https://github.com/RTkenny/RLR-Optimizer",
+    "commit": "296485caaf41109df0c64e23c1c5846e7109985e",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "ad67c838dbc5e81e79b8946ce79d4984af4675707c5378711d924e65648fc4f3",
+        "source_url": "https://raw.githubusercontent.com/RTkenny/RLR-Optimizer/296485caaf41109df0c64e23c1c5846e7109985e/README.md"
+      },
+      {
+        "path": "rlr_trainer_v_b.py",
+        "sha256": "b40e75bcc60d7f3700cbe7e1c4a40963b529f5560a4eff7276b6b8ec1e46b075",
+        "source_url": "https://raw.githubusercontent.com/RTkenny/RLR-Optimizer/296485caaf41109df0c64e23c1c5846e7109985e/rlr_trainer_v_b.py"
+      },
+      {
+        "path": "loss_fn.py",
+        "sha256": "404dd646e260845a8da07d79ccba26ad7c84dc11273209d84e273e4a4a5c9199",
+        "source_url": "https://raw.githubusercontent.com/RTkenny/RLR-Optimizer/296485caaf41109df0c64e23c1c5846e7109985e/loss_fn.py"
+      }
+    ],
+    "notes": "Read recursive trainer, reward loss and public configuration entry point.",
+    "experiments_executed": false
+  },
+  "neon": {
+    "repository": "https://github.com/VITA-Group/Neon",
+    "commit": "754f12ba7cf4f6a1e72827848e09cea9a0bd14ae",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "f5d252e5e0a89800e9e2586300092810f1f063bb36272ade1a0d510cf6794cfa",
+        "source_url": "https://raw.githubusercontent.com/VITA-Group/Neon/754f12ba7cf4f6a1e72827848e09cea9a0bd14ae/README.md"
+      },
+      {
+        "path": "edm/training/training_loop.py",
+        "sha256": "5d1bb921507877fdc78e59108e4b581813763eedc91d1aa5305d19862c53f1c8",
+        "source_url": "https://raw.githubusercontent.com/VITA-Group/Neon/754f12ba7cf4f6a1e72827848e09cea9a0bd14ae/edm/training/training_loop.py"
+      },
+      {
+        "path": "xAR/train_new.py",
+        "sha256": "46f0397870e048ab7b87d3b5c1a4425d8c2f84710ddcd92412610bf4c2913a39",
+        "source_url": "https://raw.githubusercontent.com/VITA-Group/Neon/754f12ba7cf4f6a1e72827848e09cea9a0bd14ae/xAR/train_new.py"
+      }
+    ],
+    "notes": "Read self-training and sampling instructions with EDM and xAR training entry points.",
+    "experiments_executed": false
+  },
+  "imb": {
+    "repository": "https://github.com/Feng-Hong/ImbDiff-CM",
+    "commit": "04262d7efc4130fda551fa1a1a22d8d5af636899",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "06d7e56fda6cf3ed00032a441b56468b1671a41675a59edd789c74d927478cfa",
+        "source_url": "https://raw.githubusercontent.com/Feng-Hong/ImbDiff-CM/04262d7efc4130fda551fa1a1a22d8d5af636899/README.md"
+      },
+      {
+        "path": "tools/train.py",
+        "sha256": "244845d264b2a71d54a4d7b9aef6d147083b6fb3f63221c03e8d9c22e1ddd270",
+        "source_url": "https://raw.githubusercontent.com/Feng-Hong/ImbDiff-CM/04262d7efc4130fda551fa1a1a22d8d5af636899/tools/train.py"
+      },
+      {
+        "path": "scripts/train_cm.sh",
+        "sha256": "58a184cc9bc3fc78317b2df81ada6b9126c801509b2b89c7ce7ff826df2366c3",
+        "source_url": "https://raw.githubusercontent.com/Feng-Hong/ImbDiff-CM/04262d7efc4130fda551fa1a1a22d8d5af636899/scripts/train_cm.sh"
+      },
+      {
+        "path": "tools/sample_images.py",
+        "sha256": "2b85e1bdcac1068b2d2acee006178104f49a3b4976f3f6097e3effaddf5b130f",
+        "source_url": "https://raw.githubusercontent.com/Feng-Hong/ImbDiff-CM/04262d7efc4130fda551fa1a1a22d8d5af636899/tools/sample_images.py"
+      }
+    ],
+    "notes": "Read capacity-mask training launchers and sampling code.",
+    "experiments_executed": false
+  },
+  "blend": {
+    "repository": "https://github.com/bluewoods127/DB-2025",
+    "commit": "fac2d3575f374486f4143c2e00f7bf0ee4e2b91c",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "3d7774990fc7167a152c5b1b89b5bd5392725f1581881c23f24fc58726366719",
+        "source_url": "https://raw.githubusercontent.com/bluewoods127/DB-2025/fac2d3575f374486f4143c2e00f7bf0ee4e2b91c/README.md"
+      },
+      {
+        "path": "run_DB.py",
+        "sha256": "454d21f669a26df5b0d7346d87a8888f3f494cd16d5512c06037944171f2b112",
+        "source_url": "https://raw.githubusercontent.com/bluewoods127/DB-2025/fac2d3575f374486f4143c2e00f7bf0ee4e2b91c/run_DB.py"
+      },
+      {
+        "path": "pipeline_stable_diffusion_multiobj.py",
+        "sha256": "644ef352783fad233dac11e81f0f5c809f6789561bd07f70291d0a16cbdbd001",
+        "source_url": "https://raw.githubusercontent.com/bluewoods127/DB-2025/fac2d3575f374486f4143c2e00f7bf0ee4e2b91c/pipeline_stable_diffusion_multiobj.py"
+      },
+      {
+        "path": "train_online_pg.py",
+        "sha256": "a238873a8c9c05be873f3cba4c053bc1c964b11d40cd9e54852201d5f5df0d12",
+        "source_url": "https://raw.githubusercontent.com/bluewoods127/DB-2025/fac2d3575f374486f4143c2e00f7bf0ee4e2b91c/train_online_pg.py"
+      },
+      {
+        "path": "test_DB_LS.py",
+        "sha256": "b9a0de88301d436949050c182d27ca771c19e093b338229541ef13d8f5ce9472",
+        "source_url": "https://raw.githubusercontent.com/bluewoods127/DB-2025/fac2d3575f374486f4143c2e00f7bf0ee4e2b91c/test_DB_LS.py"
+      }
+    ],
+    "notes": "Read the test-time blend, online policy fine-tuning and latent-score distillation entries.",
+    "experiments_executed": false
+  },
+  "lfpo": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "No official implementation found in the ACL release, arXiv record or exact-title/code search; reviewed the full algorithm and appendix. No third-party implementation treated as author code.",
+    "experiments_executed": false
+  }
+}
