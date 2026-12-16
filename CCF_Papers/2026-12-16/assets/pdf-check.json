@@ -1,7 +1,7 @@
 {
   "pages": 11,
   "original_images": 15,
-  "markdown_characters": 15252,
+  "markdown_characters": 15258,
   "text_lines_checked": 114,
   "missing_lines": [],
   "coverage_method": "All non-math lines matched to extracted PDF text. TeX source and render hashes verified. Each inline formula drawing and original crop matched by decoded pixels. Display math SVG path hashes checked. Page review recorded separately.",
@@ -21,8 +21,8 @@
   "out_of_page_characters": [],
   "out_of_bounds_images": [],
   "out_of_bounds_vector_curves": [],
-  "markdown_sha256": "cf2b824bec5806a786941397a8fab3bf15d815ea3b95a1911c6fb82b3610faf4",
-  "pdf_sha256": "27f22105c40f53a3bf72add06dfb83f736fbd3a86b06364d4b69815a85c5d9fe",
+  "markdown_sha256": "2e968b2b8e34e918520bb45d310ad58085b0aa9caf4a843479592f6680c8dbb2",
+  "pdf_sha256": "557d7bb6db0feafa6db85d63516cf170a9ffab9be3e98cd009aadbac0292f457",
   "math": {
     "occurrences": 100,
     "display": 6,
@@ -188,7 +188,7 @@
         "source_and_render_hash_checked": true
       },
       {
-        "tex": "\\alpha>0",
+        "tex": "\\alpha\\gt 0",
         "display": false,
         "occurrences": 1,
         "source_and_render_hash_checked": true
@@ -284,7 +284,7 @@
         "source_and_render_hash_checked": true
       },
       {
-        "tex": "\\lambda>1",
+        "tex": "\\lambda\\gt 1",
         "display": false,
         "occurrences": 1,
         "source_and_render_hash_checked": true
