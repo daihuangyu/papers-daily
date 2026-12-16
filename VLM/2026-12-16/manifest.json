@@ -1,0 +1,480 @@
+{
+  "date": "2026-12-16",
+  "direction": "VLM",
+  "topic": "离线视觉蒸馏、图块反事实、探针奖励、多视频取证与等长奖励审计",
+  "window_start": "2026-11-16",
+  "window_end": "2026-12-16",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "sources": [
+    {
+      "id": "arxiv:2612.21623",
+      "type": "paper",
+      "arxiv_id": "2612.21623",
+      "doi": "10.48550/arXiv.2612.21623",
+      "title": "One Rollout Is Enough: Offline On-Policy Distillation for Vision-Language Models",
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21623",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.21623",
+        "https://doi.org/10.48550/arXiv.2612.21623"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.21623",
+      "pdf_url": "https://arxiv.org/pdf/2612.21623v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/Pureeeee/R3-OPD",
+      "project_url": null,
+      "code_verification": "Author GitHub tree 4ecaed14662d41a357fef60e83f9f9d994e38d30 includes core/reread.py, core/objective.py, rollout/scoring/train and validation scripts. Training and weights were not reproduced.",
+      "pdf_sha256": "a927aba81ecf4874821e8a0a98d7fdbbb903ea499a98f5a9310b2a7f321b7ad5",
+      "figures": [
+        {
+          "file": "assets/r3-method.png",
+          "paper_figure": "Figure 3",
+          "page": 3,
+          "crop_normalized": [
+            0.09,
+            0.0875,
+            0.91,
+            0.46375
+          ],
+          "size": [
+            1521,
+            903
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.21623v1",
+          "png_sha256": "6b8401517b117e4c2f12281f00e94d2a1ac0a5f28e6caac756ba019ce434254d"
+        },
+        {
+          "file": "assets/r3-main.png",
+          "paper_figure": "Tables 1–2",
+          "page": 6,
+          "crop_normalized": [
+            [
+              0.08666666666666667,
+              0.1225,
+              0.9133333333333333,
+              0.2725
+            ],
+            [
+              0.08666666666666667,
+              0.315,
+              0.9133333333333333,
+              0.45375
+            ]
+          ],
+          "size": [
+            1533,
+            715
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.21623v1",
+          "png_sha256": "488b75ae9e2b8b63ad50352eeb8c942f6fa1cb82d64c6dd7a0545bfe3a9a1b2f"
+        },
+        {
+          "file": "assets/r3-cost.png",
+          "paper_figure": "Figure 4",
+          "page": 7,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.29,
+            0.48,
+            0.4675
+          ],
+          "size": [
+            735,
+            426
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.21623v1",
+          "png_sha256": "24bd11f0552e138176c61435173e12469b6b5aa216111661487653fbc15b7291"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.19506",
+      "type": "paper",
+      "arxiv_id": "2612.19506",
+      "doi": "10.48550/arXiv.2612.19506",
+      "title": "Patch-Shuffle Counterfactual Distillation for Visual Reasoning",
+      "published": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.19506",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.19506",
+        "https://doi.org/10.48550/arXiv.2612.19506"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.19506",
+      "pdf_url": "https://arxiv.org/pdf/2612.19506v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": "https://itsqyh.github.io/pscd/",
+      "code_verification": "Author project accessed, code marked coming soon. Fixed paper v1 and supplements read; checkpoint not verified.",
+      "pdf_sha256": "8276d7cc7fd9aedc9af375622de5b57edb9432e51daf57c6e03a471c73668878",
+      "figures": [
+        {
+          "file": "assets/pscd-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.08625,
+            0.9066666666666666,
+            0.31125
+          ],
+          "size": [
+            1509,
+            540
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19506v1",
+          "png_sha256": "a0ca4f59c0a36dc5e6e74feeb67525715fef999db1285b0f9fcededf8180f159"
+        },
+        {
+          "file": "assets/pscd-main.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.15625,
+            0.91,
+            0.49625
+          ],
+          "size": [
+            1527,
+            816
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19506v1",
+          "png_sha256": "fa1cbb3d75def69c234d11f9813e84da8877eb07ffbf6391157931fb8bd0c080"
+        },
+        {
+          "file": "assets/pscd-ablation.png",
+          "paper_figure": "Figures 4 and 5",
+          "page": 7,
+          "crop_normalized": [
+            [
+              0.1,
+              0.085,
+              0.48333333333333334,
+              0.2325
+            ],
+            [
+              0.10666666666666667,
+              0.55125,
+              0.48,
+              0.68625
+            ]
+          ],
+          "size": [
+            711,
+            700
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19506v1",
+          "png_sha256": "17328ee5add91ec698c9a321304710bd42a63b1f81cf8e78279af5eed18a98d5"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.20130",
+      "type": "paper",
+      "arxiv_id": "2612.20130",
+      "doi": "10.48550/arXiv.2612.20130",
+      "title": "Probe-Guided Reinforcement Learning for Vision-Language Models",
+      "published": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.20130",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.20130",
+        "https://doi.org/10.48550/arXiv.2612.20130"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.20130",
+      "pdf_url": "https://arxiv.org/pdf/2612.20130v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/vishnusathwikreddy/SPIRO",
+      "project_url": "https://vishnusathwikreddy.github.io/SPIRO/",
+      "code_verification": "Author repository tree 64f444275f5cfa9953f700f6abb8c0701f9b15e0 includes model configs, split files and captioning code. Author paper links a Hugging Face collection. Training was not reproduced.",
+      "pdf_sha256": "fd0a5669775d1a283c7f39c9b1d203a585856d0d86efc9bc2ed4d0230a8d4ad4",
+      "figures": [
+        {
+          "file": "assets/spiro-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.10333333333333333,
+            0.085,
+            0.89,
+            0.34625
+          ],
+          "size": [
+            1459,
+            627
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.20130v1",
+          "png_sha256": "2f723d680100e4a160ee5e0964123ee564eeca682391f4e5286baf0a39edec00"
+        },
+        {
+          "file": "assets/spiro-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.11666666666666667,
+            0.2075,
+            0.8833333333333333,
+            0.64
+          ],
+          "size": [
+            1423,
+            1038
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.20130v1",
+          "png_sha256": "81be7ee74c56c385c60ecb74ef61cc77a431d59ef79cb6cab0afa98ebb33449f"
+        },
+        {
+          "file": "assets/spiro-transfer.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.26,
+            0.665,
+            0.74,
+            0.88
+          ],
+          "size": [
+            891,
+            516
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.20130v1",
+          "png_sha256": "e7e587313088855d3847adf6c66301af79de855f5b781235797272108e9eb81b"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.20142",
+      "type": "paper",
+      "arxiv_id": "2612.20142",
+      "doi": "10.48550/arXiv.2612.20142",
+      "title": "Look Before You Answer: Active Evidence Seeking for Multi-Video, Multi-Stream Reasoning",
+      "published": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.20142",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.20142",
+        "https://doi.org/10.48550/arXiv.2612.20142"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.20142",
+      "pdf_url": "https://arxiv.org/pdf/2612.20142v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1 and supplements read; exact-title and method-name searches did not verify a dedicated repo, benchmark release or trained checkpoint.",
+      "pdf_sha256": "f42768ff4e63a35917ec6e9647d1e153ffdc47f3438ef9212d99358fd6b0e1ec",
+      "figures": [
+        {
+          "file": "assets/seek-method.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.0875,
+            0.9066666666666666,
+            0.3675
+          ],
+          "size": [
+            1509,
+            672
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.20142v1",
+          "png_sha256": "690efd463979307a6ebaea54900795fd04d9c9cb0423d7fcf9012412a639f7fb"
+        },
+        {
+          "file": "assets/seek-main.png",
+          "paper_figure": "Tables 1–2",
+          "page": 7,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.0875,
+            0.9133333333333333,
+            0.33125
+          ],
+          "size": [
+            1521,
+            585
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.20142v1",
+          "png_sha256": "36b8f991f982d748afa5ab6af7a4276f946a969cc2c7116a38fe3985782b4ae5"
+        },
+        {
+          "file": "assets/seek-ablation.png",
+          "paper_figure": "Table 5",
+          "page": 8,
+          "crop_normalized": [
+            0.09,
+            0.32875,
+            0.49333333333333335,
+            0.505
+          ],
+          "size": [
+            748,
+            423
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.20142v1",
+          "png_sha256": "daaecb72c4aeab3869365a75a195e6ca254a1456579ac037df2ffce1e53f3ca4"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.19131",
+      "type": "paper",
+      "arxiv_id": "2612.19131",
+      "doi": "10.48550/arXiv.2612.19131",
+      "title": "Watching More or Saying Less? Auditing a Counterfactual Reward for Video-Language RL",
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.19131",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.19131",
+        "https://doi.org/10.48550/arXiv.2612.19131"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.19131",
+      "pdf_url": "https://arxiv.org/pdf/2612.19131v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1 and Appendix A checked. Paper says code, evaluation outputs and scripts will be released; no downloadable official artifact independently verified.",
+      "pdf_sha256": "3aa50b4f21e8ad0ea444dfc7b38a0313e73c21444174437c2b3219bf1a4cd15d",
+      "figures": [
+        {
+          "file": "assets/audit-main.png",
+          "paper_figure": "Table 1",
+          "page": 3,
+          "crop_normalized": [
+            0.23,
+            0.14625,
+            0.78,
+            0.31875
+          ],
+          "size": [
+            1020,
+            414
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19131v1",
+          "png_sha256": "de21a6bc46af1aec10b7b6a3f4160a87b40a8903e9b0f17167d422a84c61bc87"
+        },
+        {
+          "file": "assets/audit-matched.png",
+          "paper_figure": "Figure 1 and Table 2",
+          "page": 4,
+          "crop_normalized": [
+            [
+              0.14666666666666667,
+              0.10875,
+              0.8833333333333333,
+              0.2775
+            ],
+            [
+              0.17666666666666667,
+              0.4125,
+              0.83,
+              0.63
+            ]
+          ],
+          "size": [
+            1367,
+            949
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19131v1",
+          "png_sha256": "53b3f19891b23b0da803a92335b46cd4f68890befd5353a3a298f77954817bc0"
+        },
+        {
+          "file": "assets/audit-transfer.png",
+          "paper_figure": "Table 3",
+          "page": 5,
+          "crop_normalized": [
+            0.25,
+            0.14875,
+            0.7633333333333333,
+            0.23875
+          ],
+          "size": [
+            952,
+            216
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19131v1",
+          "png_sha256": "4269f94051c8e5cb29b6392a0b7ca3c04a04318d37564b83ddd93bba863502ff"
+        }
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://arxiv.org/abs/2306.13649",
+    "https://docs.pytorch.org/tutorials/beginner/knowledge_distillation_tutorial.html",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_rel.html",
+    "https://github.com/Pureeeee/R3-OPD",
+    "https://github.com/QwenLM/Qwen3-VL",
+    "https://github.com/vishnusathwikreddy/SPIRO",
+    "https://huggingface.co/collections/sathwikreddy0400/spiro-6b1719fd1aeab07e4ac87126",
+    "https://huggingface.co/docs/trl/grpo_trainer",
+    "https://huggingface.co/docs/trl/sft_trainer",
+    "https://itsqyh.github.io/pscd/",
+    "https://scikit-learn.org/stable/modules/calibration.html",
+    "https://vishnusathwikreddy.github.io/SPIRO/"
+  ],
+  "execution_environment": {
+    "actual": "local macOS fallback, existing authorized SSH",
+    "cloud_schedule": "Cloud task peek confirms paused (disabled), inherited environment, no resolved environments and no previous run",
+    "cloud_migration_thread_access": "Read migration thread 6afaf053-3b64-83ec-9e22-28f2cc04d0a2 and remote AUTOMATION.md. Dedicated automation peek confirms the task remains disabled and no repo-bound execution has been verified.",
+    "cloud_same_day_report_verified": false,
+    "credentials_copied": false
+  },
+  "search_log": [
+    {
+      "date": "2026-12-16",
+      "official_lists": [
+        "https://arxiv.org/list/cs.CV/recent",
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "unique_feed_ids_before_screening": 3783,
+      "queries": [
+        "one-rollout offline vision on-policy distillation",
+        "patch shuffle structured visual counterfactual distillation",
+        "span-level probes and GRPO",
+        "active multi-stream video evidence rewards",
+        "matched-length and seed-controlled reward audit",
+        "exact title and author artifact checks"
+      ],
+      "verification": "Checked fixed v1 and arXiv first-publication metadata. 88 prior manifests and 440 indexed sources checked by canonical IDs, URLs, DOIs and normalized title. The closest title match, SPIRO vs. Goal-Guided RL (2611.25742), was manually checked as a distinct work."
+    },
+    {
+      "candidate": "arxiv:2612.21852 ATOM",
+      "decision": "Training-free inference-time planning. Today selected explicit post-training."
+    },
+    {
+      "candidate": "arxiv:2612.22527 Marketplace Relevance",
+      "decision": "A separate trained retrieval student, today prioritized tool-agent VLM RL and small-model post-training."
+    },
+    {
+      "candidate": "arxiv:2612.19218 Synthetic Physics",
+      "decision": "Strong training study, uses 30B. Today prioritized 2B–9B and direct control of reward confounding."
+    },
+    {
+      "candidate": "arxiv:2612.19176 KRIOS",
+      "decision": "Eligible specialist medical OPSD, reserved after selecting two visual OPD methods and a more diverse reward comparison."
+    }
+  ],
+  "checks": {
+    "original_figure_crops": 15,
+    "primary_pdfs_downloaded": 5,
+    "primary_pdf_physical_pages": 96,
+    "trained_models": false,
+    "dedup": "All directions; generated index validator checks existing and new report manifests.",
+    "pdf": "See assets/QA.md for text, math, original crop hashes, visual rendition and PDF links.",
+    "evidence_caveats": [
+      "R3-OPD reuses prefixes from only the initial student.",
+      "PSCD needs annotated evidence crops and the shuffle can damage object continuity.",
+      "SPIRO uses one-off judge labels and remains sensitive to claim type.",
+      "Evi-Seeker recall credits retrieved frames while one-pass baselines cite frames.",
+      "Reward-audit seed tests have low power and are distinct from game-level resampling."
+    ]
+  }
+}

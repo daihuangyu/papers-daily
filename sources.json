@@ -2,6 +2,445 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.21623",
+      "type": "paper",
+      "arxiv_id": "2612.21623",
+      "doi": "10.48550/arXiv.2612.21623",
+      "title": "One Rollout Is Enough: Offline On-Policy Distillation for Vision-Language Models",
+      "published": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21623",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.21623",
+        "https://doi.org/10.48550/arXiv.2612.21623"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.21623",
+      "pdf_url": "https://arxiv.org/pdf/2612.21623v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/Pureeeee/R3-OPD",
+      "project_url": null,
+      "code_verification": "Author GitHub tree 4ecaed14662d41a357fef60e83f9f9d994e38d30 includes core/reread.py, core/objective.py, rollout/scoring/train and validation scripts. Training and weights were not reproduced.",
+      "pdf_sha256": "a927aba81ecf4874821e8a0a98d7fdbbb903ea499a98f5a9310b2a7f321b7ad5",
+      "figures": [
+        {
+          "file": "assets/r3-method.png",
+          "paper_figure": "Figure 3",
+          "page": 3,
+          "crop_normalized": [
+            0.09,
+            0.0875,
+            0.91,
+            0.46375
+          ],
+          "size": [
+            1521,
+            903
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.21623v1",
+          "png_sha256": "6b8401517b117e4c2f12281f00e94d2a1ac0a5f28e6caac756ba019ce434254d"
+        },
+        {
+          "file": "assets/r3-main.png",
+          "paper_figure": "Tables 1–2",
+          "page": 6,
+          "crop_normalized": [
+            [
+              0.08666666666666667,
+              0.1225,
+              0.9133333333333333,
+              0.2725
+            ],
+            [
+              0.08666666666666667,
+              0.315,
+              0.9133333333333333,
+              0.45375
+            ]
+          ],
+          "size": [
+            1533,
+            715
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.21623v1",
+          "png_sha256": "488b75ae9e2b8b63ad50352eeb8c942f6fa1cb82d64c6dd7a0545bfe3a9a1b2f"
+        },
+        {
+          "file": "assets/r3-cost.png",
+          "paper_figure": "Figure 4",
+          "page": 7,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.29,
+            0.48,
+            0.4675
+          ],
+          "size": [
+            735,
+            426
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.21623v1",
+          "png_sha256": "24bd11f0552e138176c61435173e12469b6b5aa216111661487653fbc15b7291"
+        }
+      ],
+      "folder": "VLM/2026-12-16",
+      "aliases": [
+        "arxiv:2612.21623",
+        "doi:10.48550/arxiv.2612.21623",
+        "id:arxiv:2612.21623",
+        "title:onerolloutisenoughofflineonpolicydistillationforvisionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.21623",
+        "url:https://doi.org/10.48550/arxiv.2612.21623"
+      ]
+    },
+    {
+      "id": "arxiv:2612.19506",
+      "type": "paper",
+      "arxiv_id": "2612.19506",
+      "doi": "10.48550/arXiv.2612.19506",
+      "title": "Patch-Shuffle Counterfactual Distillation for Visual Reasoning",
+      "published": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.19506",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.19506",
+        "https://doi.org/10.48550/arXiv.2612.19506"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.19506",
+      "pdf_url": "https://arxiv.org/pdf/2612.19506v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": "https://itsqyh.github.io/pscd/",
+      "code_verification": "Author project accessed, code marked coming soon. Fixed paper v1 and supplements read; checkpoint not verified.",
+      "pdf_sha256": "8276d7cc7fd9aedc9af375622de5b57edb9432e51daf57c6e03a471c73668878",
+      "figures": [
+        {
+          "file": "assets/pscd-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.08625,
+            0.9066666666666666,
+            0.31125
+          ],
+          "size": [
+            1509,
+            540
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19506v1",
+          "png_sha256": "a0ca4f59c0a36dc5e6e74feeb67525715fef999db1285b0f9fcededf8180f159"
+        },
+        {
+          "file": "assets/pscd-main.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.15625,
+            0.91,
+            0.49625
+          ],
+          "size": [
+            1527,
+            816
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19506v1",
+          "png_sha256": "fa1cbb3d75def69c234d11f9813e84da8877eb07ffbf6391157931fb8bd0c080"
+        },
+        {
+          "file": "assets/pscd-ablation.png",
+          "paper_figure": "Figures 4 and 5",
+          "page": 7,
+          "crop_normalized": [
+            [
+              0.1,
+              0.085,
+              0.48333333333333334,
+              0.2325
+            ],
+            [
+              0.10666666666666667,
+              0.55125,
+              0.48,
+              0.68625
+            ]
+          ],
+          "size": [
+            711,
+            700
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19506v1",
+          "png_sha256": "17328ee5add91ec698c9a321304710bd42a63b1f81cf8e78279af5eed18a98d5"
+        }
+      ],
+      "folder": "VLM/2026-12-16",
+      "aliases": [
+        "arxiv:2612.19506",
+        "doi:10.48550/arxiv.2612.19506",
+        "id:arxiv:2612.19506",
+        "title:patchshufflecounterfactualdistillationforvisualreasoning",
+        "url:https://arxiv.org/abs/2612.19506",
+        "url:https://doi.org/10.48550/arxiv.2612.19506"
+      ]
+    },
+    {
+      "id": "arxiv:2612.20130",
+      "type": "paper",
+      "arxiv_id": "2612.20130",
+      "doi": "10.48550/arXiv.2612.20130",
+      "title": "Probe-Guided Reinforcement Learning for Vision-Language Models",
+      "published": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.20130",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.20130",
+        "https://doi.org/10.48550/arXiv.2612.20130"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.20130",
+      "pdf_url": "https://arxiv.org/pdf/2612.20130v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/vishnusathwikreddy/SPIRO",
+      "project_url": "https://vishnusathwikreddy.github.io/SPIRO/",
+      "code_verification": "Author repository tree 64f444275f5cfa9953f700f6abb8c0701f9b15e0 includes model configs, split files and captioning code. Author paper links a Hugging Face collection. Training was not reproduced.",
+      "pdf_sha256": "fd0a5669775d1a283c7f39c9b1d203a585856d0d86efc9bc2ed4d0230a8d4ad4",
+      "figures": [
+        {
+          "file": "assets/spiro-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.10333333333333333,
+            0.085,
+            0.89,
+            0.34625
+          ],
+          "size": [
+            1459,
+            627
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.20130v1",
+          "png_sha256": "2f723d680100e4a160ee5e0964123ee564eeca682391f4e5286baf0a39edec00"
+        },
+        {
+          "file": "assets/spiro-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.11666666666666667,
+            0.2075,
+            0.8833333333333333,
+            0.64
+          ],
+          "size": [
+            1423,
+            1038
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.20130v1",
+          "png_sha256": "81be7ee74c56c385c60ecb74ef61cc77a431d59ef79cb6cab0afa98ebb33449f"
+        },
+        {
+          "file": "assets/spiro-transfer.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.26,
+            0.665,
+            0.74,
+            0.88
+          ],
+          "size": [
+            891,
+            516
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.20130v1",
+          "png_sha256": "e7e587313088855d3847adf6c66301af79de855f5b781235797272108e9eb81b"
+        }
+      ],
+      "folder": "VLM/2026-12-16",
+      "aliases": [
+        "arxiv:2612.20130",
+        "doi:10.48550/arxiv.2612.20130",
+        "id:arxiv:2612.20130",
+        "title:probeguidedreinforcementlearningforvisionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.20130",
+        "url:https://doi.org/10.48550/arxiv.2612.20130"
+      ]
+    },
+    {
+      "id": "arxiv:2612.20142",
+      "type": "paper",
+      "arxiv_id": "2612.20142",
+      "doi": "10.48550/arXiv.2612.20142",
+      "title": "Look Before You Answer: Active Evidence Seeking for Multi-Video, Multi-Stream Reasoning",
+      "published": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.20142",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.20142",
+        "https://doi.org/10.48550/arXiv.2612.20142"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.20142",
+      "pdf_url": "https://arxiv.org/pdf/2612.20142v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1 and supplements read; exact-title and method-name searches did not verify a dedicated repo, benchmark release or trained checkpoint.",
+      "pdf_sha256": "f42768ff4e63a35917ec6e9647d1e153ffdc47f3438ef9212d99358fd6b0e1ec",
+      "figures": [
+        {
+          "file": "assets/seek-method.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.0875,
+            0.9066666666666666,
+            0.3675
+          ],
+          "size": [
+            1509,
+            672
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.20142v1",
+          "png_sha256": "690efd463979307a6ebaea54900795fd04d9c9cb0423d7fcf9012412a639f7fb"
+        },
+        {
+          "file": "assets/seek-main.png",
+          "paper_figure": "Tables 1–2",
+          "page": 7,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.0875,
+            0.9133333333333333,
+            0.33125
+          ],
+          "size": [
+            1521,
+            585
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.20142v1",
+          "png_sha256": "36b8f991f982d748afa5ab6af7a4276f946a969cc2c7116a38fe3985782b4ae5"
+        },
+        {
+          "file": "assets/seek-ablation.png",
+          "paper_figure": "Table 5",
+          "page": 8,
+          "crop_normalized": [
+            0.09,
+            0.32875,
+            0.49333333333333335,
+            0.505
+          ],
+          "size": [
+            748,
+            423
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.20142v1",
+          "png_sha256": "daaecb72c4aeab3869365a75a195e6ca254a1456579ac037df2ffce1e53f3ca4"
+        }
+      ],
+      "folder": "VLM/2026-12-16",
+      "aliases": [
+        "arxiv:2612.20142",
+        "doi:10.48550/arxiv.2612.20142",
+        "id:arxiv:2612.20142",
+        "title:lookbeforeyouansweractiveevidenceseekingformultivideomultistreamreasoning",
+        "url:https://arxiv.org/abs/2612.20142",
+        "url:https://doi.org/10.48550/arxiv.2612.20142"
+      ]
+    },
+    {
+      "id": "arxiv:2612.19131",
+      "type": "paper",
+      "arxiv_id": "2612.19131",
+      "doi": "10.48550/arXiv.2612.19131",
+      "title": "Watching More or Saying Less? Auditing a Counterfactual Reward for Video-Language RL",
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.19131",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.19131",
+        "https://doi.org/10.48550/arXiv.2612.19131"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.19131",
+      "pdf_url": "https://arxiv.org/pdf/2612.19131v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1 and Appendix A checked. Paper says code, evaluation outputs and scripts will be released; no downloadable official artifact independently verified.",
+      "pdf_sha256": "3aa50b4f21e8ad0ea444dfc7b38a0313e73c21444174437c2b3219bf1a4cd15d",
+      "figures": [
+        {
+          "file": "assets/audit-main.png",
+          "paper_figure": "Table 1",
+          "page": 3,
+          "crop_normalized": [
+            0.23,
+            0.14625,
+            0.78,
+            0.31875
+          ],
+          "size": [
+            1020,
+            414
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19131v1",
+          "png_sha256": "de21a6bc46af1aec10b7b6a3f4160a87b40a8903e9b0f17167d422a84c61bc87"
+        },
+        {
+          "file": "assets/audit-matched.png",
+          "paper_figure": "Figure 1 and Table 2",
+          "page": 4,
+          "crop_normalized": [
+            [
+              0.14666666666666667,
+              0.10875,
+              0.8833333333333333,
+              0.2775
+            ],
+            [
+              0.17666666666666667,
+              0.4125,
+              0.83,
+              0.63
+            ]
+          ],
+          "size": [
+            1367,
+            949
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19131v1",
+          "png_sha256": "53b3f19891b23b0da803a92335b46cd4f68890befd5353a3a298f77954817bc0"
+        },
+        {
+          "file": "assets/audit-transfer.png",
+          "paper_figure": "Table 3",
+          "page": 5,
+          "crop_normalized": [
+            0.25,
+            0.14875,
+            0.7633333333333333,
+            0.23875
+          ],
+          "size": [
+            952,
+            216
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19131v1",
+          "png_sha256": "4269f94051c8e5cb29b6392a0b7ca3c04a04318d37564b83ddd93bba863502ff"
+        }
+      ],
+      "folder": "VLM/2026-12-16",
+      "aliases": [
+        "arxiv:2612.19131",
+        "doi:10.48550/arxiv.2612.19131",
+        "id:arxiv:2612.19131",
+        "title:watchingmoreorsayinglessauditingacounterfactualrewardforvideolanguagerl",
+        "url:https://arxiv.org/abs/2612.19131",
+        "url:https://doi.org/10.48550/arxiv.2612.19131"
+      ]
+    },
+    {
       "id": "arxiv:2612.18710",
       "type": "paper",
       "arxiv_id": "2612.18710",
@@ -53060,6 +53499,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.21623": "VLM/2026-12-16",
+    "doi:10.48550/arxiv.2612.21623": "VLM/2026-12-16",
+    "id:arxiv:2612.21623": "VLM/2026-12-16",
+    "title:onerolloutisenoughofflineonpolicydistillationforvisionlanguagemodels": "VLM/2026-12-16",
+    "url:https://arxiv.org/abs/2612.21623": "VLM/2026-12-16",
+    "url:https://doi.org/10.48550/arxiv.2612.21623": "VLM/2026-12-16",
+    "arxiv:2612.19506": "VLM/2026-12-16",
+    "doi:10.48550/arxiv.2612.19506": "VLM/2026-12-16",
+    "id:arxiv:2612.19506": "VLM/2026-12-16",
+    "title:patchshufflecounterfactualdistillationforvisualreasoning": "VLM/2026-12-16",
+    "url:https://arxiv.org/abs/2612.19506": "VLM/2026-12-16",
+    "url:https://doi.org/10.48550/arxiv.2612.19506": "VLM/2026-12-16",
+    "arxiv:2612.20130": "VLM/2026-12-16",
+    "doi:10.48550/arxiv.2612.20130": "VLM/2026-12-16",
+    "id:arxiv:2612.20130": "VLM/2026-12-16",
+    "title:probeguidedreinforcementlearningforvisionlanguagemodels": "VLM/2026-12-16",
+    "url:https://arxiv.org/abs/2612.20130": "VLM/2026-12-16",
+    "url:https://doi.org/10.48550/arxiv.2612.20130": "VLM/2026-12-16",
+    "arxiv:2612.20142": "VLM/2026-12-16",
+    "doi:10.48550/arxiv.2612.20142": "VLM/2026-12-16",
+    "id:arxiv:2612.20142": "VLM/2026-12-16",
+    "title:lookbeforeyouansweractiveevidenceseekingformultivideomultistreamreasoning": "VLM/2026-12-16",
+    "url:https://arxiv.org/abs/2612.20142": "VLM/2026-12-16",
+    "url:https://doi.org/10.48550/arxiv.2612.20142": "VLM/2026-12-16",
+    "arxiv:2612.19131": "VLM/2026-12-16",
+    "doi:10.48550/arxiv.2612.19131": "VLM/2026-12-16",
+    "id:arxiv:2612.19131": "VLM/2026-12-16",
+    "title:watchingmoreorsayinglessauditingacounterfactualrewardforvideolanguagerl": "VLM/2026-12-16",
+    "url:https://arxiv.org/abs/2612.19131": "VLM/2026-12-16",
+    "url:https://doi.org/10.48550/arxiv.2612.19131": "VLM/2026-12-16",
     "arxiv:2612.18710": "VLM/2026-12-15",
     "doi:10.48550/arxiv.2612.18710": "VLM/2026-12-15",
     "id:arxiv:2612.18710": "VLM/2026-12-15",

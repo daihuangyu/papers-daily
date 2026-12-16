@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-15 | 如何让视觉推理真正用上证据 | [Markdown](CCF_Papers/2026-12-15/report.md) · [PDF](CCF_Papers/2026-12-15/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-15 | 黑盒提示蒸馏、后训练合并、波形监督与视频生成 | [Markdown](OPSD/2026-12-15/report.md) · [PDF](OPSD/2026-12-15/report.pdf) | [按月浏览](OPSD/archive/README.md) |
-| [VLM 后训练](VLM/README.md) | 2026-12-15 | 流式视觉采样、视频记忆工具、文档证据、工业缺陷先验与跨实体检索 | [Markdown](VLM/2026-12-15/report.md) · [PDF](VLM/2026-12-15/report.pdf) | [按月浏览](VLM/archive/README.md) |
+| [VLM 后训练](VLM/README.md) | 2026-12-16 | 离线视觉蒸馏、图块反事实、探针奖励、多视频取证与等长奖励审计 | [Markdown](VLM/2026-12-16/report.md) · [PDF](VLM/2026-12-16/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
 
