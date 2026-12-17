@@ -14654,6 +14654,479 @@
       ]
     },
     {
+      "id": "arxiv:2612.24481",
+      "type": "paper",
+      "title": "Cockatiel Singer: A Unified Song Foundation Model with Attention-Anchored Post-Training",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.24481",
+      "arxiv_id": "2612.24481",
+      "doi": "10.48550/arXiv.2612.24481",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.24481",
+        "https://doi.org/10.48550/arXiv.2612.24481"
+      ],
+      "publication_date_basis": "Verified first-version arXiv OAI datestamp and original category announcement heading.",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.24481",
+      "listing_category": "eess.AS",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.24481&metadataPrefix=arXivRaw",
+        "https://arxiv.org/list/eess.AS/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.24481&metadataPrefix=arXivRaw": "f32a7d0566cb0d9a85a136deaae43f296242827c90986030155f48b4142e8c06",
+        "https://arxiv.org/list/eess.AS/recent?skip=0&show=2000": "8824676b400d9cefd899f823e33909f21c820f7d12079f0acf9f9cc188ffd6e5"
+      },
+      "publication_evidence_snapshot_sha256": "a54cf74d7354a66ebe5f1e286e96ef4830f0e201a23f490fc8104ef7b9b73e14",
+      "arxiv_v1_submitted_at_utc": "2026-12-15T13:39:01+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-15T21:39:01+08:00",
+      "submission_history": "From: Xiangyu Zhang [ view email ] [v1] Tue, 15 Dec 2026 13:39:01 UTC (160 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.24481v1",
+      "read_version": "v1",
+      "source_pdf_pages": 13,
+      "source_pdf_sha256": "6650da0f42c4c288765b9c998da50bda72db0a00dce66d949479c2301786f1f9",
+      "code_status": "The paper reports inference code and weights; only the official audio demo could be substantiated. No public source tree, model files or training release verified.",
+      "figures": [
+        {
+          "file": "assets/song-fig1.png",
+          "arxiv_id": "2612.24481",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.091,
+            0.066,
+            0.91,
+            0.197
+          ],
+          "sha256": "b5442f9405b42cdcc7f7e84ff0dcbf43024a6bc71d4e76fce727fcc0ab1fd2d9",
+          "source_url": "https://arxiv.org/pdf/2612.24481v1"
+        },
+        {
+          "file": "assets/song-fig2.png",
+          "arxiv_id": "2612.24481",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.077,
+            0.07,
+            0.927,
+            0.174
+          ],
+          "sha256": "332e9ccb4d5a3df286d02d7f6528a732e345c114c0900ada212e42420e69dc56",
+          "source_url": "https://arxiv.org/pdf/2612.24481v1"
+        },
+        {
+          "file": "assets/song-table4.png",
+          "arxiv_id": "2612.24481",
+          "page": 11,
+          "paper_figure": "Table IV",
+          "crop_box_normalized": [
+            0.156,
+            0.069,
+            0.839,
+            0.239
+          ],
+          "sha256": "1ec6c2716c76200242120bc9ed1651aad6b72fe7bdff1c1e71c4139c51386d72",
+          "source_url": "https://arxiv.org/pdf/2612.24481v1"
+        },
+        {
+          "file": "assets/song-fig4.png",
+          "arxiv_id": "2612.24481",
+          "page": 11,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.083,
+            0.286,
+            0.906,
+            0.415
+          ],
+          "sha256": "d12e3503346cad39b74c2cc66eb2ef1dec1911934106992dbb1bb0dd961555ec",
+          "source_url": "https://arxiv.org/pdf/2612.24481v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "reported_not_verified",
+      "project_url": "https://tonyyouyou.github.io/cockatiel-singer-demo/",
+      "code_snapshot_sha256": {
+        "song-project.html": "9bd6772cb0152af7cdd49b2644013abcd0c7f3137b0d572616bc4e6fd7d2b9b0"
+      },
+      "folder": "OPSD/2026-12-17",
+      "aliases": [
+        "arxiv:2612.24481",
+        "doi:10.48550/arxiv.2612.24481",
+        "id:arxiv:2612.24481",
+        "title:cockatielsingeraunifiedsongfoundationmodelwithattentionanchoredposttraining",
+        "url:https://arxiv.org/abs/2612.24481",
+        "url:https://doi.org/10.48550/arxiv.2612.24481"
+      ]
+    },
+    {
+      "id": "arxiv:2612.23791",
+      "type": "paper",
+      "title": "SAFER: Saturation-Aware Supervision Allocation for Feedback-Conditioned Self-Distillation",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.23791",
+      "arxiv_id": "2612.23791",
+      "doi": "10.48550/arXiv.2612.23791",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.23791",
+        "https://doi.org/10.48550/arXiv.2612.23791"
+      ],
+      "publication_date_basis": "Verified first-version arXiv OAI datestamp and original category announcement heading.",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.23791",
+      "listing_category": "cs.CL",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.23791&metadataPrefix=arXivRaw",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.23791&metadataPrefix=arXivRaw": "b5a3441ee0fa0a924d7fbca3759eba753a4fc3689ab9b2154674994678e16e76",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "a58fb0522bc958bf94291a9630be76273fb9451309d79cc720e3d3781c52b429"
+      },
+      "publication_evidence_snapshot_sha256": "411876d97a3b4f7ac19505ae896a5fce40b978980c517b82a741d235aff02540",
+      "arxiv_v1_submitted_at_utc": "2026-12-15T05:49:52+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-15T13:49:52+08:00",
+      "submission_history": "From: Yixin Bu [ view email ] [v1] Tue, 15 Dec 2026 05:49:52 UTC (1,247 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.23791v1",
+      "read_version": "v1",
+      "source_pdf_pages": 25,
+      "source_pdf_sha256": "50f61f3b756ec9a6db9fbe28d2d87a37f98de35e8433e34a789c6e7ad4776d77",
+      "code_status": "No dedicated author implementation located in the v1 paper, arXiv page or targeted search. Full settings and algorithm are described in the appendix.",
+      "figures": [
+        {
+          "file": "assets/safer-fig3.png",
+          "arxiv_id": "2612.23791",
+          "page": 5,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.092,
+            0.067,
+            0.909,
+            0.27
+          ],
+          "sha256": "7b5e4f6a9dc5031ec2b8faf4aa224aeba218452db3a34ef6884cf37862221958",
+          "source_url": "https://arxiv.org/pdf/2612.23791v1"
+        },
+        {
+          "file": "assets/safer-table2.png",
+          "arxiv_id": "2612.23791",
+          "page": 6,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.166,
+            0.068,
+            0.832,
+            0.285
+          ],
+          "sha256": "a3e825f444eea6ac2b7ecf9cbf1015fe4b00f18807caac9233d4fbf8ba06bbd3",
+          "source_url": "https://arxiv.org/pdf/2612.23791v1"
+        },
+        {
+          "file": "assets/safer-fig4.png",
+          "arxiv_id": "2612.23791",
+          "page": 6,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.086,
+            0.351,
+            0.919,
+            0.556
+          ],
+          "sha256": "72765acd6e45723b9ec50e823e5fdfa2f27a8d91deda1b65b490a97589caa711",
+          "source_url": "https://arxiv.org/pdf/2612.23791v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "folder": "OPSD/2026-12-17",
+      "aliases": [
+        "arxiv:2612.23791",
+        "doi:10.48550/arxiv.2612.23791",
+        "id:arxiv:2612.23791",
+        "title:safersaturationawaresupervisionallocationforfeedbackconditionedselfdistillation",
+        "url:https://arxiv.org/abs/2612.23791",
+        "url:https://doi.org/10.48550/arxiv.2612.23791"
+      ]
+    },
+    {
+      "id": "arxiv:2612.23691",
+      "type": "paper",
+      "title": "CA-VAL: Can Language Models Themselves Provide Reliable Step-Level Credit Assignment Signals?",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.23691",
+      "arxiv_id": "2612.23691",
+      "doi": "10.48550/arXiv.2612.23691",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.23691",
+        "https://doi.org/10.48550/arXiv.2612.23691"
+      ],
+      "publication_date_basis": "Verified first-version arXiv OAI datestamp and original category announcement heading.",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.23691",
+      "listing_category": "cs.AI",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.23691&metadataPrefix=arXivRaw",
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.23691&metadataPrefix=arXivRaw": "df0b2e70f3d7c1c7dbc947e6745036e7c7aa9f4040d5e735384f9c8142a082b8",
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000": "435e5a055417ec93d604ac4d8712184a741a25ebbdfaea2f53c7504bdbabc5ff"
+      },
+      "publication_evidence_snapshot_sha256": "ebdb30d08f9437ab781e45490496b04c3b684cd57beb9c38cf1ecf134db6bfc0",
+      "arxiv_v1_submitted_at_utc": "2026-12-15T04:08:12+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-15T12:08:12+08:00",
+      "submission_history": "From: Yingguo Gao [ view email ] [v1] Tue, 15 Dec 2026 04:08:12 UTC (146 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.23691v1",
+      "read_version": "v1",
+      "source_pdf_pages": 11,
+      "source_pdf_sha256": "1aea51d1f78fafb40afd409fba895c32849d702191d33c11d2e77f241b849ca6",
+      "code_status": "Paper promises benchmark and evaluation scripts; no downloadable release verified.",
+      "figures": [
+        {
+          "file": "assets/caval-fig1.png",
+          "arxiv_id": "2612.23691",
+          "page": 3,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.089,
+            0.075,
+            0.909,
+            0.255
+          ],
+          "sha256": "e4d9273cec17a05a55c12f4a1f8b434c0c517ead03098742fd115477f8e1dccd",
+          "source_url": "https://arxiv.org/pdf/2612.23691v1"
+        },
+        {
+          "file": "assets/caval-fig2.png",
+          "arxiv_id": "2612.23691",
+          "page": 6,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.523,
+            0.084,
+            0.904,
+            0.18
+          ],
+          "sha256": "4e201f366cf1e977f2ab93af3e948f038bce630e919063eb0549e19d212ef624",
+          "source_url": "https://arxiv.org/pdf/2612.23691v1"
+        },
+        {
+          "file": "assets/caval-table3.png",
+          "arxiv_id": "2612.23691",
+          "page": 7,
+          "paper_figure": "Table 3",
+          "crop_box_normalized": [
+            0.078,
+            0.145,
+            0.926,
+            0.386
+          ],
+          "sha256": "fda83a202377ab4e4c738279c42d68453cc2a74d59c9a3fc7f456e86191acffa",
+          "source_url": "https://arxiv.org/pdf/2612.23691v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "folder": "OPSD/2026-12-17",
+      "aliases": [
+        "arxiv:2612.23691",
+        "doi:10.48550/arxiv.2612.23691",
+        "id:arxiv:2612.23691",
+        "title:cavalcanlanguagemodelsthemselvesprovidereliablesteplevelcreditassignmentsignals",
+        "url:https://arxiv.org/abs/2612.23691",
+        "url:https://doi.org/10.48550/arxiv.2612.23691"
+      ]
+    },
+    {
+      "id": "arxiv:2612.22025",
+      "type": "paper",
+      "title": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.22025",
+      "arxiv_id": "2612.22025",
+      "doi": "10.48550/arXiv.2612.22025",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.22025",
+        "https://doi.org/10.48550/arXiv.2612.22025"
+      ],
+      "publication_date_basis": "Verified first-version arXiv OAI datestamp and original category announcement heading.",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.22025",
+      "listing_category": "cs.CL",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.22025&metadataPrefix=arXivRaw",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.22025&metadataPrefix=arXivRaw": "1b85b040f49686f7409216f74e86e76c52fefbcfeea0aef6ff2632e24dd9bd0e",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "a58fb0522bc958bf94291a9630be76273fb9451309d79cc720e3d3781c52b429"
+      },
+      "publication_evidence_snapshot_sha256": "029ec72d5c074c53b21794f68d26522e1c44127d8a3d3170ae4a71524b00aca2",
+      "arxiv_v1_submitted_at_utc": "2026-12-14T11:28:51+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-14T19:28:51+08:00",
+      "submission_history": "From: Chen Yang [ view email ] [v1] Mon, 14 Dec 2026 11:28:51 UTC (235 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.22025v1",
+      "read_version": "v1",
+      "source_pdf_pages": 17,
+      "source_pdf_sha256": "ae3df91f72cb3831e2336ce40041bf1384297dc86f22e27149be4e7a678842ea",
+      "code_status": "Public student model/config and generic Venus OPD training framework verified. No exact reward-weighted OPD recipe, retained dataset or judge release found.",
+      "figures": [
+        {
+          "file": "assets/nan-fig2.png",
+          "arxiv_id": "2612.22025",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.187,
+            0.095,
+            0.803,
+            0.371
+          ],
+          "sha256": "1aee1f0b78c59c9514f9ebb65d32512cecec5ad670fd5e33b215e34d09ba6127",
+          "source_url": "https://arxiv.org/pdf/2612.22025v1"
+        },
+        {
+          "file": "assets/nan-table6.png",
+          "arxiv_id": "2612.22025",
+          "page": 10,
+          "paper_figure": "Table 6",
+          "crop_box_normalized": [
+            0.168,
+            0.271,
+            0.865,
+            0.424
+          ],
+          "sha256": "b02a0a67dc18f264ef9dacd45a7e16bb3d77fd42d26af8ec11a421c55aa32bc2",
+          "source_url": "https://arxiv.org/pdf/2612.22025v1"
+        },
+        {
+          "file": "assets/nan-fig3.png",
+          "arxiv_id": "2612.22025",
+          "page": 11,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.171,
+            0.091,
+            0.831,
+            0.266
+          ],
+          "sha256": "e5859c935e147b445e2ce300b5e1d939bcbdc00327ab76e934ad7218b91c5c4d",
+          "source_url": "https://arxiv.org/pdf/2612.22025v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "exact_recipe_not_located",
+      "model_urls": [
+        "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+      ],
+      "related_training_framework_url": "https://github.com/Nanbeige/venus/tree/main/venus/opd",
+      "artifacts_snapshot_sha256": {
+        "nan-model.json": "edb51b6c85f744bc5aa19d6bf1ff532d022d33eb33856cacfca86cc76bdb4804",
+        "nan-venus.json": "2eb6bc746bac18bf4fedb821201a2f1adf858983cb87dffaa439d232f9d573e5",
+        "nan-venus-readme.md": "8a2f2d451cc5089a331b6938dba8c67ccd0368ad51b8d19ae13c770db89ffd9a",
+        "nan-venus-tree.json": "6f1760ee831af7781ab8d15cd91d01f6abd18afe559785532abd7a5e0b4466de"
+      },
+      "folder": "OPSD/2026-12-17",
+      "aliases": [
+        "arxiv:2612.22025",
+        "doi:10.48550/arxiv.2612.22025",
+        "id:arxiv:2612.22025",
+        "title:nanbeige433beffectiveonpolicydistillationforstrongcompactagents",
+        "url:https://arxiv.org/abs/2612.22025",
+        "url:https://doi.org/10.48550/arxiv.2612.22025"
+      ]
+    },
+    {
+      "id": "arxiv:2612.20551",
+      "type": "paper",
+      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.20551",
+      "arxiv_id": "2612.20551",
+      "doi": "10.48550/arXiv.2612.20551",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.20551",
+        "https://doi.org/10.48550/arXiv.2612.20551"
+      ],
+      "publication_date_basis": "Verified first-version arXiv OAI datestamp and original category announcement heading.",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.20551",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.20551&metadataPrefix=arXivRaw",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai%3AarXiv.org%3A2612.20551&metadataPrefix=arXivRaw": "c0dab30169ac4f6472a5e1177a0b47bbd5219da12b234dfbb55057bf6d533072",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "228e7e181e511a16e46931e7780feb19569252a64c897d469087630b4e181f3f"
+      },
+      "publication_evidence_snapshot_sha256": "59c82b54c0f81d2f55f77a772abc24f213f6624c35b5d69b199be1eb9d3876f5",
+      "arxiv_v1_submitted_at_utc": "2026-12-13T08:53:58+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-13T16:53:58+08:00",
+      "submission_history": "From: Yanfei Zhang [ view email ] [v1] Sun, 13 Dec 2026 08:53:58 UTC (355 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.20551v1",
+      "read_version": "v1",
+      "source_pdf_pages": 14,
+      "source_pdf_sha256": "d901db88a83e94e4dc6db617f3f858abe153967e57914fb591d7367eab84ea8f",
+      "code_status": "No author code release located. Appendix provides synthesis grammar, prompt and training settings.",
+      "figures": [
+        {
+          "file": "assets/sens-fig1.png",
+          "arxiv_id": "2612.20551",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.182,
+            0.076,
+            0.829,
+            0.295
+          ],
+          "sha256": "7cb510fc911c3386e41dae2a6509d4fa26dda403c7b917eb6605588a1f0592e5",
+          "source_url": "https://arxiv.org/pdf/2612.20551v1"
+        },
+        {
+          "file": "assets/sens-table2.png",
+          "arxiv_id": "2612.20551",
+          "page": 4,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.091,
+            0.074,
+            0.914,
+            0.226
+          ],
+          "sha256": "d081ebd6eec279668fb194c9a94403e8b8e0927aac7f767d4b13633036d5df8d",
+          "source_url": "https://arxiv.org/pdf/2612.20551v1"
+        },
+        {
+          "file": "assets/sens-fig3.png",
+          "arxiv_id": "2612.20551",
+          "page": 7,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.528,
+            0.087,
+            0.87,
+            0.234
+          ],
+          "sha256": "3ecad6bb5ebf01be6d943d1e41f551ed097ed0e29cab7de74b164e5e5e16fba0",
+          "source_url": "https://arxiv.org/pdf/2612.20551v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "folder": "OPSD/2026-12-17",
+      "aliases": [
+        "arxiv:2612.20551",
+        "doi:10.48550/arxiv.2612.20551",
+        "id:arxiv:2612.20551",
+        "title:sensselfevolvingllmviaopdforneedsdrivensynthesis",
+        "url:https://arxiv.org/abs/2612.20551",
+        "url:https://doi.org/10.48550/arxiv.2612.20551"
+      ]
+    },
+    {
       "id": "arxiv:2612.21617",
       "type": "paper",
       "title": "Beyond Teacher Preference: Adapting On-Policy Distillation to Student Capability",
@@ -56271,6 +56744,36 @@
     "id:vllm-release:0.33.0": "VLM/2026-11-16",
     "title:vllmv0330release": "VLM/2026-11-16",
     "url:https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "VLM/2026-11-16",
+    "arxiv:2612.24481": "OPSD/2026-12-17",
+    "doi:10.48550/arxiv.2612.24481": "OPSD/2026-12-17",
+    "id:arxiv:2612.24481": "OPSD/2026-12-17",
+    "title:cockatielsingeraunifiedsongfoundationmodelwithattentionanchoredposttraining": "OPSD/2026-12-17",
+    "url:https://arxiv.org/abs/2612.24481": "OPSD/2026-12-17",
+    "url:https://doi.org/10.48550/arxiv.2612.24481": "OPSD/2026-12-17",
+    "arxiv:2612.23791": "OPSD/2026-12-17",
+    "doi:10.48550/arxiv.2612.23791": "OPSD/2026-12-17",
+    "id:arxiv:2612.23791": "OPSD/2026-12-17",
+    "title:safersaturationawaresupervisionallocationforfeedbackconditionedselfdistillation": "OPSD/2026-12-17",
+    "url:https://arxiv.org/abs/2612.23791": "OPSD/2026-12-17",
+    "url:https://doi.org/10.48550/arxiv.2612.23791": "OPSD/2026-12-17",
+    "arxiv:2612.23691": "OPSD/2026-12-17",
+    "doi:10.48550/arxiv.2612.23691": "OPSD/2026-12-17",
+    "id:arxiv:2612.23691": "OPSD/2026-12-17",
+    "title:cavalcanlanguagemodelsthemselvesprovidereliablesteplevelcreditassignmentsignals": "OPSD/2026-12-17",
+    "url:https://arxiv.org/abs/2612.23691": "OPSD/2026-12-17",
+    "url:https://doi.org/10.48550/arxiv.2612.23691": "OPSD/2026-12-17",
+    "arxiv:2612.22025": "OPSD/2026-12-17",
+    "doi:10.48550/arxiv.2612.22025": "OPSD/2026-12-17",
+    "id:arxiv:2612.22025": "OPSD/2026-12-17",
+    "title:nanbeige433beffectiveonpolicydistillationforstrongcompactagents": "OPSD/2026-12-17",
+    "url:https://arxiv.org/abs/2612.22025": "OPSD/2026-12-17",
+    "url:https://doi.org/10.48550/arxiv.2612.22025": "OPSD/2026-12-17",
+    "arxiv:2612.20551": "OPSD/2026-12-17",
+    "doi:10.48550/arxiv.2612.20551": "OPSD/2026-12-17",
+    "id:arxiv:2612.20551": "OPSD/2026-12-17",
+    "title:sensselfevolvingllmviaopdforneedsdrivensynthesis": "OPSD/2026-12-17",
+    "url:https://arxiv.org/abs/2612.20551": "OPSD/2026-12-17",
+    "url:https://doi.org/10.48550/arxiv.2612.20551": "OPSD/2026-12-17",
     "arxiv:2612.21617": "OPSD/2026-12-16",
     "doi:10.48550/arxiv.2612.21617": "OPSD/2026-12-16",
     "id:arxiv:2612.21617": "OPSD/2026-12-16",
