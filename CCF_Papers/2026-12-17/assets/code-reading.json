@@ -1,0 +1,133 @@
+{
+  "entropy": {
+    "repository": "https://github.com/JingzheShi/NLPCtlScalingAndBounds",
+    "commit": "fd5f08c1bc2126c67f87ae4f29e254689d446982",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "15affe7d23f6f2596d7c08ba99c7194c97190b4c19d99cbb6eee5bfcbdbf55fe",
+        "source_url": "https://raw.githubusercontent.com/JingzheShi/NLPCtlScalingAndBounds/fd5f08c1bc2126c67f87ae4f29e254689d446982/README.md"
+      },
+      {
+        "path": "SyntheticDataset/train_model.py",
+        "sha256": "3c43ac847307950c0ab3c8a1235e42dfe8aa00ddcd26e36869cface0a638e139",
+        "source_url": "https://raw.githubusercontent.com/JingzheShi/NLPCtlScalingAndBounds/fd5f08c1bc2126c67f87ae4f29e254689d446982/SyntheticDataset/train_model.py"
+      },
+      {
+        "path": "NaturalLanguage/ContextLengthScalingTrainingExps/nanoGPT-master/train.py",
+        "sha256": "5b9c8ae5849b1b5a86de804bf7226e2a141174c5af4f844402a36dda1fc43483",
+        "source_url": "https://raw.githubusercontent.com/JingzheShi/NLPCtlScalingAndBounds/fd5f08c1bc2126c67f87ae4f29e254689d446982/NaturalLanguage/ContextLengthScalingTrainingExps/nanoGPT-master/train.py"
+      }
+    ],
+    "notes": "Static review of synthetic training and the nanoGPT training entry.",
+    "experiments_executed": false
+  },
+  "markov": {
+    "repository": "https://github.com/Bond1995/Markov-Mamba",
+    "commit": "1c14026538ad413e04d64dac6f9f145ac8fcb8dc",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "098daf87ca084bab747e18ae125ec4b9345a496d69817cb3827557c89d916925",
+        "source_url": "https://raw.githubusercontent.com/Bond1995/Markov-Mamba/1c14026538ad413e04d64dac6f9f145ac8fcb8dc/README.md"
+      },
+      {
+        "path": "Markov-Mamba/src/main.py",
+        "sha256": "fa457659c080069b0c73090f43516533afd0f3b6db550af4aec3752f80c616c0",
+        "source_url": "https://raw.githubusercontent.com/Bond1995/Markov-Mamba/1c14026538ad413e04d64dac6f9f145ac8fcb8dc/Markov-Mamba/src/main.py"
+      },
+      {
+        "path": "Markov-Mamba-Order/src/main.py",
+        "sha256": "fa457659c080069b0c73090f43516533afd0f3b6db550af4aec3752f80c616c0",
+        "source_url": "https://raw.githubusercontent.com/Bond1995/Markov-Mamba/1c14026538ad413e04d64dac6f9f145ac8fcb8dc/Markov-Mamba-Order/src/main.py"
+      }
+    ],
+    "notes": "Static review of random Markov experiment and order-scaling entry.",
+    "experiments_executed": false
+  },
+  "memory": {
+    "repository": "https://github.com/kashparty/iclr-rnn-superposition",
+    "commit": "26b00cbb9cc03bcb2b4f9d989ac3a9d48a5f6bf9",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "3ab166879c8a630c1b9789da0d2bebdd8e816931a3d4fd294464c1858d97a8d6",
+        "source_url": "https://raw.githubusercontent.com/kashparty/iclr-rnn-superposition/26b00cbb9cc03bcb2b4f9d989ac3a9d48a5f6bf9/README.md"
+      },
+      {
+        "path": "iclr_figure_01_and_05.ipynb",
+        "sha256": "b7b0e49fb03ece0201415cc09cd0221ff7f3b1449bece165827f7a37d03a28bc",
+        "source_url": "https://raw.githubusercontent.com/kashparty/iclr-rnn-superposition/26b00cbb9cc03bcb2b4f9d989ac3a9d48a5f6bf9/iclr_figure_01_and_05.ipynb"
+      },
+      {
+        "path": "iclr_figure_02_and_06.ipynb",
+        "sha256": "d0af5d8ed35bfba21c84df907be255f769e76640dc12335e1514d70bedb00a49",
+        "source_url": "https://raw.githubusercontent.com/kashparty/iclr-rnn-superposition/26b00cbb9cc03bcb2b4f9d989ac3a9d48a5f6bf9/iclr_figure_02_and_06.ipynb"
+      }
+    ],
+    "notes": "Static review of notebook source for recurrence, geometry and training curves.",
+    "experiments_executed": false
+  },
+  "compress": {
+    "repository": "https://github.com/camail-official/compressm",
+    "commit": "2910a88a273004e624351788126736aede7ab81f",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "e1fa9573a761cabeaf8b72e9aea2d7a1a4548ea49b5d567e68c84f82d1ce1493",
+        "source_url": "https://raw.githubusercontent.com/camail-official/compressm/2910a88a273004e624351788126736aede7ab81f/README.md"
+      },
+      {
+        "path": "compressm/models/lru.py",
+        "sha256": "f1ae81b98cea8de7e6b3700e12069229b8e3fb5e9b45c3d40e39b49e74ba47c0",
+        "source_url": "https://raw.githubusercontent.com/camail-official/compressm/2910a88a273004e624351788126736aede7ab81f/compressm/models/lru.py"
+      },
+      {
+        "path": "compressm/training/trainer.py",
+        "sha256": "33efc84431e894fca4ce00dd7e8dbd855d7417abd059375010881b9f1d984d10",
+        "source_url": "https://raw.githubusercontent.com/camail-official/compressm/2910a88a273004e624351788126736aede7ab81f/compressm/training/trainer.py"
+      }
+    ],
+    "notes": "Static review of LRU, balanced reduction hooks and training.",
+    "experiments_executed": false,
+    "appendix_mamba": {
+      "repository": "https://github.com/phnazari/compreSSMamba",
+      "commit": "33085acff546011723efb46395b012121f8e52eb",
+      "files": [
+        {
+          "path": "mamba-1.1.4/mamba_ssm/ops/balancing_utils.py",
+          "sha256": "debd20b6f12a00e0091fd757a2ffeb65750cbb692836fd7a3b48d45080c5549d",
+          "source_url": "https://raw.githubusercontent.com/phnazari/compreSSMamba/33085acff546011723efb46395b012121f8e52eb/mamba-1.1.4/mamba_ssm/ops/balancing_utils.py"
+        }
+      ]
+    }
+  },
+  "halo": {
+    "repository": "https://github.com/thunlp/hybrid-linear-attention",
+    "commit": "7abab2dae82cb7afce9412b179db9d00b1919d0b",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "83cb6d12a4c0e2a8ac325a57454a35bb5ebcf88c9e4c6f4242f0c33ce61963bb",
+        "source_url": "https://raw.githubusercontent.com/thunlp/hybrid-linear-attention/7abab2dae82cb7afce9412b179db9d00b1919d0b/README.md"
+      },
+      {
+        "path": "halo/README.md",
+        "sha256": "be185e7683b6ff8b3629711840daeb8169576c9cb7b1b20dde139e89c2bde916",
+        "source_url": "https://raw.githubusercontent.com/thunlp/hybrid-linear-attention/7abab2dae82cb7afce9412b179db9d00b1919d0b/halo/README.md"
+      },
+      {
+        "path": "halo/trainer/trainer.py",
+        "sha256": "380b19d1dbbc3a4fa2dda32635a6624b30f51d7e2832899ed29504e187ccdf42",
+        "source_url": "https://raw.githubusercontent.com/thunlp/hybrid-linear-attention/7abab2dae82cb7afce9412b179db9d00b1919d0b/halo/trainer/trainer.py"
+      },
+      {
+        "path": "attn-layer-selection/layer_analysis.py",
+        "sha256": "0714d4a131aed38ba50e8017b5224f37fb8446f77248721a2f87a8c3e0ced111",
+        "source_url": "https://raw.githubusercontent.com/thunlp/hybrid-linear-attention/7abab2dae82cb7afce9412b179db9d00b1919d0b/attn-layer-selection/layer_analysis.py"
+      }
+    ],
+    "notes": "Static review of per-layer analysis, staged conversion and distillation.",
+    "experiments_executed": false
+  }
+}

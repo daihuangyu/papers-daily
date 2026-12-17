@@ -1,0 +1,354 @@
+[
+  {
+    "file": "entropy-fig1.png",
+    "paper": "entropy",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      105,
+      74,
+      508,
+      194
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/864d824058f11e1931b2cbef549ead2d-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "9623286653159140ebeceb3992aa2b38288ea117b93e5ea800593687888ed2be",
+    "sha256": "83157fb055ee86cda31af943bf083c8bc77e9a0d4b4dc71667e79928547dd909",
+    "pixels": [
+      1209,
+      360
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-1（原 Fig. 1，物理第 2 页）。左图是两项风险的示意，中图是等数据组内减去最小交叉熵后的 OpenWebText 结果，右图是改变可见跨度后的 RULER CWE 错误率。中图的纵轴不能当作原始验证损失。"
+  },
+  {
+    "file": "entropy-fig2.png",
+    "paper": "entropy",
+    "figure": "fig2",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      105,
+      75,
+      508,
+      185
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/864d824058f11e1931b2cbef549ead2d-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "9623286653159140ebeceb3992aa2b38288ea117b93e5ea800593687888ed2be",
+    "sha256": "c4ab097973de357e76f7a496e24633cdf1f943c954abd70d44fe97472a28fb62",
+    "pixels": [
+      1209,
+      330
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-2（原 Fig. 2，物理第 5 页）。Llama-3.1-8B、Qwen3-8B-Base、RecurrentGemma-9B 各在 OpenWebText 子集上估计。前两条拟合相关系数为 −0.9888、−0.9960，第三条的 −0.9967 排除了 3 个短上下文、高损失点。横轴噪声和不同模型斜率不宜忽略。"
+  },
+  {
+    "file": "entropy-fig4.png",
+    "paper": "entropy",
+    "figure": "fig4",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      106,
+      282,
+      506,
+      400
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/864d824058f11e1931b2cbef549ead2d-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "9623286653159140ebeceb3992aa2b38288ea117b93e5ea800593687888ed2be",
+    "sha256": "683706b34bb801d56427ce2f96a42e4a519344cfa1dc11f3820e53e6a0beaa9a",
+    "pixels": [
+      1200,
+      354
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-3（原 Fig. 4，物理第 6 页）。改变被问到的文档距离分布后，对照同一任务的左右两面板，前者看准确率峰值，后者看估计表示熵。更偏向近处证据的任务在更短的窗口达到峰值。"
+  },
+  {
+    "file": "markov-fig1.png",
+    "paper": "markov",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      106,
+      76,
+      507,
+      258
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8fef8a350b54e18758ea546bc984ba28-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "ba8dfe2d5489013ee529ded3c23662c8f38047ccd4c5bff8eddbcfc397bf07f3",
+    "sha256": "11a5972822f542a65f41353f592b417d2303131938df874e4e897191e89d6e50",
+    "pixels": [
+      1203,
+      546
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-1（原 Fig. 1，物理第 2 页）。左图固定一条测试序列，看逐位置预测与 add-β 是否重合；右图看不同 Markov 阶数的 L1 误差，误差带为五次运行标准差。不同架构的深度和卷积配置会影响结果。"
+  },
+  {
+    "file": "markov-fig2.png",
+    "paper": "markov",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      320,
+      148,
+      508,
+      345
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8fef8a350b54e18758ea546bc984ba28-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "ba8dfe2d5489013ee529ded3c23662c8f38047ccd4c5bff8eddbcfc397bf07f3",
+    "sha256": "7361473c316521559c061da2c866550596da980dcdae0a7d28e0590df79347a1",
+    "pixels": [
+      564,
+      591
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-2（原 Fig. 2，物理第 4 页）。输入先嵌入，再经 Mamba、MLP 和线性层预测下一符号，短卷积负责为循环写入准备局部信息。"
+  },
+  {
+    "file": "markov-fig3.png",
+    "paper": "markov",
+    "figure": "fig3",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      106,
+      74,
+      507,
+      253
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8fef8a350b54e18758ea546bc984ba28-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "ba8dfe2d5489013ee529ded3c23662c8f38047ccd4c5bff8eddbcfc397bf07f3",
+    "sha256": "0bc400662124e62988aee9fa9a1794582178a12615b4be900765c202bfff2efe",
+    "pixels": [
+      1203,
+      537
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-3（原 Fig. 3，物理第 6 页）。左侧是在相同随机链任务上比较有卷积、去卷积及简化版对最优损失的差距。右侧比较固定阶数下各卷积窗，读图时按同阶同窗比较。短窗下其他机制有时能弥补一部分，不能把最佳窗解释为对所有结构的必要条件。"
+  },
+  {
+    "file": "memory-fig1.png",
+    "paper": "memory",
+    "figure": "fig1",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      105,
+      72,
+      508,
+      231
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bfcb583d225b1db8d3ca2331f6785774-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "855119eb39ef3a4820e2c9d2512d68ed1322b0699301933d6d85f13eb5ac3ba5",
+    "sha256": "aedae80b3b5209bebc1494ecbe95f7861a3061a9cafe38a0cf6bac0e73b6aa7e",
+    "pixels": [
+      1209,
+      477
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-1（原 Fig. 1，物理第 3 页）。看同一特征在不同年龄占不同方向，以及单条非目标投影和多条叠加怎样误触发读出。空间叠加对应不同输入特征互相影响。"
+  },
+  {
+    "file": "memory-fig2.png",
+    "paper": "memory",
+    "figure": "fig2",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      106,
+      74,
+      507,
+      282
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bfcb583d225b1db8d3ca2331f6785774-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "855119eb39ef3a4820e2c9d2512d68ed1322b0699301933d6d85f13eb5ac3ba5",
+    "sha256": "9df17912a75136fe6b010b346fdee6b5e18a7dd75aac856a3286f3c1ceda465f",
+    "pixels": [
+      1203,
+      624
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-2（原 Fig. 2，物理第 6 页）。二维线性 RNN 的三步延迟任务。上面将理论拆解与实际训练损失叠加，下面看每个年龄的投影如何先对齐、再散开，及最后螺旋结构。"
+  },
+  {
+    "file": "memory-fig4.png",
+    "paper": "memory",
+    "figure": "fig4",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      364,
+      428,
+      508,
+      554
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bfcb583d225b1db8d3ca2331f6785774-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "855119eb39ef3a4820e2c9d2512d68ed1322b0699301933d6d85f13eb5ac3ba5",
+    "sha256": "832063e5d2b3defa4e9849eb85784b74840d2666317fe94c793f877d79f13f54",
+    "pixels": [
+      432,
+      378
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-3（原 Fig. 4，物理第 7 页）。七步延迟、每个稀疏度训练 1,000 个二维 SSM，整理 EMA 损失最低的 50 个。看下图任务相关方向扫过的角度与上图谱半径，稠密约 90°、稀疏约 270° 的配置是作者在该扫描观察到的两类机制。"
+  },
+  {
+    "file": "compress-fig1.png",
+    "paper": "compress",
+    "figure": "fig1",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      106,
+      72,
+      507,
+      251
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b57ec011a4a1c0c97fdc7ccebb672db4-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "e94a4b26b7c5ff0d2975a973dfecd996db13d53eb268c6e44a61666143819c27",
+    "sha256": "5b55730aab1ca3308d9fa73c382b1406fab4620e75ec90f9b441f6c4bdbf6a4a",
+    "pixels": [
+      1203,
+      537
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-1（原 Fig. 1，物理第 3 页）。逐块取出线性系统后才做 Gramian、平衡和截断。状态阶数降低后，仍用原任务训练整网。"
+  },
+  {
+    "file": "compress-table1.png",
+    "paper": "compress",
+    "figure": "table1",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      105,
+      79,
+      507,
+      314
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b57ec011a4a1c0c97fdc7ccebb672db4-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "e94a4b26b7c5ff0d2975a973dfecd996db13d53eb268c6e44a61666143819c27",
+    "sha256": "72ff91a7b82f1fd3576166d851af48086d5b5c9e1e9203026b41c1989dff2f5a",
+    "pixels": [
+      1206,
+      705
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-2（原 Table 1，物理第 8 页）。固定任务和列读状态阶数、动态压缩、从小阶数开始的基线。CIFAR-10 在平均 92.6 阶时为 85.7% 对 81.8%，原始 384 阶基线是 86.5%。AAN、Pathfinder 多数点持平或回落，收益随数据而变。"
+  },
+  {
+    "file": "compress-fig3.png",
+    "paper": "compress",
+    "figure": "fig3",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      106,
+      112,
+      506,
+      246
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b57ec011a4a1c0c97fdc7ccebb672db4-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "e94a4b26b7c5ff0d2975a973dfecd996db13d53eb268c6e44a61666143819c27",
+    "sha256": "4bcce3f63bd0110362a0456c0727b58f82a6f0f68cd71aebaed93a9e0412c9c3",
+    "pixels": [
+      1200,
+      402
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-3（原 Fig. 3，物理第 9 页）。灰色是从头固定阶数，彩色是训练中降阶。相对 384 阶未压缩训练，压到约 92 阶的 COMPRESSM 约 1.5×，直接从该阶数训练约 1.6×。两种速度只差少量，精度差约 3.9 个百分点。"
+  },
+  {
+    "file": "halo-fig1.png",
+    "paper": "halo",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      68,
+      65,
+      528,
+      165
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1946.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "7b8d0af9a6b7dd9f14b112385a36f3724a579e2ac79472d67f12ba390d088910",
+    "sha256": "404678af21ae5189eda78d0fe382ec579f9d253bf364c264672177b2e7f6982a",
+    "pixels": [
+      1380,
+      300
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-3（原 Fig. 1，物理第 2 页）。左面板看 128K 的常识表现与显存折中，中间比较表现与吞吐，右侧看输出一词延迟随窗长的变化。512K 条件下论文报告最高 3.0× 解码、3.4× 预填充。1M 处 Qwen3 在指定 GPU 上显存不足。"
+  },
+  {
+    "file": "halo-fig2.png",
+    "paper": "halo",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      68,
+      62,
+      528,
+      193
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1946.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "7b8d0af9a6b7dd9f14b112385a36f3724a579e2ac79472d67f12ba390d088910",
+    "sha256": "22885ff63b8bd8647c7409fc993d450437d99579b7bc90a5ca4284fd5249494b",
+    "pixels": [
+      1380,
+      393
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-1（原 Fig. 2，物理第 4 页）。实线盒要训练，虚线盒无训练。HALO 先做层对齐再选层，两个后续阶段各用 1B token；其他流程的总 token 包含各自论文的预算。"
+  },
+  {
+    "file": "halo-fig3.png",
+    "paper": "halo",
+    "figure": "fig3",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      68,
+      65,
+      528,
+      201
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1946.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "7b8d0af9a6b7dd9f14b112385a36f3724a579e2ac79472d67f12ba390d088910",
+    "sha256": "87f3a67602219e4e50c9822d5a81386c9ae322e97dab18657ce7ef73b798cbe5",
+    "pixels": [
+      1380,
+      408
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-2（原 Fig. 3，物理第 5 页）。从左到右对照保留注意力与循环层，标号指出位置编码、QK 归一、KV 头和门的位置，循环分支的状态代替逐词元缓存。"
+  },
+  {
+    "file": "halo-table2.png",
+    "paper": "halo",
+    "figure": "table2",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      67,
+      65,
+      529,
+      161
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1946.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "7b8d0af9a6b7dd9f14b112385a36f3724a579e2ac79472d67f12ba390d088910",
+    "sha256": "049e12aa1e3ed459a5d99d5cfb702f3ddd3f2ae639a1a999fd754b434410f4e9",
+    "pixels": [
+      1386,
+      288
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-4（原 Table 2，物理第 7 页）。256K 的 NIAH-Single-2，2B HypeNet 为 86.2，1.7B 教师加 YaRN 为 19.2。Single-3 的 HypeNet 在 128K 只有 44.8，且用不同参数规模的 Jet-Nemotron 和 KL-LS 只能作预算与结果的横向对照。更可控的挑层比较见 Table 4：沿用 HALO 转换时，256K 平均成绩为 74.3，等间隔留注意层为 50.9。附录 Table 9 移除长窗微调后，128K NIAH 从 79.9 到 0.3。短窗表现、长窗搜索和键值保真的指标应分别看。"
+  }
+]
