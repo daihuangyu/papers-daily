@@ -2,6 +2,469 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.24442",
+      "type": "paper",
+      "arxiv_id": "2612.24442",
+      "doi": "10.48550/arXiv.2612.24442",
+      "title": "From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24442",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.24442",
+        "https://doi.org/10.48550/arXiv.2612.24442"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.24442",
+      "pdf_url": "https://arxiv.org/pdf/2612.24442v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/iLearn-Lab/NeurIPS26-VGDPO",
+      "project_url": null,
+      "code_verification": "Author URL redirects to iLearn-Lab. Tree 2508bde62a362a278c4ece6a9324d777334b14a8 includes script/preprocess/compute_ref_logps.py, LLaVA and Muffin preference training and evaluation. Small-backbone end-to-end reproduction not run.",
+      "pdf_sha256": "def87c25a8d26c1b914c9cdc99b8fb0b416983cde89d74a359065ef5f77e9b5b",
+      "figures": [
+        {
+          "file": "assets/vgdpo-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.16666666666666666,
+            0.08875,
+            0.83,
+            0.29375
+          ],
+          "size": [
+            1231,
+            492
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.24442v1",
+          "png_sha256": "4b8299c1d0fd3d67dddf13772258926e8d4c87ee094b10a8214afc04a3d51df3"
+        },
+        {
+          "file": "assets/vgdpo-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.16666666666666666,
+            0.11875,
+            0.8233333333333334,
+            0.53625
+          ],
+          "size": [
+            1218,
+            1002
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.24442v1",
+          "png_sha256": "06c3f56219642f20707f8de61877a691dac4ecc12fe0d03e65d1f669a17b7958"
+        },
+        {
+          "file": "assets/vgdpo-ablation.png",
+          "paper_figure": "Tables 2–3",
+          "page": 8,
+          "crop_normalized": [
+            [
+              0.16666666666666666,
+              0.12,
+              0.81,
+              0.215
+            ],
+            [
+              0.16666666666666666,
+              0.27,
+              0.8066666666666666,
+              0.34625
+            ]
+          ],
+          "size": [
+            1194,
+            433
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.24442v1",
+          "png_sha256": "d727ef1fbbc4ab43cc63812935623b0b476352a0b8cb5485e628ecd6688a65ae"
+        }
+      ],
+      "folder": "VLM/2026-12-17",
+      "aliases": [
+        "arxiv:2612.24442",
+        "doi:10.48550/arxiv.2612.24442",
+        "id:arxiv:2612.24442",
+        "title:fromsqueezingtogroundingvisualguideddpoformultimodalhallucinationmitigation",
+        "url:https://arxiv.org/abs/2612.24442",
+        "url:https://doi.org/10.48550/arxiv.2612.24442"
+      ]
+    },
+    {
+      "id": "arxiv:2612.23921",
+      "type": "paper",
+      "arxiv_id": "2612.23921",
+      "doi": "10.48550/arXiv.2612.23921",
+      "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.23921",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.23921",
+        "https://doi.org/10.48550/arXiv.2612.23921"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.23921",
+      "pdf_url": "https://arxiv.org/pdf/2612.23921v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "code_url": "https://github.com/Gumpest/RuleZero",
+      "project_url": "https://yuanzhang.cc/RuleZero",
+      "code_verification": "Author project and repo verified. Tree c00cb3b5aaf775a7a6b553254bd614620dd4ca8d includes evaluation scripts and verl-based training tree. Training not run.",
+      "pdf_sha256": "a79192b4ce61afa12dc63da4c2707450fa0d16bbe95066505b5eb0d37a1682a2",
+      "figures": [
+        {
+          "file": "assets/rulezero-method.png",
+          "paper_figure": "Figure 3",
+          "page": 3,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.09125,
+            0.9066666666666666,
+            0.33875
+          ],
+          "size": [
+            1509,
+            594
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.23921v1",
+          "png_sha256": "8c7cc1754430ef188d52be2e6ced0bc4687ff98940ab70cb6f2166bd0767ab7a"
+        },
+        {
+          "file": "assets/rulezero-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.1,
+            0.14,
+            0.8866666666666667,
+            0.60875
+          ],
+          "size": [
+            1459,
+            1125
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.23921v1",
+          "png_sha256": "1555fa1743f2f880738b74ad7f146b5f1c1c0d9c26973f6e519dbd51114e3103"
+        },
+        {
+          "file": "assets/rulezero-ablation.png",
+          "paper_figure": "Tables 2–3",
+          "page": 8,
+          "crop_normalized": [
+            [
+              0.1,
+              0.11375,
+              0.9033333333333333,
+              0.23875
+            ],
+            [
+              0.5066666666666667,
+              0.30125,
+              0.9033333333333333,
+              0.4025
+            ]
+          ],
+          "size": [
+            1490,
+            565
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.23921v1",
+          "png_sha256": "664820bd7fb8f18a5b24df7c4e0ab1d47bffc5ded8f8c47f5c688eb6c0472af7"
+        }
+      ],
+      "folder": "VLM/2026-12-17",
+      "aliases": [
+        "arxiv:2612.23921",
+        "doi:10.48550/arxiv.2612.23921",
+        "id:arxiv:2612.23921",
+        "title:rulezerorulefirstselfplayforvisualreasoning",
+        "url:https://arxiv.org/abs/2612.23921",
+        "url:https://doi.org/10.48550/arxiv.2612.23921"
+      ]
+    },
+    {
+      "id": "arxiv:2612.24740",
+      "type": "paper",
+      "arxiv_id": "2612.24740",
+      "doi": "10.48550/arXiv.2612.24740",
+      "title": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24740",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.24740",
+        "https://doi.org/10.48550/arXiv.2612.24740"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.24740",
+      "pdf_url": "https://arxiv.org/pdf/2612.24740v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": "https://research.nvidia.com/labs/lpr/visualreasoninggym",
+      "code_verification": "Author project verified. Its data button is disabled and marked Coming soon. No verified downloadable environment or training code.",
+      "pdf_sha256": "335a9c273ff39c93740356dc8c6afb994ca0c182c4464ecb0b1a6bde9c44853a",
+      "figures": [
+        {
+          "file": "assets/gym-method.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.10125,
+            0.91,
+            0.33
+          ],
+          "size": [
+            1386,
+            549
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.24740v1",
+          "png_sha256": "2431c82ea020034eb23379521861953a843f0dc942b9fb1fb64b8b8d566be160"
+        },
+        {
+          "file": "assets/gym-main.png",
+          "paper_figure": "Table 1 and Figure 5",
+          "page": 8,
+          "crop_normalized": [
+            [
+              0.08666666666666667,
+              0.2925,
+              0.5866666666666667,
+              0.53
+            ],
+            [
+              0.6,
+              0.23875,
+              0.9166666666666666,
+              0.53375
+            ]
+          ],
+          "size": [
+            849,
+            1300
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.24740v1",
+          "png_sha256": "e8227ed3699eb78e96873f3ea88615a8d8a8488e55acea1560b736695c610d2f"
+        },
+        {
+          "file": "assets/gym-transfer.png",
+          "paper_figure": "Tables 2–3",
+          "page": 9,
+          "crop_normalized": [
+            [
+              0.09666666666666666,
+              0.16125,
+              0.9066666666666666,
+              0.23
+            ],
+            [
+              0.09666666666666666,
+              0.315,
+              0.9066666666666666,
+              0.42375
+            ]
+          ],
+          "size": [
+            1375,
+            448
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.24740v1",
+          "png_sha256": "e066e1df118b37fb0ac7a26bdc451d5b03faffd45bcdf80a2e5f0f67aba1201c"
+        }
+      ],
+      "folder": "VLM/2026-12-17",
+      "aliases": [
+        "arxiv:2612.24740",
+        "doi:10.48550/arxiv.2612.24740",
+        "id:arxiv:2612.24740",
+        "title:visualreasoninggymadaptiveandverifiablerlvrdatasetsforcompositionalreasoningacrossscientificandnaturalimages",
+        "url:https://arxiv.org/abs/2612.24740",
+        "url:https://doi.org/10.48550/arxiv.2612.24740"
+      ]
+    },
+    {
+      "id": "arxiv:2612.24215",
+      "type": "paper",
+      "arxiv_id": "2612.24215",
+      "doi": "10.48550/arXiv.2612.24215",
+      "title": "SPOT: Spotting Product incOnsistencies Through Multimodal Representation Learning",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24215",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.24215",
+        "https://doi.org/10.48550/arXiv.2612.24215"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.24215",
+      "pdf_url": "https://arxiv.org/pdf/2612.24215v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1 and supplements checked. No author repository or MIRROR dataset independently verified. Qwen3-VL-4B-Instruct base model is public.",
+      "pdf_sha256": "e7baa1c83944bd935469a3ca0fb6e7bbc321cb698287611df1d3ba781e6c7ae6",
+      "figures": [
+        {
+          "file": "assets/spot-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.22333333333333333,
+            0.09,
+            0.7766666666666666,
+            0.33375
+          ],
+          "size": [
+            1027,
+            585
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.24215v1",
+          "png_sha256": "baf28803141b9215c53a13258f95ac71c9c86122593e766e04e08d394c47b913"
+        },
+        {
+          "file": "assets/spot-main.png",
+          "paper_figure": "Table 3",
+          "page": 7,
+          "crop_normalized": [
+            0.18,
+            0.8,
+            0.7966666666666666,
+            0.91875
+          ],
+          "size": [
+            1144,
+            285
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.24215v1",
+          "png_sha256": "d10b6379dc36d7650573a79e823887cf26c4a2831553e5a693b09037530f7190"
+        },
+        {
+          "file": "assets/spot-ablation.png",
+          "paper_figure": "Tables 4–5",
+          "page": 8,
+          "crop_normalized": [
+            [
+              0.19333333333333333,
+              0.13,
+              0.7966666666666666,
+              0.24625
+            ],
+            [
+              0.19333333333333333,
+              0.39375,
+              0.8,
+              0.53125
+            ]
+          ],
+          "size": [
+            1125,
+            631
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.24215v1",
+          "png_sha256": "58f5e1b1810872ab321ed73933dbe7c7fc5c0e60540cb7c5e37499138f1c93bf"
+        }
+      ],
+      "folder": "VLM/2026-12-17",
+      "aliases": [
+        "arxiv:2612.24215",
+        "doi:10.48550/arxiv.2612.24215",
+        "id:arxiv:2612.24215",
+        "title:spotspottingproductinconsistenciesthroughmultimodalrepresentationlearning",
+        "url:https://arxiv.org/abs/2612.24215",
+        "url:https://doi.org/10.48550/arxiv.2612.24215"
+      ]
+    },
+    {
+      "id": "arxiv:2612.23630",
+      "type": "paper",
+      "arxiv_id": "2612.23630",
+      "doi": "10.48550/arXiv.2612.23630",
+      "title": "WAVe: Weight-Aware Visual Adaptation for Vision-Language Models",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.23630",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.23630",
+        "https://doi.org/10.48550/arXiv.2612.23630"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.23630",
+      "pdf_url": "https://arxiv.org/pdf/2612.23630v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1 checked. No dedicated author project, implementation or trained WaMod checkpoint independently verified.",
+      "pdf_sha256": "975cc198934607c099b99e19c3e28b418b180470718fc7882a9877b090bd37e6",
+      "figures": [
+        {
+          "file": "assets/wave-method.png",
+          "paper_figure": "Figure 3",
+          "page": 4,
+          "crop_normalized": [
+            0.08,
+            0.06875,
+            0.9233333333333333,
+            0.315
+          ],
+          "size": [
+            1565,
+            591
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.23630v1",
+          "png_sha256": "2ebfcf29d0d219fc9867c74c2fafe36897babd297dc3d26c51043de329ddcd6d"
+        },
+        {
+          "file": "assets/wave-main.png",
+          "paper_figure": "Table I",
+          "page": 6,
+          "crop_normalized": [
+            0.08,
+            0.105,
+            0.9233333333333333,
+            0.5475
+          ],
+          "size": [
+            1565,
+            1062
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.23630v1",
+          "png_sha256": "3b28401cb08295c864ef0d77821d3e783d9fa5acd29fbbe54587b5bdad46cedb"
+        },
+        {
+          "file": "assets/wave-ablation.png",
+          "paper_figure": "Figure 4 and Table VII",
+          "page": 9,
+          "crop_normalized": [
+            [
+              0.09666666666666666,
+              0.06875,
+              0.48333333333333334,
+              0.4425
+            ],
+            [
+              0.5033333333333333,
+              0.25125,
+              0.9233333333333333,
+              0.3675
+            ]
+          ],
+          "size": [
+            779,
+            1198
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.23630v1",
+          "png_sha256": "52a7052fe434558797014baf5dee90030830f28c5f3ed6b7d6e8b71dd454cf07"
+        }
+      ],
+      "folder": "VLM/2026-12-17",
+      "aliases": [
+        "arxiv:2612.23630",
+        "doi:10.48550/arxiv.2612.23630",
+        "id:arxiv:2612.23630",
+        "title:waveweightawarevisualadaptationforvisionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.23630",
+        "url:https://doi.org/10.48550/arxiv.2612.23630"
+      ]
+    },
+    {
       "id": "arxiv:2612.21623",
       "type": "paper",
       "arxiv_id": "2612.21623",
@@ -54901,6 +55364,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.24442": "VLM/2026-12-17",
+    "doi:10.48550/arxiv.2612.24442": "VLM/2026-12-17",
+    "id:arxiv:2612.24442": "VLM/2026-12-17",
+    "title:fromsqueezingtogroundingvisualguideddpoformultimodalhallucinationmitigation": "VLM/2026-12-17",
+    "url:https://arxiv.org/abs/2612.24442": "VLM/2026-12-17",
+    "url:https://doi.org/10.48550/arxiv.2612.24442": "VLM/2026-12-17",
+    "arxiv:2612.23921": "VLM/2026-12-17",
+    "doi:10.48550/arxiv.2612.23921": "VLM/2026-12-17",
+    "id:arxiv:2612.23921": "VLM/2026-12-17",
+    "title:rulezerorulefirstselfplayforvisualreasoning": "VLM/2026-12-17",
+    "url:https://arxiv.org/abs/2612.23921": "VLM/2026-12-17",
+    "url:https://doi.org/10.48550/arxiv.2612.23921": "VLM/2026-12-17",
+    "arxiv:2612.24740": "VLM/2026-12-17",
+    "doi:10.48550/arxiv.2612.24740": "VLM/2026-12-17",
+    "id:arxiv:2612.24740": "VLM/2026-12-17",
+    "title:visualreasoninggymadaptiveandverifiablerlvrdatasetsforcompositionalreasoningacrossscientificandnaturalimages": "VLM/2026-12-17",
+    "url:https://arxiv.org/abs/2612.24740": "VLM/2026-12-17",
+    "url:https://doi.org/10.48550/arxiv.2612.24740": "VLM/2026-12-17",
+    "arxiv:2612.24215": "VLM/2026-12-17",
+    "doi:10.48550/arxiv.2612.24215": "VLM/2026-12-17",
+    "id:arxiv:2612.24215": "VLM/2026-12-17",
+    "title:spotspottingproductinconsistenciesthroughmultimodalrepresentationlearning": "VLM/2026-12-17",
+    "url:https://arxiv.org/abs/2612.24215": "VLM/2026-12-17",
+    "url:https://doi.org/10.48550/arxiv.2612.24215": "VLM/2026-12-17",
+    "arxiv:2612.23630": "VLM/2026-12-17",
+    "doi:10.48550/arxiv.2612.23630": "VLM/2026-12-17",
+    "id:arxiv:2612.23630": "VLM/2026-12-17",
+    "title:waveweightawarevisualadaptationforvisionlanguagemodels": "VLM/2026-12-17",
+    "url:https://arxiv.org/abs/2612.23630": "VLM/2026-12-17",
+    "url:https://doi.org/10.48550/arxiv.2612.23630": "VLM/2026-12-17",
     "arxiv:2612.21623": "VLM/2026-12-16",
     "doi:10.48550/arxiv.2612.21623": "VLM/2026-12-16",
     "id:arxiv:2612.21623": "VLM/2026-12-16",
