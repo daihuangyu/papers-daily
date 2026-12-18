@@ -1,0 +1,122 @@
+{
+  "scale": {
+    "repository": "https://github.com/OpenGVLab/ScaleCUA",
+    "commit": "5d92feea9f1e14b8303ce37da45b286fb1f4d3aa",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "0538701c860afedd5d63c3839039699d8e5a14977d5c339b187ed13ad666c8fa",
+        "source_url": "https://raw.githubusercontent.com/OpenGVLab/ScaleCUA/5d92feea9f1e14b8303ce37da45b286fb1f4d3aa/README.md"
+      },
+      {
+        "path": "agent-sft/qwen-vl-finetune/qwenvl/train/train_qwen.py",
+        "sha256": "5786a2df0711fc417089a8b48132465531c04f2d6bd5ca2ad5c44c0ce7dc9a92",
+        "source_url": "https://raw.githubusercontent.com/OpenGVLab/ScaleCUA/5d92feea9f1e14b8303ce37da45b286fb1f4d3aa/agent-sft/qwen-vl-finetune/qwenvl/train/train_qwen.py"
+      },
+      {
+        "path": "evaluation/OSWorld/mm_agents/scalecua_agent.py",
+        "sha256": "544ac23b2969c2d4a477a7f31893baad37c4466c027634a9155c162ec78ed9f2",
+        "source_url": "https://raw.githubusercontent.com/OpenGVLab/ScaleCUA/5d92feea9f1e14b8303ce37da45b286fb1f4d3aa/evaluation/OSWorld/mm_agents/scalecua_agent.py"
+      }
+    ],
+    "notes": "Static review of the released cross-platform SFT and OSWorld agent entry.",
+    "experiments_executed": false
+  },
+  "home": {
+    "repository": "https://github.com/holi-lab/SimuHome",
+    "commit": "83d28837b69f0cbf1bc02ed5334cb8b561a9d54d",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "3caaa357e4954a6df229b1506f9d2a4ddb9c0c484978df586aa919ba51d036cf",
+        "source_url": "https://raw.githubusercontent.com/holi-lab/SimuHome/83d28837b69f0cbf1bc02ed5334cb8b561a9d54d/README.md"
+      },
+      {
+        "path": "src/cli/episode_generator.py",
+        "sha256": "7e39b0f77d88a88ff7c1413cc4dd0a1d31db8dd8ce33de1d4016b5d69100566c",
+        "source_url": "https://raw.githubusercontent.com/holi-lab/SimuHome/83d28837b69f0cbf1bc02ed5334cb8b561a9d54d/src/cli/episode_generator.py"
+      },
+      {
+        "path": "src/pipelines/episode_evaluation/runner.py",
+        "sha256": "505571ee05b292cca595cc8e5bd7a98b6c806201c5cdaacbd77c44dffe3806d6",
+        "source_url": "https://raw.githubusercontent.com/holi-lab/SimuHome/83d28837b69f0cbf1bc02ed5334cb8b561a9d54d/src/pipelines/episode_evaluation/runner.py"
+      }
+    ],
+    "notes": "Static review of the episode generation and evaluation entry points. Current benchmark differs from the paper after simulator revision.",
+    "experiments_executed": false
+  },
+  "apps": {
+    "repository": "https://github.com/facebookresearch/OpenApps",
+    "commit": "e6f362360cf4913a9254eaca95a00672dc8e2ebd",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "b642435e309f2125d5c43b8cff319b590dd9d30bdc09d23db715965aa45f0a43",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/OpenApps/e6f362360cf4913a9254eaca95a00672dc8e2ebd/README.md"
+      },
+      {
+        "path": "launch_parallel_agents.py",
+        "sha256": "d099eaa015e440c321d5d649d10d499b0a0e258538afe537e9093df0a0d4906d",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/OpenApps/e6f362360cf4913a9254eaca95a00672dc8e2ebd/launch_parallel_agents.py"
+      },
+      {
+        "path": "src/open_apps/tasks/scoring.py",
+        "sha256": "a8fa4f2ff19e2eea364df1e553ca470d532acced124d5513e3413ddd30c21fb0",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/OpenApps/e6f362360cf4913a9254eaca95a00672dc8e2ebd/src/open_apps/tasks/scoring.py"
+      }
+    ],
+    "notes": "Static review of parallel launches and task scoring in synthetic configurable applications.",
+    "experiments_executed": false
+  },
+  "pc": {
+    "repository": "https://github.com/GAIR-NLP/PC-Agent-E",
+    "commit": "9b1b00b907b99a4a8dbfc9c01ea49010878dfbd6",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "3ffb8c843c6acb8c2d5bbba11ba49d6b36cd566553a89974b6252a2bfd289d5d",
+        "source_url": "https://raw.githubusercontent.com/GAIR-NLP/PC-Agent-E/9b1b00b907b99a4a8dbfc9c01ea49010878dfbd6/README.md"
+      },
+      {
+        "path": "train/sft.yaml",
+        "sha256": "5f75f7a4d5ce42ffcf10b7ebe0b7c42e4be6b6d8ff960ead2f6e087837968f22",
+        "source_url": "https://raw.githubusercontent.com/GAIR-NLP/PC-Agent-E/9b1b00b907b99a4a8dbfc9c01ea49010878dfbd6/train/sft.yaml"
+      },
+      {
+        "path": "postprocess/boost.py",
+        "sha256": "d9fa8ea619359c89bf3be4c929cce0463f7707ed33783362fc04e70dbe8808c3",
+        "source_url": "https://raw.githubusercontent.com/GAIR-NLP/PC-Agent-E/9b1b00b907b99a4a8dbfc9c01ea49010878dfbd6/postprocess/boost.py"
+      },
+      {
+        "path": "deploy/agent.py",
+        "sha256": "313440be3411a9efddbd4a99e10b9785f508ed5e786177b599e2e2598a831532",
+        "source_url": "https://raw.githubusercontent.com/GAIR-NLP/PC-Agent-E/9b1b00b907b99a4a8dbfc9c01ea49010878dfbd6/deploy/agent.py"
+      }
+    ],
+    "notes": "Static review of offline alternative-action augmentation, SFT YAML and inference scaffold.",
+    "experiments_executed": false
+  },
+  "pra": {
+    "repository": "https://github.com/YuanDaoze/GUI-PRA",
+    "commit": "49c08383eda778368e6b3e98a2d776c1f47f269c",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "f7bcaad8fbd33103403480b425113ccf041382dac36e8d7d12e627d0e03c31a8",
+        "source_url": "https://raw.githubusercontent.com/YuanDaoze/GUI-PRA/49c08383eda778368e6b3e98a2d776c1f47f269c/README.md"
+      },
+      {
+        "path": "UI_Tool/online_workers/omni_parser_worker.py",
+        "sha256": "436be7da67d912484e5ced9444819b61f3780e27e4d915ddf4e6c1ca8c33196f",
+        "source_url": "https://raw.githubusercontent.com/YuanDaoze/GUI-PRA/49c08383eda778368e6b3e98a2d776c1f47f269c/UI_Tool/online_workers/omni_parser_worker.py"
+      },
+      {
+        "path": "UI_Tool/online_workers/SelectSubplot_worker.py",
+        "sha256": "cdcf48524d7474f475f306ad96c2be30077eaa60a37b7963989f37dad70caf61",
+        "source_url": "https://raw.githubusercontent.com/YuanDaoze/GUI-PRA/49c08383eda778368e6b3e98a2d776c1f47f269c/UI_Tool/online_workers/SelectSubplot_worker.py"
+      }
+    ],
+    "notes": "Static review of released visual perception tool workers. Full paper evaluator/benchmark integration is not present in this checkout.",
+    "experiments_executed": false
+  }
+}

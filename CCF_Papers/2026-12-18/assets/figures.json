@@ -1,0 +1,354 @@
+[
+  {
+    "file": "scale-fig2.png",
+    "paper": "scale",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      105,
+      75,
+      507,
+      291
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/666c1861d709bd84e20b6e0e02a2c223-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "6a76da26829db713837773acb9818121d593d55570977542daf0858a5203d5a1",
+    "sha256": "c937b9b072a7b5f71458e330a61f8d10e39cd63b8753c9e20525a2f5500f29df",
+    "pixels": [
+      1206,
+      648
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-1（原 Fig. 2，物理第 4 页）。从左到右看原始截图和元数据如何与自动导航、人工演示合并，再产出理解、定位和任务完成样本。"
+  },
+  {
+    "file": "scale-fig3.png",
+    "paper": "scale",
+    "figure": "fig3",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      105,
+      73,
+      507,
+      293
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/666c1861d709bd84e20b6e0e02a2c223-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "6a76da26829db713837773acb9818121d593d55570977542daf0858a5203d5a1",
+    "sha256": "2e0db81062e3e24089e850f3ebc63cd1dd77fd2a41b40739445734348c91a5cc",
+    "pixels": [
+      1206,
+      660
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-2（原 Fig. 3，物理第 6 页）。定位只输出点、框或坐标动作；直接动作只给执行步骤；带理由模式先输出解释再给动作。比较时要分开计响应长度和成功率。"
+  },
+  {
+    "file": "scale-table3.png",
+    "paper": "scale",
+    "figure": "table3",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      105,
+      78,
+      507,
+      361
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/666c1861d709bd84e20b6e0e02a2c223-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "6a76da26829db713837773acb9818121d593d55570977542daf0858a5203d5a1",
+    "sha256": "884a51a03c62c593aad25a08b42ca72caaf7caa2c98447568580d923586f9b37",
+    "pixels": [
+      1206,
+      849
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-3（原 Table 3，物理第 8 页）。WebArena-Lite-v2 的 15／50 步预算下，32B 原生模式为 44.2%／47.4%，UI-TARS-72B-DPO 为 23.4%／21.4%。同一张表 GPT-4o 规划配 ScaleCUA-7B 定位在 AndroidWorld 为 48.3%，是组合系统结果。iOS 出现在训练数据中，主表没有 iOS 在线分数。"
+  },
+  {
+    "file": "scale-table4.png",
+    "paper": "scale",
+    "figure": "table4",
+    "physical_pdf_page": 10,
+    "crop_points_from_top_left": [
+      105,
+      200,
+      507,
+      340
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/666c1861d709bd84e20b6e0e02a2c223-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "6a76da26829db713837773acb9818121d593d55570977542daf0858a5203d5a1",
+    "sha256": "b5daaf331e612d54d3643f0007b70558b723b68717116ad8027718c536278f08",
+    "pixels": [
+      1206,
+      420
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-4（原 Table 4，物理第 10 页）。分别看四个实验的小表。增强使 ScreenSpot-Pro 从 37.8% 到 41.3%，2K 训练让该指标从 42.3% 到 45.5%，但 AndroidWorld 从 23.3% 到 13.4%。位置命中不自动转化为执行进步。"
+  },
+  {
+    "file": "home-fig1.png",
+    "paper": "home",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      105,
+      75,
+      507,
+      187
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/43456e781fac3a034842f0807860474a-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "6728f91288904556e6004b756e954e18c16c5f57fe62653dd5ba7b6765237d90",
+    "sha256": "a68c346bfcf0b1be4ca1102ec6ce036a58e137f394b780cbbda08111434d7f0e",
+    "pixels": [
+      1206,
+      336
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-1（原 Fig. 1，物理第 2 页）。读图时从用户要求到智能体再到房间与设备，区分直接查询的输出和内部模拟的状态。"
+  },
+  {
+    "file": "home-fig3.png",
+    "paper": "home",
+    "figure": "fig3",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      105,
+      76,
+      507,
+      306
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/43456e781fac3a034842f0807860474a-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "6728f91288904556e6004b756e954e18c16c5f57fe62653dd5ba7b6765237d90",
+    "sha256": "4d3e3463d20f52e98f2e94ae177b8d504f1de65015828afcc7820bd98881d27d",
+    "pixels": [
+      1206,
+      690
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-2（原 Fig. 3，物理第 6 页）。可行的状态改变由模拟器看目标时的状态与必要前置操作；解释型任务由文本裁判检查理由。读取两条路径的评分口径。"
+  },
+  {
+    "file": "home-table1.png",
+    "paper": "home",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      105,
+      79,
+      507,
+      377
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/43456e781fac3a034842f0807860474a-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "6728f91288904556e6004b756e954e18c16c5f57fe62653dd5ba7b6765237d90",
+    "sha256": "b42fda4cd1c07a50725e0665cf63d4ddad11ceb76d14656b0c3dc2a23590ef22",
+    "pixels": [
+      1206,
+      894
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-3（原 Table 1，物理第 7 页）。按 F／IF、模拟器／裁判分读。GPT-5.1 在 QT1 可行任务为 100%，在最复杂的可行 QT4-3 为 56%；GPT-4.1 对应 98% 与 34%。Qwen3-32B 的可行 QT4-3 经 SFT 从 16% 到 12%，说明模仿并未消除排程难点。"
+  },
+  {
+    "file": "apps-fig3.png",
+    "paper": "apps",
+    "figure": "fig3",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      106,
+      74,
+      506,
+      294
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bffc719468c22f9ba53e73696dd71858-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "4e3dc74d159aab4767d4297cbbeef14a6c88d016d3ba45ccf0a063ad57495632",
+    "sha256": "609287cdb9f9be1804efc1149e8e5448a9c57e1a995b86600b469257c83788cd",
+    "pixels": [
+      1200,
+      660
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-1（原 Fig. 3，物理第 5 页）。配置决定应用状态和观测。智能体可以看到截图并选用 AX 树，评估端可以读完整内部状态，为实验提供独立目标。"
+  },
+  {
+    "file": "apps-fig4.png",
+    "paper": "apps",
+    "figure": "fig4",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      106,
+      78,
+      506,
+      285
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bffc719468c22f9ba53e73696dd71858-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "4e3dc74d159aab4767d4297cbbeef14a6c88d016d3ba45ccf0a063ad57495632",
+    "sha256": "9792a90a7f71f1865d26034bf6eed1eba333cb567671101b3479ebbff8e67334",
+    "pixels": [
+      1200,
+      621
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-2（原 Fig. 4，物理第 7 页）。在每版本三种子并排除该智能体全版本均失败的任务后，看最小、中位、最大。Kimi-VL 的范围是 4% 至 63%。这些是经过过滤的各版任务平均，不能当作未过滤 15 项的平均成功率。"
+  },
+  {
+    "file": "apps-fig5.png",
+    "paper": "apps",
+    "figure": "fig5",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      106,
+      100,
+      506,
+      321
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bffc719468c22f9ba53e73696dd71858-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "4e3dc74d159aab4767d4297cbbeef14a6c88d016d3ba45ccf0a063ad57495632",
+    "sha256": "6fe6d08c2150f4f51d5b067128e067326ae2fc9a754b7934b9d3b7ef1317de2c",
+    "pixels": [
+      1200,
+      663
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-3（原 Fig. 5，物理第 8 页）。各模型分别读固定版本内、纳入多版本后两种标准差。某些开源模型的跨版本波动大于固定版本的两倍。图 6 进一步显示不同变体对模型影响不同，例如暗色主题拖累视觉版 UI-TARS。"
+  },
+  {
+    "file": "pc-fig2.png",
+    "paper": "pc",
+    "figure": "fig2",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      106,
+      74,
+      506,
+      175
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c909b3fa0b4a87fd0f8d314bcc41a825-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "891e39042ee1f564a1047a5ed5e9bd96651c207ecf399ba10f598609d7d16483",
+    "sha256": "3533f5b3f5a67478c4a7a609cd81fda1e8f1f81e9cd529462ef3223767e5e3c1",
+    "pixels": [
+      1200,
+      303
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-1（原 Fig. 2，物理第 2 页）。顺着人类轨迹、补写解释、扩增动作到训练的四段流程读。每条叶节点使用同一人类主线前缀。"
+  },
+  {
+    "file": "pc-fig4.png",
+    "paper": "pc",
+    "figure": "fig4",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      106,
+      76,
+      506,
+      208
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c909b3fa0b4a87fd0f8d314bcc41a825-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "891e39042ee1f564a1047a5ed5e9bd96651c207ecf399ba10f598609d7d16483",
+    "sha256": "613d1784443bc78fe752a7ada0d5c7771b8048e7160155c4944b3dcbff702742",
+    "pixels": [
+      1200,
+      396
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-2（原 Fig. 4，物理第 5 页）。左图是录制，中央添加补写的文字解释，右图红色沿人类轨迹，蓝色是在同一状态下采样的单步候选。"
+  },
+  {
+    "file": "pc-table3.png",
+    "paper": "pc",
+    "figure": "table3",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      106,
+      302,
+      506,
+      441
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c909b3fa0b4a87fd0f8d314bcc41a825-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "891e39042ee1f564a1047a5ed5e9bd96651c207ecf399ba10f598609d7d16483",
+    "sha256": "5d1283aa3052d7cb9f8d0bbfeba643928d4b52dba745607c803f56878c0f218e",
+    "pixels": [
+      1200,
+      417
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-3（原 Table 3，物理第 8 页）。141 项 Windows 任务上 PC Agent-E 为 36.0%，底座 14.9%，Claude 3.7 Sonnet 为 32.6%，开启扩展思考为 35.4%。141% 是相对底座的增幅，绝对差为 21.1 个百分点。LibreOffice 仍只有 4.8%。"
+  },
+  {
+    "file": "pra-fig2.png",
+    "paper": "pra",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      68,
+      63,
+      529,
+      334
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1304.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "05e5f23384addc3bc4d891822f695748bebea543060bfa6f9c2298a1d59766a2",
+    "sha256": "62242b2da600cbc53cab5d0c858ad0a4929417201ba4c12a39dd972d2a1044dc",
+    "pixels": [
+      1383,
+      813
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-1（原 Fig. 2，物理第 3 页）。离线从真假步骤提炼原则，在线针对每位候选找准则和证据。注意工具看到的是可选视图，候选动作仍是由原演员给出的。"
+  },
+  {
+    "file": "pra-table1.png",
+    "paper": "pra",
+    "figure": "table1",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      68,
+      65,
+      529,
+      367
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1304.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "05e5f23384addc3bc4d891822f695748bebea543060bfa6f9c2298a1d59766a2",
+    "sha256": "6f9a2f04ae77846b9178f5f0da35637a3e5f40ce46bf0cdd845a281cf4adf3db",
+    "pixels": [
+      1383,
+      906
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-2（原 Table 1，物理第 6 页）。Qwen3-VL-8B 在 AndroidWorld 无评审 47.60%、标准评审 49.57%、GUI-PRA 54.74%。Mobile-MiniWoB++ 同一骨干为 59.78%、59.78%、65.22%。AndroidWorld 总收益主要在较易任务，困难项分量 4.31% 到 3.88%。"
+  },
+  {
+    "file": "pra-fig4.png",
+    "paper": "pra",
+    "figure": "fig4",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      303,
+      64,
+      530,
+      213
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1304.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "05e5f23384addc3bc4d891822f695748bebea543060bfa6f9c2298a1d59766a2",
+    "sha256": "1bbad542542d3395e005ec68e9f55a84f16a51ab04e5079eb1b050a07e0bbf1a",
+    "pixels": [
+      681,
+      447
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-3（原 Fig. 4，物理第 8 页）。同一 Qwen3-VL-8B，单次带解释的标准评审 49.57%，三次自一致评分 48.28%，完整工具查证 54.74%。这是采样策略对照，实际每步时延仍需另读。"
+  }
+]
