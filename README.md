@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-17 | 长上下文中的记忆、状态压缩与混合注意力 | [Markdown](CCF_Papers/2026-12-17/report.md) · [PDF](CCF_Papers/2026-12-17/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-17 | 自蒸馏信号饱和、歌曲注意力锚与跨规模蒸馏 | [Markdown](OPSD/2026-12-17/report.md) · [PDF](OPSD/2026-12-17/report.pdf) | [按月浏览](OPSD/archive/README.md) |
-| [VLM 后训练](VLM/README.md) | 2026-12-17 | 视觉偏好优化、规则自博弈、可验证组合课程、商品图文对齐与轻量动态适配 | [Markdown](VLM/2026-12-17/report.md) · [PDF](VLM/2026-12-17/report.pdf) | [按月浏览](VLM/archive/README.md) |
+| [VLM 后训练](VLM/README.md) | 2026-12-18 | 视觉工具换路、双传感蒸馏、流式双教师、自适应深度与事件相机强化学习 | [Markdown](VLM/2026-12-18/report.md) · [PDF](VLM/2026-12-18/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
 

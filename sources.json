@@ -2,6 +2,453 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.27115",
+      "type": "paper",
+      "arxiv_id": "2612.27115",
+      "doi": "10.48550/arXiv.2612.27115",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27115",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.27115",
+        "https://doi.org/10.48550/arXiv.2612.27115"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.27115",
+      "pdf_url": "https://arxiv.org/pdf/2612.27115v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": "https://thinkmorph.github.io/miha",
+      "code_verification": "Author site verified with examples. Data and Models marked Coming soon and no dedicated code repo independently verified.",
+      "pdf_sha256": "a7139dd71f6b63dcc4da1ac333fe11bc00df4cbbc44645349cb2ec9af0fb8b10",
+      "figures": [
+        {
+          "file": "assets/miha-method.png",
+          "paper_figure": "Figure 2",
+          "page": 2,
+          "crop_normalized": [
+            0.09,
+            0.09125,
+            0.9133333333333333,
+            0.29
+          ],
+          "size": [
+            1527,
+            477
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27115v1",
+          "png_sha256": "6ea38125e185dabaefb38be28c904f1c99274800df814f9c422807fc1c553d46"
+        },
+        {
+          "file": "assets/miha-main.png",
+          "paper_figure": "Table 4",
+          "page": 8,
+          "crop_normalized": [
+            0.09,
+            0.11375,
+            0.49333333333333335,
+            0.45125
+          ],
+          "size": [
+            748,
+            810
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27115v1",
+          "png_sha256": "b3998e47ecf3a6e3514d24daae95206eb0f348ebed7432b02ef644a04b9fd78d"
+        },
+        {
+          "file": "assets/miha-ablation.png",
+          "paper_figure": "Table 11",
+          "page": 19,
+          "crop_normalized": [
+            0.17,
+            0.38,
+            0.8233333333333334,
+            0.58
+          ],
+          "size": [
+            1212,
+            480
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27115v1",
+          "png_sha256": "46e7bb2ec6cae948c657214053956deee8e102af29582af2a5cebd20fe4ec958"
+        }
+      ],
+      "folder": "VLM/2026-12-18",
+      "aliases": [
+        "arxiv:2612.27115",
+        "doi:10.48550/arxiv.2612.27115",
+        "id:arxiv:2612.27115",
+        "title:mindandhandunifyingvisualimaginationandtooluseforvisualreasoning",
+        "url:https://arxiv.org/abs/2612.27115",
+        "url:https://doi.org/10.48550/arxiv.2612.27115"
+      ]
+    },
+    {
+      "id": "arxiv:2612.26839",
+      "type": "paper",
+      "arxiv_id": "2612.26839",
+      "doi": "10.48550/arXiv.2612.26839",
+      "title": "General-to-Specific Knowledge Transfer: Modality-Aware On-Policy Distillation for Compact RGB-T Vision-Language Models",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26839",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.26839",
+        "https://doi.org/10.48550/arXiv.2612.26839"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.26839",
+      "pdf_url": "https://arxiv.org/pdf/2612.26839v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "arXiv fixed v1 and supplement checked. No dedicated official code, models or training split independently verified.",
+      "pdf_sha256": "85f2dac2e33283cb70fbc9a361548866f5854638ee79c8711aba7ff09554eeec",
+      "figures": [
+        {
+          "file": "assets/maopd-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.1,
+            0.0875,
+            0.9033333333333333,
+            0.355
+          ],
+          "size": [
+            1490,
+            642
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.26839v1",
+          "png_sha256": "2f58e9a5fddce48407b4ce3df87802377e64aeb42d2a1001a60fab9290493632"
+        },
+        {
+          "file": "assets/maopd-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.09,
+            0.1275,
+            0.9133333333333333,
+            0.52375
+          ],
+          "size": [
+            1527,
+            951
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.26839v1",
+          "png_sha256": "2fdb7ff48a354f137f0776a92537476cd12db6afd8a34fbe3bbdb4644a5a6def"
+        },
+        {
+          "file": "assets/maopd-ablation.png",
+          "paper_figure": "Table 2 and Figure 3",
+          "page": 7,
+          "crop_normalized": [
+            [
+              0.08666666666666667,
+              0.13,
+              0.91,
+              0.26875
+            ],
+            [
+              0.09,
+              0.2825,
+              0.9133333333333333,
+              0.45875
+            ]
+          ],
+          "size": [
+            1527,
+            778
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.26839v1",
+          "png_sha256": "996d4a10f5ad2a0e8a543bc2fa802fe328e505c174d814f786483593f82c4544"
+        }
+      ],
+      "folder": "VLM/2026-12-18",
+      "aliases": [
+        "arxiv:2612.26839",
+        "doi:10.48550/arxiv.2612.26839",
+        "id:arxiv:2612.26839",
+        "title:generaltospecificknowledgetransfermodalityawareonpolicydistillationforcompactrgbtvisionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.26839",
+        "url:https://doi.org/10.48550/arxiv.2612.26839"
+      ]
+    },
+    {
+      "id": "arxiv:2612.26075",
+      "type": "paper",
+      "arxiv_id": "2612.26075",
+      "doi": "10.48550/arXiv.2612.26075",
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26075",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.26075",
+        "https://doi.org/10.48550/arXiv.2612.26075"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.26075",
+      "pdf_url": "https://arxiv.org/pdf/2612.26075v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/PolyU-VCLab/StreamDuo",
+      "project_url": "https://polyu-vclab.github.io/StreamDuo-page/",
+      "code_verification": "Repository tree cbf8be1654a217e19d2b12b52d5147227b05c510 includes streamduo/train_opsd.py, streamduo/build_data.py and eval/evaluate.py. Authors link datasets; training not reproduced.",
+      "pdf_sha256": "879f429766c02a2317328cac4f42f79c779fed835057642f05fb31a722955fa8",
+      "figures": [
+        {
+          "file": "assets/stream-method.png",
+          "paper_figure": "Figure 2",
+          "page": 5,
+          "crop_normalized": [
+            0.11666666666666667,
+            0.085,
+            0.8833333333333333,
+            0.34
+          ],
+          "size": [
+            1301,
+            612
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.26075v1",
+          "png_sha256": "f22f7ada7532ad861434e7fa3e8d8963ffffeb68fadaaa3bbdf20f2767c18b42"
+        },
+        {
+          "file": "assets/stream-main.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.11333333333333333,
+            0.15,
+            0.88,
+            0.52875
+          ],
+          "size": [
+            1301,
+            909
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.26075v1",
+          "png_sha256": "66fa242548bf5c95ede6e6ee569e4a931849007f9860253a635e825e96a30feb"
+        },
+        {
+          "file": "assets/stream-ablation.png",
+          "paper_figure": "Tables 5–6",
+          "page": 10,
+          "crop_normalized": [
+            0.11333333333333333,
+            0.14875,
+            0.8933333333333333,
+            0.3525
+          ],
+          "size": [
+            1324,
+            489
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.26075v1",
+          "png_sha256": "b8f78c44f7ee06ed701b42e104fa03fccca762d2c7adb7df02c9d450de0deacd"
+        }
+      ],
+      "folder": "VLM/2026-12-18",
+      "aliases": [
+        "arxiv:2612.26075",
+        "doi:10.48550/arxiv.2612.26075",
+        "id:arxiv:2612.26075",
+        "title:harmonizingpastandpresentstreamingvideounderstandingviacomplementaryonpolicyselfdistillation",
+        "url:https://arxiv.org/abs/2612.26075",
+        "url:https://doi.org/10.48550/arxiv.2612.26075"
+      ]
+    },
+    {
+      "id": "arxiv:2612.26203",
+      "type": "paper",
+      "arxiv_id": "2612.26203",
+      "doi": "10.48550/arXiv.2612.26203",
+      "title": "Modality-Depth Routing for Visual Reasoning in VLM Post-Training",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26203",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.26203",
+        "https://doi.org/10.48550/arXiv.2612.26203"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.26203",
+      "pdf_url": "https://arxiv.org/pdf/2612.26203v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "arXiv fixed v1 and appendices checked. Public backbone and instruction mixture mentioned, no dedicated MDA training code or checkpoint independently verified.",
+      "pdf_sha256": "033985237f5cc3f8d491d07b8cd956fe2db8ef444db5a4fa10ebf94defc80ca4",
+      "figures": [
+        {
+          "file": "assets/mda-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.16666666666666666,
+            0.0875,
+            0.8266666666666667,
+            0.27625
+          ],
+          "size": [
+            1224,
+            453
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.26203v1",
+          "png_sha256": "05591ff9f81f4e045270b6f758e1667cb13a62347f5a3a3fce2fc7e144ce81f9"
+        },
+        {
+          "file": "assets/mda-main.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.16333333333333333,
+            0.14,
+            0.82,
+            0.29125
+          ],
+          "size": [
+            1218,
+            363
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.26203v1",
+          "png_sha256": "b3672807d27f57bc3ed350b8c3081e1bce29a74e57d3596efd1d69d0a828b35c"
+        },
+        {
+          "file": "assets/mda-ablation.png",
+          "paper_figure": "Table 2",
+          "page": 6,
+          "crop_normalized": [
+            0.2,
+            0.14,
+            0.7966666666666666,
+            0.24
+          ],
+          "size": [
+            1107,
+            240
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.26203v1",
+          "png_sha256": "7aac029ece20d3cfbdeeafb7f82b3a5f9cddfbcdea0351751b9433b4b1fd08f9"
+        }
+      ],
+      "folder": "VLM/2026-12-18",
+      "aliases": [
+        "arxiv:2612.26203",
+        "doi:10.48550/arxiv.2612.26203",
+        "id:arxiv:2612.26203",
+        "title:modalitydepthroutingforvisualreasoninginvlmposttraining",
+        "url:https://arxiv.org/abs/2612.26203",
+        "url:https://doi.org/10.48550/arxiv.2612.26203"
+      ]
+    },
+    {
+      "id": "arxiv:2612.26759",
+      "type": "paper",
+      "arxiv_id": "2612.26759",
+      "doi": "10.48550/arXiv.2612.26759",
+      "title": "EventReasoner: Event-based Visual Reasoning with Verifiable Rewards",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26759",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.26759",
+        "https://doi.org/10.48550/arXiv.2612.26759"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.26759",
+      "pdf_url": "https://arxiv.org/pdf/2612.26759v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/GregXu247/EventReasoner",
+      "project_url": null,
+      "code_verification": "Repository tree 15690351fe733a20daa313233987b6cf73fc1755 includes both JSONL splits, construction gate, reward plugin and SFT launcher. Underlying event recordings and published schedules still required.",
+      "pdf_sha256": "51617ce01f754eb0b20f1382f9a045af4a55c88de5b51b053dc5c6b4e5d2d8a3",
+      "figures": [
+        {
+          "file": "assets/event-method.png",
+          "paper_figure": "Figures 2–3",
+          "page": 2,
+          "crop_normalized": [
+            [
+              0.11333333333333333,
+              0.08375,
+              0.89,
+              0.28625
+            ],
+            [
+              0.11333333333333333,
+              0.34125,
+              0.48,
+              0.57125
+            ]
+          ],
+          "size": [
+            1441,
+            1060
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.26759v1",
+          "png_sha256": "2b4f1d604430ab2b5e409a49826ddd6891aa01d5894f297fbfc543f5bdf181a2"
+        },
+        {
+          "file": "assets/event-main.png",
+          "paper_figure": "Tables I–III",
+          "page": 3,
+          "crop_normalized": [
+            [
+              0.12333333333333334,
+              0.12125,
+              0.8766666666666667,
+              0.26375
+            ],
+            [
+              0.5033333333333333,
+              0.3025,
+              0.8766666666666667,
+              0.38
+            ]
+          ],
+          "size": [
+            1397,
+            550
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.26759v1",
+          "png_sha256": "fc3157b5f0a232e65d7ac1658bc098475b153d7e9e32c82993abe7801e08be3a"
+        },
+        {
+          "file": "assets/event-ablation.png",
+          "paper_figure": "Figure 4 and Table IV",
+          "page": 4,
+          "crop_normalized": [
+            [
+              0.11,
+              0.08,
+              0.4766666666666667,
+              0.21375
+            ],
+            [
+              0.5166666666666667,
+              0.12375,
+              0.8766666666666667,
+              0.1975
+            ]
+          ],
+          "size": [
+            680,
+            520
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.26759v1",
+          "png_sha256": "a27dfa7539d931151956dcbb37cc8433f4c7ec9df1eb176d26f757577fe9e008"
+        }
+      ],
+      "folder": "VLM/2026-12-18",
+      "aliases": [
+        "arxiv:2612.26759",
+        "doi:10.48550/arxiv.2612.26759",
+        "id:arxiv:2612.26759",
+        "title:eventreasonereventbasedvisualreasoningwithverifiablerewards",
+        "url:https://arxiv.org/abs/2612.26759",
+        "url:https://doi.org/10.48550/arxiv.2612.26759"
+      ]
+    },
+    {
       "id": "arxiv:2612.24442",
       "type": "paper",
       "arxiv_id": "2612.24442",
@@ -56794,6 +57241,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.27115": "VLM/2026-12-18",
+    "doi:10.48550/arxiv.2612.27115": "VLM/2026-12-18",
+    "id:arxiv:2612.27115": "VLM/2026-12-18",
+    "title:mindandhandunifyingvisualimaginationandtooluseforvisualreasoning": "VLM/2026-12-18",
+    "url:https://arxiv.org/abs/2612.27115": "VLM/2026-12-18",
+    "url:https://doi.org/10.48550/arxiv.2612.27115": "VLM/2026-12-18",
+    "arxiv:2612.26839": "VLM/2026-12-18",
+    "doi:10.48550/arxiv.2612.26839": "VLM/2026-12-18",
+    "id:arxiv:2612.26839": "VLM/2026-12-18",
+    "title:generaltospecificknowledgetransfermodalityawareonpolicydistillationforcompactrgbtvisionlanguagemodels": "VLM/2026-12-18",
+    "url:https://arxiv.org/abs/2612.26839": "VLM/2026-12-18",
+    "url:https://doi.org/10.48550/arxiv.2612.26839": "VLM/2026-12-18",
+    "arxiv:2612.26075": "VLM/2026-12-18",
+    "doi:10.48550/arxiv.2612.26075": "VLM/2026-12-18",
+    "id:arxiv:2612.26075": "VLM/2026-12-18",
+    "title:harmonizingpastandpresentstreamingvideounderstandingviacomplementaryonpolicyselfdistillation": "VLM/2026-12-18",
+    "url:https://arxiv.org/abs/2612.26075": "VLM/2026-12-18",
+    "url:https://doi.org/10.48550/arxiv.2612.26075": "VLM/2026-12-18",
+    "arxiv:2612.26203": "VLM/2026-12-18",
+    "doi:10.48550/arxiv.2612.26203": "VLM/2026-12-18",
+    "id:arxiv:2612.26203": "VLM/2026-12-18",
+    "title:modalitydepthroutingforvisualreasoninginvlmposttraining": "VLM/2026-12-18",
+    "url:https://arxiv.org/abs/2612.26203": "VLM/2026-12-18",
+    "url:https://doi.org/10.48550/arxiv.2612.26203": "VLM/2026-12-18",
+    "arxiv:2612.26759": "VLM/2026-12-18",
+    "doi:10.48550/arxiv.2612.26759": "VLM/2026-12-18",
+    "id:arxiv:2612.26759": "VLM/2026-12-18",
+    "title:eventreasonereventbasedvisualreasoningwithverifiablerewards": "VLM/2026-12-18",
+    "url:https://arxiv.org/abs/2612.26759": "VLM/2026-12-18",
+    "url:https://doi.org/10.48550/arxiv.2612.26759": "VLM/2026-12-18",
     "arxiv:2612.24442": "VLM/2026-12-17",
     "doi:10.48550/arxiv.2612.24442": "VLM/2026-12-17",
     "id:arxiv:2612.24442": "VLM/2026-12-17",
