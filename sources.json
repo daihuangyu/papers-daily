@@ -15101,6 +15101,459 @@
       ]
     },
     {
+      "id": "arxiv:2612.26111",
+      "type": "paper",
+      "title": "Direction-Stratified Distillation: Directional Supervision and Gradient Concentration in On-Policy Distillation",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.26111",
+      "arxiv_id": "2612.26111",
+      "doi": "10.48550/arXiv.2612.26111",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.26111",
+        "https://doi.org/10.48550/arXiv.2612.26111"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv abstract v1 submission history and first-version PDF.",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.26111",
+      "listing_category": "cs.CL",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "3ab9ab06570f1d7ac42de637ecac57bf3691d4536031957a27a1c18557523a38"
+      },
+      "publication_evidence_snapshot_sha256": "0e7b3fcd235554ae55aedd51db00ba7ff4453997d567fabe066a9293cf9dc469",
+      "arxiv_v1_submitted_at_utc": "2026-12-16T08:07:30+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-16T16:07:30+08:00",
+      "submission_history": "From: Jian Xiong [ view email ] [v1] Wed, 16 Dec 2026 08:07:30 UTC (351 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.26111v1",
+      "read_version": "v1",
+      "source_pdf_pages": 13,
+      "source_pdf_sha256": "9dd42a31d4c7f6d91afec5d817eb4676904af556ec454df3967307f7a0e58154",
+      "code_status": "Public author repository with training, evaluation and dataset entries verified.",
+      "figures": [
+        {
+          "file": "assets/dsd-fig1.png",
+          "arxiv_id": "2612.26111",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.116,
+            0.084,
+            0.895,
+            0.252
+          ],
+          "sha256": "e75ee430756714bc39802ba3d844433bfa3fb101a3adbd16e3080d5591767699",
+          "source_url": "https://arxiv.org/pdf/2612.26111v1"
+        },
+        {
+          "file": "assets/dsd-table1.png",
+          "arxiv_id": "2612.26111",
+          "page": 6,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.111,
+            0.604,
+            0.902,
+            0.906
+          ],
+          "sha256": "8510c94ef7c7ddcf7ddc727e670de59671690d0b969d544706b07596e76fa86b",
+          "source_url": "https://arxiv.org/pdf/2612.26111v1"
+        },
+        {
+          "file": "assets/dsd-fig3.png",
+          "arxiv_id": "2612.26111",
+          "page": 10,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.111,
+            0.08,
+            0.894,
+            0.195
+          ],
+          "sha256": "3e67cd006f06e9e6270527e900b9e36bfc83d913062cc733e2a763fdd1b97765",
+          "source_url": "https://arxiv.org/pdf/2612.26111v1"
+        }
+      ],
+      "code_url": "https://github.com/baidu-frontier-research/DSD",
+      "code_release_status": "public_source_verified",
+      "code_snapshot_sha256": {
+        "dsd-code.json": "6ec4adc492ab089f827ea77a42d43361c4e0f36ec46331f7e927171a847fafab",
+        "dsd-contents.json": "c49a3852cf27ea34a3dc3e68d5bee1f23530c18fbd6294759eb75b749b410c95"
+      },
+      "folder": "OPSD/2026-12-18",
+      "aliases": [
+        "arxiv:2612.26111",
+        "doi:10.48550/arxiv.2612.26111",
+        "id:arxiv:2612.26111",
+        "title:directionstratifieddistillationdirectionalsupervisionandgradientconcentrationinonpolicydistillation",
+        "url:https://arxiv.org/abs/2612.26111",
+        "url:https://doi.org/10.48550/arxiv.2612.26111"
+      ]
+    },
+    {
+      "id": "arxiv:2612.25962",
+      "type": "paper",
+      "title": "TOSS: Test-Time On-Policy Self-Distillation for Continual Self-Improvement",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.25962",
+      "arxiv_id": "2612.25962",
+      "doi": "10.48550/arXiv.2612.25962",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.25962",
+        "https://doi.org/10.48550/arXiv.2612.25962"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv abstract v1 submission history and first-version PDF.",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.25962",
+      "listing_category": "cs.CV",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000": "2441249e3f668597d4480ca7a3e35888ca169418a482b46270dbf561415f6dda"
+      },
+      "publication_evidence_snapshot_sha256": "02cf3dfc7358d30615ae524fb61a917255cb3e3d9549a31e0d42c2b1f5df2698",
+      "arxiv_v1_submitted_at_utc": "2026-12-16T06:03:46+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-16T14:03:46+08:00",
+      "submission_history": "From: Meng Lou [ view email ] [v1] Wed, 16 Dec 2026 06:03:46 UTC (442 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.25962v1",
+      "read_version": "v1",
+      "source_pdf_pages": 13,
+      "source_pdf_sha256": "06e201174983cea6495995aeb5e409d38ce5ff7f491709dc8cfa8f873d8bae53",
+      "code_status": "Author-linked public repository was empty at verification.",
+      "figures": [
+        {
+          "file": "assets/toss-fig2.png",
+          "arxiv_id": "2612.25962",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.093,
+            0.083,
+            0.911,
+            0.403
+          ],
+          "sha256": "f3eaeed985acd78c851ca0540e0676a5fdc68f07498ffc780b75ab1e75497cee",
+          "source_url": "https://arxiv.org/pdf/2612.25962v1"
+        },
+        {
+          "file": "assets/toss-table1.png",
+          "arxiv_id": "2612.25962",
+          "page": 6,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.087,
+            0.12,
+            0.909,
+            0.488
+          ],
+          "sha256": "a87308749a9789518229d7470b0e46989dd3b74ca5511c80dc290c88161211ca",
+          "source_url": "https://arxiv.org/pdf/2612.25962v1"
+        },
+        {
+          "file": "assets/toss-table3.png",
+          "arxiv_id": "2612.25962",
+          "page": 8,
+          "paper_figure": "Table 3",
+          "crop_box_normalized": [
+            0.088,
+            0.124,
+            0.489,
+            0.226
+          ],
+          "sha256": "1a1be4da1c0d700692de7dc432c1c9ac88870536985a88227c6c28f264213f11",
+          "source_url": "https://arxiv.org/pdf/2612.25962v1"
+        }
+      ],
+      "code_url": "https://github.com/LMMMEng/TOSS",
+      "code_release_status": "empty_repository",
+      "code_snapshot_sha256": {
+        "toss-code.json": "022a0cc1671d8ae1d927d9201ef4d27663c537c4a1f81134b0c36cc4405ff0d3"
+      },
+      "folder": "OPSD/2026-12-18",
+      "aliases": [
+        "arxiv:2612.25962",
+        "doi:10.48550/arxiv.2612.25962",
+        "id:arxiv:2612.25962",
+        "title:tosstesttimeonpolicyselfdistillationforcontinualselfimprovement",
+        "url:https://arxiv.org/abs/2612.25962",
+        "url:https://doi.org/10.48550/arxiv.2612.25962"
+      ]
+    },
+    {
+      "id": "arxiv:2612.26675",
+      "type": "paper",
+      "title": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.26675",
+      "arxiv_id": "2612.26675",
+      "doi": "10.48550/arXiv.2612.26675",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.26675",
+        "https://doi.org/10.48550/arXiv.2612.26675"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv abstract v1 submission history and first-version PDF.",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.26675",
+      "listing_category": "cs.RO",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.RO/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.RO/recent?skip=0&show=2000": "6e07302574f205f182da72ab7b4438b6ff919541eb9f9252bd309c0df728d96a"
+      },
+      "publication_evidence_snapshot_sha256": "e05dc45341f9b50bd8ee8cee0b6629fe37cc64e7cb6f5bb987753f18ecaa9ae0",
+      "arxiv_v1_submitted_at_utc": "2026-12-16T14:39:22+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-16T22:39:22+08:00",
+      "submission_history": "From: Zhonghao Yan [ view email ] [v1] Wed, 16 Dec 2026 14:39:22 UTC (25,841 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.26675v1",
+      "read_version": "v1",
+      "source_pdf_pages": 30,
+      "source_pdf_sha256": "9f6a54ef8c7c2f25d0acdfe31c1ea8b0b22cd53ff660dcd397804330f81e09e7",
+      "code_status": "Author project and public repository with training directories verified.",
+      "figures": [
+        {
+          "file": "assets/reopd-fig2.png",
+          "arxiv_id": "2612.26675",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.095,
+            0.091,
+            0.905,
+            0.432
+          ],
+          "sha256": "b7f7119a479dc3570b976fb72abd963b782ada0bdeb52e5ab920b440b6def782",
+          "source_url": "https://arxiv.org/pdf/2612.26675v1"
+        },
+        {
+          "file": "assets/reopd-table2.png",
+          "arxiv_id": "2612.26675",
+          "page": 6,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.084,
+            0.386,
+            0.506,
+            0.586
+          ],
+          "sha256": "1e4c09dd29396c346117ec47c6a5d233c6c6a752bcaccacd258ef9d38df882f0",
+          "source_url": "https://arxiv.org/pdf/2612.26675v1"
+        },
+        {
+          "file": "assets/reopd-fig4.png",
+          "arxiv_id": "2612.26675",
+          "page": 8,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.089,
+            0.091,
+            0.91,
+            0.321
+          ],
+          "sha256": "03c60d04fc33f82c2e29d3db05b7c201a258cd859670961d33c60e1e2393172f",
+          "source_url": "https://arxiv.org/pdf/2612.26675v1"
+        }
+      ],
+      "code_url": "https://github.com/zzzyzh/ReOPD",
+      "code_release_status": "public_source_verified",
+      "code_snapshot_sha256": {
+        "reopd-code.json": "f411749d7d97860cc84077f31f160ed99267f44fdc428bb5d46f9fe21a083c3c",
+        "reopd-contents.json": "77b39eaf9f35a5f6d617e5d5700b4ee866994cd0a3b3076adef471394a411307"
+      },
+      "project_url": "https://zzzyzh.github.io/reopd.github.io/",
+      "folder": "OPSD/2026-12-18",
+      "aliases": [
+        "arxiv:2612.26675",
+        "doi:10.48550/arxiv.2612.26675",
+        "id:arxiv:2612.26675",
+        "title:leapingbeyondtheteacherviareinforcedonpolicydistillationforroboticmanipulation",
+        "url:https://arxiv.org/abs/2612.26675",
+        "url:https://doi.org/10.48550/arxiv.2612.26675"
+      ]
+    },
+    {
+      "id": "arxiv:2612.23617",
+      "type": "paper",
+      "title": "Dual Teacher On-Policy Correction for Multi-Image Fine-Tuning",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.23617",
+      "arxiv_id": "2612.23617",
+      "doi": "10.48550/arXiv.2612.23617",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.23617",
+        "https://doi.org/10.48550/arXiv.2612.23617"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv abstract v1 submission history and first-version PDF.",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.23617",
+      "listing_category": "cs.CV",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000": "2441249e3f668597d4480ca7a3e35888ca169418a482b46270dbf561415f6dda"
+      },
+      "publication_evidence_snapshot_sha256": "f1e59c03fc15bf022443b2f7cf6f6c08c1baca5f91299283c79abe0da07686ff",
+      "arxiv_v1_submitted_at_utc": "2026-12-15T02:49:43+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-15T10:49:43+08:00",
+      "submission_history": "From: Yu Li [ view email ] [v1] Tue, 15 Dec 2026 02:49:43 UTC (27,368 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.23617v1",
+      "read_version": "v1",
+      "source_pdf_pages": 21,
+      "source_pdf_sha256": "1333b919df761e87e046df3ffeb2f88aeb927c087ab8dec19f61a8335ece1e1b",
+      "code_status": "No author training code or dataset release located; public backbone documentation linked separately.",
+      "figures": [
+        {
+          "file": "assets/dual-fig2.png",
+          "arxiv_id": "2612.23617",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.095,
+            0.087,
+            0.909,
+            0.334
+          ],
+          "sha256": "7d885cd67cdaed4163be5b5f454001e5734ebeb4fd8197d5936615cc97ddd808",
+          "source_url": "https://arxiv.org/pdf/2612.23617v1"
+        },
+        {
+          "file": "assets/dual-table1.png",
+          "arxiv_id": "2612.23617",
+          "page": 6,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.088,
+            0.136,
+            0.908,
+            0.513
+          ],
+          "sha256": "ea0e8975b8ee1125735ace382ecb3b47f7588b2f42dc1423b1227228ff2b74ee",
+          "source_url": "https://arxiv.org/pdf/2612.23617v1"
+        },
+        {
+          "file": "assets/dual-fig5.png",
+          "arxiv_id": "2612.23617",
+          "page": 8,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.101,
+            0.347,
+            0.491,
+            0.559
+          ],
+          "sha256": "d85c0bacde6c8423daa3f1903d9aa03c5e60ce527546a249584e9cdc4af8eedb",
+          "source_url": "https://arxiv.org/pdf/2612.23617v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "related_upstream_code": [
+        "https://huggingface.co/Qwen/Qwen-Image-Edit-2511"
+      ],
+      "folder": "OPSD/2026-12-18",
+      "aliases": [
+        "arxiv:2612.23617",
+        "doi:10.48550/arxiv.2612.23617",
+        "id:arxiv:2612.23617",
+        "title:dualteacheronpolicycorrectionformultiimagefinetuning",
+        "url:https://arxiv.org/abs/2612.23617",
+        "url:https://doi.org/10.48550/arxiv.2612.23617"
+      ]
+    },
+    {
+      "id": "arxiv:2612.23090",
+      "type": "paper",
+      "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.23090",
+      "arxiv_id": "2612.23090",
+      "doi": "10.48550/arXiv.2612.23090",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.23090",
+        "https://doi.org/10.48550/arXiv.2612.23090"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv abstract v1 submission history and first-version PDF.",
+      "publication_evidence_url": "https://arxiv.org/abs/2612.23090",
+      "listing_category": "cs.CL",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "3ab9ab06570f1d7ac42de637ecac57bf3691d4536031957a27a1c18557523a38"
+      },
+      "publication_evidence_snapshot_sha256": "8c482df4c8f4df665440f2f371801c91c036397a7984f8a919e2ee5cf6d6aaee",
+      "arxiv_v1_submitted_at_utc": "2026-12-14T06:11:43+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-14T14:11:43+08:00",
+      "submission_history": "From: Hongyu Wang [ view email ] [v1] Mon, 14 Dec 2026 06:11:43 UTC (2,926 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.23090v1",
+      "read_version": "v1",
+      "source_pdf_pages": 25,
+      "source_pdf_sha256": "36a5a6970d41f7e5ac78e224c529082abd32c8ce3eb95a614632928080188c2b",
+      "code_status": "No dedicated author training implementation located. Appendix provides algorithm, prompts and settings.",
+      "figures": [
+        {
+          "file": "assets/pace-fig2.png",
+          "arxiv_id": "2612.23090",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.101,
+            0.1,
+            0.911,
+            0.388
+          ],
+          "sha256": "c71cc11a5fec439b1d10677d7800d68a465d317d0ffe31f020ec2bd0a045c41b",
+          "source_url": "https://arxiv.org/pdf/2612.23090v1"
+        },
+        {
+          "file": "assets/pace-table1.png",
+          "arxiv_id": "2612.23090",
+          "page": 7,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.092,
+            0.101,
+            0.907,
+            0.324
+          ],
+          "sha256": "c17bee1067bf6f53e3da14c8875a54b929de9c641aabfcefbc75c6afb7258da4",
+          "source_url": "https://arxiv.org/pdf/2612.23090v1"
+        },
+        {
+          "file": "assets/pace-fig3.png",
+          "arxiv_id": "2612.23090",
+          "page": 8,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.096,
+            0.094,
+            0.912,
+            0.25
+          ],
+          "sha256": "715193dfbef80c571c84212d848dca78d3cbd7d025d8d3efb8c4a7d27d77fa5f",
+          "source_url": "https://arxiv.org/pdf/2612.23090v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "related_upstream_code": [
+        "https://github.com/alfworld/alfworld"
+      ],
+      "folder": "OPSD/2026-12-18",
+      "aliases": [
+        "arxiv:2612.23090",
+        "doi:10.48550/arxiv.2612.23090",
+        "id:arxiv:2612.23090",
+        "title:paceprogressawarecurriculumfromexecutionfeedbackforagenticreinforcementlearning",
+        "url:https://arxiv.org/abs/2612.23090",
+        "url:https://doi.org/10.48550/arxiv.2612.23090"
+      ]
+    },
+    {
       "id": "arxiv:2612.24481",
       "type": "paper",
       "title": "Cockatiel Singer: A Unified Song Foundation Model with Attention-Anchored Post-Training",
@@ -58178,6 +58631,36 @@
     "id:vllm-release:0.33.0": "VLM/2026-11-16",
     "title:vllmv0330release": "VLM/2026-11-16",
     "url:https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "VLM/2026-11-16",
+    "arxiv:2612.26111": "OPSD/2026-12-18",
+    "doi:10.48550/arxiv.2612.26111": "OPSD/2026-12-18",
+    "id:arxiv:2612.26111": "OPSD/2026-12-18",
+    "title:directionstratifieddistillationdirectionalsupervisionandgradientconcentrationinonpolicydistillation": "OPSD/2026-12-18",
+    "url:https://arxiv.org/abs/2612.26111": "OPSD/2026-12-18",
+    "url:https://doi.org/10.48550/arxiv.2612.26111": "OPSD/2026-12-18",
+    "arxiv:2612.25962": "OPSD/2026-12-18",
+    "doi:10.48550/arxiv.2612.25962": "OPSD/2026-12-18",
+    "id:arxiv:2612.25962": "OPSD/2026-12-18",
+    "title:tosstesttimeonpolicyselfdistillationforcontinualselfimprovement": "OPSD/2026-12-18",
+    "url:https://arxiv.org/abs/2612.25962": "OPSD/2026-12-18",
+    "url:https://doi.org/10.48550/arxiv.2612.25962": "OPSD/2026-12-18",
+    "arxiv:2612.26675": "OPSD/2026-12-18",
+    "doi:10.48550/arxiv.2612.26675": "OPSD/2026-12-18",
+    "id:arxiv:2612.26675": "OPSD/2026-12-18",
+    "title:leapingbeyondtheteacherviareinforcedonpolicydistillationforroboticmanipulation": "OPSD/2026-12-18",
+    "url:https://arxiv.org/abs/2612.26675": "OPSD/2026-12-18",
+    "url:https://doi.org/10.48550/arxiv.2612.26675": "OPSD/2026-12-18",
+    "arxiv:2612.23617": "OPSD/2026-12-18",
+    "doi:10.48550/arxiv.2612.23617": "OPSD/2026-12-18",
+    "id:arxiv:2612.23617": "OPSD/2026-12-18",
+    "title:dualteacheronpolicycorrectionformultiimagefinetuning": "OPSD/2026-12-18",
+    "url:https://arxiv.org/abs/2612.23617": "OPSD/2026-12-18",
+    "url:https://doi.org/10.48550/arxiv.2612.23617": "OPSD/2026-12-18",
+    "arxiv:2612.23090": "OPSD/2026-12-18",
+    "doi:10.48550/arxiv.2612.23090": "OPSD/2026-12-18",
+    "id:arxiv:2612.23090": "OPSD/2026-12-18",
+    "title:paceprogressawarecurriculumfromexecutionfeedbackforagenticreinforcementlearning": "OPSD/2026-12-18",
+    "url:https://arxiv.org/abs/2612.23090": "OPSD/2026-12-18",
+    "url:https://doi.org/10.48550/arxiv.2612.23090": "OPSD/2026-12-18",
     "arxiv:2612.24481": "OPSD/2026-12-17",
     "doi:10.48550/arxiv.2612.24481": "OPSD/2026-12-17",
     "id:arxiv:2612.24481": "OPSD/2026-12-17",
