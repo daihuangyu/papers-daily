@@ -8,7 +8,7 @@
 
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
-| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-18 | 界面智能体的跨平台训练与可靠评估 | [Markdown](CCF_Papers/2026-12-18/report.md) · [PDF](CCF_Papers/2026-12-18/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
+| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-19 | 训练配方、特征学习与低精度优化 | [Markdown](CCF_Papers/2026-12-19/report.md) · [PDF](CCF_Papers/2026-12-19/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-19 | 记忆选择、多教师能力融合与生成轨迹纠偏 | [Markdown](OPSD/2026-12-19/report.md) · [PDF](OPSD/2026-12-19/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-12-19 | 证据自进化、原子评估、程序化交错推理、长事件定位、视觉搜索蒸馏 | [Markdown](VLM/2026-12-19/report.md) · [PDF](VLM/2026-12-19/report.pdf) | [按月浏览](VLM/archive/README.md) |
 

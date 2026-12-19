@@ -1,0 +1,74 @@
+{
+  "clot": {
+    "repository": "https://github.com/harrya32/hyperparameter-trajectory-inference",
+    "commit": "4627f38a31a765b338da5be03b412da3f9a4a965",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "455bceb50d5792c8f01e0afc859bd2d8893c65d4110d96931e68cd54776d51b4",
+        "source_url": "https://raw.githubusercontent.com/harrya32/hyperparameter-trajectory-inference/4627f38a31a765b338da5be03b412da3f9a4a965/README.md"
+      },
+      {
+        "path": "NLOT/train.py",
+        "sha256": "b853e3ec21e7140ea58f06b232a1e686e91cd5433ecbcadba007d0530d95d511",
+        "source_url": "https://raw.githubusercontent.com/harrya32/hyperparameter-trajectory-inference/4627f38a31a765b338da5be03b412da3f9a4a965/NLOT/train.py"
+      },
+      {
+        "path": "NLOT/lagrangian_ot/ctransform_solvers.py",
+        "sha256": "4677a09ed1ee44a39f5471e164c51e5675508a78c26a5610b2d66c63a83c0e4c",
+        "source_url": "https://raw.githubusercontent.com/harrya32/hyperparameter-trajectory-inference/4627f38a31a765b338da5be03b412da3f9a4a965/NLOT/lagrangian_ot/ctransform_solvers.py"
+      },
+      {
+        "path": "quantile_regression/train_quantile_forecaster.py",
+        "sha256": "9773c8e39110190cd8cbba243f4ced940643df04f59315772047d015e1935000",
+        "source_url": "https://raw.githubusercontent.com/harrya32/hyperparameter-trajectory-inference/4627f38a31a765b338da5be03b412da3f9a4a965/quantile_regression/train_quantile_forecaster.py"
+      }
+    ],
+    "notes": "Reviewed public CLOT training, dual-transform solver and forecasting scripts.",
+    "experiments_executed": false
+  },
+  "spec": {
+    "repository": "https://github.com/SPOC-group/QuadraticNetPowerlaw",
+    "commit": "e4a6dbe1ee8e7ea3e860a289815868fc0b2be0f1",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "48739f9fd4dbe83d29d8647207700d59ef8054d3098a62841ee8752ed9ff24e9",
+        "source_url": "https://raw.githubusercontent.com/SPOC-group/QuadraticNetPowerlaw/e4a6dbe1ee8e7ea3e860a289815868fc0b2be0f1/README.md"
+      },
+      {
+        "path": "convex_solver.py",
+        "sha256": "d992dc30d66213bd545f990a6924cd5aabe579bbd44ea03fd35b91fa54e667f0",
+        "source_url": "https://raw.githubusercontent.com/SPOC-group/QuadraticNetPowerlaw/e4a6dbe1ee8e7ea3e860a289815868fc0b2be0f1/convex_solver.py"
+      },
+      {
+        "path": "state_evolution.py",
+        "sha256": "a28a18efb1b08304106bbb101373583d129cb19c12071d59b5fb40e9e8c2c47e",
+        "source_url": "https://raw.githubusercontent.com/SPOC-group/QuadraticNetPowerlaw/e4a6dbe1ee8e7ea3e860a289815868fc0b2be0f1/state_evolution.py"
+      }
+    ],
+    "notes": "Reviewed the public convex optimizer, state-evolution code, and saved numerical outputs.",
+    "experiments_executed": false
+  },
+  "prior": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "No paper-specific training implementation located. Official project links the lmmseval toolkit and the MLE-Bench dataset. Official project and paper document the protocol.",
+    "experiments_executed": false
+  },
+  "decay": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "Paper identifies modified Lingua and provides optimizer algorithms and configuration. Exact experimental fork was not located.",
+    "experiments_executed": false
+  },
+  "quant": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "Code release was not located for this paper. The final paper provides the experimental protocol and reset algorithm.",
+    "experiments_executed": false
+  }
+}
