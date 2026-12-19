@@ -2,6 +2,464 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.29446",
+      "type": "paper",
+      "arxiv_id": "2612.29446",
+      "doi": "10.48550/arXiv.2612.29446",
+      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29446",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.29446",
+        "https://doi.org/10.48550/arXiv.2612.29446"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.29446",
+      "pdf_url": "https://arxiv.org/pdf/2612.29446v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/mbzuai-oryx/Grounded-Self-Evolving-Curriculum",
+      "project_url": "https://mbzuai-oryx.github.io/Grounded-Self-Evolving-Curriculum/",
+      "code_verification": "Author tree e2fc2d54b8846b5f9a06e342fe6c2cc81f6f3dfb includes natural_train.py, question_grammar.py, paired statistics and adapter configurations. Weight availability and training execution not independently confirmed.",
+      "pdf_sha256": "46362c8f9582038e52f818e1fb23cfc18d5de95fac74270b5228c3994d517c8c",
+      "figures": [
+        {
+          "file": "assets/ground-method.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.11,
+            0.09125,
+            0.89,
+            0.37375
+          ],
+          "size": [
+            1447,
+            678
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.29446v1",
+          "png_sha256": "b2a2e6a511da38de0f668d868aa0a7d5ee157d2161200ae636df32a4ba676205"
+        },
+        {
+          "file": "assets/ground-main.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.11,
+            0.22625,
+            0.8966666666666666,
+            0.44
+          ],
+          "size": [
+            1459,
+            513
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.29446v1",
+          "png_sha256": "83684e73f6831d771cfbeaeefa45a06e25fd183704b27789b9a47a22b5b947db"
+        },
+        {
+          "file": "assets/ground-ablation.png",
+          "paper_figure": "Table 3",
+          "page": 9,
+          "crop_normalized": [
+            0.19333333333333333,
+            0.20625,
+            0.8066666666666666,
+            0.3375
+          ],
+          "size": [
+            1137,
+            315
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.29446v1",
+          "png_sha256": "ab3b14007e7159614ac3bf62108d6bd36f5673f81a0977c39b21f070598aff2f"
+        }
+      ],
+      "folder": "VLM/2026-12-19",
+      "aliases": [
+        "arxiv:2612.29446",
+        "doi:10.48550/arxiv.2612.29446",
+        "id:arxiv:2612.29446",
+        "title:whattotrustwhattolearnagroundedlearningcurriculumforselfevolvinglargemultimodalmodels",
+        "url:https://arxiv.org/abs/2612.29446",
+        "url:https://doi.org/10.48550/arxiv.2612.29446"
+      ]
+    },
+    {
+      "id": "arxiv:2612.27728",
+      "type": "paper",
+      "arxiv_id": "2612.27728",
+      "doi": "10.48550/arXiv.2612.27728",
+      "title": "Don't Judge an Answer by Its Phrasing: Atomic Supervision Makes a 0.8B Multimodal Judge General-Purpose",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.27728",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.27728",
+        "https://doi.org/10.48550/arXiv.2612.27728"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.27728",
+      "pdf_url": "https://arxiv.org/pdf/2612.27728v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "The fixed paper promises atomic supervision, checkpoints and evaluation code. No dedicated public artifacts independently verified.",
+      "pdf_sha256": "f3367310aae929653da20192cba09d890d051517d25fb4722c41edf0bdae2902",
+      "figures": [
+        {
+          "file": "assets/vantaj-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.0875,
+            0.9066666666666666,
+            0.36
+          ],
+          "size": [
+            1509,
+            654
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27728v1",
+          "png_sha256": "4ba4c3a17546f9cadca2fff6e212cf83b6812a73383f670795a14c7b21844138"
+        },
+        {
+          "file": "assets/vantaj-main.png",
+          "paper_figure": "Table 1",
+          "page": 4,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.0875,
+            0.91,
+            0.3175
+          ],
+          "size": [
+            1515,
+            552
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27728v1",
+          "png_sha256": "ab6694709e24d2d7777ab7fcb4fd5206e18cacb7254b645c7c612c7c5e4664cd"
+        },
+        {
+          "file": "assets/vantaj-ablation.png",
+          "paper_figure": "Table 4",
+          "page": 8,
+          "crop_normalized": [
+            0.09,
+            0.09,
+            0.49,
+            0.24
+          ],
+          "size": [
+            742,
+            360
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27728v1",
+          "png_sha256": "0a1de00fa9e77b2fea66f787ea02cc8675895ce36bfb024efea88fc1cfffd9cf"
+        }
+      ],
+      "folder": "VLM/2026-12-19",
+      "aliases": [
+        "arxiv:2612.27728",
+        "doi:10.48550/arxiv.2612.27728",
+        "id:arxiv:2612.27728",
+        "title:dontjudgeananswerbyitsphrasingatomicsupervisionmakesa08bmultimodaljudgegeneralpurpose",
+        "url:https://arxiv.org/abs/2612.27728",
+        "url:https://doi.org/10.48550/arxiv.2612.27728"
+      ]
+    },
+    {
+      "id": "arxiv:2612.28943",
+      "type": "paper",
+      "arxiv_id": "2612.28943",
+      "doi": "10.48550/arXiv.2612.28943",
+      "title": "CodeWeave: Code-Driven Data Synthesis for Interleaved Reasoning in Unified Multimodal Models",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28943",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.28943",
+        "https://doi.org/10.48550/arXiv.2612.28943"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.28943",
+      "pdf_url": "https://arxiv.org/pdf/2612.28943v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "The paper distinguishes the raw corpus, refined corpus, and held-out release-only records. No author code, downloadable data, or weights independently verified.",
+      "pdf_sha256": "a732ccedd6bb1a4f8cdec6a2ab281554a1338ea5004996afb8636d412c39d391",
+      "figures": [
+        {
+          "file": "assets/weave-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.06625,
+            0.9166666666666666,
+            0.40625
+          ],
+          "size": [
+            1539,
+            816
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28943v1",
+          "png_sha256": "ee235a26bfd38db4aa6076bb8ce0cb995920f0d6b12e4d53a09f85ea88cffca2"
+        },
+        {
+          "file": "assets/weave-main.png",
+          "paper_figure": "Table 3 and Figure 5",
+          "page": 6,
+          "crop_normalized": [
+            [
+              0.08333333333333333,
+              0.35,
+              0.4866666666666667,
+              0.485
+            ],
+            [
+              0.5033333333333333,
+              0.0675,
+              0.91,
+              0.34625
+            ]
+          ],
+          "size": [
+            1524,
+            669
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28943v1",
+          "png_sha256": "02df4b59cb22c0b6a2a421f05951b8bdff9290333dba6d14b14c24b5a9906342"
+        },
+        {
+          "file": "assets/weave-ablation.png",
+          "paper_figure": "Tables 4–5",
+          "page": 7,
+          "crop_normalized": [
+            [
+              0.08,
+              0.06875,
+              0.92,
+              0.19375
+            ],
+            [
+              0.07666666666666666,
+              0.25375,
+              0.92,
+              0.35875
+            ]
+          ],
+          "size": [
+            1565,
+            574
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28943v1",
+          "png_sha256": "d960dcbbf9b6552d4644fccea5b22ecf27d45b308120cfaababa4c45d92d1859"
+        }
+      ],
+      "folder": "VLM/2026-12-19",
+      "aliases": [
+        "arxiv:2612.28943",
+        "doi:10.48550/arxiv.2612.28943",
+        "id:arxiv:2612.28943",
+        "title:codeweavecodedrivendatasynthesisforinterleavedreasoninginunifiedmultimodalmodels",
+        "url:https://arxiv.org/abs/2612.28943",
+        "url:https://doi.org/10.48550/arxiv.2612.28943"
+      ]
+    },
+    {
+      "id": "arxiv:2612.27970",
+      "type": "paper",
+      "arxiv_id": "2612.27970",
+      "doi": "10.48550/arXiv.2612.27970",
+      "title": "TimeCheck: What Really Improves Video Temporal Grounding in Multimodal LLMs?",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.27970",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.27970",
+        "https://doi.org/10.48550/arXiv.2612.27970"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.27970",
+      "pdf_url": "https://arxiv.org/pdf/2612.27970v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "The paper promises code, data and models at a later date. TimeLens initialization and baseline release are distinct from TimeCheck artifacts.",
+      "pdf_sha256": "cd807de24c4a6a7441c715e7f39b4646ec739a14b4674f82c415198527cb0fea",
+      "figures": [
+        {
+          "file": "assets/time-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.12,
+            0.0775,
+            0.89,
+            0.4
+          ],
+          "size": [
+            1306,
+            774
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27970v1",
+          "png_sha256": "6f560db2096afcff035e5b53f1ced06ef85a1d8569064ed03ab1f6542878dc19"
+        },
+        {
+          "file": "assets/time-main.png",
+          "paper_figure": "Figure 2 and Table 1",
+          "page": 5,
+          "crop_normalized": [
+            [
+              0.11666666666666667,
+              0.0825,
+              0.8933333333333333,
+              0.3
+            ],
+            [
+              0.10333333333333333,
+              0.4225,
+              0.91,
+              0.5925
+            ]
+          ],
+          "size": [
+            1369,
+            952
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27970v1",
+          "png_sha256": "f12ce7ac47d1c2bfd934e550b5b492a96c551cad84dbf8c44e25c17ca8fd991d"
+        },
+        {
+          "file": "assets/time-ablation.png",
+          "paper_figure": "Table 2",
+          "page": 6,
+          "crop_normalized": [
+            0.14666666666666667,
+            0.07875,
+            0.46,
+            0.275
+          ],
+          "size": [
+            532,
+            471
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27970v1",
+          "png_sha256": "43981fc3b8532a3ce08bd8d143804d5610adffbb7eb79caff7c33c30acb1e288"
+        }
+      ],
+      "folder": "VLM/2026-12-19",
+      "aliases": [
+        "arxiv:2612.27970",
+        "doi:10.48550/arxiv.2612.27970",
+        "id:arxiv:2612.27970",
+        "title:timecheckwhatreallyimprovesvideotemporalgroundinginmultimodalllms",
+        "url:https://arxiv.org/abs/2612.27970",
+        "url:https://doi.org/10.48550/arxiv.2612.27970"
+      ]
+    },
+    {
+      "id": "arxiv:2612.27420",
+      "type": "paper",
+      "arxiv_id": "2612.27420",
+      "doi": "10.1145/3862868.3871507",
+      "title": "VLM-Guided Cross-Encoders for Scalable Search Relevance",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27420",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.27420",
+        "https://doi.org/10.48550/arXiv.2612.27420",
+        "https://doi.org/10.1145/3862868.3871507"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.27420",
+      "pdf_url": "https://arxiv.org/pdf/2612.27420v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Formal DOI is printed in the PDF and provided by arXiv citation metadata. Proprietary training, production stack and checkpoint not publicly verified.",
+      "pdf_sha256": "91edcd04cb4f9fa52366f432c5b0de767c74164e4b2240c37fbd2acae3b55858",
+      "figures": [
+        {
+          "file": "assets/search-method.png",
+          "paper_figure": "Figure 3",
+          "page": 4,
+          "crop_normalized": [
+            0.52,
+            0.15375,
+            0.91,
+            0.2775
+          ],
+          "size": [
+            723,
+            297
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27420v1",
+          "png_sha256": "abdd4faaeecf215440886f3515f8a6907114ba20186fc57bf92003b3a5ef4aba"
+        },
+        {
+          "file": "assets/search-main.png",
+          "paper_figure": "Tables 1–2",
+          "page": 6,
+          "crop_normalized": [
+            [
+              0.5033333333333333,
+              0.34375,
+              0.9033333333333333,
+              0.48625
+            ],
+            [
+              0.5033333333333333,
+              0.6125,
+              0.91,
+              0.75625
+            ]
+          ],
+          "size": [
+            754,
+            709
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27420v1",
+          "png_sha256": "a6d56a08975fe26589403b18fcf129088ab1ef386e6a2ce7c1210953d3a929d9"
+        },
+        {
+          "file": "assets/search-ablation.png",
+          "paper_figure": "Tables 3–4",
+          "page": 7,
+          "crop_normalized": [
+            [
+              0.08666666666666667,
+              0.67875,
+              0.49333333333333335,
+              0.87875
+            ],
+            [
+              0.5033333333333333,
+              0.47375,
+              0.9166666666666666,
+              0.67625
+            ]
+          ],
+          "size": [
+            1542,
+            486
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27420v1",
+          "png_sha256": "90f325a5a38a05a9d3456b2594e5ed892903ba91418591869676dcc8933b3261"
+        }
+      ],
+      "folder": "VLM/2026-12-19",
+      "aliases": [
+        "arxiv:2612.27420",
+        "doi:10.1145/3862868.3871507",
+        "doi:10.48550/arxiv.2612.27420",
+        "id:arxiv:2612.27420",
+        "title:vlmguidedcrossencodersforscalablesearchrelevance",
+        "url:https://arxiv.org/abs/2612.27420",
+        "url:https://doi.org/10.1145/3862868.3871507",
+        "url:https://doi.org/10.48550/arxiv.2612.27420"
+      ]
+    },
+    {
       "id": "arxiv:2612.27115",
       "type": "paper",
       "arxiv_id": "2612.27115",
@@ -58672,6 +59130,38 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.29446": "VLM/2026-12-19",
+    "doi:10.48550/arxiv.2612.29446": "VLM/2026-12-19",
+    "id:arxiv:2612.29446": "VLM/2026-12-19",
+    "title:whattotrustwhattolearnagroundedlearningcurriculumforselfevolvinglargemultimodalmodels": "VLM/2026-12-19",
+    "url:https://arxiv.org/abs/2612.29446": "VLM/2026-12-19",
+    "url:https://doi.org/10.48550/arxiv.2612.29446": "VLM/2026-12-19",
+    "arxiv:2612.27728": "VLM/2026-12-19",
+    "doi:10.48550/arxiv.2612.27728": "VLM/2026-12-19",
+    "id:arxiv:2612.27728": "VLM/2026-12-19",
+    "title:dontjudgeananswerbyitsphrasingatomicsupervisionmakesa08bmultimodaljudgegeneralpurpose": "VLM/2026-12-19",
+    "url:https://arxiv.org/abs/2612.27728": "VLM/2026-12-19",
+    "url:https://doi.org/10.48550/arxiv.2612.27728": "VLM/2026-12-19",
+    "arxiv:2612.28943": "VLM/2026-12-19",
+    "doi:10.48550/arxiv.2612.28943": "VLM/2026-12-19",
+    "id:arxiv:2612.28943": "VLM/2026-12-19",
+    "title:codeweavecodedrivendatasynthesisforinterleavedreasoninginunifiedmultimodalmodels": "VLM/2026-12-19",
+    "url:https://arxiv.org/abs/2612.28943": "VLM/2026-12-19",
+    "url:https://doi.org/10.48550/arxiv.2612.28943": "VLM/2026-12-19",
+    "arxiv:2612.27970": "VLM/2026-12-19",
+    "doi:10.48550/arxiv.2612.27970": "VLM/2026-12-19",
+    "id:arxiv:2612.27970": "VLM/2026-12-19",
+    "title:timecheckwhatreallyimprovesvideotemporalgroundinginmultimodalllms": "VLM/2026-12-19",
+    "url:https://arxiv.org/abs/2612.27970": "VLM/2026-12-19",
+    "url:https://doi.org/10.48550/arxiv.2612.27970": "VLM/2026-12-19",
+    "arxiv:2612.27420": "VLM/2026-12-19",
+    "doi:10.1145/3862868.3871507": "VLM/2026-12-19",
+    "doi:10.48550/arxiv.2612.27420": "VLM/2026-12-19",
+    "id:arxiv:2612.27420": "VLM/2026-12-19",
+    "title:vlmguidedcrossencodersforscalablesearchrelevance": "VLM/2026-12-19",
+    "url:https://arxiv.org/abs/2612.27420": "VLM/2026-12-19",
+    "url:https://doi.org/10.1145/3862868.3871507": "VLM/2026-12-19",
+    "url:https://doi.org/10.48550/arxiv.2612.27420": "VLM/2026-12-19",
     "arxiv:2612.27115": "VLM/2026-12-18",
     "doi:10.48550/arxiv.2612.27115": "VLM/2026-12-18",
     "id:arxiv:2612.27115": "VLM/2026-12-18",
