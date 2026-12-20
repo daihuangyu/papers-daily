@@ -1,0 +1,222 @@
+[
+  {
+    "file": "depth-fig6.png",
+    "paper": "depth",
+    "figure": "fig6",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      134,
+      246,
+      479,
+      365
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d98405b2aff29aef4b4b92a42559478e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "5dc4c0025613f51c50130924c68c6f2c3e1c708fcf98a4b2f6a086ff7be2512f",
+    "sha256": "9d8c789f6d29510e69207d40ff28806cd7391ce65d17aac698e635bc3b2f8212",
+    "pixels": [
+      1035,
+      357
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-1（原 Fig. 6，物理第 6 页）。按图追踪原图到统一焦距、在变换后的位置加标记，再进入 VLM。训练输出为按两位小数处理的文本距离。"
+  },
+  {
+    "file": "depth-table1.png",
+    "paper": "depth",
+    "figure": "table1",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      103,
+      125,
+      509,
+      320
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d98405b2aff29aef4b4b92a42559478e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "5dc4c0025613f51c50130924c68c6f2c3e1c708fcf98a4b2f6a086ff7be2512f",
+    "sha256": "6165bd7dbe7a9bf5d64eda61a90c23450a328d4241bb103dbe78d6f2c879c1e5",
+    "pixels": [
+      1218,
+      585
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-2（原 Table 1，物理第 8 页）。各列是不同评估集，末列是平均阈值准确率。DepthLM 3B 为 0.824、7B 为 0.838，GPT-5 提示基线 0.370。训练过度量深度的 Seed1.5-VL 采用作者提示达到 0.400。同表存在专项训练和提示调用的不同训练条件。"
+  },
+  {
+    "file": "graph-fig1.png",
+    "paper": "graph",
+    "figure": "fig1",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      102,
+      70,
+      508,
+      185
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ca3b1f24fc0238edf5ed1ad226b9d655-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "be31c46dc8688c62bb15eeefe8d1bf0eefe572ba46fb84157af11d3fb6adc7c7",
+    "sha256": "4be7e247300eb5a9d159d338eab66406a79936d00488d435b5f62f22a6f04100",
+    "pixels": [
+      1218,
+      345
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-1（原 Fig. 1，物理第 3 页）。按箭头比较静态整理、一次一调用和执行自写查询。程序控制检索与聚合，分类仍由语言模型给出。"
+  },
+  {
+    "file": "graph-table3.png",
+    "paper": "graph",
+    "figure": "table3",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      102,
+      300,
+      508,
+      456
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ca3b1f24fc0238edf5ed1ad226b9d655-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "be31c46dc8688c62bb15eeefe8d1bf0eefe572ba46fb84157af11d3fb6adc7c7",
+    "sha256": "17fb1e2c18b408a62764c572ecd6d1f52e416794eed49276c0822b68ea615642",
+    "pixels": [
+      1218,
+      468
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-2（原 Table 3，物理第 6 页）。在同一列比较准确率与超窗口标记。Reddit 的预算两跳为 54.40，GraphTool+ 为 61.80，Graph-as-Code 为 61.60，后两者很接近。wiki-cs 对应预算两跳 80.80 与 Graph-as-Code 82.20。附录给 wiki-cs 两跳提示估计 115.7 万 token、代码法约 5.71 万，后者仍约 155 秒一题。短文本同质图中普通两跳往往足够。邻域预算和模型规划能力共同影响结果。"
+  },
+  {
+    "file": "edit-fig1.png",
+    "paper": "edit",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      103,
+      74,
+      508,
+      207
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/98ddf59eb1c622132a1cf04cb5f59ac7-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "c6439d23c3f49adb54417306c33d73b50ea92974789aa01196213bb775b54a6a",
+    "sha256": "981f589326f674663c31d7917d6e92ea9408ce8683275dd7bba8fd728c08e70a",
+    "pixels": [
+      1215,
+      399
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-1（原 Fig. 1，物理第 2 页）。从真实编辑任务出发，模型根据高亮和指令返回代码，再由测试核对行为。不同写法可通过同一行为测试。"
+  },
+  {
+    "file": "edit-fig4.png",
+    "paper": "edit",
+    "figure": "fig4",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      103,
+      72,
+      508,
+      286
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/98ddf59eb1c622132a1cf04cb5f59ac7-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "c6439d23c3f49adb54417306c33d73b50ea92974789aa01196213bb775b54a6a",
+    "sha256": "7b4e625eae9461e146bacc5ff3f3306b803a892906e8f64a2dfbdbbf506bad16",
+    "pixels": [
+      1215,
+      642
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-2（原 Fig. 4，物理第 7 页）。按横轴模型与纵轴总分读柱状排名，40 个模型只有 Claude Sonnet 4 在主图口径超过 60%。表 3 的上下文试验中，Claude Sonnet 4 的 62.41% 加高亮后为 64.81%，而 o3-mini 从 60.00% 降到 56.85%。加光标也有起伏。扩展集的翻译抽检以中、西文为主，测试要求及可测试性筛选会影响代表性，单文件编辑与跨仓库维护的测量范围不同。"
+  },
+  {
+    "file": "over-fig2.png",
+    "paper": "over",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      102,
+      74,
+      507,
+      243
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/98a440911fe754f0d708c0cbf1911ef7-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "214454bc278c02bc99e89180d5478453123acf88821f1dc1fcd844ecd7622804",
+    "sha256": "aa4fa863282ea6dc228c361fe8ddeb34559bf0f8e0bcd741865658191dd95c23",
+    "pixels": [
+      1215,
+      507
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-1（原 Fig. 2，物理第 3 页）。从初次解码沿历史数据箭头追踪辅助头训练。经过新分布抽出的文本会进入后续轮次的历史。"
+  },
+  {
+    "file": "over-table1.png",
+    "paper": "over",
+    "figure": "table1",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      101,
+      93,
+      510,
+      217
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/98a440911fe754f0d708c0cbf1911ef7-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "214454bc278c02bc99e89180d5478453123acf88821f1dc1fcd844ecd7622804",
+    "sha256": "a20aae297ee1d7daca503a3052e4df732ca0aae5351d13315cc1c22c5afd4369",
+    "pixels": [
+      1227,
+      372
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-2（原 Table 1，物理第 6 页）。每个成对数字左是基线、右是加 OverRIDE，pass@k 比较多次作答至少成功一次，CodeBLEU 较低表示代码样本之间更不相似。Qwen2.5-7B 在 HumanEval、top-p 温度 0.6 的 pass@10 由 81.4 到 86.4，CodeBLEU 由 0.754 到 0.610；Mistral 7B 的 min-p pass@5 从 48.7 到 48.6，存在退化。论文另测 CCNews 和 GSM8K，72B 并行设置报告吞吐损失 6.4%。更多差异不保证符合任务，过大的强度可压低有效路径。"
+  },
+  {
+    "file": "cats-fig2.png",
+    "paper": "cats",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      305,
+      68,
+      534,
+      309
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.80.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "e3ebd91cf40839ef2a7da4f740c7b07bcfbf082039c4f2dd195727490d418922",
+    "sha256": "c2eaf072420cdcc4676b565b32fca0716b30373b24821ecc7b77eefba8e37e7e",
+    "pixels": [
+      687,
+      723
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-1（原 Fig. 2，物理第 3 页）。按原图追踪教师路径与草稿保留、剪枝的节点。示意深度四层、每层扩展两个节点，实际主实验深度更大。"
+  },
+  {
+    "file": "cats-table1.png",
+    "paper": "cats",
+    "figure": "table1",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      67,
+      83,
+      532,
+      196
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.80.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "e3ebd91cf40839ef2a7da4f740c7b07bcfbf082039c4f2dd195727490d418922",
+    "sha256": "22ecae66e4f3df3c968b4b47ad473886a21ab22ba77cb5fb02d63537d14288e2",
+    "pixels": [
+      1395,
+      339
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-2（原 Table 1，物理第 8 页）。同一任务同一阈值横向核对深度、接受率、接受长度与相对原模型速度。在 GSM8K、阈值 0.2 的设置，HASS 到 CATS-SD 的接受长度从 5.11 提到 5.59，加速倍率从 2.51 到 2.71。附录续训基线在近似墙钟预算下饱和，但初始化不同。更复杂的随机采样、更多硬件或长上下文还需单独验证。"
+  }
+]

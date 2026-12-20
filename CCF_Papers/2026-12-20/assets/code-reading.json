@@ -1,0 +1,85 @@
+{
+  "depth": {
+    "repository": "https://github.com/facebookresearch/DepthLM_Official",
+    "commit": "3e76f58c394cded6ea922fa2fe6967021ceb16bd",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "7729116c726e96f7fc6f558cf61619e28a1d0c04c11b4d72e8bbe859bfb18490",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/DepthLM_Official/3e76f58c394cded6ea922fa2fe6967021ceb16bd/README.md"
+      },
+      {
+        "path": "train.py",
+        "sha256": "bcadc714566bf12cdc8f1474bb41bb578517c89b2fc4153d1bacd0b4515517f7",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/DepthLM_Official/3e76f58c394cded6ea922fa2fe6967021ceb16bd/train.py"
+      },
+      {
+        "path": "eval.py",
+        "sha256": "fe46cbf5acf4efa02d88b18b67f3721336d137bafd68cd2a2ed3472c1b9162e9",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/DepthLM_Official/3e76f58c394cded6ea922fa2fe6967021ceb16bd/eval.py"
+      },
+      {
+        "path": "utils/datasets.py",
+        "sha256": "61cf2cbfdcb3b79c989babfa4211bd3e6b968a6b109a1243da74ef620d213b88",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/DepthLM_Official/3e76f58c394cded6ea922fa2fe6967021ceb16bd/utils/datasets.py"
+      }
+    ],
+    "notes": "Reviewed the public implementation and model documentation for focal augmentation and inference.",
+    "experiments_executed": false
+  },
+  "graph": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "Full implementation was not located; formal Appendix E has all three prompt templates and example code.",
+    "experiments_executed": false
+  },
+  "edit": {
+    "repository": "https://github.com/waynchi/editbench",
+    "commit": "2ecd13159711d2d5bbdf36700119b4278f387dc0",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "ffc9e35d803c6a26a22d33a057f5833e5439aaa03db88d9c3cb59ded97cd8491",
+        "source_url": "https://raw.githubusercontent.com/waynchi/editbench/2ecd13159711d2d5bbdf36700119b4278f387dc0/README.md"
+      },
+      {
+        "path": "edit_bench/evaluation.py",
+        "sha256": "7a58bf535bccf5fafa7fd5f75d158d7579d41b2d0c257d50106ed12a7fa00bd5",
+        "source_url": "https://raw.githubusercontent.com/waynchi/editbench/2ecd13159711d2d5bbdf36700119b4278f387dc0/edit_bench/evaluation.py"
+      }
+    ],
+    "notes": "Reviewed the generation, extraction, isolated test runner and aggregation in the official evaluation package.",
+    "experiments_executed": false
+  },
+  "over": {
+    "repository": "https://github.com/shi-rq/OverRIDE",
+    "commit": "d6d4346ed794d71447d9ea0b4c6218a6302e0592",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "0799a775ee67f784263d226aaa7a229391e708f48846f8fc1cf1af93933ed197",
+        "source_url": "https://raw.githubusercontent.com/shi-rq/OverRIDE/d6d4346ed794d71447d9ea0b4c6218a6302e0592/README.md"
+      },
+      {
+        "path": "modeling.py",
+        "sha256": "5277f9b5711653cabdf991c07d2824223bf55a76b43f3bb56221342174c1dd7d",
+        "source_url": "https://raw.githubusercontent.com/shi-rq/OverRIDE/d6d4346ed794d71447d9ea0b4c6218a6302e0592/modeling.py"
+      },
+      {
+        "path": "gpu_model_runner.py",
+        "sha256": "09eb1871e7d881920140aad8f909c95c0f04ffd3f4b74d5da1d0b8e5ad749347",
+        "source_url": "https://raw.githubusercontent.com/shi-rq/OverRIDE/d6d4346ed794d71447d9ea0b4c6218a6302e0592/gpu_model_runner.py"
+      }
+    ],
+    "notes": "Reviewed the low-rank heads, logits reweighting and integration in the public vLLM fork.",
+    "experiments_executed": false
+  },
+  "cats": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "No matching author implementation located. The formal PDF describes settings and tree construction.",
+    "experiments_executed": false
+  }
+}
