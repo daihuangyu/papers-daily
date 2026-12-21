@@ -15990,6 +15990,478 @@
       ]
     },
     {
+      "id": "arxiv:2612.29883",
+      "type": "paper",
+      "title": "Look Where You Reason: Reasoning-Guided Spatial Grounding for Distilling Reasoning Segmentation Models",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.29883",
+      "arxiv_id": "2612.29883",
+      "doi": "10.48550/arXiv.2612.29883",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.29883",
+        "https://doi.org/10.48550/arXiv.2612.29883"
+      ],
+      "publication_date_basis": "Scheduled Beijing announcement date, inferred from the official arXiv policy, v1 cutoff and the publicly accessible assigned ID and first-version PDF/HTML. The captured category listing ended December 18; its direct dated entry was not observed.",
+      "first_announcement_observed_in_category_listing": false,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.29883",
+      "listing_category": "cs.CV",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.29883v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000": "e2d9a6ffa0b11fdae889ecc2802d6c06b21e4cf438da6af0d58e3540969fa437"
+      },
+      "publication_evidence_snapshot_sha256": "5afe13ef81f24afafd2183a5f08f2018b400755398950f6bc5a8ac6d78bad9bb",
+      "arxiv_v1_submitted_at_utc": "2026-12-18T02:12:35+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-18T10:12:35+08:00",
+      "submission_history": "From: Wanjun Du [ view email ] [v1] Fri, 18 Dec 2026 02:12:35 UTC (18,281 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.29883v1",
+      "read_version": "v1",
+      "source_pdf_pages": 18,
+      "source_pdf_sha256": "f9d39339e8819947242da00566c16e93c9060f83431f11238b987745d6e3685b",
+      "code_status": "No author training implementation located in the paper, its HTML or title search.",
+      "figures": [
+        {
+          "file": "assets/look-fig2.png",
+          "arxiv_id": "2612.29883",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.093,
+            0.093,
+            0.911,
+            0.495
+          ],
+          "sha256": "e77a2a113630c4897ca658121dfe150472ca9778ce0a5600ecde09aa10790c84",
+          "source_url": "https://arxiv.org/pdf/2612.29883v1"
+        },
+        {
+          "file": "assets/look-fig5.png",
+          "arxiv_id": "2612.29883",
+          "page": 8,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.093,
+            0.085,
+            0.909,
+            0.291
+          ],
+          "sha256": "a53285df40422675076dbf5d2f3ce18c9594de28bce693ea8bc50a5f929a8163",
+          "source_url": "https://arxiv.org/pdf/2612.29883v1"
+        },
+        {
+          "file": "assets/look-table3.png",
+          "arxiv_id": "2612.29883",
+          "page": 8,
+          "paper_figure": "Table 3",
+          "crop_box_normalized": [
+            0.093,
+            0.573,
+            0.497,
+            0.717
+          ],
+          "sha256": "562a59ef35ce0a80f299f7696ef0cfd84d49607526f2f303bc09d0d876886f15",
+          "source_url": "https://arxiv.org/pdf/2612.29883v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "folder": "OPSD/2026-12-21",
+      "aliases": [
+        "arxiv:2612.29883",
+        "doi:10.48550/arxiv.2612.29883",
+        "id:arxiv:2612.29883",
+        "title:lookwhereyoureasonreasoningguidedspatialgroundingfordistillingreasoningsegmentationmodels",
+        "url:https://arxiv.org/abs/2612.29883",
+        "url:https://doi.org/10.48550/arxiv.2612.29883"
+      ]
+    },
+    {
+      "id": "arxiv:2612.29751",
+      "type": "paper",
+      "title": "Turn or Move? Vision-Language Models Cannot Tell When the Camera Does Both",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.29751",
+      "arxiv_id": "2612.29751",
+      "doi": "10.48550/arXiv.2612.29751",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.29751",
+        "https://doi.org/10.48550/arXiv.2612.29751"
+      ],
+      "publication_date_basis": "Scheduled Beijing announcement date, inferred from the official arXiv policy, v1 cutoff and the publicly accessible assigned ID and first-version PDF/HTML. The captured category listing ended December 18; its direct dated entry was not observed.",
+      "first_announcement_observed_in_category_listing": false,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.29751",
+      "listing_category": "cs.CV",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.29751v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000": "e2d9a6ffa0b11fdae889ecc2802d6c06b21e4cf438da6af0d58e3540969fa437"
+      },
+      "publication_evidence_snapshot_sha256": "83f73841be2ba552a4c43c72f591ae9dd7d13804359d86c80393302f2c63a6da",
+      "arxiv_v1_submitted_at_utc": "2026-12-17T22:33:48+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-18T06:33:48+08:00",
+      "submission_history": "From: Hung-Jen Chen [ view email ] [v1] Thu, 17 Dec 2026 22:33:48 UTC (3,740 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.29751v1",
+      "read_version": "v1",
+      "source_pdf_pages": 16,
+      "source_pdf_sha256": "1f6f301ddb3e8083edd1a07876b6d673d3e3b66af75cf5bb56aa618d8dd6c83f",
+      "code_status": "No author training or benchmark-construction repository located in the paper, its HTML or title search.",
+      "figures": [
+        {
+          "file": "assets/turn-fig1.png",
+          "arxiv_id": "2612.29751",
+          "page": 1,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.093,
+            0.287,
+            0.908,
+            0.602
+          ],
+          "sha256": "79d670edaa55f756fac581c21936a1580c86bd29b1076a250e47599f905b681a",
+          "source_url": "https://arxiv.org/pdf/2612.29751v1"
+        },
+        {
+          "file": "assets/turn-fig6.png",
+          "arxiv_id": "2612.29751",
+          "page": 9,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.093,
+            0.086,
+            0.908,
+            0.322
+          ],
+          "sha256": "cffb92477b0949d0b7ced0bfea4cabdec18f1cecf24a567ec03da5f3b2ee409c",
+          "source_url": "https://arxiv.org/pdf/2612.29751v1"
+        },
+        {
+          "file": "assets/turn-table6.png",
+          "arxiv_id": "2612.29751",
+          "page": 8,
+          "paper_figure": "Table 6",
+          "crop_box_normalized": [
+            0.093,
+            0.084,
+            0.908,
+            0.317
+          ],
+          "sha256": "a0cb8df6affa44a4ed000b250737908fa9f55879e6b71a2450aec4c84b90b719",
+          "source_url": "https://arxiv.org/pdf/2612.29751v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "folder": "OPSD/2026-12-21",
+      "aliases": [
+        "arxiv:2612.29751",
+        "doi:10.48550/arxiv.2612.29751",
+        "id:arxiv:2612.29751",
+        "title:turnormovevisionlanguagemodelscannottellwhenthecameradoesboth",
+        "url:https://arxiv.org/abs/2612.29751",
+        "url:https://doi.org/10.48550/arxiv.2612.29751"
+      ]
+    },
+    {
+      "id": "arxiv:2612.29704",
+      "type": "paper",
+      "title": "SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving",
+      "published": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.29704",
+      "arxiv_id": "2612.29704",
+      "doi": "10.48550/arXiv.2612.29704",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.29704",
+        "https://doi.org/10.48550/arXiv.2612.29704"
+      ],
+      "publication_date_basis": "Scheduled Beijing announcement date, inferred from the official arXiv policy, v1 cutoff and the publicly accessible assigned ID and first-version PDF/HTML. The captured category listing ended December 18; its direct dated entry was not observed.",
+      "first_announcement_observed_in_category_listing": false,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.29704",
+      "listing_category": "cs.CV",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.29704v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000": "e2d9a6ffa0b11fdae889ecc2802d6c06b21e4cf438da6af0d58e3540969fa437"
+      },
+      "publication_evidence_snapshot_sha256": "0829cc2090cd2c3b044e8225e360937508c4f4133befc97ead9d7654e0d24a32",
+      "arxiv_v1_submitted_at_utc": "2026-12-17T21:42:44+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-18T05:42:44+08:00",
+      "submission_history": "From: Edoardo Palladin [ view email ] [v1] Thu, 17 Dec 2026 21:42:44 UTC (21,178 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.29704v1",
+      "read_version": "v1",
+      "source_pdf_pages": 13,
+      "source_pdf_sha256": "80be39bff643e0fa60cea2c448e483ed01142e5250765894d93df53d07900066",
+      "code_status": "Official project page is public; the GitHub control is disabled. PufferDrive is the upstream simulator.",
+      "figures": [
+        {
+          "file": "assets/drive-fig2.png",
+          "arxiv_id": "2612.29704",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.093,
+            0.088,
+            0.91,
+            0.402
+          ],
+          "sha256": "3787591ec8cb8cd58bcf6c896b7e209dcbcf7a440438cb194a2d4b1b870032a0",
+          "source_url": "https://arxiv.org/pdf/2612.29704v1"
+        },
+        {
+          "file": "assets/drive-table2.png",
+          "arxiv_id": "2612.29704",
+          "page": 7,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.514,
+            0.487,
+            0.906,
+            0.697
+          ],
+          "sha256": "a2d298edcd1ab61da9983b21628f0ad42f7a88f63d0c33815358d99ce260ff7b",
+          "source_url": "https://arxiv.org/pdf/2612.29704v1"
+        },
+        {
+          "file": "assets/drive-fig5.png",
+          "arxiv_id": "2612.29704",
+          "page": 8,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.51,
+            0.08,
+            0.907,
+            0.292
+          ],
+          "sha256": "026327233b581259c8feb139bcccc0027417d3b12f8231a43b321d3375a8cf86",
+          "source_url": "https://arxiv.org/pdf/2612.29704v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "project_only",
+      "project_url": "https://torc-ai.github.io/SkipDreaming/",
+      "project_snapshot_sha256": "178f4d76caa6a2bb29ec35980bcf339c487f9250d122ef74f864f5e17be6ad3c",
+      "related_upstream_code": [
+        "https://github.com/Emerge-Lab/PufferDrive"
+      ],
+      "folder": "OPSD/2026-12-21",
+      "aliases": [
+        "arxiv:2612.29704",
+        "doi:10.48550/arxiv.2612.29704",
+        "id:arxiv:2612.29704",
+        "title:skipdreamingrenderlessclosedlooptrainingforendtoenddriving",
+        "url:https://arxiv.org/abs/2612.29704",
+        "url:https://doi.org/10.48550/arxiv.2612.29704"
+      ]
+    },
+    {
+      "id": "arxiv:2612.26631",
+      "type": "paper",
+      "title": "Panova 1.0: A Foundation Model for Panoramic Image Generation",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.26631",
+      "arxiv_id": "2612.26631",
+      "doi": "10.48550/arXiv.2612.26631",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.26631",
+        "https://doi.org/10.48550/arXiv.2612.26631"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.26631",
+      "listing_category": "cs.CV",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.26631v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000": "e2d9a6ffa0b11fdae889ecc2802d6c06b21e4cf438da6af0d58e3540969fa437"
+      },
+      "publication_evidence_snapshot_sha256": "002b757fcaae4bc6ce6188923c3da82415b2c53ac730cb016bb47df9a0cbc85f",
+      "arxiv_v1_submitted_at_utc": "2026-12-16T14:19:18+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-16T22:19:18+08:00",
+      "submission_history": "From: Xinliang Wang [ view email ] [v1] Wed, 16 Dec 2026 14:19:18 UTC (46,861 KB) [v2] Fri, 18 Dec 2026 10:33:02 UTC (46,893 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.26631v1",
+      "read_version": "v1",
+      "source_pdf_pages": 50,
+      "source_pdf_sha256": "f428be6b0172165166baaf1f8121be361a14f80b8681a46ad81567b2b9daabfe",
+      "code_status": "Public author inference code, prompt sets and weights. Training and complete evaluation pipeline not released.",
+      "figures": [
+        {
+          "file": "assets/panova-fig4.png",
+          "arxiv_id": "2612.26631",
+          "page": 10,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.112,
+            0.082,
+            0.892,
+            0.501
+          ],
+          "sha256": "d4e50bc7b23c3d3563e99add61ddd26e8af7b99aaecc32899c8201ae2b9afdb8",
+          "source_url": "https://arxiv.org/pdf/2612.26631v1"
+        },
+        {
+          "file": "assets/panova-fig11.png",
+          "arxiv_id": "2612.26631",
+          "page": 40,
+          "paper_figure": "Figure 11",
+          "crop_box_normalized": [
+            0.112,
+            0.078,
+            0.891,
+            0.701
+          ],
+          "sha256": "530cd436ee45369181dd5ea8236fe7eec64547aaf9e6508637cc9afb9752e347",
+          "source_url": "https://arxiv.org/pdf/2612.26631v1"
+        },
+        {
+          "file": "assets/panova-table12.png",
+          "arxiv_id": "2612.26631",
+          "page": 42,
+          "paper_figure": "Table 12",
+          "crop_box_normalized": [
+            0.111,
+            0.076,
+            0.891,
+            0.219
+          ],
+          "sha256": "46ed99ac1411665978ec38847fc7e6c648bba0701c45227b84910957532e9b4d",
+          "source_url": "https://arxiv.org/pdf/2612.26631v1"
+        },
+        {
+          "file": "assets/panova-table13.png",
+          "arxiv_id": "2612.26631",
+          "page": 43,
+          "paper_figure": "Table 13",
+          "crop_box_normalized": [
+            0.112,
+            0.076,
+            0.895,
+            0.175
+          ],
+          "sha256": "a94a905ffc116c9489c5e5f66dc9e39e130888d5d0f9252cd26f748443098672",
+          "source_url": "https://arxiv.org/pdf/2612.26631v1"
+        }
+      ],
+      "code_url": "https://github.com/fyting/Panova",
+      "code_release_status": "inference_and_prompt_sets",
+      "project_url": "https://fyting.github.io/Panova-1.0/",
+      "weights_url": "https://huggingface.co/buaadwxl/Panova",
+      "code_snapshot_sha256": {
+        "panova-github-readme.md": "21c6a61642b7cf98af95f3a5ffb7cbaead26b29bd795374d6311fd3789e5b9ec",
+        "panova-project.html": "f1d4785c9f7dcb90f1d61c8bcb4e4ce6b9204c76f7e983c901adf1a3ae745290",
+        "panova-weights.json": "d2c89648e04f9c860a564db0359b0c843ffd67faa87b5636d4e6f57b52e001d1"
+      },
+      "newer_version_note": "arXiv lists v2 submitted December 18. Counted once by v1 first publication; all displayed figures and results refer to v1.",
+      "folder": "OPSD/2026-12-21",
+      "aliases": [
+        "arxiv:2612.26631",
+        "doi:10.48550/arxiv.2612.26631",
+        "id:arxiv:2612.26631",
+        "title:panova10afoundationmodelforpanoramicimagegeneration",
+        "url:https://arxiv.org/abs/2612.26631",
+        "url:https://doi.org/10.48550/arxiv.2612.26631"
+      ]
+    },
+    {
+      "id": "arxiv:2612.25461",
+      "type": "paper",
+      "title": "SkipStop: Self-Distilling Whether and How Long to Think without a Verifier",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.25461",
+      "arxiv_id": "2612.25461",
+      "doi": "10.48550/arXiv.2612.25461",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.25461",
+        "https://doi.org/10.48550/arXiv.2612.25461"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.25461",
+      "listing_category": "cs.CL",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.25461v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "1ab061053e7bff68dc1489a942822a721f8d7e5da9251cc4762411c5a4dd7dfd"
+      },
+      "publication_evidence_snapshot_sha256": "a7106ed69835387528c4e50dfee0f9a555042308c8379a9604309750aac8abc4",
+      "arxiv_v1_submitted_at_utc": "2026-12-15T20:45:58+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-16T04:45:58+08:00",
+      "submission_history": "From: Lang Lin [ view email ] [v1] Tue, 15 Dec 2026 20:45:58 UTC (157 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.25461v1",
+      "read_version": "v1",
+      "source_pdf_pages": 22,
+      "source_pdf_sha256": "54e4a6fbfe55b1098cd92dad7b072a9d83e41ef6e1f7156e6939302ef1459ee2",
+      "code_status": "No author implementation or adapter checkpoint located in the paper or title search.",
+      "figures": [
+        {
+          "file": "assets/skip-fig2.png",
+          "arxiv_id": "2612.25461",
+          "page": 5,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.097,
+            0.078,
+            0.894,
+            0.381
+          ],
+          "sha256": "c6d4133485ddee8b9bbbf5712c2309e680a3d8acf71ab16281da21b773fda971",
+          "source_url": "https://arxiv.org/pdf/2612.25461v1"
+        },
+        {
+          "file": "assets/skip-fig1.png",
+          "arxiv_id": "2612.25461",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.097,
+            0.09,
+            0.895,
+            0.376
+          ],
+          "sha256": "1df0937435e89bd9e5db5b1f03c174112bfb0fa72448fb2f2095c6a020a9e173",
+          "source_url": "https://arxiv.org/pdf/2612.25461v1"
+        },
+        {
+          "file": "assets/skip-table5.png",
+          "arxiv_id": "2612.25461",
+          "page": 9,
+          "paper_figure": "Table 5",
+          "crop_box_normalized": [
+            0.078,
+            0.337,
+            0.5,
+            0.472
+          ],
+          "sha256": "7dd55fe07272a00a700346c10d90dea92c4c0a5c2d6d5059abea391219975ba5",
+          "source_url": "https://arxiv.org/pdf/2612.25461v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "folder": "OPSD/2026-12-21",
+      "aliases": [
+        "arxiv:2612.25461",
+        "doi:10.48550/arxiv.2612.25461",
+        "id:arxiv:2612.25461",
+        "title:skipstopselfdistillingwhetherandhowlongtothinkwithoutaverifier",
+        "url:https://arxiv.org/abs/2612.25461",
+        "url:https://doi.org/10.48550/arxiv.2612.25461"
+      ]
+    },
+    {
       "id": "arxiv:2612.28748",
       "type": "paper",
       "title": "Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective",
@@ -63621,6 +64093,36 @@
     "id:vllm-release:0.33.0": "VLM/2026-11-16",
     "title:vllmv0330release": "VLM/2026-11-16",
     "url:https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "VLM/2026-11-16",
+    "arxiv:2612.29883": "OPSD/2026-12-21",
+    "doi:10.48550/arxiv.2612.29883": "OPSD/2026-12-21",
+    "id:arxiv:2612.29883": "OPSD/2026-12-21",
+    "title:lookwhereyoureasonreasoningguidedspatialgroundingfordistillingreasoningsegmentationmodels": "OPSD/2026-12-21",
+    "url:https://arxiv.org/abs/2612.29883": "OPSD/2026-12-21",
+    "url:https://doi.org/10.48550/arxiv.2612.29883": "OPSD/2026-12-21",
+    "arxiv:2612.29751": "OPSD/2026-12-21",
+    "doi:10.48550/arxiv.2612.29751": "OPSD/2026-12-21",
+    "id:arxiv:2612.29751": "OPSD/2026-12-21",
+    "title:turnormovevisionlanguagemodelscannottellwhenthecameradoesboth": "OPSD/2026-12-21",
+    "url:https://arxiv.org/abs/2612.29751": "OPSD/2026-12-21",
+    "url:https://doi.org/10.48550/arxiv.2612.29751": "OPSD/2026-12-21",
+    "arxiv:2612.29704": "OPSD/2026-12-21",
+    "doi:10.48550/arxiv.2612.29704": "OPSD/2026-12-21",
+    "id:arxiv:2612.29704": "OPSD/2026-12-21",
+    "title:skipdreamingrenderlessclosedlooptrainingforendtoenddriving": "OPSD/2026-12-21",
+    "url:https://arxiv.org/abs/2612.29704": "OPSD/2026-12-21",
+    "url:https://doi.org/10.48550/arxiv.2612.29704": "OPSD/2026-12-21",
+    "arxiv:2612.26631": "OPSD/2026-12-21",
+    "doi:10.48550/arxiv.2612.26631": "OPSD/2026-12-21",
+    "id:arxiv:2612.26631": "OPSD/2026-12-21",
+    "title:panova10afoundationmodelforpanoramicimagegeneration": "OPSD/2026-12-21",
+    "url:https://arxiv.org/abs/2612.26631": "OPSD/2026-12-21",
+    "url:https://doi.org/10.48550/arxiv.2612.26631": "OPSD/2026-12-21",
+    "arxiv:2612.25461": "OPSD/2026-12-21",
+    "doi:10.48550/arxiv.2612.25461": "OPSD/2026-12-21",
+    "id:arxiv:2612.25461": "OPSD/2026-12-21",
+    "title:skipstopselfdistillingwhetherandhowlongtothinkwithoutaverifier": "OPSD/2026-12-21",
+    "url:https://arxiv.org/abs/2612.25461": "OPSD/2026-12-21",
+    "url:https://doi.org/10.48550/arxiv.2612.25461": "OPSD/2026-12-21",
     "arxiv:2612.28748": "OPSD/2026-12-19",
     "doi:10.48550/arxiv.2612.28748": "OPSD/2026-12-19",
     "id:arxiv:2612.28748": "OPSD/2026-12-19",
