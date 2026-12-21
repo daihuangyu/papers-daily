@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-21",
+  "direction": "VLM",
+  "topic": "视觉网页强化学习、可执行特权蒸馏、低比特检索蒸馏、图文对齐与数学诊断",
+  "window_start": "2026-11-21",
+  "window_end": "2026-12-21",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "sources": [
+    {
+      "id": "arxiv:2612.27067",
+      "type": "paper",
+      "arxiv_id": "2612.27067",
+      "doi": "10.48550/arXiv.2612.27067",
+      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+      "published": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27067",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.27067",
+        "https://doi.org/10.48550/arXiv.2612.27067"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.27067",
+      "pdf_url": "https://arxiv.org/pdf/2612.27067v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/allenai/molmoweb",
+      "project_url": "https://allenai.org/blog/molmoweb2",
+      "code_verification": "Ai2 links the official release. Tree f51da237f01a9ebac64f0c3f55baeb9cf3b939ec contains rl/molmoweb_rl/judge.py, rollout.py, model configs and benchmarks/evaluate.py; it also links and the MolmoWeb2 weights and data collection. Browser and proprietary judge services are separate reproducibility dependencies.",
+      "pdf_sha256": "20a06761cba04f66a9ffcd4be6786302fed07e5f5114773f1c8031d176eed625",
+      "figures": [
+        {
+          "file": "assets/molmo-method.png",
+          "paper_figure": "Figure 3",
+          "page": 6,
+          "crop_normalized": [
+            0.10666666666666667,
+            0.08,
+            0.8966666666666666,
+            0.4475
+          ],
+          "size": [
+            1465,
+            882
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27067v1",
+          "png_sha256": "203528a6f4ebccff6a376d004a28ece91f876dd8bf39f5db4d57ccbcc0b6a329"
+        },
+        {
+          "file": "assets/molmo-main.png",
+          "paper_figure": "Table 6",
+          "page": 10,
+          "crop_normalized": [
+            0.10333333333333333,
+            0.07625,
+            0.8933333333333333,
+            0.52875
+          ],
+          "size": [
+            1465,
+            1086
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27067v1",
+          "png_sha256": "97ccee482d22a9043ef3cb020db7b6e5f275679629cdf44275d2b71415953b77"
+        },
+        {
+          "file": "assets/molmo-ablation.png",
+          "paper_figure": "Table 7",
+          "page": 11,
+          "crop_normalized": [
+            0.10333333333333333,
+            0.07375,
+            0.8933333333333333,
+            0.39625
+          ],
+          "size": [
+            1465,
+            774
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.27067v1",
+          "png_sha256": "c1ff5da44441619fa3fe4c310fc8fd9233f0d362a17a4afd5c33207e6c7b22aa"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.28253",
+      "type": "paper",
+      "arxiv_id": "2612.28253",
+      "doi": "10.48550/arXiv.2612.28253",
+      "title": "Teach What the Student Can Execute: Executable Privileged Distillation for Multi-Turn Whole-Slide Agents",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28253",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.28253",
+        "https://doi.org/10.48550/arXiv.2612.28253"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.28253",
+      "pdf_url": "https://arxiv.org/pdf/2612.28253v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/shipinboluo/EPD",
+      "project_url": null,
+      "code_verification": "Author tree ff4e442a01848b437aeb50cc8bdc24cb68f31336 contains epd/train.py, epd/targets.py, epd/evaluate.py, caches and scripts/reproduce.sh. Underlying slides require separate acquisition.",
+      "pdf_sha256": "cd5124e915a86296e7d418bec5b8b83eb25c4022726e161e796a508fc9fff4fc",
+      "figures": [
+        {
+          "file": "assets/epd-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.11,
+            0.10375,
+            0.8966666666666666,
+            0.43875
+          ],
+          "size": [
+            1459,
+            804
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28253v1",
+          "png_sha256": "65736e1939ba7be249d087610d28b39e8e62ef351f62548cef9c9c6378ffa236"
+        },
+        {
+          "file": "assets/epd-main.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.165,
+            0.89,
+            0.52125
+          ],
+          "size": [
+            1490,
+            855
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28253v1",
+          "png_sha256": "4d1ed8bf37755f596c5ad3a18165da1f5a39934b795cdc462b1d67a3cd8c5326"
+        },
+        {
+          "file": "assets/epd-ablation.png",
+          "paper_figure": "Table 3",
+          "page": 8,
+          "crop_normalized": [
+            0.5,
+            0.61125,
+            0.9,
+            0.75375
+          ],
+          "size": [
+            742,
+            342
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28253v1",
+          "png_sha256": "72c6a8aba8174b18fb520f4455df21594ac11457dc19a33652c4b4d01e733aa3"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.28382",
+      "type": "paper",
+      "arxiv_id": "2612.28382",
+      "doi": "10.48550/arXiv.2612.28382",
+      "title": "WorldSeek-Embedding-Mini: 196 MB Multimodal Embeddings via Grid-Native Distillation",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28382",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.28382",
+        "https://doi.org/10.48550/arXiv.2612.28382"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.28382",
+      "pdf_url": "https://arxiv.org/pdf/2612.28382v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/WorldSeek-AI/WorldSeek-Embedding-Mini",
+      "project_url": "https://huggingface.co/WorldSeek-AI/WorldSeek-Embedding-Mini",
+      "code_verification": "Verified author tree 3c34c1dc513bccf3d423604b510d126d95ac722d with deployment runtime, format export scripts, and model file references. Full training data and runner not verified.",
+      "pdf_sha256": "d604f0255fa5d0886a4641291cf078a0f54aa1db719893d8797c5c46294593e5",
+      "figures": [
+        {
+          "file": "assets/mini-method.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.085,
+            0.92,
+            0.3475
+          ],
+          "size": [
+            1552,
+            630
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28382v1",
+          "png_sha256": "ca0e7959f782f97af977db69027fb32a89a62d8e6f5825a66908d66d1fdd2054"
+        },
+        {
+          "file": "assets/mini-main.png",
+          "paper_figure": "Table 4",
+          "page": 8,
+          "crop_normalized": [
+            0.07666666666666666,
+            0.1775,
+            0.9233333333333333,
+            0.415
+          ],
+          "size": [
+            1571,
+            570
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28382v1",
+          "png_sha256": "6630a7100c428dac4e3a334b1150ba2cb7575efe450e9750186f83c0ffb178ee"
+        },
+        {
+          "file": "assets/mini-ablation.png",
+          "paper_figure": "Tables 10–11",
+          "page": 14,
+          "crop_normalized": [
+            [
+              0.08,
+              0.16625,
+              0.48333333333333334,
+              0.3275
+            ],
+            [
+              0.49666666666666665,
+              0.16875,
+              0.9133333333333333,
+              0.29125
+            ]
+          ],
+          "size": [
+            1544,
+            387
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28382v1",
+          "png_sha256": "43d264f6edbbddb41f365060e85c4dbc8302b7828a0b51ff5e1717c047c7f75b"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.28714",
+      "type": "paper",
+      "arxiv_id": "2612.28714",
+      "doi": "10.48550/arXiv.2612.28714",
+      "title": "Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28714",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.28714",
+        "https://doi.org/10.48550/arXiv.2612.28714"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.28714",
+      "pdf_url": "https://arxiv.org/pdf/2612.28714v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "project_url": null,
+      "code_verification": "Fixed v1 checked. Authors promise release of code and pretrained weights; no dedicated artifacts independently verified.",
+      "pdf_sha256": "7bd3ad93226b93e7345ce1784cf9853fe5a01f14dcf5a3a7fdfc8a19a7031ee4",
+      "figures": [
+        {
+          "file": "assets/awd-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.17,
+            0.1,
+            0.8333333333333334,
+            0.30125
+          ],
+          "size": [
+            1231,
+            483
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28714v1",
+          "png_sha256": "ce97b088d3dde55eb5847342ba17fc34cf640bf0f0704f51a47e2b1afc62e1fd"
+        },
+        {
+          "file": "assets/awd-main.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.16666666666666666,
+            0.14,
+            0.83,
+            0.4375
+          ],
+          "size": [
+            1231,
+            714
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28714v1",
+          "png_sha256": "460436434a54b805389bd5964ce60a4bfa360ab63657c4b47bff199bb5bd5fa7"
+        },
+        {
+          "file": "assets/awd-ablation.png",
+          "paper_figure": "Table 4 and Figures 2–3",
+          "page": 9,
+          "crop_normalized": [
+            [
+              0.17,
+              0.14375,
+              0.83,
+              0.24375
+            ],
+            [
+              0.17666666666666667,
+              0.25125,
+              0.8233333333333334,
+              0.44125
+            ]
+          ],
+          "size": [
+            1225,
+            718
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28714v1",
+          "png_sha256": "1c236428e0b4cadc611e6ed6715331cdcf03b0f48542e118944c1e8e83485ff2"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.28730",
+      "type": "paper",
+      "arxiv_id": "2612.28730",
+      "doi": "10.48550/arXiv.2612.28730",
+      "title": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
+      "published": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28730",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.28730",
+        "https://doi.org/10.48550/arXiv.2612.28730"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.28730",
+      "pdf_url": "https://arxiv.org/pdf/2612.28730v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/ai-for-edu/LAM-MathDiag",
+      "project_url": "https://ai-for-edu.github.io/LAM-MathDiag/",
+      "code_verification": "Author project repository tree fa21ec1fa7ea7ecbfe1ec7619d7224878921aa16 contains report and examples. Hugging Face model record easylearning/LAM-MathDiag verified. Complete training runner not verified.",
+      "pdf_sha256": "221935329d97f2cbf24f2adbf8135c5d29e0b83174af8a47a4ab8547f134c202",
+      "figures": [
+        {
+          "file": "assets/lam-method.png",
+          "paper_figure": "Figure 6",
+          "page": 14,
+          "crop_normalized": [
+            0.11,
+            0.11875,
+            0.8833333333333333,
+            0.40875
+          ],
+          "size": [
+            1435,
+            696
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28730v1",
+          "png_sha256": "188f077035aa7f940a221ae17b9b483117e53e5178ff0e3461b20ada486f52ca"
+        },
+        {
+          "file": "assets/lam-main.png",
+          "paper_figure": "Table 2",
+          "page": 9,
+          "crop_normalized": [
+            0.11,
+            0.1625,
+            0.89,
+            0.54375
+          ],
+          "size": [
+            1447,
+            915
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28730v1",
+          "png_sha256": "f4e64500d386a6c8bca1b85b950797842fb7528aab924a4927c1e65c8978f545"
+        },
+        {
+          "file": "assets/lam-ablation.png",
+          "paper_figure": "Figure 9",
+          "page": 17,
+          "crop_normalized": [
+            0.11333333333333333,
+            0.3475,
+            0.8866666666666667,
+            0.535
+          ],
+          "size": [
+            1435,
+            450
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28730v1",
+          "png_sha256": "77d9b65474a65c0deb098e301607a3e09813ddf3b93f306ebbef8b63f5a9a50a"
+        }
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://ai-for-edu.github.io/LAM-MathDiag/",
+    "https://allenai.org/blog/molmoweb2",
+    "https://arxiv.org/abs/2306.13649",
+    "https://github.com/WorldSeek-AI/WorldSeek-Embedding-Mini",
+    "https://github.com/allenai/molmoweb",
+    "https://github.com/shipinboluo/EPD",
+    "https://huggingface.co/WorldSeek-AI/WorldSeek-Embedding-Mini",
+    "https://huggingface.co/collections/allenai/molmoweb2",
+    "https://huggingface.co/docs/trl/grpo_trainer",
+    "https://huggingface.co/easylearning/LAM-MathDiag",
+    "https://openai.com/index/clip/",
+    "https://pytorch.org/blog/quantization-aware-training/"
+  ],
+  "execution_environment": {
+    "actual": "local macOS fallback, existing authorized SSH",
+    "cloud_schedule": "Cloud task peek confirms paused (disabled), inherited environment, no resolved environments and no previous run",
+    "cloud_migration_thread_access": "Read migration thread 6afaf053-3b64-83ec-9e22-28f2cc04d0a2 and remote AUTOMATION.md. Dedicated automation peek confirms the task remains disabled and no repo-bound execution has been verified.",
+    "cloud_same_day_report_verified": false,
+    "credentials_copied": false
+  },
+  "search_log": [
+    {
+      "date": "2026-12-21",
+      "official_lists": [
+        "https://arxiv.org/list/cs.CV/recent",
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "unique_feed_ids_before_screening": 3862,
+      "queries": [
+        "small visual web agent reinforcement learning",
+        "whole-slide student executable privileged distillation",
+        "grid-native compact multimodal embeddings",
+        "weak alignment teacher gated vision-language distillation",
+        "evidence grounded math diagnosis GRPO"
+      ],
+      "verification": "3862 unique IDs screened from four official lists; fixed v1 dates and normalized IDs, DOIs, canonical URLs and titles checked against 101 earlier manifests and 505 entries. Reviewed AWD vs WAVe and MolmoWeb2 vs earlier visual-capability RL."
+    },
+    {
+      "candidate": "arxiv:2612.29397 EVidRL",
+      "decision": "Primarily large-scale execution orchestration tested with 305B; prioritized small-model training designs."
+    },
+    {
+      "candidate": "arxiv:2612.28168 SpikeVLM",
+      "decision": "Related spiking architecture distillation; prioritized web action, retrieval and controllable supervision."
+    }
+  ],
+  "checks": {
+    "original_figure_crops": 15,
+    "primary_pdfs_downloaded": 5,
+    "primary_pdf_physical_pages": 136,
+    "trained_models": false,
+    "dedup": "All directions; generated index validator checks existing and new report manifests.",
+    "pdf": "See assets/QA.md for text, math, original crop hashes, visual rendition and PDF links.",
+    "evidence_caveats": [
+      "MolmoWeb2 small-model gains vary by benchmark and the rollout judge is proprietary.",
+      "EPD branch verification is short-horizon and the results are retrospective research scores.",
+      "WorldSeek gains concentrate in trained image task families and source protocols differ.",
+      "AWD learns small dual encoders at pretraining scale rather than adapting a generative chat model.",
+      "LAM-MathDiag reflects a rubric and two judges; training curves are not independent component ablations."
+    ]
+  }
+}

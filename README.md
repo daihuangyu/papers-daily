@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-21 | 多模态表征与训练策略 | [Markdown](CCF_Papers/2026-12-21/report.md) · [PDF](CCF_Papers/2026-12-21/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-19 | 记忆选择、多教师能力融合与生成轨迹纠偏 | [Markdown](OPSD/2026-12-19/report.md) · [PDF](OPSD/2026-12-19/report.pdf) | [按月浏览](OPSD/archive/README.md) |
-| [VLM 后训练](VLM/README.md) | 2026-12-19 | 证据自进化、原子评估、程序化交错推理、长事件定位、视觉搜索蒸馏 | [Markdown](VLM/2026-12-19/report.md) · [PDF](VLM/2026-12-19/report.pdf) | [按月浏览](VLM/archive/README.md) |
+| [VLM 后训练](VLM/README.md) | 2026-12-21 | 视觉网页强化学习、可执行特权蒸馏、低比特检索蒸馏、图文对齐与数学诊断 | [Markdown](VLM/2026-12-21/report.md) · [PDF](VLM/2026-12-21/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
 
