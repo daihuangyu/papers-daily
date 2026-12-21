@@ -1,0 +1,111 @@
+{
+  "visual": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "Paper links to rimassouel/VSM. Anonymous git access did not retrieve a public repository at verification time. Experiments and appendix were read.",
+    "experiments_executed": false
+  },
+  "audio": {
+    "repository": "https://github.com/NVIDIA/audio-intelligence",
+    "commit": "78024ec44229d0089a906fd1b951ec3381f79fb8",
+    "files": [
+      {
+        "path": "UALM/README.md",
+        "sha256": "e85072442ddd13177fce6a6a3dde391edc88ff731a1b2d96d5be5673f5723603",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA/audio-intelligence/78024ec44229d0089a906fd1b951ec3381f79fb8/UALM/README.md"
+      },
+      {
+        "path": "UALM/scripts/inference.py",
+        "sha256": "50ff704432f782633acaf61cb4c071e7a5966e50a94e4952f47ce7e8ba0e55fe",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA/audio-intelligence/78024ec44229d0089a906fd1b951ec3381f79fb8/UALM/scripts/inference.py"
+      },
+      {
+        "path": "UALM/dataloader/dataset.py",
+        "sha256": "d214805b5f1b4774378c5d24abff871ac000ab5aacec55a60afd8e3483143cba",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA/audio-intelligence/78024ec44229d0089a906fd1b951ec3381f79fb8/UALM/dataloader/dataset.py"
+      }
+    ],
+    "notes": "Read public README, multimodal loader and inference script.",
+    "experiments_executed": false
+  },
+  "auto": {
+    "repository": "https://github.com/YiZheZhang12/AutoEP",
+    "commit": "02a6b579bacc49f2006cde4d7cb171ed010e043d",
+    "files": [
+      {
+        "path": "README-en.md",
+        "sha256": "4910c1dfff593a9b1eaf2a31cd6e693287e6b4b99be0fc192025a9a7e89ef629",
+        "source_url": "https://raw.githubusercontent.com/YiZheZhang12/AutoEP/02a6b579bacc49f2006cde4d7cb171ed010e043d/README-en.md"
+      },
+      {
+        "path": "TSP/main.py",
+        "sha256": "7aa7e89a48710cc70a32a9145b26c7578722901f719581eeb3be1662b137e6a4",
+        "source_url": "https://raw.githubusercontent.com/YiZheZhang12/AutoEP/02a6b579bacc49f2006cde4d7cb171ed010e043d/TSP/main.py"
+      },
+      {
+        "path": "TSP/GA-2opt-llm.py",
+        "sha256": "5350dab811a7298656a6e81c29b4b0c3cfd7426f57c5dfe1d2138ded8983c39f",
+        "source_url": "https://raw.githubusercontent.com/YiZheZhang12/AutoEP/02a6b579bacc49f2006cde4d7cb171ed010e043d/TSP/GA-2opt-llm.py"
+      }
+    ],
+    "notes": "Read public TSP launcher and state-to-parameter interaction module.",
+    "experiments_executed": false
+  },
+  "duet": {
+    "repository": "https://github.com/chenzhiliang94/BO-for-LLMs",
+    "commit": "af18e0a84e2a044e5c4a21d049f7242383a18813",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "41b68973d0c91799d40004f845b26508e1d5d5785a38023999fd953b822e9036",
+        "source_url": "https://raw.githubusercontent.com/chenzhiliang94/BO-for-LLMs/af18e0a84e2a044e5c4a21d049f7242383a18813/README.md"
+      },
+      {
+        "path": "BO_runs_LLM_joint_optimization.py",
+        "sha256": "abdf3166412b9035ae39fffc4bb0b7f13e31ce573a486ac0148cc0c19cdda569",
+        "source_url": "https://raw.githubusercontent.com/chenzhiliang94/BO-for-LLMs/af18e0a84e2a044e5c4a21d049f7242383a18813/BO_runs_LLM_joint_optimization.py"
+      },
+      {
+        "path": "BO_utils/BO.py",
+        "sha256": "5105ca31cb16af082b257a21cd63ff6f0505bef743a99a7a383e3b7ca2b8fef8",
+        "source_url": "https://raw.githubusercontent.com/chenzhiliang94/BO-for-LLMs/af18e0a84e2a044e5c4a21d049f7242383a18813/BO_utils/BO.py"
+      },
+      {
+        "path": "BO_utils/influence.py",
+        "sha256": "0730cf1516385ab3ff720304e398f26e4c73ca2d576687de05c06e5f1de748e5",
+        "source_url": "https://raw.githubusercontent.com/chenzhiliang94/BO-for-LLMs/af18e0a84e2a044e5c4a21d049f7242383a18813/BO_utils/influence.py"
+      }
+    ],
+    "notes": "Read public BO loop, Bayesian candidate selection and influence computation.",
+    "experiments_executed": false
+  },
+  "repeat": {
+    "repository": "https://github.com/kevinzhou497/data-mixing-language-models",
+    "commit": "551cee329438768da362a39f0f3cb29047604416",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "c4566352fbbca0422cec5f0bf795008b590873699224cc1ef4db3316f32dbd66",
+        "source_url": "https://raw.githubusercontent.com/kevinzhou497/data-mixing-language-models/551cee329438768da362a39f0f3cb29047604416/README.md"
+      },
+      {
+        "path": "repeat_aware_docs.py",
+        "sha256": "0326c6168838f36495deb156b98f031678bf4597576d0b68b286c64f2602b324",
+        "source_url": "https://raw.githubusercontent.com/kevinzhou497/data-mixing-language-models/551cee329438768da362a39f0f3cb29047604416/repeat_aware_docs.py"
+      },
+      {
+        "path": "create_subsamples_subset.py",
+        "sha256": "af3c13b157abc029b3ac427a74d3522cd4fbdd305fe9ac9962e837764e3e1878",
+        "source_url": "https://raw.githubusercontent.com/kevinzhou497/data-mixing-language-models/551cee329438768da362a39f0f3cb29047604416/create_subsamples_subset.py"
+      },
+      {
+        "path": "train_gpt.py",
+        "sha256": "3fc87f01100d7240f739acda698245a93e4dfdbbe54bb2bfc5c4328cc8e0291e",
+        "source_url": "https://raw.githubusercontent.com/kevinzhou497/data-mixing-language-models/551cee329438768da362a39f0f3cb29047604416/train_gpt.py"
+      }
+    ],
+    "notes": "Read document subsampling, repeat-aware token mixture and training driver.",
+    "experiments_executed": false
+  }
+}

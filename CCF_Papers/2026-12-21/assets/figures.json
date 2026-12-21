@@ -1,0 +1,222 @@
+[
+  {
+    "file": "visual-fig1.png",
+    "paper": "visual",
+    "figure": "fig1",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      102,
+      73,
+      510,
+      341
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ffffd32092164225bb302d438cacbc61-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "60cef1d996a9d4662fc47c4f7dbcd0c24ba66bede08aa1b198a8f72556930685",
+    "sha256": "5f97ed9d7bfba72549a9e2c85b1997523ca8a45a20848514acf5abe8d5e736cd",
+    "pixels": [
+      1224,
+      804
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-1（原 Fig. 1，物理第 4 页）。依次看结构示意、不同层的主成分、位置信息和属性信息的相关曲线、以及注意力头干预。Qwen2-VL 的第 19 层末词表征更能分开位置，第 27 层更能分开属性。相关曲线提供定位线索，干预提供额外因果证据。"
+  },
+  {
+    "file": "visual-fig3.png",
+    "paper": "visual",
+    "figure": "fig3",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      102,
+      378,
+      510,
+      574
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ffffd32092164225bb302d438cacbc61-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "60cef1d996a9d4662fc47c4f7dbcd0c24ba66bede08aa1b198a8f72556930685",
+    "sha256": "35e0dc54ef075f43c90bf5f1de9fff00e376468fb8536db16ae56526f1123cec",
+    "pixels": [
+      1224,
+      588
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-2（原 Fig. 3，物理第 7 页）。左示范向模型内部加位置差分，右按模型和头类型读预期切换的比例。论文在扫过干预强度和头数后报告图中组合，五个图示模型的各组值超过 79%。该比例描述受控干预和所选设置。附录用额外任务和图像检查机制是否迁移，复杂遮挡、拥挤场景及任意新模型仍需要重新定位。"
+  },
+  {
+    "file": "audio-fig2.png",
+    "paper": "audio",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      102,
+      72,
+      510,
+      226
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2a10ddb2917aa396d050cf63bb3e1b36-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "681af58e844d2a814fc594e8e1884f3990d1b6bf954ce1b7b09a40522f8f2365",
+    "sha256": "56d18cc2cd233845419eb94bc3f503fa98077554b2554aa0cbabe4c164aab6e8",
+    "pixels": [
+      1224,
+      462
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-1（原 Fig. 2，物理第 3 页）。看左侧音频输入如何经适配器到统一模型，右上是输出端。两个饼图分别用样本数和词元数衡量，不能直接把两者当成同一配比。生成数据上调两倍以后，图中约占总词元的 39.2%。"
+  },
+  {
+    "file": "audio-table1.png",
+    "paper": "audio",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      102,
+      116,
+      510,
+      230
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2a10ddb2917aa396d050cf63bb3e1b36-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "681af58e844d2a814fc594e8e1884f3990d1b6bf954ce1b7b09a40522f8f2365",
+    "sha256": "d5498f5447b1e5727bbd0644c4a643a3e7c56d0e6d398a5bda73f9d6f5cac697",
+    "pixels": [
+      1224,
+      342
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-2（原 Table 1，物理第 7 页）。左为 SongDescriber，右为 AudioCaps。FD 低更接近参考嵌入分布，主观 OVL 和 REL 高更好。UALM 的 AudioCaps FD 为 65.87，ETTA 为 80.13。UALM 的 REL 3.86，ETTA 为 3.94，可见指标次序不同。原文表 4 的自我修正主观分从 3.82 到 4.04，标有约 0.1 的区间半宽。声音感知受评审、重采样和测试描述分布影响。"
+  },
+  {
+    "file": "auto-fig2.png",
+    "paper": "auto",
+    "figure": "fig2",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      102,
+      97,
+      510,
+      281
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e2c33c1753e1f1924f5560b11fc4444f-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "7ba645bef4db58c7f691b0f62ac976b97ec8a64da4d7d6c9915cf67fb9b62f3b",
+    "sha256": "7f1a41a2ba0f136d105b795ea52ac8ac8c111df8c02e382b66253fc21beec101",
+    "pixels": [
+      1224,
+      552
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-1（原 Fig. 2，物理第 5 页）。沿箭头看任务状态进入三个推理角色，得到参数交回算法，目标值和景观重新入池。控制只发生在指定决策点。"
+  },
+  {
+    "file": "auto-table1.png",
+    "paper": "auto",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      101,
+      213,
+      510,
+      338
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e2c33c1753e1f1924f5560b11fc4444f-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "7ba645bef4db58c7f691b0f62ac976b97ec8a64da4d7d6c9915cf67fb9b62f3b",
+    "sha256": "4f42ee58fe576216d1a09bf096fc9e7c0931b5905c2b5a1a77ea1e0c4b8953f6",
+    "pixels": [
+      1227,
+      375
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-2（原 Table 1，物理第 7 页）。同一实例、同一求解器先看差距和时间。dsj1000 普通 GA 差距 21.94%，加 AutoEP 为 14.02%，用时 5.3 到 7.8 分钟；GA-2opt 从 7.14% 到 3.58%，用时 309.8 到 312.8 分钟。DACT 的 4.97% 用时 71.5 分钟，说明跨求解器选择取决于运行预算。去状态特征或去多角色后会变弱。不同 LLM 基线的底模配置不同。"
+  },
+  {
+    "file": "duet-fig1.png",
+    "paper": "duet",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      102,
+      71,
+      511,
+      202
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/7084d0b56afa983ce601aa13a38a4e75-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "b3741612da51f705ec0cf33311faf1f69e3a8fa28b189e037ab40b29fadaf3dc",
+    "sha256": "5f6104f77457467f26b0b2548f7078a78796341e8d86d6f43255ab962e7c8e53",
+    "pixels": [
+      1227,
+      393
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-1（原 Fig. 1，物理第 2 页）。左端组配训练数据，右端只返回评测反馈。下方循环更新配比代理模型，重复后保留表现最好的一轮。"
+  },
+  {
+    "file": "duet-fig4.png",
+    "paper": "duet",
+    "figure": "fig4",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      102,
+      70,
+      510,
+      194
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/7084d0b56afa983ce601aa13a38a4e75-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "b3741612da51f705ec0cf33311faf1f69e3a8fa28b189e037ab40b29fadaf3dc",
+    "sha256": "9e4cb0473e844d43ee82bb1ad65df35619555462b079212de3c479b8a674b72f",
+    "pixels": [
+      1224,
+      372
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-2（原 Fig. 4，物理第 9 页）。横轴是迭代，纵轴是任务表现，较高更好。第一列评测域仍在训练池，后三列带下划线的域从池中移除。绿色曲线通常随反馈抬升。Uniform、LESS、DoReMi 等无反馈基线取重复运行中最好值。运行预算还要计入热启动和域内评分。移除域内选样的消融和不同 $`k`$ 比较测试了两层设计。反复试同一评测可能适配该反馈，迁移仍需独立检验。"
+  },
+  {
+    "file": "repeat-fig2.png",
+    "paper": "repeat",
+    "figure": "fig2",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      70,
+      69,
+      531,
+      327
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1713.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "71749b67b65046ff32b67285bec95351c4f3279a65294b0c5e35803c3bec1650",
+    "sha256": "6e7b58cc43ba02a651de81798a2a822ae120d4e201735fb5fa1b4ddb8a5afafc",
+    "pixels": [
+      1383,
+      774
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-1（原 Fig. 2，物理第 5 页）。横轴为 FineWeb 占比，纵轴为持出损失。757M、WikiText 设定下，虚线直接变训练预算，实线同时缩受限语料。比较各条曲线的最低点横向漂移，纵向绝对损失仍受训练量影响。"
+  },
+  {
+    "file": "repeat-table1.png",
+    "paper": "repeat",
+    "figure": "table1",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      68,
+      71,
+      532,
+      237
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1713.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "71749b67b65046ff32b67285bec95351c4f3279a65294b0c5e35803c3bec1650",
+    "sha256": "f166354f618813c54ee0231e8c585952e1b3b8acdacd9f1ea53623324d3a014f",
+    "pixels": [
+      1392,
+      498
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-2（原 Table 1，物理第 6 页）。两源时误差是预测与最优的 FineWeb 比例绝对差。同一列数是用多少个训练预算做预测。1.17B WikiText、单代理时从 0.850 到 0.100；30M WikiText 同口径却从 0.250 到 0.550。三源试验在 757M 需要两条代理尺度来限制搜索空间。方法依赖缩小语料后仍保留源内多样性，结论覆盖有限模型与训练分布。"
+  }
+]
