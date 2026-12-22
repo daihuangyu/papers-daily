@@ -1,0 +1,85 @@
+{
+  "quality": {
+    "repository": "https://github.com/ghtsky/VisualQuality-R1-analysis",
+    "commit": "a16dcdb64eea03a27afdb411d43cc1c9d723a1b2",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "8a3ca9d970536d1385c390799963b4294453bf783d5584fe060be543b20c8fbc",
+        "source_url": "https://raw.githubusercontent.com/ghtsky/VisualQuality-R1-analysis/a16dcdb64eea03a27afdb411d43cc1c9d723a1b2/README.md"
+      },
+      {
+        "path": "datasets/make_data.py",
+        "sha256": "7ad42e0a8bead97f4e87eb636355c88a3c65054e66525085ac61196f91c3bde6",
+        "source_url": "https://raw.githubusercontent.com/ghtsky/VisualQuality-R1-analysis/a16dcdb64eea03a27afdb411d43cc1c9d723a1b2/datasets/make_data.py"
+      },
+      {
+        "path": "src/open-r1-multimodal/src/open_r1/grpo.py",
+        "sha256": "d8d59d40b61b2980eaf714c9d2a11f0e089cf96d227d6027a43d6398883ec4b4",
+        "source_url": "https://raw.githubusercontent.com/ghtsky/VisualQuality-R1-analysis/a16dcdb64eea03a27afdb411d43cc1c9d723a1b2/src/open-r1-multimodal/src/open_r1/grpo.py"
+      }
+    ],
+    "notes": "Reviewed author repository data construction, visual GRPO entry point and readme. Separate lightweight scoring implementation was not identified.",
+    "experiments_executed": false
+  },
+  "emotion": {
+    "repository": "https://github.com/dingdongwang/EmotionThinker",
+    "commit": "afcc5c578bc69df436fbb2317957fe4897e33342",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "824bdb4fe2e5193c4cf85404e3675fa3e5baff855570942b74ed7e3be48b61a1",
+        "source_url": "https://raw.githubusercontent.com/dingdongwang/EmotionThinker/afcc5c578bc69df436fbb2317957fe4897e33342/README.md"
+      },
+      {
+        "path": "EmotionCoT/pipeline/prosody_features.py",
+        "sha256": "e033f7f5a035156f67998cc2a95a645a37735e3fb7b419dcaad7e467cd954b86",
+        "source_url": "https://raw.githubusercontent.com/dingdongwang/EmotionThinker/afcc5c578bc69df436fbb2317957fe4897e33342/EmotionCoT/pipeline/prosody_features.py"
+      },
+      {
+        "path": "scripts/emotionthinker_infer.py",
+        "sha256": "eb1a6a4a5742acbec4233a00433c1875f6bd616b48ed05055648092a1599f00e",
+        "source_url": "https://raw.githubusercontent.com/dingdongwang/EmotionThinker/afcc5c578bc69df436fbb2317957fe4897e33342/scripts/emotionthinker_infer.py"
+      }
+    ],
+    "notes": "Reviewed public prosody preprocessing and inference, not a full RL reproduction.",
+    "experiments_executed": false
+  },
+  "wave": {
+    "repository": "https://github.com/TCL606/WAVE",
+    "commit": "b1b0f81100e5dcbc1b42eeb052ae1db3b6322d17",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "26a6fca065f28b156650c4e21dd0edd5237603395f8e4bf178d401fabea8cd9b",
+        "source_url": "https://raw.githubusercontent.com/TCL606/WAVE/b1b0f81100e5dcbc1b42eeb052ae1db3b6322d17/README.md"
+      },
+      {
+        "path": "hf_remote_code/modeling_qwen2_5_omni.py",
+        "sha256": "c0706b4b85db80ef07699a89e8808cb64383bb395d3480bd549cc22fe5f121e6",
+        "source_url": "https://raw.githubusercontent.com/TCL606/WAVE/b1b0f81100e5dcbc1b42eeb052ae1db3b6322d17/hf_remote_code/modeling_qwen2_5_omni.py"
+      },
+      {
+        "path": "eval/eval_mc/eval_embed_t2v.py",
+        "sha256": "2cfd139d54dadf77930f9e5974a50f076dcfe84287fd7381bb7b72107c1c6ddd",
+        "source_url": "https://raw.githubusercontent.com/TCL606/WAVE/b1b0f81100e5dcbc1b42eeb052ae1db3b6322d17/eval/eval_mc/eval_embed_t2v.py"
+      }
+    ],
+    "notes": "Reviewed public model code, retrieval evaluation and README.",
+    "experiments_executed": false
+  },
+  "dynamic": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "Paper and reproducibility appendix describe a prototype. No official implementation identified.",
+    "experiments_executed": false
+  },
+  "outlets": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "Paper identifies EAGLE-3 and SpecForge dependencies. No paper-specific code identified.",
+    "experiments_executed": false
+  }
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "file": "quality-fig5.png",
+    "paper": "quality",
+    "figure": "fig5",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      105,
+      77,
+      509,
+      294
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a66caa1703fe34705a4368c3014c1966-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "7ff9a1e78d0529b505e1bcbaaa1462b3bddb218df07a708649cdd3a2256b470e",
+    "sha256": "ea10fbc98e86692e83039cb009b5e119e21692fde06ea51981564c4986a60614",
+    "pixels": [
+      1212,
+      651
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-1（原 Fig. 5，物理第 6 页）。依次看推理教师产生描述、图文对齐、降维与分桶聚类、加权打分。右列便是部署图，检查其输入输出即可看出文字生成环节移出了评分时的计算路径。"
+  },
+  {
+    "file": "quality-table4.png",
+    "paper": "quality",
+    "figure": "table4",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      105,
+      101,
+      509,
+      178
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a66caa1703fe34705a4368c3014c1966-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "7ff9a1e78d0529b505e1bcbaaa1462b3bddb218df07a708649cdd3a2256b470e",
+    "sha256": "116d481c04021031ee368830031ea1fdc0d62f574496b259b6086a3b9d3107fb",
+    "pixels": [
+      1212,
+      231
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-2（原 Table 4，物理第 9 页）。PLCC 看分数线性相关，SRCC 看排序一致性。完整 RALI 平均为 0.798 与 0.779，改成普通 k-means 后为 0.785 与 0.766。Case 1 同时取消对齐和多随机种子扩充，不能把差异单归因给对齐。A100 80GB、批量 16 的效率实验中，RALI 相对 Q-Insight 的显存和时间分别为 14.7% 和 3.4%，不同部署环境需重测。人评分布和教师描述会限制跨域一致性。"
+  },
+  {
+    "file": "emotion-fig3.png",
+    "paper": "emotion",
+    "figure": "fig3",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      105,
+      76,
+      509,
+      260
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f96c211fa349bf9872aee9715f111015-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "add1395bcc25769e8a98fd518885ed055db8f309f83503bfcd4f3d0c0bc5a65a",
+    "sha256": "83615698f3da234c62eb316471cae58a57db1a744f7e5d344d56020584952c9f",
+    "pixels": [
+      1212,
+      552
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-1（原 Fig. 3，物理第 5 页）。由左到右是语音、策略采样、格式和结果规则与解释评分，然后在组内归一化。下方从训练不稳定过渡到稳定，表示解释奖励延后加入。"
+  },
+  {
+    "file": "emotion-table2.png",
+    "paper": "emotion",
+    "figure": "table2",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      105,
+      123,
+      509,
+      405
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f96c211fa349bf9872aee9715f111015-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "add1395bcc25769e8a98fd518885ed055db8f309f83503bfcd4f3d0c0bc5a65a",
+    "sha256": "8cf16440d2510dde03460a69acbd5a05b68604e54cdbdff20bd45c521bc74a94",
+    "pixels": [
+      1212,
+      846
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-2（原 Table 2，物理第 7 页）。IEMOCAP、MELD 用各自测试切分，RAVDESS、SAVEE 为零样本。同表平均分类准确率 68.89%，BLSP-Emo 为 65.41%。解释评分 3.98，基座 Qwen 2.87，主要来自模型裁判。另有 100 条人审输出，结论方向相符但覆盖有限。表 4 的普通 GRPO 分类 62.91%、解释 3.45，完整法两项都提高。情绪标签受语言、说话人和标注协议影响，解释分也会继承裁判偏差。"
+  },
+  {
+    "file": "wave-fig1.png",
+    "paper": "wave",
+    "figure": "fig1",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      105,
+      457,
+      509,
+      674
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/648631aac2e6d9f139f4b309b8a4d08a-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "a9c037722c3c722e51acbeaad4cbfb51c69bd03b22c66dcb701c0f9ec8c9cb5d",
+    "sha256": "753eb7c527aeffdd49f9a69448c25afe1ff50491983b307cf71d61919bd0099c",
+    "pixels": [
+      1212,
+      651
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-1（原 Fig. 1，物理第 3 页）。对照四色标记沿底部编码器读取四种输入，最后看右侧文本直出与多模态融合两条支路。融合向量供检索、分类和问答比较。"
+  },
+  {
+    "file": "wave-table4.png",
+    "paper": "wave",
+    "figure": "table4",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      105,
+      584,
+      509,
+      657
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/648631aac2e6d9f139f4b309b8a4d08a-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "a9c037722c3c722e51acbeaad4cbfb51c69bd03b22c66dcb701c0f9ec8c9cb5d",
+    "sha256": "c7fbdb76a0afa2dd7276a31cb2d277f1dc161c4f23a2193cfa95f382ca3553bd",
+    "pixels": [
+      1212,
+      219
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-2（原 Table 4，物理第 7 页）。同一列内比较，参考行按任务换模型。VGGSound 的视频到音频从同数据训练的编码器基线 10.3 到 25.0，MusicCaps 从 8.6 到 20.4。音频问答 MMAU 为 76.6，对照 Qwen2.5-Omni 的 71.5。联合和单任务训练消融用于观察共享是否有益。固定向量可能遗漏连续事件细节，任务提示也会影响所提取的信息。"
+  },
+  {
+    "file": "dynamic-fig4.png",
+    "paper": "dynamic",
+    "figure": "fig4",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      105,
+      77,
+      509,
+      191
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0b9762d1f15c68057275fa18d384c1a8-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "17e2e379b0f1bcc1421f62f7dec22dea98c1651ab94efc2462a5f1267300d6f9",
+    "sha256": "5d763f709d2037927e7d550fcdb065d6b0d4e48b5b5c2e8de0b55791b7bf9e1d",
+    "pixels": [
+      1212,
+      342
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-1（原 Fig. 4，物理第 5 页）。橙色部分离线生成稀疏预测器和频率统计，绿色建常驻权重缓存，蓝色在推理期间决定预取与阈值。区分模型特征流与权重移动。"
+  },
+  {
+    "file": "dynamic-fig8.png",
+    "paper": "dynamic",
+    "figure": "fig8",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      105,
+      73,
+      509,
+      249
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0b9762d1f15c68057275fa18d384c1a8-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "17e2e379b0f1bcc1421f62f7dec22dea98c1651ab94efc2462a5f1267300d6f9",
+    "sha256": "6cd490b74c93ea1813d401deabbad4f31b3a5e6f33f98f2f8969ff2dd5edea16",
+    "pixels": [
+      1212,
+      528
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-2（原 Fig. 8，物理第 8 页）。每个横轴括号对应输入和输出长度，分别在同一系统、模型和长度下比较。4090 上 ReluLLaMA-70B 的 64 入 128 出由 PowerInfer 5.14 到 7.88 token/s。另有 llama.cpp 和 Transformers。Fig. 10 查各阶段增量。收益依赖激活稀疏与小批量，跨模型精度与新硬件应独立验证。"
+  },
+  {
+    "file": "outlets-fig3.png",
+    "paper": "outlets",
+    "figure": "fig3",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      68,
+      74,
+      532,
+      365
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.366.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "a65b353c281a5733e2fb6ad957ed66de8cab132c68656f8ab863ecfa9f0fd233",
+    "sha256": "4c9ef4d31c287bf6fd22a6bf2d57043f804fa304bd0643a0f94f1ebfcbe5002a",
+    "pixels": [
+      1392,
+      873
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-1（原 Fig. 3，物理第 5 页）。左边三层主模型的状态汇合到投影层。右边共享草稿解码器把同一向量送给两个头。辨认草稿分支与长度分支的输出，可看出哪些计算能在已有投机解码时复用。"
+  },
+  {
+    "file": "outlets-fig4.png",
+    "paper": "outlets",
+    "figure": "fig4",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      302,
+      65,
+      528,
+      197
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.366.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "a65b353c281a5733e2fb6ad957ed66de8cab132c68656f8ab863ecfa9f0fd233",
+    "sha256": "da18c1f693645d2244b83b6de352e5f4c74a23da20d4b42e72c302247bde0f71",
+    "pixels": [
+      678,
+      396
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-2（原 Fig. 4，物理第 8 页）。横轴请求速率，线读左轴吞吐，柱读右轴短请求 P99。100 QPS 下由轮询加先进先出换成预测长度的负载均衡与短作业优先，短请求 P99 从 59.8 到 39.0 秒，吞吐从 17.8k 到 18.4k token/s。固定调度的附录对照支持长度信号本身有用。表 1 中 Qwen3、ShareGPT 的静态 MAE 为 186.7，冻结主模型的 MLP 基线为 210.8，单位是词元。此值与按照不同剩余长度目标汇总的动态 MAE 分开比较。联合训练与只做草稿对比未见接受长度显著退化，密集监督下单任务动态回归略占优。该结果依赖流量和部署，超过训练截断的长输出及长任务等待仍需单独评估。"
+  }
+]
