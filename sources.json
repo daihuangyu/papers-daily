@@ -2,6 +2,421 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.30065",
+      "type": "paper",
+      "arxiv_id": "2612.30065",
+      "doi": "10.48550/arXiv.2612.30065",
+      "title": "Learn in Space: On-Policy Distillation via Spatial Divergence for Vision-Centric Reasoning",
+      "published": "2026-12-18",
+      "submitted_utc": "2026-12-18T05:24:46Z",
+      "url": "https://arxiv.org/abs/2612.30065",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.30065",
+        "https://doi.org/10.48550/arXiv.2612.30065"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.30065v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30065v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "Fixed v1 and author list verified. No author-linked standalone implementation or author blog was independently verified. VeRL is a framework dependency, not MixOPD code.",
+      "pdf_sha256": "ef127af03bf07269a32f8f8bb829360e1fea5c293f3e7ec7d43e880b5a9d773a",
+      "figures": [
+        {
+          "file": "assets/mix-method.png",
+          "paper_figure": "Figure 4",
+          "page": 5,
+          "crop_normalized": [
+            0.16,
+            0.09536082474226804,
+            0.84,
+            0.37628865979381443
+          ],
+          "size": [
+            958,
+            512
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.30065v1",
+          "png_sha256": "e7c1a33cae0f704a787fe6fe12daf2a87c599a21aecdac52a1df002430309bca"
+        },
+        {
+          "file": "assets/mix-main.png",
+          "paper_figure": "Table 2",
+          "page": 8,
+          "crop_normalized": [
+            0.16,
+            0.09536082474226804,
+            0.84,
+            0.39948453608247425
+          ],
+          "size": [
+            958,
+            554
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.30065v1",
+          "png_sha256": "c59459f024b76ee02edd7cc0c8d87c009698e11283b2b56bcc212d950899d41f"
+        },
+        {
+          "file": "assets/mix-ablation.png",
+          "paper_figure": "Table 4",
+          "page": 9,
+          "crop_normalized": [
+            0.16,
+            0.18041237113402062,
+            0.84,
+            0.3118556701030928
+          ],
+          "size": [
+            958,
+            239
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.30065v1",
+          "png_sha256": "e59831ef34c2cd429c418bc58e22ed0ca14250e64312e3ef8593f9d83dbdd22d"
+        }
+      ],
+      "folder": "VLM/2026-12-22",
+      "aliases": [
+        "arxiv:2612.30065",
+        "doi:10.48550/arxiv.2612.30065",
+        "id:arxiv:2612.30065",
+        "title:learninspaceonpolicydistillationviaspatialdivergenceforvisioncentricreasoning",
+        "url:https://arxiv.org/abs/2612.30065",
+        "url:https://doi.org/10.48550/arxiv.2612.30065"
+      ]
+    },
+    {
+      "id": "arxiv:2612.31264",
+      "type": "paper",
+      "arxiv_id": "2612.31264",
+      "doi": "10.48550/arXiv.2612.31264",
+      "title": "Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models",
+      "published": "2026-12-18",
+      "submitted_utc": "2026-12-18T18:16:21Z",
+      "url": "https://arxiv.org/abs/2612.31264",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.31264",
+        "https://doi.org/10.48550/arXiv.2612.31264"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.31264v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31264v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/5vb76/MoSDeR",
+      "code_verification": "Paper links the public author repository. HTTP listing shows configs, manifests, mosder implementation, scripts and tests. Training and upstream dataset access not rerun.",
+      "pdf_sha256": "2533b606a4a7c35f98f36a288b117d8787461fc814eccb575ba6a8a5f52a2304",
+      "figures": [
+        {
+          "file": "assets/mos-method.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.16,
+            0.09020618556701031,
+            0.84,
+            0.2603092783505155
+          ],
+          "size": [
+            958,
+            310
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.31264v1",
+          "png_sha256": "f20b83bcf26d44d4a2fca5efae76d77ffd215c39b33d4cd93cb83d66ceb7b8e7"
+        },
+        {
+          "file": "assets/mos-main.png",
+          "paper_figure": "Table 1",
+          "page": 8,
+          "crop_normalized": [
+            0.16,
+            0.0979381443298969,
+            0.84,
+            0.40463917525773196
+          ],
+          "size": [
+            958,
+            559
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.31264v1",
+          "png_sha256": "2502a34316395970f80353bcba83951660aee2237699c4f26edee1efbe59cae5"
+        },
+        {
+          "file": "assets/mos-ablation.png",
+          "paper_figure": "Figure 7",
+          "page": 10,
+          "crop_normalized": [
+            0.16,
+            0.25257731958762886,
+            0.84,
+            0.44072164948453607
+          ],
+          "size": [
+            958,
+            343
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.31264v1",
+          "png_sha256": "da513b5cab8d21c914a308764139043c835f8cd11469491c5c970c685ad0e25d"
+        }
+      ],
+      "folder": "VLM/2026-12-22",
+      "aliases": [
+        "arxiv:2612.31264",
+        "doi:10.48550/arxiv.2612.31264",
+        "id:arxiv:2612.31264",
+        "title:whosemotionisitlearningmotionsourceattributioninvisionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.31264",
+        "url:https://doi.org/10.48550/arxiv.2612.31264"
+      ]
+    },
+    {
+      "id": "arxiv:2612.19176",
+      "type": "paper",
+      "arxiv_id": "2612.19176",
+      "doi": "10.48550/arXiv.2612.19176",
+      "title": "KRIOS: Knowledge Boundary-Grounded On-Policy Self-Distillation for Medical Vision-Language Models",
+      "published": "2026-12-09",
+      "submitted_utc": "2026-12-09T13:10:24Z",
+      "url": "https://arxiv.org/abs/2612.19176",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.19176",
+        "https://doi.org/10.48550/arXiv.2612.19176"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.19176v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19176v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "Fixed v1 and implementation appendix checked. Public LLaVA-Med base verified. No dedicated KRIOS repository, adapters or author blog independently verified.",
+      "pdf_sha256": "c513bb056fbb44f8ee2bcc6f4aea15e10ae233d95ddab0a5931225ae414522ff",
+      "figures": [
+        {
+          "file": "assets/kri-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.12666666666666668,
+            0.09020618556701031,
+            0.8766666666666667,
+            0.4896907216494845
+          ],
+          "size": [
+            1056,
+            728
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19176v1",
+          "png_sha256": "62c0c063095f77bcf48c62aced06bdb48897176b979a45a3dc8033dca00b00ec"
+        },
+        {
+          "file": "assets/kri-main.png",
+          "paper_figure": "Figure 3",
+          "page": 7,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.07989690721649484,
+            0.9233333333333333,
+            0.30927835051546393
+          ],
+          "size": [
+            1183,
+            418
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19176v1",
+          "png_sha256": "f30a73dc0748db213eaf7b2bc231e0f9dbc5dbc2860f3f8e171151054b9a279f"
+        },
+        {
+          "file": "assets/kri-ablation.png",
+          "paper_figure": "Table 4",
+          "page": 8,
+          "crop_normalized": [
+            0.07666666666666666,
+            0.30670103092783507,
+            0.9233333333333333,
+            0.48711340206185566
+          ],
+          "size": [
+            1192,
+            329
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.19176v1",
+          "png_sha256": "aec922b9e1ec64e7420e1616f0becb44900a6d975735ac9991c3d32d3bcc6a1d"
+        }
+      ],
+      "folder": "VLM/2026-12-22",
+      "aliases": [
+        "arxiv:2612.19176",
+        "doi:10.48550/arxiv.2612.19176",
+        "id:arxiv:2612.19176",
+        "title:kriosknowledgeboundarygroundedonpolicyselfdistillationformedicalvisionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.19176",
+        "url:https://doi.org/10.48550/arxiv.2612.19176"
+      ]
+    },
+    {
+      "id": "arxiv:2612.28168",
+      "type": "paper",
+      "arxiv_id": "2612.28168",
+      "doi": "10.48550/arXiv.2612.28168",
+      "title": "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning",
+      "published": "2026-12-17",
+      "submitted_utc": "2026-12-17T08:27:58Z",
+      "url": "https://arxiv.org/abs/2612.28168",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.28168",
+        "https://doi.org/10.48550/arXiv.2612.28168"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.28168v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28168v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "Fixed v1 and method inspected. No dedicated release, full recipe or author blog independently verified.",
+      "pdf_sha256": "94226ca6bf90dc8ede4f2cad5e5d864154260f5f8f27213cf5745e02c41117a8",
+      "figures": [
+        {
+          "file": "assets/spike-method.png",
+          "paper_figure": "Figure 3",
+          "page": 10,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.08962264150943396,
+            0.9066666666666666,
+            0.4033018867924528
+          ],
+          "size": [
+            1114,
+            607
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28168v1",
+          "png_sha256": "26fcff3acc3bb1376b29454bb1e465e93129a6700e4934abc285f0025db8e7bf"
+        },
+        {
+          "file": "assets/spike-main.png",
+          "paper_figure": "Table 2",
+          "page": 6,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.08726415094339622,
+            0.9066666666666666,
+            0.5259433962264151
+          ],
+          "size": [
+            1114,
+            850
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28168v1",
+          "png_sha256": "70836d8d7416fc765b48645c8b560fdf3fff9b928c6a364a9e451d3485f1f6dc"
+        },
+        {
+          "file": "assets/spike-ablation.png",
+          "paper_figure": "Table 3a",
+          "page": 7,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.13443396226415094,
+            0.9066666666666666,
+            0.3160377358490566
+          ],
+          "size": [
+            1114,
+            352
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28168v1",
+          "png_sha256": "feae955853efeedc3b88b0afc0f58798973d1eb2433c60a36c0ef97a7dca41ed"
+        }
+      ],
+      "folder": "VLM/2026-12-22",
+      "aliases": [
+        "arxiv:2612.28168",
+        "doi:10.48550/arxiv.2612.28168",
+        "id:arxiv:2612.28168",
+        "title:spikeguideddistillationenablesenergyefficientmultimodalreasoning",
+        "url:https://arxiv.org/abs/2612.28168",
+        "url:https://doi.org/10.48550/arxiv.2612.28168"
+      ]
+    },
+    {
+      "id": "arxiv:2612.28370",
+      "type": "paper",
+      "arxiv_id": "2612.28370",
+      "doi": "10.48550/arXiv.2612.28370",
+      "title": "Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning",
+      "published": "2026-12-17",
+      "submitted_utc": "2026-12-17T10:45:02Z",
+      "url": "https://arxiv.org/abs/2612.28370",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.28370",
+        "https://doi.org/10.48550/arXiv.2612.28370"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.28370v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28370v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "Fixed v1 and appendix inspected. Public Merlin baseline project identified. No dedicated MORSE implementation, checkpoint or author blog independently verified.",
+      "pdf_sha256": "09433cd6acba1d0e28301352b0f26d9684d66e6dfd9c34e743db44b5fb5f3bb7",
+      "figures": [
+        {
+          "file": "assets/morse-method.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.07333333333333333,
+            0.059278350515463915,
+            0.9266666666666666,
+            0.4742268041237113
+          ],
+          "size": [
+            1202,
+            756
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28370v1",
+          "png_sha256": "a98532b04365e9f1dea5afd1e69e8cbe9fb82f1e8465c4f9a2499ac8928ac267"
+        },
+        {
+          "file": "assets/morse-main.png",
+          "paper_figure": "Table 2",
+          "page": 6,
+          "crop_normalized": [
+            0.49666666666666665,
+            0.06701030927835051,
+            0.93,
+            0.5670103092783505
+          ],
+          "size": [
+            610,
+            911
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28370v1",
+          "png_sha256": "6f2dbf3b7a1af983f6b467a21567211847160df8124f779a61527b27e7d5e408"
+        },
+        {
+          "file": "assets/morse-ablation.png",
+          "paper_figure": "Table 5",
+          "page": 7,
+          "crop_normalized": [
+            0.5033333333333333,
+            0.06701030927835051,
+            0.93,
+            0.33505154639175255
+          ],
+          "size": [
+            600,
+            488
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.28370v1",
+          "png_sha256": "f184d87c0aebf63dadc262697ec25ada662b244b3230867090a10ac2fe6cdede"
+        }
+      ],
+      "folder": "VLM/2026-12-22",
+      "aliases": [
+        "arxiv:2612.28370",
+        "doi:10.48550/arxiv.2612.28370",
+        "id:arxiv:2612.28370",
+        "title:enhancing3dmedicalmllmviareversechainofthoughtreasoning",
+        "url:https://arxiv.org/abs/2612.28370",
+        "url:https://doi.org/10.48550/arxiv.2612.28370"
+      ]
+    },
+    {
       "id": "arxiv:2612.27067",
       "type": "paper",
       "arxiv_id": "2612.27067",
@@ -63094,6 +63509,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.30065": "VLM/2026-12-22",
+    "doi:10.48550/arxiv.2612.30065": "VLM/2026-12-22",
+    "id:arxiv:2612.30065": "VLM/2026-12-22",
+    "title:learninspaceonpolicydistillationviaspatialdivergenceforvisioncentricreasoning": "VLM/2026-12-22",
+    "url:https://arxiv.org/abs/2612.30065": "VLM/2026-12-22",
+    "url:https://doi.org/10.48550/arxiv.2612.30065": "VLM/2026-12-22",
+    "arxiv:2612.31264": "VLM/2026-12-22",
+    "doi:10.48550/arxiv.2612.31264": "VLM/2026-12-22",
+    "id:arxiv:2612.31264": "VLM/2026-12-22",
+    "title:whosemotionisitlearningmotionsourceattributioninvisionlanguagemodels": "VLM/2026-12-22",
+    "url:https://arxiv.org/abs/2612.31264": "VLM/2026-12-22",
+    "url:https://doi.org/10.48550/arxiv.2612.31264": "VLM/2026-12-22",
+    "arxiv:2612.19176": "VLM/2026-12-22",
+    "doi:10.48550/arxiv.2612.19176": "VLM/2026-12-22",
+    "id:arxiv:2612.19176": "VLM/2026-12-22",
+    "title:kriosknowledgeboundarygroundedonpolicyselfdistillationformedicalvisionlanguagemodels": "VLM/2026-12-22",
+    "url:https://arxiv.org/abs/2612.19176": "VLM/2026-12-22",
+    "url:https://doi.org/10.48550/arxiv.2612.19176": "VLM/2026-12-22",
+    "arxiv:2612.28168": "VLM/2026-12-22",
+    "doi:10.48550/arxiv.2612.28168": "VLM/2026-12-22",
+    "id:arxiv:2612.28168": "VLM/2026-12-22",
+    "title:spikeguideddistillationenablesenergyefficientmultimodalreasoning": "VLM/2026-12-22",
+    "url:https://arxiv.org/abs/2612.28168": "VLM/2026-12-22",
+    "url:https://doi.org/10.48550/arxiv.2612.28168": "VLM/2026-12-22",
+    "arxiv:2612.28370": "VLM/2026-12-22",
+    "doi:10.48550/arxiv.2612.28370": "VLM/2026-12-22",
+    "id:arxiv:2612.28370": "VLM/2026-12-22",
+    "title:enhancing3dmedicalmllmviareversechainofthoughtreasoning": "VLM/2026-12-22",
+    "url:https://arxiv.org/abs/2612.28370": "VLM/2026-12-22",
+    "url:https://doi.org/10.48550/arxiv.2612.28370": "VLM/2026-12-22",
     "arxiv:2612.27067": "VLM/2026-12-21",
     "doi:10.48550/arxiv.2612.27067": "VLM/2026-12-21",
     "id:arxiv:2612.27067": "VLM/2026-12-21",
