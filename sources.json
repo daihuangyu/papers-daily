@@ -2,6 +2,421 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.34262",
+      "type": "paper",
+      "arxiv_id": "2612.34262",
+      "doi": "10.48550/arXiv.2612.34262",
+      "title": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training",
+      "published": "2026-12-21",
+      "submitted_utc": "2026-12-21T08:13:36Z",
+      "url": "https://arxiv.org/abs/2612.34262",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.34262",
+        "https://doi.org/10.48550/arXiv.2612.34262"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.34262v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34262v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/Academic-Hammer/EvidenceWeave",
+      "code_verification": "Author repository d9aa7df01d98893979069faefb215ce11ac8f94d lists README, assets, and docs. Pinned author README confirms code and constructed task/trajectory datasets are undergoing institutional open-source review. Model weights not independently verified.",
+      "pdf_sha256": "e109b9758cd6a9c05a58020a803da8116d046a9d883726f67bf474d5bf85138d",
+      "figures": [
+        {
+          "file": "assets/ev-method.png",
+          "paper_figure": "Figure 2",
+          "page": 5,
+          "crop_normalized": [
+            0.16,
+            0.09020618556701031,
+            0.84,
+            0.43556701030927836
+          ],
+          "size": [
+            937,
+            615
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.34262v1",
+          "png_sha256": "141b9ee5769c01a4991bed1f5101857f7f40485bfd1f46e1c3e69fd1019b5e76"
+        },
+        {
+          "file": "assets/ev-main.png",
+          "paper_figure": "Table 1",
+          "page": 9,
+          "crop_normalized": [
+            0.16,
+            0.09020618556701031,
+            0.84,
+            0.38144329896907214
+          ],
+          "size": [
+            937,
+            519
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.34262v1",
+          "png_sha256": "201a0d114b84c616193ac27ee6c52c293993f79895d40a9379c1af14647137af"
+        },
+        {
+          "file": "assets/ev-ablation.png",
+          "paper_figure": "Table 5",
+          "page": 22,
+          "crop_normalized": [
+            0.16,
+            0.09536082474226804,
+            0.84,
+            0.3582474226804124
+          ],
+          "size": [
+            937,
+            468
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.34262v1",
+          "png_sha256": "fd15b0ba2528d587426f0d033b2bdb69b2f333bc016c4d4f4f0440c426adefb9"
+        }
+      ],
+      "folder": "VLM/2026-12-23",
+      "aliases": [
+        "arxiv:2612.34262",
+        "doi:10.48550/arxiv.2612.34262",
+        "id:arxiv:2612.34262",
+        "title:moreevidencetobuildthantoanswerthesufficiencynecessitygapintasksynthesisformultimodalsearchagentposttraining",
+        "url:https://arxiv.org/abs/2612.34262",
+        "url:https://doi.org/10.48550/arxiv.2612.34262"
+      ]
+    },
+    {
+      "id": "arxiv:2612.32392",
+      "type": "paper",
+      "arxiv_id": "2612.32392",
+      "doi": "10.48550/arXiv.2612.32392",
+      "title": "NodeSnap: Pointing Priors and Element Tokens for Small Web Agents",
+      "published": "2026-12-16",
+      "submitted_utc": "2026-12-16T18:01:01Z",
+      "url": "https://arxiv.org/abs/2612.32392",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.32392",
+        "https://doi.org/10.48550/arXiv.2612.32392"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.32392v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32392v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/FixIA-Open-Research/NodeSnap",
+      "code_verification": "Author repository 31fa927bca8672a688c5da5734ac637b08167349 lists nodesnap.py, reproduce.sh, results and analyses. Checked roi_pool, point_feats, and Projector in the pinned implementation. The paper links the Holo1.5-3B and Qwen2.5-VL-3B projection weights. Training was not rerun.",
+      "pdf_sha256": "45f3ca4fe534afc1e9353cbe450f880f73c9d3f5ddf565ef085b6a9fb9d1f5b9",
+      "figures": [
+        {
+          "file": "assets/node-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.10333333333333333,
+            0.07731958762886598,
+            0.9,
+            0.5025773195876289
+          ],
+          "size": [
+            1097,
+            758
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32392v1",
+          "png_sha256": "dc7c09dbbf9ef928230558acd4a21991ad43f0754283b9c2d2536e4607bfb9e3"
+        },
+        {
+          "file": "assets/node-main.png",
+          "paper_figure": "Table 3",
+          "page": 14,
+          "crop_normalized": [
+            0.16,
+            0.5670103092783505,
+            0.84,
+            0.7268041237113402
+          ],
+          "size": [
+            937,
+            285
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32392v1",
+          "png_sha256": "99260ee72016203066b78dc434baa4f5639e2606604d3bf40c2dce248e699875"
+        },
+        {
+          "file": "assets/node-ablation.png",
+          "paper_figure": "Figure 4",
+          "page": 15,
+          "crop_normalized": [
+            0.09666666666666666,
+            0.42010309278350516,
+            0.92,
+            0.7448453608247423
+          ],
+          "size": [
+            1134,
+            578
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32392v1",
+          "png_sha256": "836cf975ca6a160bccd3dfc39fd7e75392988e15baf61cc2b1326b26c1f383a6"
+        }
+      ],
+      "folder": "VLM/2026-12-23",
+      "aliases": [
+        "arxiv:2612.32392",
+        "doi:10.48550/arxiv.2612.32392",
+        "id:arxiv:2612.32392",
+        "title:nodesnappointingpriorsandelementtokensforsmallwebagents",
+        "url:https://arxiv.org/abs/2612.32392",
+        "url:https://doi.org/10.48550/arxiv.2612.32392"
+      ]
+    },
+    {
+      "id": "arxiv:2612.32245",
+      "type": "paper",
+      "arxiv_id": "2612.32245",
+      "doi": "10.48550/arXiv.2612.32245",
+      "title": "Skill-π: Skill-Policy Co-Evolution for Self-Improving Multimodal Reasoning",
+      "published": "2026-12-19",
+      "submitted_utc": "2026-12-19T15:00:44Z",
+      "url": "https://arxiv.org/abs/2612.32245",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.32245",
+        "https://doi.org/10.48550/arXiv.2612.32245"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.32245v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32245v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "No dedicated author code, weights or blog independently verified. Appendix gives prompts, recipes, settings and cost. VeRL and LlamaFactory are dependencies.",
+      "pdf_sha256": "84ed59af991bda838484c83a11e4b5123fee390ed311da4dcdf95f30ef3d8fc2",
+      "figures": [
+        {
+          "file": "assets/skill-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.16,
+            0.09536082474226804,
+            0.84,
+            0.3788659793814433
+          ],
+          "size": [
+            937,
+            505
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32245v1",
+          "png_sha256": "0f2b7ba288aec91c96b1cbe5cb412c5517457e2345a96d526175ec2e74cde761"
+        },
+        {
+          "file": "assets/skill-main.png",
+          "paper_figure": "Table 2",
+          "page": 8,
+          "crop_normalized": [
+            0.16,
+            0.09278350515463918,
+            0.84,
+            0.42783505154639173
+          ],
+          "size": [
+            937,
+            597
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32245v1",
+          "png_sha256": "457101a8426ae2b2c380298b1869fa6e48fc999e3c0cc57f3a25da164e5a7557"
+        },
+        {
+          "file": "assets/skill-ablation.png",
+          "paper_figure": "Table 4",
+          "page": 9,
+          "crop_normalized": [
+            0.16,
+            0.11082474226804123,
+            0.84,
+            0.2963917525773196
+          ],
+          "size": [
+            937,
+            331
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32245v1",
+          "png_sha256": "609e5ccbfa7292c56f081caaafee5769d343d2a2c3f62fa8b9b463ccd34e576e"
+        }
+      ],
+      "folder": "VLM/2026-12-23",
+      "aliases": [
+        "arxiv:2612.32245",
+        "doi:10.48550/arxiv.2612.32245",
+        "id:arxiv:2612.32245",
+        "title:skillπskillpolicycoevolutionforselfimprovingmultimodalreasoning",
+        "url:https://arxiv.org/abs/2612.32245",
+        "url:https://doi.org/10.48550/arxiv.2612.32245"
+      ]
+    },
+    {
+      "id": "arxiv:2612.32310",
+      "type": "paper",
+      "arxiv_id": "2612.32310",
+      "doi": "10.48550/arXiv.2612.32310",
+      "title": "GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics",
+      "published": "2026-12-19",
+      "submitted_utc": "2026-12-19T15:42:34Z",
+      "url": "https://arxiv.org/abs/2612.32310",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.32310",
+        "https://doi.org/10.48550/arXiv.2612.32310"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.32310v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32310v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "No dedicated author implementation or blog independently verified. Paper provides environment details, rubric structure, and verifier experiments.",
+      "pdf_sha256": "c31ad8ec947f198a9e4e9cfa592132ce0452874d9f90717cc8237941da68c944",
+      "figures": [
+        {
+          "file": "assets/gear-method.png",
+          "paper_figure": "Figure 1",
+          "page": 4,
+          "crop_normalized": [
+            0.15333333333333332,
+            0.07989690721649484,
+            0.8466666666666667,
+            0.4639175257731959
+          ],
+          "size": [
+            955,
+            685
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32310v1",
+          "png_sha256": "1d09159b2872362b735ec79627062bd1631ae1d53296b76db676e40fed87dd0f"
+        },
+        {
+          "file": "assets/gear-main.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.16,
+            0.09278350515463918,
+            0.84,
+            0.4020618556701031
+          ],
+          "size": [
+            937,
+            551
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32310v1",
+          "png_sha256": "5cf633d6f5f20f10ad612427130918196fc257ec1de3805ffe85101197eec1cb"
+        },
+        {
+          "file": "assets/gear-ablation.png",
+          "paper_figure": "Table 2",
+          "page": 8,
+          "crop_normalized": [
+            0.15666666666666668,
+            0.08247422680412371,
+            0.84,
+            0.2706185567010309
+          ],
+          "size": [
+            941,
+            335
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32310v1",
+          "png_sha256": "f54318c20112aef3dd5bc124409eaa13bebf93456ebf7c797dda9a17bbb34f87"
+        }
+      ],
+      "folder": "VLM/2026-12-23",
+      "aliases": [
+        "arxiv:2612.32310",
+        "doi:10.48550/arxiv.2612.32310",
+        "id:arxiv:2612.32310",
+        "title:gearcoevolvinggroundedvlmagentswithenvironmentalignedrubrics",
+        "url:https://arxiv.org/abs/2612.32310",
+        "url:https://doi.org/10.48550/arxiv.2612.32310"
+      ]
+    },
+    {
+      "id": "arxiv:2612.32788",
+      "type": "paper",
+      "arxiv_id": "2612.32788",
+      "doi": "10.48550/arXiv.2612.32788",
+      "title": "Spatial Context Sensitivity after RLVR in Small Vision-Language Models",
+      "published": "2026-12-10",
+      "submitted_utc": "2026-12-10T22:48:45Z",
+      "url": "https://arxiv.org/abs/2612.32788",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.32788",
+        "https://doi.org/10.48550/arXiv.2612.32788"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.32788v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32788v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "code_url": null,
+      "code_verification": "Single-author article and v1 methods checked. No repository or adapter release independently verified. SmolVLM2 is a base-model release.",
+      "pdf_sha256": "617f6c09ee902ee9f2292c084769126ca08bd401c0789842ca99cd19dae0b963",
+      "figures": [
+        {
+          "file": "assets/spatial-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.061855670103092786,
+            0.9133333333333333,
+            0.36082474226804123
+          ],
+          "size": [
+            1139,
+            533
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32788v1",
+          "png_sha256": "75696ef06789ec7cd694308f5f5cb7fc57f25323b11e19bda800296673a687c7"
+        },
+        {
+          "file": "assets/spatial-main.png",
+          "paper_figure": "Table 1",
+          "page": 3,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.061855670103092786,
+            0.9133333333333333,
+            0.25773195876288657
+          ],
+          "size": [
+            1139,
+            349
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32788v1",
+          "png_sha256": "6d299be9d3c30adb4ccfa691245b842c098a01630d7e5080a917f6607156beee"
+        },
+        {
+          "file": "assets/spatial-diagnostics.png",
+          "paper_figure": "Figure 3",
+          "page": 4,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.061855670103092786,
+            0.9133333333333333,
+            0.42783505154639173
+          ],
+          "size": [
+            1139,
+            652
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32788v1",
+          "png_sha256": "54e90b3c3cf5ba6cbbb09112a45892d9d51000fe7bcceb859fc82b1b3e569e3d"
+        }
+      ],
+      "folder": "VLM/2026-12-23",
+      "aliases": [
+        "arxiv:2612.32788",
+        "doi:10.48550/arxiv.2612.32788",
+        "id:arxiv:2612.32788",
+        "title:spatialcontextsensitivityafterrlvrinsmallvisionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.32788",
+        "url:https://doi.org/10.48550/arxiv.2612.32788"
+      ]
+    },
+    {
       "id": "arxiv:2612.30065",
       "type": "paper",
       "arxiv_id": "2612.30065",
@@ -64789,6 +65204,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.34262": "VLM/2026-12-23",
+    "doi:10.48550/arxiv.2612.34262": "VLM/2026-12-23",
+    "id:arxiv:2612.34262": "VLM/2026-12-23",
+    "title:moreevidencetobuildthantoanswerthesufficiencynecessitygapintasksynthesisformultimodalsearchagentposttraining": "VLM/2026-12-23",
+    "url:https://arxiv.org/abs/2612.34262": "VLM/2026-12-23",
+    "url:https://doi.org/10.48550/arxiv.2612.34262": "VLM/2026-12-23",
+    "arxiv:2612.32392": "VLM/2026-12-23",
+    "doi:10.48550/arxiv.2612.32392": "VLM/2026-12-23",
+    "id:arxiv:2612.32392": "VLM/2026-12-23",
+    "title:nodesnappointingpriorsandelementtokensforsmallwebagents": "VLM/2026-12-23",
+    "url:https://arxiv.org/abs/2612.32392": "VLM/2026-12-23",
+    "url:https://doi.org/10.48550/arxiv.2612.32392": "VLM/2026-12-23",
+    "arxiv:2612.32245": "VLM/2026-12-23",
+    "doi:10.48550/arxiv.2612.32245": "VLM/2026-12-23",
+    "id:arxiv:2612.32245": "VLM/2026-12-23",
+    "title:skillπskillpolicycoevolutionforselfimprovingmultimodalreasoning": "VLM/2026-12-23",
+    "url:https://arxiv.org/abs/2612.32245": "VLM/2026-12-23",
+    "url:https://doi.org/10.48550/arxiv.2612.32245": "VLM/2026-12-23",
+    "arxiv:2612.32310": "VLM/2026-12-23",
+    "doi:10.48550/arxiv.2612.32310": "VLM/2026-12-23",
+    "id:arxiv:2612.32310": "VLM/2026-12-23",
+    "title:gearcoevolvinggroundedvlmagentswithenvironmentalignedrubrics": "VLM/2026-12-23",
+    "url:https://arxiv.org/abs/2612.32310": "VLM/2026-12-23",
+    "url:https://doi.org/10.48550/arxiv.2612.32310": "VLM/2026-12-23",
+    "arxiv:2612.32788": "VLM/2026-12-23",
+    "doi:10.48550/arxiv.2612.32788": "VLM/2026-12-23",
+    "id:arxiv:2612.32788": "VLM/2026-12-23",
+    "title:spatialcontextsensitivityafterrlvrinsmallvisionlanguagemodels": "VLM/2026-12-23",
+    "url:https://arxiv.org/abs/2612.32788": "VLM/2026-12-23",
+    "url:https://doi.org/10.48550/arxiv.2612.32788": "VLM/2026-12-23",
     "arxiv:2612.30065": "VLM/2026-12-22",
     "doi:10.48550/arxiv.2612.30065": "VLM/2026-12-22",
     "id:arxiv:2612.30065": "VLM/2026-12-22",

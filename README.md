@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-22 | 多模态质量与快速推理 | [Markdown](CCF_Papers/2026-12-22/report.md) · [PDF](CCF_Papers/2026-12-22/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-22 | 提示共演、特权帧、专家路由与异步监督 | [Markdown](OPSD/2026-12-22/report.md) · [PDF](OPSD/2026-12-22/report.pdf) | [按月浏览](OPSD/archive/README.md) |
-| [VLM 后训练](VLM/README.md) | 2026-12-22 | 空间在策略蒸馏、视频运动归因、证据约束自蒸馏、脉冲小模型与三维推理奖励 | [Markdown](VLM/2026-12-22/report.md) · [PDF](VLM/2026-12-22/report.pdf) | [按月浏览](VLM/archive/README.md) |
+| [VLM 后训练](VLM/README.md) | 2026-12-23 | 多模态搜索证据合成、3B 网页节点选择、技能演化、环境校验奖励与空间 RLVR | [Markdown](VLM/2026-12-23/report.md) · [PDF](VLM/2026-12-23/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
 
