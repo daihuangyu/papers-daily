@@ -1,0 +1,58 @@
+{
+  "web": {
+    "repository": "https://github.com/lcy2723/WebDevJudge",
+    "commit": "2d93e5af4e65ddba47704497adacc5d3c1e52b69",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "43f1690b29ce3f3ed9504d190a6c10c8a81ef5f09238e22cf94572a528e0bb44",
+        "source_url": "https://raw.githubusercontent.com/lcy2723/WebDevJudge/2d93e5af4e65ddba47704497adacc5d3c1e52b69/README.md"
+      },
+      {
+        "path": "data/process_rubric.py",
+        "sha256": "dd740c48a1fb0aedc239d7c81e2ae81c2017b78bfe719d86de336470454fb8a1",
+        "source_url": "https://raw.githubusercontent.com/lcy2723/WebDevJudge/2d93e5af4e65ddba47704497adacc5d3c1e52b69/data/process_rubric.py"
+      },
+      {
+        "path": "evaluator/rubric.py",
+        "sha256": "b82cb79e8c48e6e95312c0ca1a23df3b40bc8fddcb3577bc4d9d8dfb70f2e85d",
+        "source_url": "https://raw.githubusercontent.com/lcy2723/WebDevJudge/2d93e5af4e65ddba47704497adacc5d3c1e52b69/evaluator/rubric.py"
+      },
+      {
+        "path": "evaluator/gui_agent.py",
+        "sha256": "9910eb65c5d38e97620f44ede6818290523d06e7a76aecdf1a88ec0e2384b329",
+        "source_url": "https://raw.githubusercontent.com/lcy2723/WebDevJudge/2d93e5af4e65ddba47704497adacc5d3c1e52b69/evaluator/gui_agent.py"
+      }
+    ],
+    "notes": "The public source was read at a pinned Git commit. The raw dataset requires separate access.",
+    "experiments_executed": false
+  },
+  "value": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "The paper declares a release at ValueCompass/AdAEM. The announced repository could not be read from the run environment; methodology and pseudocode were read from the paper.",
+    "experiments_executed": false
+  },
+  "vid": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "No paper-specific official implementation was located. Reconstruction and training are specified in the paper and its appendix.",
+    "experiments_executed": false
+  },
+  "experts": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "No paper-specific official implementation was located. Appendix Algorithm 1 and implementation details were reviewed.",
+    "experiments_executed": false
+  },
+  "atomic": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "No paper-specific official implementation was located. Data synthesis and RL specifications were reviewed in the appendix.",
+    "experiments_executed": false
+  }
+}
