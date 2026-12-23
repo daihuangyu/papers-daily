@@ -1,0 +1,558 @@
+{
+  "date": "2026-12-23",
+  "direction": "OPSD",
+  "topic": "教师推理与轨迹验证、跨环境蒸馏和初始化",
+  "timezone": "Asia/Shanghai",
+  "window_start": "2026-11-23",
+  "window_end": "2026-12-23",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "search": {
+    "as_of_beijing": "2026-12-23T09:15:00+08:00",
+    "arxiv_submitted_queries": {
+      "A": "(ti:\"on-policy distillation\" OR abs:\"on-policy distillation\" OR abs:\"on-policy self-distillation\" OR abs:\"on-policy knowledge distillation\" OR ti:\"self-distillation\" OR abs:\"on policy self distillation\") AND submittedDate:[202611221600 TO 202612230115]",
+      "B": "(abs:\"online distillation\" OR abs:\"online self-distillation\" OR abs:\"rollout distillation\" OR abs:\"on-policy imitation learning\" OR abs:\"DAgger\" OR abs:\"on-policy distill\" OR abs:\"distill on-policy\" OR abs:\"student-generated trajectories\" OR abs:\"loss on student\" OR abs:\"privileged teacher\") AND submittedDate:[202611221600 TO 202612230115]",
+      "C": "(abs:\"student rollouts\" OR abs:\"on-policy supervision\" OR abs:\"teacher logits\" OR abs:\"teacher feedback\" OR abs:\"self-distillation\" OR abs:\"distribution matching\" OR abs:\"diffusion distillation\") AND submittedDate:[202611221600 TO 202612230115]"
+    },
+    "arxiv_api": {
+      "A": {
+        "count_retrieved": 215,
+        "count_in_window": 215,
+        "already_indexed": 133,
+        "earlier_publications_revised_in_window": 0,
+        "snapshot_sha256": "7d75ed079fcbcd19a15f2fbae959502f856132436623c8ceeef1b1d21aea0ee9"
+      },
+      "B": {
+        "count_retrieved": 225,
+        "count_in_window": 225,
+        "already_indexed": 97,
+        "earlier_publications_revised_in_window": 0,
+        "snapshot_sha256": "2e19871031e2a879a0c3757ed42e332b1a127bf85034ecbd44cc725b2b4061a9"
+      },
+      "C": {
+        "count_retrieved": 216,
+        "count_in_window": 216,
+        "already_indexed": 64,
+        "earlier_publications_revised_in_window": 0,
+        "snapshot_sha256": "0ccf05b3280464e6c0a7071447a08ab014ad1838a20316ca87676bb1e5897b1c"
+      }
+    },
+    "arxiv_updated_date_query": "(ti:\"on-policy distillation\" OR abs:\"on-policy distillation\" OR abs:\"on-policy self-distillation\" OR abs:\"on-policy knowledge distillation\" OR ti:\"self-distillation\" OR abs:\"on policy self distillation\")",
+    "arxiv_updated_date_scan": {
+      "count_retrieved": 300,
+      "count_in_window": 292,
+      "already_indexed": 142,
+      "earlier_publications_revised_in_window": 77,
+      "snapshot_sha256": "cf4f4c5ceb25aed9399f1ed6e84ee215d7dab2ac4bccca51ebb1837846b94748"
+    },
+    "scan_basis": "Current arXiv submission and revision Atom feeds plus literature search. All selected v1 abstracts and PDFs were verified. See each source for the date evidence and distinction between direct announcements and dates derived from schedule.",
+    "nearest_historical_title_by_arxiv_id": {
+      "2612.35406": {
+        "similarity": 0.583,
+        "title": "Hint-Informed Self-Distillation for Reasoning Segmentation"
+      },
+      "2612.34439": {
+        "similarity": 0.539,
+        "title": "On-Policy Self-Distillation with Teacher Evolution"
+      },
+      "2612.33946": {
+        "similarity": 0.66,
+        "title": "SWE-OPD: On-Policy Distillation for Agentic Coding"
+      },
+      "2612.34907": {
+        "similarity": 0.548,
+        "title": "Diverse-Teacher On-Policy Distillation for Generative Recommendation"
+      },
+      "2612.31820": {
+        "similarity": 0.537,
+        "title": "How Much Does the Hint Matter? Scope Conditions for Hindsight Self-Distillation in Financial Reasoning"
+      }
+    },
+    "compared_global_manifests": 108,
+    "compared_global_records": 540,
+    "eligibility_decisions": [
+      "Exclude matches by version-free arXiv ID, DOI, normalized title and canonical URL across all directions.",
+      "Included methods change or analyze who generates the prefix, who judges it, or how each phase of distillation is initialized.",
+      "SelfSCRIBE is included as a direct SDPO comparison. It distills on verified teacher prefixes. All five have direct first-announcement evidence."
+    ]
+  },
+  "sources": [
+    {
+      "id": "arxiv:2612.35406",
+      "type": "paper",
+      "title": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.35406",
+      "arxiv_id": "2612.35406",
+      "doi": "10.48550/arXiv.2612.35406",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.35406",
+        "https://doi.org/10.48550/arXiv.2612.35406"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.35406",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.35406v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "d1df9be5e6ab1bc6a54d2adf79fa0f122ec34deb728cf65c8db9f9da05282f30"
+      },
+      "publication_evidence_snapshot_sha256": "305106a8095c470acf84662ffded01011d1934cbf9d747d565b8e17cb2e6ac1a",
+      "arxiv_v1_submitted_at_utc": "2026-12-21T18:22:07+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-22T02:22:07+08:00",
+      "submission_history": "From: Jingwu Tang [ view email ] [v1] Mon, 21 Dec 2026 18:22:07 UTC (593 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.35406v1",
+      "read_version": "v1",
+      "source_pdf_pages": 22,
+      "source_pdf_sha256": "174836012424690e3992925a125b4d38deb81d437ea0316afdc69345258a0d2f",
+      "code_status": "No author implementation located in full text, abstract links, or title search.",
+      "figures": [
+        {
+          "file": "assets/jup-fig1.png",
+          "arxiv_id": "2612.35406",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.109,
+            0.084,
+            0.892,
+            0.384
+          ],
+          "sha256": "4c593b26eb2f614bb13dcd7e2616a74a7a5ee4dfccd951cb31746f514e3881b6",
+          "source_url": "https://arxiv.org/pdf/2612.35406v1"
+        },
+        {
+          "file": "assets/jup-fig4.png",
+          "arxiv_id": "2612.35406",
+          "page": 9,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.115,
+            0.087,
+            0.886,
+            0.351
+          ],
+          "sha256": "e3fb6ac33b59195fa9a604f6501f798961a799d4fa60cc2d2b0cb96550e95b99",
+          "source_url": "https://arxiv.org/pdf/2612.35406v1"
+        },
+        {
+          "file": "assets/jup-table2.png",
+          "arxiv_id": "2612.35406",
+          "page": 9,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.133,
+            0.399,
+            0.867,
+            0.721
+          ],
+          "sha256": "acd45d42622b0fdfa35d915647be24bedf6390ba033d67a70221156a5ebef50c",
+          "source_url": "https://arxiv.org/pdf/2612.35406v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located"
+    },
+    {
+      "id": "arxiv:2612.34439",
+      "type": "paper",
+      "title": "SelfSCRIBE: Self-Distillation Policy Optimization from Verified Teacher Rollouts",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.34439",
+      "arxiv_id": "2612.34439",
+      "doi": "10.48550/arXiv.2612.34439",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.34439",
+        "https://doi.org/10.48550/arXiv.2612.34439"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.34439",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.34439v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "d1df9be5e6ab1bc6a54d2adf79fa0f122ec34deb728cf65c8db9f9da05282f30"
+      },
+      "publication_evidence_snapshot_sha256": "e1f499d996c2a45d12e7a3488fe148f860669669f08ca56d4c4910ca443ff230",
+      "arxiv_v1_submitted_at_utc": "2026-12-21T10:04:48+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-21T18:04:48+08:00",
+      "submission_history": "From: Nadav Benedek [ view email ] [v1] Mon, 21 Dec 2026 10:04:48 UTC (429 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.34439v1",
+      "read_version": "v1",
+      "source_pdf_pages": 18,
+      "source_pdf_sha256": "391e28d3fc749fa21a6fd3920eaaeae7c18d24eb360fdd39b59a980e57b62caf",
+      "code_status": "No author training implementation located in full text, abstract links, or title search.",
+      "figures": [
+        {
+          "file": "assets/scribe-fig3.png",
+          "arxiv_id": "2612.34439",
+          "page": 2,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.11,
+            0.081,
+            0.89,
+            0.275
+          ],
+          "sha256": "e1776191e9761a72d2b10bf83463ae8ee85b6dd11bec788b3c6241657768c1fa",
+          "source_url": "https://arxiv.org/pdf/2612.34439v1"
+        },
+        {
+          "file": "assets/scribe-algo1.png",
+          "arxiv_id": "2612.34439",
+          "page": 7,
+          "paper_figure": "Algorithm 1",
+          "crop_box_normalized": [
+            0.112,
+            0.081,
+            0.489,
+            0.484
+          ],
+          "sha256": "1514b28ba4600457889ea3f3158b006ae987d71416530427b72590551215be55",
+          "source_url": "https://arxiv.org/pdf/2612.34439v1"
+        },
+        {
+          "file": "assets/scribe-fig6.png",
+          "arxiv_id": "2612.34439",
+          "page": 12,
+          "paper_figure": "Figure 6",
+          "crop_box_normalized": [
+            0.113,
+            0.091,
+            0.889,
+            0.388
+          ],
+          "sha256": "a42306f39ef01434f42d095a475a4d6fbf5dedaf62854809a7d1c3f010234869",
+          "source_url": "https://arxiv.org/pdf/2612.34439v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located"
+    },
+    {
+      "id": "arxiv:2612.33946",
+      "type": "paper",
+      "title": "WorldOPD: On-Policy Distillation for Agents in Teacher-Simulated Worlds",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.33946",
+      "arxiv_id": "2612.33946",
+      "doi": "10.48550/arXiv.2612.33946",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.33946",
+        "https://doi.org/10.48550/arXiv.2612.33946"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.33946",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.33946v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "d1df9be5e6ab1bc6a54d2adf79fa0f122ec34deb728cf65c8db9f9da05282f30"
+      },
+      "publication_evidence_snapshot_sha256": "16bd36693bb80a5db7097d29ea86aca89d9536a3fdf3bf0927e5d1cd4cb087da",
+      "arxiv_v1_submitted_at_utc": "2026-12-21T03:51:07+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-21T11:51:07+08:00",
+      "submission_history": "From: Cehao Yang [ view email ] [v1] Mon, 21 Dec 2026 03:51:07 UTC (1,022 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.33946v1",
+      "read_version": "v1",
+      "source_pdf_pages": 20,
+      "source_pdf_sha256": "edcb287212f85f6350d05170e0fbc6a48d01cb8f62f0984a87b3e10dab8840de",
+      "code_status": "No author training implementation located; exact-title and author verification distinguish a different similarly named project.",
+      "figures": [
+        {
+          "file": "assets/world-fig2.png",
+          "arxiv_id": "2612.33946",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.109,
+            0.085,
+            0.884,
+            0.379
+          ],
+          "sha256": "26324caac75881f1aeea5b84b83e692e28ac088ece275858e6ee4380906611f8",
+          "source_url": "https://arxiv.org/pdf/2612.33946v1"
+        },
+        {
+          "file": "assets/world-table2.png",
+          "arxiv_id": "2612.33946",
+          "page": 4,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.112,
+            0.077,
+            0.887,
+            0.452
+          ],
+          "sha256": "dee252dcab01a518098855926b272546d1fc2d234724ff36831b7079e73b6da5",
+          "source_url": "https://arxiv.org/pdf/2612.33946v1"
+        },
+        {
+          "file": "assets/world-fig4.png",
+          "arxiv_id": "2612.33946",
+          "page": 6,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.112,
+            0.258,
+            0.489,
+            0.574
+          ],
+          "sha256": "d1abbe5860416df5daa43146fb4b8fba212179488e1ad5eafbf241391c4667fd",
+          "source_url": "https://arxiv.org/pdf/2612.33946v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located"
+    },
+    {
+      "id": "arxiv:2612.34907",
+      "type": "paper",
+      "title": "ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.34907",
+      "arxiv_id": "2612.34907",
+      "doi": "10.48550/arXiv.2612.34907",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.34907",
+        "https://doi.org/10.48550/arXiv.2612.34907"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.34907",
+      "listing_category": "cs.RO",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.RO/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.34907v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.RO/recent?skip=0&show=2000": "cd61c78720d48df50e76df37112163bd08cb66b6d8b589f33612f2a3bf181bb6"
+      },
+      "publication_evidence_snapshot_sha256": "f7a3ce0456df9f60af6dd6e33ddefd418e0fcbed518b8addbc474c78e6c5e480",
+      "arxiv_v1_submitted_at_utc": "2026-12-21T14:38:12+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-21T22:38:12+08:00",
+      "submission_history": "From: Aocheng Luo [ view email ] [v1] Mon, 21 Dec 2026 14:38:12 UTC (4,145 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.34907v1",
+      "read_version": "v1",
+      "source_pdf_pages": 18,
+      "source_pdf_sha256": "0fb151c8f734b89110e40e0cfa4e28d40d90ac70569ed3675d4b3fe5dddc3f29",
+      "code_status": "Author project page links LightNav-0.5; full ConfluxNav training suite not verified.",
+      "figures": [
+        {
+          "file": "assets/conflux-fig5.png",
+          "arxiv_id": "2612.34907",
+          "page": 8,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.077,
+            0.069,
+            0.927,
+            0.279
+          ],
+          "sha256": "7e5b28c19d1b8de352ad6b9db24c8aa0158ae3759948721af559ca029dae7241",
+          "source_url": "https://arxiv.org/pdf/2612.34907v1"
+        },
+        {
+          "file": "assets/conflux-fig8.png",
+          "arxiv_id": "2612.34907",
+          "page": 13,
+          "paper_figure": "Figure 8",
+          "crop_box_normalized": [
+            0.077,
+            0.064,
+            0.929,
+            0.291
+          ],
+          "sha256": "3917c461eb5a3e389c9c8926c6e5e68568a87d6d2d48b2ac759663b0e8183d7e",
+          "source_url": "https://arxiv.org/pdf/2612.34907v1"
+        },
+        {
+          "file": "assets/conflux-table4.png",
+          "arxiv_id": "2612.34907",
+          "page": 12,
+          "paper_figure": "Table IV",
+          "crop_box_normalized": [
+            0.077,
+            0.255,
+            0.483,
+            0.692
+          ],
+          "sha256": "38c0af33454357c4d04a0496b62f969de80c587ecfb10250e6cb42fcd820c9de",
+          "source_url": "https://arxiv.org/pdf/2612.34907v1"
+        }
+      ],
+      "code_url": "https://github.com/lightorigins/LightNav-0.5",
+      "code_release_status": "related_project_training_not_verified",
+      "project_url": "https://luoac.github.io/ConfluxNav-web/",
+      "project_snapshot_sha256": "1e4c48fac001cf5af7d23bf49d9733bc1dd74f601979fab369ad6b04b26714bd"
+    },
+    {
+      "id": "arxiv:2612.31820",
+      "type": "paper",
+      "title": "Stronger, Yet Not Better: Demystifying Self-Distillation Initialization",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.31820",
+      "arxiv_id": "2612.31820",
+      "doi": "10.48550/arXiv.2612.31820",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.31820",
+        "https://doi.org/10.48550/arXiv.2612.31820"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.31820",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.31820v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "d1df9be5e6ab1bc6a54d2adf79fa0f122ec34deb728cf65c8db9f9da05282f30"
+      },
+      "publication_evidence_snapshot_sha256": "975233a53efd3297a1bbdf3838402fa40bcf6961af67004282f6d13d8e531b71",
+      "arxiv_v1_submitted_at_utc": "2026-12-19T01:23:24+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-19T09:23:24+08:00",
+      "submission_history": "From: Leyao Wang [ view email ] [v1] Sat, 19 Dec 2026 01:23:24 UTC (543 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.31820v1",
+      "read_version": "v1",
+      "source_pdf_pages": 36,
+      "source_pdf_sha256": "9adbafd6ca78c17e2a65cf35627887307ab6789a73eb3016d0a82714b8b424b3",
+      "code_status": "The code URL printed in the v1 paper returned GitHub Page not found during verification.",
+      "figures": [
+        {
+          "file": "assets/init-fig1.png",
+          "arxiv_id": "2612.31820",
+          "page": 1,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.169,
+            0.54,
+            0.832,
+            0.806
+          ],
+          "sha256": "01ca9d19dbc54e2cf658dc2e7408324a891ea5d53e7064b3c76088f39c777abd",
+          "source_url": "https://arxiv.org/pdf/2612.31820v1"
+        },
+        {
+          "file": "assets/init-fig11.png",
+          "arxiv_id": "2612.31820",
+          "page": 7,
+          "paper_figure": "Figure 11",
+          "crop_box_normalized": [
+            0.561,
+            0.543,
+            0.833,
+            0.784
+          ],
+          "sha256": "b656e38c0d3d97311116f6996ee70d120a077167df5ad8a2730087676c6de544",
+          "source_url": "https://arxiv.org/pdf/2612.31820v1"
+        },
+        {
+          "file": "assets/init-fig12.png",
+          "arxiv_id": "2612.31820",
+          "page": 9,
+          "paper_figure": "Figure 12",
+          "crop_box_normalized": [
+            0.494,
+            0.127,
+            0.833,
+            0.266
+          ],
+          "sha256": "bf1a6cb4b0a0607af68fa3d5fa1ccccdcdf83670c1710f857b69ab6aeccdb08a",
+          "source_url": "https://arxiv.org/pdf/2612.31820v1"
+        },
+        {
+          "file": "assets/init-table1.png",
+          "arxiv_id": "2612.31820",
+          "page": 10,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.169,
+            0.086,
+            0.839,
+            0.356
+          ],
+          "sha256": "b7964a3dea6835d8dbae102ba069c88e7c08de2d41ff1c897c9212a302a68f15",
+          "source_url": "https://arxiv.org/pdf/2612.31820v1"
+        }
+      ],
+      "code_url": "https://github.com/LWang-Laura/OPSD_Initialization",
+      "code_release_status": "linked_unavailable_at_check",
+      "code_snapshot_sha256": {
+        "init-repo.html": "cc9752c6a142a7597c384c4264cfa0c8e97a14216f0dfb3de948b8a32229aa85"
+      }
+    }
+  ],
+  "auxiliary_sources": [
+    "https://thinkingmachines.ai/blog/on-policy-distillation/",
+    "https://huggingface.co/docs/trl/distillation_trainer",
+    "https://docs.pytorch.org/tutorials/beginner/knowledge_distillation_tutorial.html",
+    "https://proceedings.mlr.press/v15/ross11a.html"
+  ],
+  "review": {
+    "pages": 16,
+    "prose_code_table_fragments_checked": 245,
+    "original_figures_and_tables": 16,
+    "original_image_pixels_matched": 16,
+    "unique_formulas": 136,
+    "math_occurrences": 150,
+    "display_formula_occurrences": 12,
+    "embedded_cjk_fonts": [
+      "/AAAAAA+STSongti-TC-Bold",
+      "/AAAAAB+STSongti-TC-Bold",
+      "/AAAAAC+STSongti-TC-Bold",
+      "/AAAAAD+STSongti-TC-Bold"
+    ],
+    "quick_read_link_destination_pages": [
+      1,
+      4,
+      7,
+      9,
+      12
+    ],
+    "page_bounds_checked": true,
+    "all_pages_rendered": true,
+    "page_renderer": "PDFium",
+    "markdown_sha256": "1140d75f9f99470c774a045bb7a243cc2d5e24980b4b8026e606153a908dcc1d",
+    "pdf_sha256": "c0750895c215edecf63aeddaf38f2fc4613ba46c7f9dda83cf0ed850616bdc1e"
+  },
+  "artifact_sha256": {
+    "assets/QA.md": "d80529fcb0e26630a759dcce444f1320deca902fffa6ab800946a7737d315424",
+    "assets/SOURCES.md": "6e69fb8bea4a86499cc767d625dddc29165e42354e4fd781b82c6a7a39d12d19",
+    "assets/conflux-fig5.png": "7e5b28c19d1b8de352ad6b9db24c8aa0158ae3759948721af559ca029dae7241",
+    "assets/conflux-fig8.png": "3917c461eb5a3e389c9c8926c6e5e68568a87d6d2d48b2ac759663b0e8183d7e",
+    "assets/conflux-table4.png": "38c0af33454357c4d04a0496b62f969de80c587ecfb10250e6cb42fcd820c9de",
+    "assets/init-fig1.png": "01ca9d19dbc54e2cf658dc2e7408324a891ea5d53e7064b3c76088f39c777abd",
+    "assets/init-fig11.png": "b656e38c0d3d97311116f6996ee70d120a077167df5ad8a2730087676c6de544",
+    "assets/init-fig12.png": "bf1a6cb4b0a0607af68fa3d5fa1ccccdcdf83670c1710f857b69ab6aeccdb08a",
+    "assets/init-table1.png": "b7964a3dea6835d8dbae102ba069c88e7c08de2d41ff1c897c9212a302a68f15",
+    "assets/jup-fig1.png": "4c593b26eb2f614bb13dcd7e2616a74a7a5ee4dfccd951cb31746f514e3881b6",
+    "assets/jup-fig4.png": "e3fb6ac33b59195fa9a604f6501f798961a799d4fa60cc2d2b0cb96550e95b99",
+    "assets/jup-table2.png": "acd45d42622b0fdfa35d915647be24bedf6390ba033d67a70221156a5ebef50c",
+    "assets/math-manifest.json": "86d745461dde2a77a198080d7330efe8537fb1ede6c7982f4dedc28825ea5792",
+    "assets/render_report.py": "cb3e070ecbede04e133de7bde2d8c9e77b339aef8e7cb7b8841841453d00f11c",
+    "assets/scribe-algo1.png": "1514b28ba4600457889ea3f3158b006ae987d71416530427b72590551215be55",
+    "assets/scribe-fig3.png": "e1776191e9761a72d2b10bf83463ae8ee85b6dd11bec788b3c6241657768c1fa",
+    "assets/scribe-fig6.png": "a42306f39ef01434f42d095a475a4d6fbf5dedaf62854809a7d1c3f010234869",
+    "assets/world-fig2.png": "26324caac75881f1aeea5b84b83e692e28ac088ece275858e6ee4380906611f8",
+    "assets/world-fig4.png": "d1abbe5860416df5daa43146fb4b8fba212179488e1ad5eafbf241391c4667fd",
+    "assets/world-table2.png": "dee252dcab01a518098855926b272546d1fc2d234724ff36831b7079e73b6da5",
+    "report.md": "1140d75f9f99470c774a045bb7a243cc2d5e24980b4b8026e606153a908dcc1d",
+    "report.pdf": "c0750895c215edecf63aeddaf38f2fc4613ba46c7f9dda83cf0ed850616bdc1e"
+  }
+}
