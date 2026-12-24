@@ -17235,6 +17235,459 @@
       ]
     },
     {
+      "id": "arxiv:2612.37194",
+      "type": "paper",
+      "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.37194",
+      "arxiv_id": "2612.37194",
+      "doi": "10.48550/arXiv.2612.37194",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.37194",
+        "https://doi.org/10.48550/arXiv.2612.37194"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.37194",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.37194v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "db019c2fc303973eeeee3a3c2a57d115997b5c4b8408533281034df84ef33473"
+      },
+      "publication_evidence_snapshot_sha256": "dfdec54e4e4b3d63e5f47f414b8d16be79a00365fbc837703bbd44edb52c9a8d",
+      "arxiv_v1_submitted_at_utc": "2026-12-22T14:41:12+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-22T22:41:12+08:00",
+      "submission_history": "From: Yufei Chen [ view email ] [v1] Tue, 22 Dec 2026 14:41:12 UTC (163 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.37194v1",
+      "read_version": "v1",
+      "source_pdf_pages": 14,
+      "source_pdf_sha256": "26cc718f6f9ffd847accc2d04edf948bfb70a5369df48afd038d80e117093e7e",
+      "code_status": "No author training implementation located in paper, arXiv abstract or exact-title search.",
+      "figures": [
+        {
+          "file": "assets/hi-fig2.png",
+          "arxiv_id": "2612.37194",
+          "page": 3,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.086,
+            0.083,
+            0.898,
+            0.387
+          ],
+          "sha256": "243f8b4eb8b79b37549edcbfa79167f0fda98efe33ae75ca0703a2e70d96a1f1",
+          "source_url": "https://arxiv.org/pdf/2612.37194v1"
+        },
+        {
+          "file": "assets/hi-table1.png",
+          "arxiv_id": "2612.37194",
+          "page": 5,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.084,
+            0.082,
+            0.894,
+            0.642
+          ],
+          "sha256": "7aae847227dab38f3f16e1e7e48f04a5a17f353b1c6fa10b3921200f90e8ed43",
+          "source_url": "https://arxiv.org/pdf/2612.37194v1"
+        },
+        {
+          "file": "assets/hi-table2.png",
+          "arxiv_id": "2612.37194",
+          "page": 6,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.084,
+            0.08,
+            0.894,
+            0.264
+          ],
+          "sha256": "87c94da7dca1ded720379ef368ee02ded54b6d59448ad47a3c34ee0552eadc88",
+          "source_url": "https://arxiv.org/pdf/2612.37194v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "folder": "OPSD/2026-12-24",
+      "aliases": [
+        "arxiv:2612.37194",
+        "doi:10.48550/arxiv.2612.37194",
+        "id:arxiv:2612.37194",
+        "title:hiopdhindsightinformedonpolicydistillationforlonghorizonllmagent",
+        "url:https://arxiv.org/abs/2612.37194",
+        "url:https://doi.org/10.48550/arxiv.2612.37194"
+      ]
+    },
+    {
+      "id": "arxiv:2612.36722",
+      "type": "paper",
+      "title": "CS-OPD: On-Policy Distillation with Calibrated Set Supervision",
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.36722",
+      "arxiv_id": "2612.36722",
+      "doi": "10.48550/arXiv.2612.36722",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.36722",
+        "https://doi.org/10.48550/arXiv.2612.36722"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.36722",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.36722v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "db019c2fc303973eeeee3a3c2a57d115997b5c4b8408533281034df84ef33473"
+      },
+      "publication_evidence_snapshot_sha256": "3e30383d4f7ec24ff63cbc8a2e8e95a98c44dc243d22db94bd3411da79d6f327",
+      "arxiv_v1_submitted_at_utc": "2026-12-21T09:06:42+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-21T17:06:42+08:00",
+      "submission_history": "From: Bingxiao Wu [ view email ] [v1] Mon, 21 Dec 2026 09:06:42 UTC (204 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.36722v1",
+      "read_version": "v1",
+      "source_pdf_pages": 22,
+      "source_pdf_sha256": "a57de0623dae107ea3236fc2ea0618031082cc45272da74327617ebf28625b50",
+      "code_status": "No author training implementation located in paper, arXiv abstract or exact-title search.",
+      "figures": [
+        {
+          "file": "assets/cs-fig1.png",
+          "arxiv_id": "2612.36722",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.109,
+            0.088,
+            0.891,
+            0.363
+          ],
+          "sha256": "1a86fffb281c47e4d76f2016fdc78d4506cbed31bd087783c4e248f0cc736735",
+          "source_url": "https://arxiv.org/pdf/2612.36722v1"
+        },
+        {
+          "file": "assets/cs-table1.png",
+          "arxiv_id": "2612.36722",
+          "page": 5,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.109,
+            0.081,
+            0.889,
+            0.347
+          ],
+          "sha256": "a013b59300d710222160d233d01db70b7647341f979aa52ff6a543c5a3cdc95a",
+          "source_url": "https://arxiv.org/pdf/2612.36722v1"
+        },
+        {
+          "file": "assets/cs-fig5.png",
+          "arxiv_id": "2612.36722",
+          "page": 6,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.505,
+            0.08,
+            0.888,
+            0.276
+          ],
+          "sha256": "76f3971fa81a04840da9b089d869940bf24927a4e3479ec69b728ee92fe0e44b",
+          "source_url": "https://arxiv.org/pdf/2612.36722v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "folder": "OPSD/2026-12-24",
+      "aliases": [
+        "arxiv:2612.36722",
+        "doi:10.48550/arxiv.2612.36722",
+        "id:arxiv:2612.36722",
+        "title:csopdonpolicydistillationwithcalibratedsetsupervision",
+        "url:https://arxiv.org/abs/2612.36722",
+        "url:https://doi.org/10.48550/arxiv.2612.36722"
+      ]
+    },
+    {
+      "id": "arxiv:2612.36522",
+      "type": "paper",
+      "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.36522",
+      "arxiv_id": "2612.36522",
+      "doi": "10.48550/arXiv.2612.36522",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.36522",
+        "https://doi.org/10.48550/arXiv.2612.36522"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.36522",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.36522v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "db019c2fc303973eeeee3a3c2a57d115997b5c4b8408533281034df84ef33473"
+      },
+      "publication_evidence_snapshot_sha256": "8dd08553dba9c33421453757dfdfb65ed50f4e8e5f2a38ce11173767f5ab3fe8",
+      "arxiv_v1_submitted_at_utc": "2026-12-22T08:17:31+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-22T16:17:31+08:00",
+      "submission_history": "From: Linhao Zhong [ view email ] [v1] Tue, 22 Dec 2026 08:17:31 UTC (535 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.36522v1",
+      "read_version": "v1",
+      "source_pdf_pages": 47,
+      "source_pdf_sha256": "d6b07c8c6322d19ba3ffae4d824452ce20513a2e562983365ae8353ea7ca5d20",
+      "code_status": "Public author repository. Root includes opd, scripts, tests and agent_system. Training was not rerun.",
+      "figures": [
+        {
+          "file": "assets/bench-fig1.png",
+          "arxiv_id": "2612.36522",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.108,
+            0.082,
+            0.892,
+            0.377
+          ],
+          "sha256": "e6999cf2c0afd5545ad09490e6f47f7c2db8fe6c372826b64fa74572c0ab34a3",
+          "source_url": "https://arxiv.org/pdf/2612.36522v1"
+        },
+        {
+          "file": "assets/bench-fig2.png",
+          "arxiv_id": "2612.36522",
+          "page": 6,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.108,
+            0.082,
+            0.893,
+            0.403
+          ],
+          "sha256": "f18af1b82db354d0d479d98bbec2139107d13d5144b1f2f2d9dc5ff5aeaeb21c",
+          "source_url": "https://arxiv.org/pdf/2612.36522v1"
+        },
+        {
+          "file": "assets/bench-fig3.png",
+          "arxiv_id": "2612.36522",
+          "page": 7,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.11,
+            0.08,
+            0.891,
+            0.464
+          ],
+          "sha256": "e09763557ea89d812072be745eea2c5e6d872272b563f7ed5a8ee51115bff53f",
+          "source_url": "https://arxiv.org/pdf/2612.36522v1"
+        }
+      ],
+      "code_url": "https://github.com/aim-uofa/MOPD-Bench",
+      "code_release_status": "public_source_verified",
+      "project_url": "https://aim-uofa.github.io/MOPD-Bench",
+      "code_snapshot_sha256": {
+        "mopd-contents.json": "291de3faec252ebff4a4ddd18722b35a426b9fbf247f74dc71be37a88176f405"
+      },
+      "folder": "OPSD/2026-12-24",
+      "aliases": [
+        "arxiv:2612.36522",
+        "doi:10.48550/arxiv.2612.36522",
+        "id:arxiv:2612.36522",
+        "title:benchmarkingmultiteacheronpolicydistillationforpracticalcapabilityconsolidation",
+        "url:https://arxiv.org/abs/2612.36522",
+        "url:https://doi.org/10.48550/arxiv.2612.36522"
+      ]
+    },
+    {
+      "id": "arxiv:2612.36321",
+      "type": "paper",
+      "title": "SOPD-UIR: Generative Unified Image Restoration via Sub-trajectory On-Policy Distillation",
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.36321",
+      "arxiv_id": "2612.36321",
+      "doi": "10.48550/arXiv.2612.36321",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.36321",
+        "https://doi.org/10.48550/arXiv.2612.36321"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.36321",
+      "listing_category": "cs.CV",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.36321v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CV/recent?skip=0&show=2000": "545dd2f63795399958bf8ca5a14ce788dcfadf9ac2324efb7abd246fd6e99df4"
+      },
+      "publication_evidence_snapshot_sha256": "1efb5afdfbf7a3307e20cf92a8e3bf693b1ef6428248d3aee69a27c6b9fe3972",
+      "arxiv_v1_submitted_at_utc": "2026-12-22T05:32:46+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-22T13:32:46+08:00",
+      "submission_history": "From: Qiaosi Yi [ view email ] [v1] Tue, 22 Dec 2026 05:32:46 UTC (13,408 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.36321v1",
+      "read_version": "v1",
+      "source_pdf_pages": 22,
+      "source_pdf_sha256": "26681caefe48f03a3886cb6c3d5aaaba8dc63dda1e3d29a41ce98cced88cb575",
+      "code_status": "Public author repository has a README and illustrative pseudocode. Release checklist marks full training, inference and weights pending.",
+      "figures": [
+        {
+          "file": "assets/sopd-fig3.png",
+          "arxiv_id": "2612.36321",
+          "page": 5,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.096,
+            0.052,
+            0.91,
+            0.462
+          ],
+          "sha256": "bea628b28afc02d36e50c91356a141104ac4d69bc439fb421b9509f1f2fa5746",
+          "source_url": "https://arxiv.org/pdf/2612.36321v1"
+        },
+        {
+          "file": "assets/sopd-table2.png",
+          "arxiv_id": "2612.36321",
+          "page": 7,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.095,
+            0.198,
+            0.908,
+            0.403
+          ],
+          "sha256": "18764e47c569ae59eef2decf91abf0b038865c9361d8d1b0a4ebcb4ef5d7cc7b",
+          "source_url": "https://arxiv.org/pdf/2612.36321v1"
+        },
+        {
+          "file": "assets/sopd-table4.png",
+          "arxiv_id": "2612.36321",
+          "page": 10,
+          "paper_figure": "Table 4",
+          "crop_box_normalized": [
+            0.096,
+            0.246,
+            0.91,
+            0.359
+          ],
+          "sha256": "2906d3018948344749994db801ea51e662eafe34327eea1bfdb0d4e711f2f8c3",
+          "source_url": "https://arxiv.org/pdf/2612.36321v1"
+        }
+      ],
+      "code_url": "https://github.com/PolyU-VCLab/SOPD-UIR",
+      "code_release_status": "readme_only_release_pending",
+      "code_snapshot_sha256": {
+        "sopd-contents.json": "c693ad62553ec8b1fdbbfdab0f11c4309e30cc8531af46a425bdf13b683650ed",
+        "sopd-README.md": "0c879fb9b7c894a6cb21fcb43b2c37a5d7595e13a49884a3da6d4fe15463b441"
+      },
+      "folder": "OPSD/2026-12-24",
+      "aliases": [
+        "arxiv:2612.36321",
+        "doi:10.48550/arxiv.2612.36321",
+        "id:arxiv:2612.36321",
+        "title:sopduirgenerativeunifiedimagerestorationviasubtrajectoryonpolicydistillation",
+        "url:https://arxiv.org/abs/2612.36321",
+        "url:https://doi.org/10.48550/arxiv.2612.36321"
+      ]
+    },
+    {
+      "id": "arxiv:2612.33415",
+      "type": "paper",
+      "title": "Theoretical Analysis of On-Policy Distillation: Generalization and Pass@k",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.33415",
+      "arxiv_id": "2612.33415",
+      "doi": "10.48550/arXiv.2612.33415",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.33415",
+        "https://doi.org/10.48550/arXiv.2612.33415"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.33415",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.33415v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "db019c2fc303973eeeee3a3c2a57d115997b5c4b8408533281034df84ef33473"
+      },
+      "publication_evidence_snapshot_sha256": "9eba030f70c2d9b4362a460edffeb797352a2ee797f8c35ecf796f622d9e828d",
+      "arxiv_v1_submitted_at_utc": "2026-12-20T15:56:08+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-20T23:56:08+08:00",
+      "submission_history": "From: Wei Yao [ view email ] [v1] Sun, 20 Dec 2026 15:56:08 UTC (453 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.33415v1",
+      "read_version": "v1",
+      "source_pdf_pages": 45,
+      "source_pdf_sha256": "3bac2a6a39cc64192a3f17e74706c3884fb1f02b6bbd80fdec1329b1891a5478",
+      "code_status": "The paper provides analytic proofs, synthetic settings and model setup; no author training or evaluation repository located.",
+      "figures": [
+        {
+          "file": "assets/theory-fig1-2.png",
+          "arxiv_id": "2612.33415",
+          "page": 7,
+          "paper_figure": "Figures 1–2",
+          "crop_box_normalized": [
+            0.11,
+            0.083,
+            0.889,
+            0.707
+          ],
+          "sha256": "fe56c338ba20c0c2a03d044680fb1e95a3aa806b9092181d429143e10327be78",
+          "source_url": "https://arxiv.org/pdf/2612.33415v1"
+        },
+        {
+          "file": "assets/theory-table1.png",
+          "arxiv_id": "2612.33415",
+          "page": 8,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.108,
+            0.082,
+            0.892,
+            0.37
+          ],
+          "sha256": "6a89762ed6dec1761ede6611196ac6aa926aa259c02e7ae4024815829fe6cb02",
+          "source_url": "https://arxiv.org/pdf/2612.33415v1"
+        },
+        {
+          "file": "assets/theory-fig4.png",
+          "arxiv_id": "2612.33415",
+          "page": 25,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.111,
+            0.646,
+            0.894,
+            0.915
+          ],
+          "sha256": "753d086256b292226a641a46089cc0d3cf32437d0d21390a0a8ae4aff2f8f9ad",
+          "source_url": "https://arxiv.org/pdf/2612.33415v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "folder": "OPSD/2026-12-24",
+      "aliases": [
+        "arxiv:2612.33415",
+        "doi:10.48550/arxiv.2612.33415",
+        "id:arxiv:2612.33415",
+        "title:theoreticalanalysisofonpolicydistillationgeneralizationandpassk",
+        "url:https://arxiv.org/abs/2612.33415",
+        "url:https://doi.org/10.48550/arxiv.2612.33415"
+      ]
+    },
+    {
       "id": "arxiv:2612.35406",
       "type": "paper",
       "title": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
@@ -68032,6 +68485,36 @@
     "id:vllm-release:0.33.0": "VLM/2026-11-16",
     "title:vllmv0330release": "VLM/2026-11-16",
     "url:https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "VLM/2026-11-16",
+    "arxiv:2612.37194": "OPSD/2026-12-24",
+    "doi:10.48550/arxiv.2612.37194": "OPSD/2026-12-24",
+    "id:arxiv:2612.37194": "OPSD/2026-12-24",
+    "title:hiopdhindsightinformedonpolicydistillationforlonghorizonllmagent": "OPSD/2026-12-24",
+    "url:https://arxiv.org/abs/2612.37194": "OPSD/2026-12-24",
+    "url:https://doi.org/10.48550/arxiv.2612.37194": "OPSD/2026-12-24",
+    "arxiv:2612.36722": "OPSD/2026-12-24",
+    "doi:10.48550/arxiv.2612.36722": "OPSD/2026-12-24",
+    "id:arxiv:2612.36722": "OPSD/2026-12-24",
+    "title:csopdonpolicydistillationwithcalibratedsetsupervision": "OPSD/2026-12-24",
+    "url:https://arxiv.org/abs/2612.36722": "OPSD/2026-12-24",
+    "url:https://doi.org/10.48550/arxiv.2612.36722": "OPSD/2026-12-24",
+    "arxiv:2612.36522": "OPSD/2026-12-24",
+    "doi:10.48550/arxiv.2612.36522": "OPSD/2026-12-24",
+    "id:arxiv:2612.36522": "OPSD/2026-12-24",
+    "title:benchmarkingmultiteacheronpolicydistillationforpracticalcapabilityconsolidation": "OPSD/2026-12-24",
+    "url:https://arxiv.org/abs/2612.36522": "OPSD/2026-12-24",
+    "url:https://doi.org/10.48550/arxiv.2612.36522": "OPSD/2026-12-24",
+    "arxiv:2612.36321": "OPSD/2026-12-24",
+    "doi:10.48550/arxiv.2612.36321": "OPSD/2026-12-24",
+    "id:arxiv:2612.36321": "OPSD/2026-12-24",
+    "title:sopduirgenerativeunifiedimagerestorationviasubtrajectoryonpolicydistillation": "OPSD/2026-12-24",
+    "url:https://arxiv.org/abs/2612.36321": "OPSD/2026-12-24",
+    "url:https://doi.org/10.48550/arxiv.2612.36321": "OPSD/2026-12-24",
+    "arxiv:2612.33415": "OPSD/2026-12-24",
+    "doi:10.48550/arxiv.2612.33415": "OPSD/2026-12-24",
+    "id:arxiv:2612.33415": "OPSD/2026-12-24",
+    "title:theoreticalanalysisofonpolicydistillationgeneralizationandpassk": "OPSD/2026-12-24",
+    "url:https://arxiv.org/abs/2612.33415": "OPSD/2026-12-24",
+    "url:https://doi.org/10.48550/arxiv.2612.33415": "OPSD/2026-12-24",
     "arxiv:2612.35406": "OPSD/2026-12-23",
     "doi:10.48550/arxiv.2612.35406": "OPSD/2026-12-23",
     "id:arxiv:2612.35406": "OPSD/2026-12-23",
