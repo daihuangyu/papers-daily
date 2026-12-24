@@ -2,6 +2,421 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.36752",
+      "type": "paper",
+      "arxiv_id": "2612.36752",
+      "doi": "10.48550/arXiv.2612.36752",
+      "title": "Prepare to Commit: Four-State On-Policy Self-Distillation for Proactive Video Response Timing",
+      "published": "2026-12-22",
+      "submitted_utc": "2026-12-22T10:45:10Z",
+      "url": "https://arxiv.org/abs/2612.36752",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.36752",
+        "https://doi.org/10.48550/arXiv.2612.36752"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.36752v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36752v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/Zenithwaltzxystus/Prepare-to-Commit",
+      "code_verification": "Public author repository with training, inference, evaluation, and efficiency folders. Checked training/objectives.py for distillation and hard-loss entry points. Experiments not rerun.",
+      "pdf_sha256": "c7db0c3e13836b05d0563c3bd6e6cc6c6bf003c3110e5e0fdc9710d9e3266582",
+      "figures": [
+        {
+          "file": "assets/p2-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.11333333333333333,
+            0.08490566037735849,
+            0.8866666666666667,
+            0.49528301886792453
+          ],
+          "size": [
+            1036,
+            778
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36752v1",
+          "png_sha256": "116c65197b692baaf0a35d6ace38ea49809c29fde0e25cf67e8e50a4f958f83a"
+        },
+        {
+          "file": "assets/p2-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.11333333333333333,
+            0.07547169811320754,
+            0.89,
+            0.4056603773584906
+          ],
+          "size": [
+            1041,
+            626
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36752v1",
+          "png_sha256": "8f3dda0ba9f7a50ab0bc9e885e4ba15d3582846acacfa029093d279f15153bcd"
+        },
+        {
+          "file": "assets/p2-ablation.png",
+          "paper_figure": "Table 3",
+          "page": 7,
+          "crop_normalized": [
+            0.11333333333333333,
+            0.05660377358490566,
+            0.89,
+            0.2617924528301887
+          ],
+          "size": [
+            1041,
+            389
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36752v1",
+          "png_sha256": "997fc090d5649a71bf6839a3db3599e4227aca53609950d29fdc5aac508971d8"
+        }
+      ],
+      "folder": "VLM/2026-12-24",
+      "aliases": [
+        "arxiv:2612.36752",
+        "doi:10.48550/arxiv.2612.36752",
+        "id:arxiv:2612.36752",
+        "title:preparetocommitfourstateonpolicyselfdistillationforproactivevideoresponsetiming",
+        "url:https://arxiv.org/abs/2612.36752",
+        "url:https://doi.org/10.48550/arxiv.2612.36752"
+      ]
+    },
+    {
+      "id": "arxiv:2612.36063",
+      "type": "paper",
+      "arxiv_id": "2612.36063",
+      "doi": "10.48550/arXiv.2612.36063",
+      "title": "Mitigating Memorized Prior via Knowledge Retrieval Suppression in Vision-Language Models",
+      "published": "2026-12-22",
+      "submitted_utc": "2026-12-22T00:47:31Z",
+      "url": "https://arxiv.org/abs/2612.36063",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.36063",
+        "https://doi.org/10.48550/arXiv.2612.36063"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.36063v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36063v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/AikyamLab/priorflat",
+      "code_verification": "Public author repository at 1863137dea75fa6b71154f144dde60c74c5e8206. Checked top-level data, configs, checkpoints, and src/priorflat kr, train, and eval folders. No training rerun.",
+      "pdf_sha256": "164f076fae8fd8094c585fd474c96ca1d58ee8e47f74dad44a95ca3223a0f2df",
+      "figures": [
+        {
+          "file": "assets/prior-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.10666666666666667,
+            0.07989690721649484,
+            0.8933333333333333,
+            0.29896907216494845
+          ],
+          "size": [
+            1083,
+            391
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36063v1",
+          "png_sha256": "ff70e50be1eb444e02c7c70cd8b5f89ca20276b1b42b2552723c11d94d79a019"
+        },
+        {
+          "file": "assets/prior-main.png",
+          "paper_figure": "Figure 4",
+          "page": 7,
+          "crop_normalized": [
+            0.10333333333333333,
+            0.6056701030927835,
+            0.9,
+            0.8530927835051546
+          ],
+          "size": [
+            1097,
+            441
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36063v1",
+          "png_sha256": "8f0e4de86d765feff63dd36c9c5e50fd87e4cdc35849c4d4029ab052e4ad6637"
+        },
+        {
+          "file": "assets/prior-ablation.png",
+          "paper_figure": "Table 5",
+          "page": 9,
+          "crop_normalized": [
+            0.1,
+            0.3402061855670103,
+            0.9,
+            0.4793814432989691
+          ],
+          "size": [
+            1101,
+            248
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36063v1",
+          "png_sha256": "ba5656429ff01294b4d033ac4f22da96005daa03f6dd396c5ddd64fbecdd1ce5"
+        }
+      ],
+      "folder": "VLM/2026-12-24",
+      "aliases": [
+        "arxiv:2612.36063",
+        "doi:10.48550/arxiv.2612.36063",
+        "id:arxiv:2612.36063",
+        "title:mitigatingmemorizedpriorviaknowledgeretrievalsuppressioninvisionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.36063",
+        "url:https://doi.org/10.48550/arxiv.2612.36063"
+      ]
+    },
+    {
+      "id": "arxiv:2612.37223",
+      "type": "paper",
+      "arxiv_id": "2612.37223",
+      "doi": "10.48550/arXiv.2612.37223",
+      "title": "Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition",
+      "published": "2026-12-22",
+      "submitted_utc": "2026-12-22T14:57:16Z",
+      "url": "https://arxiv.org/abs/2612.37223",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.37223",
+        "https://doi.org/10.48550/arXiv.2612.37223"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.37223v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37223v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "Verified paper-linked project and interactive drawing space. No dedicated training code or released checkpoints independently verified.",
+      "pdf_sha256": "03717689a8ad0c0b8edcc87752a1f4dc4f2befa85f8ed98e39b92be65e9e37bb",
+      "figures": [
+        {
+          "file": "assets/draw-method.png",
+          "paper_figure": "Figure 4",
+          "page": 6,
+          "crop_normalized": [
+            0.51,
+            0.08505154639175258,
+            0.9133333333333333,
+            0.32989690721649484
+          ],
+          "size": [
+            556,
+            436
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.37223v1",
+          "png_sha256": "e6c518978b2945a425a3fab332783a38b015fb049d7ed1d5343625490a06f888"
+        },
+        {
+          "file": "assets/draw-main.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.5066666666666667,
+            0.08247422680412371,
+            0.91,
+            0.27319587628865977
+          ],
+          "size": [
+            555,
+            340
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.37223v1",
+          "png_sha256": "72acf2e2cb24e057e72e8b44390b45758eb9d637215ba4d74778666740821c03"
+        },
+        {
+          "file": "assets/draw-ablation.png",
+          "paper_figure": "Table A6",
+          "page": 23,
+          "crop_normalized": [
+            0.51,
+            0.08247422680412371,
+            0.9133333333333333,
+            0.31958762886597936
+          ],
+          "size": [
+            556,
+            423
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.37223v1",
+          "png_sha256": "6e22606a7c12a2b188b1b09474711b09e29f1d673de58f322f30e7e427b92902"
+        }
+      ],
+      "folder": "VLM/2026-12-24",
+      "aliases": [
+        "arxiv:2612.37223",
+        "doi:10.48550/arxiv.2612.37223",
+        "id:arxiv:2612.37223",
+        "title:measuringandimprovingdrawingabilitiesinvisionlanguagemodelsthroughthelensofhumancognition",
+        "url:https://arxiv.org/abs/2612.37223",
+        "url:https://doi.org/10.48550/arxiv.2612.37223"
+      ]
+    },
+    {
+      "id": "arxiv:2612.35003",
+      "type": "paper",
+      "arxiv_id": "2612.35003",
+      "doi": "10.48550/arXiv.2612.35003",
+      "title": "SEAR-VLM: Semantic Embedding for Any Region Learned with Structured MLLM Annotations",
+      "published": "2026-12-21",
+      "submitted_utc": "2026-12-21T15:24:17Z",
+      "url": "https://arxiv.org/abs/2612.35003",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.35003",
+        "https://doi.org/10.48550/arXiv.2612.35003"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.35003v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35003v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/klarajanouskova/SEAR-VLM",
+      "code_verification": "Verified project, STRAP dataset card and code tree with finetune, pooling, strap, and evaluation folders. Dataset/weights were not pulled or training rerun.",
+      "pdf_sha256": "9fecf6a4c8ca2ea46580a7dac3827494ca1aab74cd8b733cd3de8bafe51e5990",
+      "figures": [
+        {
+          "file": "assets/sear-method.png",
+          "paper_figure": "Figure 3",
+          "page": 4,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.06701030927835051,
+            0.92,
+            0.27835051546391754
+          ],
+          "size": [
+            1152,
+            377
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.35003v1",
+          "png_sha256": "62f0927347df80e60e4bac298d8f0a82636d5c6f5329e34925799e623d079403"
+        },
+        {
+          "file": "assets/sear-main.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.05670103092783505,
+            0.9266666666666666,
+            0.21649484536082475
+          ],
+          "size": [
+            1161,
+            285
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.35003v1",
+          "png_sha256": "d680760ec3ebc85e302b6dc58081b7be918133905619c010444ceceb4be6bf6c"
+        },
+        {
+          "file": "assets/sear-ablation.png",
+          "paper_figure": "Table 22",
+          "page": 36,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.059278350515463915,
+            0.9233333333333333,
+            0.2603092783505155
+          ],
+          "size": [
+            1156,
+            358
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.35003v1",
+          "png_sha256": "c47aff427455cd9f77ad475dd0df21c9f6001ace9e7799b847e539718d87ef9e"
+        }
+      ],
+      "folder": "VLM/2026-12-24",
+      "aliases": [
+        "arxiv:2612.35003",
+        "doi:10.48550/arxiv.2612.35003",
+        "id:arxiv:2612.35003",
+        "title:searvlmsemanticembeddingforanyregionlearnedwithstructuredmllmannotations",
+        "url:https://arxiv.org/abs/2612.35003",
+        "url:https://doi.org/10.48550/arxiv.2612.35003"
+      ]
+    },
+    {
+      "id": "arxiv:2612.36975",
+      "type": "paper",
+      "arxiv_id": "2612.36975",
+      "doi": "10.48550/arXiv.2612.36975",
+      "title": "Ossa: A compact vision-language model trained on 2.36 million question-answer pairs for musculoskeletal radiograph interpretation",
+      "published": "2026-12-22",
+      "submitted_utc": "2026-12-22T13:01:35Z",
+      "url": "https://arxiv.org/abs/2612.36975",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.36975",
+        "https://doi.org/10.48550/arXiv.2612.36975"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.36975v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36975v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "Paper states release is planned after publication. Institutional material is private, and planned public weights omit permission-limited case sources. No dedicated public training repository or weight release independently verified.",
+      "pdf_sha256": "f958673864d25bf851dc93bbba7f0b0d08813d7d274087c0eeabfdb5fd5f2f15",
+      "figures": [
+        {
+          "file": "assets/ossa-method.png",
+          "paper_figure": "Figure 2a–c",
+          "page": 32,
+          "crop_normalized": [
+            0.11,
+            0.08254716981132075,
+            0.8333333333333334,
+            0.33726415094339623
+          ],
+          "size": [
+            970,
+            483
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36975v1",
+          "png_sha256": "cc94950e5b7aef8cab22514e67740470b47828b64dc4583d001af0d8f5041703"
+        },
+        {
+          "file": "assets/ossa-main.png",
+          "paper_figure": "Table 2",
+          "page": 43,
+          "crop_normalized": [
+            0.10333333333333333,
+            0.09433962264150944,
+            0.9066666666666666,
+            0.4669811320754717
+          ],
+          "size": [
+            1077,
+            706
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36975v1",
+          "png_sha256": "37cc756eda169469bf99c0add5d1bbcef92e94f6e2ae126e06fef34e49bf32cb"
+        },
+        {
+          "file": "assets/ossa-ablation.png",
+          "paper_figure": "Table A6",
+          "page": 53,
+          "crop_normalized": [
+            0.10666666666666667,
+            0.3608490566037736,
+            0.9033333333333333,
+            0.5117924528301887
+          ],
+          "size": [
+            1067,
+            286
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36975v1",
+          "png_sha256": "abaf7d2bf88135d73cea76b03e245ee896fac804002fc2f82317314cd8877a5f"
+        }
+      ],
+      "folder": "VLM/2026-12-24",
+      "aliases": [
+        "arxiv:2612.36975",
+        "doi:10.48550/arxiv.2612.36975",
+        "id:arxiv:2612.36975",
+        "title:ossaacompactvisionlanguagemodeltrainedon236millionquestionanswerpairsformusculoskeletalradiographinterpretation",
+        "url:https://arxiv.org/abs/2612.36975",
+        "url:https://doi.org/10.48550/arxiv.2612.36975"
+      ]
+    },
+    {
       "id": "arxiv:2612.34262",
       "type": "paper",
       "arxiv_id": "2612.34262",
@@ -66528,6 +66943,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.36752": "VLM/2026-12-24",
+    "doi:10.48550/arxiv.2612.36752": "VLM/2026-12-24",
+    "id:arxiv:2612.36752": "VLM/2026-12-24",
+    "title:preparetocommitfourstateonpolicyselfdistillationforproactivevideoresponsetiming": "VLM/2026-12-24",
+    "url:https://arxiv.org/abs/2612.36752": "VLM/2026-12-24",
+    "url:https://doi.org/10.48550/arxiv.2612.36752": "VLM/2026-12-24",
+    "arxiv:2612.36063": "VLM/2026-12-24",
+    "doi:10.48550/arxiv.2612.36063": "VLM/2026-12-24",
+    "id:arxiv:2612.36063": "VLM/2026-12-24",
+    "title:mitigatingmemorizedpriorviaknowledgeretrievalsuppressioninvisionlanguagemodels": "VLM/2026-12-24",
+    "url:https://arxiv.org/abs/2612.36063": "VLM/2026-12-24",
+    "url:https://doi.org/10.48550/arxiv.2612.36063": "VLM/2026-12-24",
+    "arxiv:2612.37223": "VLM/2026-12-24",
+    "doi:10.48550/arxiv.2612.37223": "VLM/2026-12-24",
+    "id:arxiv:2612.37223": "VLM/2026-12-24",
+    "title:measuringandimprovingdrawingabilitiesinvisionlanguagemodelsthroughthelensofhumancognition": "VLM/2026-12-24",
+    "url:https://arxiv.org/abs/2612.37223": "VLM/2026-12-24",
+    "url:https://doi.org/10.48550/arxiv.2612.37223": "VLM/2026-12-24",
+    "arxiv:2612.35003": "VLM/2026-12-24",
+    "doi:10.48550/arxiv.2612.35003": "VLM/2026-12-24",
+    "id:arxiv:2612.35003": "VLM/2026-12-24",
+    "title:searvlmsemanticembeddingforanyregionlearnedwithstructuredmllmannotations": "VLM/2026-12-24",
+    "url:https://arxiv.org/abs/2612.35003": "VLM/2026-12-24",
+    "url:https://doi.org/10.48550/arxiv.2612.35003": "VLM/2026-12-24",
+    "arxiv:2612.36975": "VLM/2026-12-24",
+    "doi:10.48550/arxiv.2612.36975": "VLM/2026-12-24",
+    "id:arxiv:2612.36975": "VLM/2026-12-24",
+    "title:ossaacompactvisionlanguagemodeltrainedon236millionquestionanswerpairsformusculoskeletalradiographinterpretation": "VLM/2026-12-24",
+    "url:https://arxiv.org/abs/2612.36975": "VLM/2026-12-24",
+    "url:https://doi.org/10.48550/arxiv.2612.36975": "VLM/2026-12-24",
     "arxiv:2612.34262": "VLM/2026-12-23",
     "doi:10.48550/arxiv.2612.34262": "VLM/2026-12-23",
     "id:arxiv:2612.34262": "VLM/2026-12-23",

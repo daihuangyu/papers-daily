@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-23 | 模型评估、空间推理与训练 | [Markdown](CCF_Papers/2026-12-23/report.md) · [PDF](CCF_Papers/2026-12-23/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-23 | 教师推理与轨迹验证、跨环境蒸馏和初始化 | [Markdown](OPSD/2026-12-23/report.md) · [PDF](OPSD/2026-12-23/report.pdf) | [按月浏览](OPSD/archive/README.md) |
-| [VLM 后训练](VLM/README.md) | 2026-12-23 | 多模态搜索证据合成、3B 网页节点选择、技能演化、环境校验奖励与空间 RLVR | [Markdown](VLM/2026-12-23/report.md) · [PDF](VLM/2026-12-23/report.pdf) | [按月浏览](VLM/archive/README.md) |
+| [VLM 后训练](VLM/README.md) | 2026-12-24 | 视频回应时机、文本去先验、绘图蒸馏、区域图文对齐与 4B 领域 SFT | [Markdown](VLM/2026-12-24/report.md) · [PDF](VLM/2026-12-24/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
 
