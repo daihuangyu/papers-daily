@@ -8,7 +8,7 @@
 
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
-| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-23 | 模型评估、空间推理与训练 | [Markdown](CCF_Papers/2026-12-23/report.md) · [PDF](CCF_Papers/2026-12-23/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
+| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-24 | 蒸馏取舍与高效探索 | [Markdown](CCF_Papers/2026-12-24/report.md) · [PDF](CCF_Papers/2026-12-24/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-24 | 逐回合纠错、负反馈校准与多样本覆盖 | [Markdown](OPSD/2026-12-24/report.md) · [PDF](OPSD/2026-12-24/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-12-24 | 视频回应时机、文本去先验、绘图蒸馏、区域图文对齐与 4B 领域 SFT | [Markdown](VLM/2026-12-24/report.md) · [PDF](VLM/2026-12-24/report.pdf) | [按月浏览](VLM/archive/README.md) |
 

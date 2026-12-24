@@ -1,0 +1,222 @@
+[
+  {
+    "file": "dto-fig2.png",
+    "paper": "dto",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      104,
+      77,
+      510,
+      335
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e546ce4230c15bc422a500bb47b341ea-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "d606560b33482052ac49a6d86f6addc5bbaa46d3e1d8bd6f8a3bf3e0b15cffee",
+    "sha256": "094b13c9ac18476326affaef954f52cc281fbbb65df8fec2cf782a6a75bd5552",
+    "pixels": [
+      1218,
+      774
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1 · 图 2，正式 PDF 物理第 4 页。左看检测教师、学生及多尺度投影，右看两损失及折中更新方向。下方箭头用于说明梯度取舍。"
+  },
+  {
+    "file": "dto-table3.png",
+    "paper": "dto",
+    "figure": "table3",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      104,
+      260,
+      510,
+      423
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e546ce4230c15bc422a500bb47b341ea-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "d606560b33482052ac49a6d86f6addc5bbaa46d3e1d8bd6f8a3bf3e0b15cffee",
+    "sha256": "27c91e50de5de5ded44106364583ce91742a12a3a8f520f14bb87997cbc3c31d",
+    "pixels": [
+      1218,
+      489
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2 · 表 3，正式 PDF 物理第 9 页。把 COCO 50 epoch 的同容量模型横比，Nano AP 43.7、VkD Nano 43.0；Tiny 为 47.4、46.9。表 4 从 Nano 的 41.0 AP 出发，仅加投影 41.8，仅加优化 43.1，两者合用 43.6，再加梯度裁剪 43.7。ImageNet DeiT-Small 83.1 对同规模 VkD 82.3，注意教师预训练及个别基线用 1,000 epoch。真实数据依赖、两目标扩展及摊销与精确模式的时间差值得单独复核。[基础：PyTorch 蒸馏教程](https://docs.pytorch.org/tutorials/beginner/knowledge_distillation_tutorial.html)"
+  },
+  {
+    "file": "td-fig1.png",
+    "paper": "td",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      104,
+      72,
+      510,
+      224
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3d158f054ff0cb83397367234899db07-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "8153e49f01785ed0834475e2aa2f6cae72b8bfdf801e43fa49c2a62dc46d7264",
+    "sha256": "9c04b9bd2dc06733bd0b6f8f655ff4d7a121d8b8f0942619f6d9d3f0b4e4d292",
+    "pixels": [
+      1218,
+      456
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3 · 图 1，正式 PDF 物理第 2 页。左看停止梯度后的长期预测。右侧不同策略的轨迹点和加权中心说明长期特征如何随策略而变，属于原理示意。"
+  },
+  {
+    "file": "td-table1.png",
+    "paper": "td",
+    "figure": "table1",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      104,
+      69,
+      510,
+      364
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3d158f054ff0cb83397367234899db07-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "8153e49f01785ed0834475e2aa2f6cae72b8bfdf801e43fa49c2a62dc46d7264",
+    "sha256": "e975c013f01b1e18795725389a33165da22771c23830db0fd4169892035b13ae",
+    "pixels": [
+      1218,
+      885
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4 · 表 1，正式 PDF 物理第 8 页。DMC 用平均回报，OGBench 用成功率，先分观测类型再看同列。DMC RGB 平均 628.8，BYOL-γ 为 582.4；OGBench RGB 为 41.34、41.58。非 RGB OGBench 为 37.98，低于 FB 的 39.04。表中列均值及种子标准误；图 3 用 BYOL 系消融政策条件与多步预测。双编码增加计算，表 4 的 DMC RGB 吞吐低于对称版。低覆盖状态、部分可观测性和测试任务的奖励拟合影响泛化。[基础：Sutton 与 Barto 强化学习教材](http://incompleteideas.net/book/the-book-2nd.html)"
+  },
+  {
+    "file": "ex-fig1.png",
+    "paper": "ex",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      104,
+      66,
+      510,
+      257
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/04b943ec09ae71cc0fac482fb3edf8d8-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "b0c258943829ef60796279ff652e8b72f86c540f8fab37d2d40fc1dbaa4701c1",
+    "sha256": "7eef857e26ec0389180a9d5e5951b20f162e516351a2cf32a84bc62369e65f82",
+    "pixels": [
+      1218,
+      573
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5 · 图 1，正式 PDF 物理第 2 页。左是探索直觉，中间是高斯策略收集与模型拟合，右边同时画高斯微调与扩散策略微调。分辨哪条路径需要在推断时多次去噪。"
+  },
+  {
+    "file": "ex-table1.png",
+    "paper": "ex",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      103,
+      243,
+      511,
+      392
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/04b943ec09ae71cc0fac482fb3edf8d8-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "b0c258943829ef60796279ff652e8b72f86c540f8fab37d2d40fc1dbaa4701c1",
+    "sha256": "6093be57a6548d517e21d0220869af8cf7fe89fe05f049b84be05cfa0055d61a",
+    "pixels": [
+      1224,
+      447
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 6 · 表 1，正式 PDF 物理第 7 页。覆盖率按访问 0.01×0.01 网格比例，均值与标准差来自 10 个种子。Square-large 的 ExDM 0.71±0.07、MEPOL 0.59±0.04；Square-b 两者均 0.99。URLB 高斯微调并排比较时多数基线用 DDPG，CeSD 用集成 DDPG。图 4 改采样策略及正则系数，图 3 扩散微调比较 QSM、DIPO、IDQL 等。难拟合的区域也可能来自噪声而非可用技能；实验在模拟控制环境。复现应分别锁定交互帧数、去噪步数及测试训练种子。[基础：DDPM](https://arxiv.org/abs/2006.11239)"
+  },
+  {
+    "file": "let-algo1.png",
+    "paper": "let",
+    "figure": "algo1",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      104,
+      78,
+      510,
+      301
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0251e494a7e75d59e06d37e646f46b7-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "d4acc15317cc27cb784721e4c149fbb64c65f1827462ba20a7a52ab21e1d15b6",
+    "sha256": "b460b3d3b61ae66187e1d8f8aebd531786fbc7febf0576fe453b157bdaa852d9",
+    "pixels": [
+      1218,
+      669
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 7 · 算法 1，正式 PDF 物理第 4 页。读取教师末层和学生浅层后投影、归一化，再随步数衰减权重。原文主方法用该算法框说明流程。"
+  },
+  {
+    "file": "let-fig1.png",
+    "paper": "let",
+    "figure": "fig1",
+    "physical_pdf_page": 1,
+    "crop_points_from_top_left": [
+      104,
+      466,
+      510,
+      701
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0251e494a7e75d59e06d37e646f46b7-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "d4acc15317cc27cb784721e4c149fbb64c65f1827462ba20a7a52ab21e1d15b6",
+    "sha256": "b80ecbc4284238a0b451060b2b1181dccca705835d435b180179646bacc6c6aa",
+    "pixels": [
+      1218,
+      705
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 8 · 图 1，正式 PDF 物理第 1 页。横轴已见 token、纵轴九任务平均单样本提示准确率。横向读达到同精度所需 token，纵向读同 token 预算的分数。表 1 的 1.4B 标准训练 41.6、LET 在 67% 步数 42.5、完整 43.6；7B 分别 43.3、43.9、45.5。对照还包括反向蒸馏和未加数据筛选的 SALT。1.6 倍对应图中的阈值比较；相同 token 下有少量时间成本。图 3、4 比较不同层位，附录比较 1,500 与 3,000 步停止。配方仍依赖教师质量、层位和分词对齐，读表也要核对不同底座的语料和资源。[基础：The Pile 论文](https://arxiv.org/abs/2101.00027)"
+  },
+  {
+    "file": "dear-algo1.png",
+    "paper": "dear",
+    "figure": "algo1",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      303,
+      153,
+      536,
+      577
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1460.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "c71c7c9214c661836d8bbad43df828f77f456b08966ca169c85e61847ef716da",
+    "sha256": "37ede07c95d95024ea9c00328fd31b352201c8b18da266b7529ec5027b605749",
+    "pixels": [
+      699,
+      1272
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 9 · 算法 1，正式 PDF 物理第 4 页。先对入围集合与挑战者作交换和扩展，再挑边界最模糊的一对，补充真实反馈后训练排序器。正文给置信宽度和停止规则。"
+  },
+  {
+    "file": "dear-table1.png",
+    "paper": "dear",
+    "figure": "table1",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      66,
+      246,
+      536,
+      552
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1460.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "c71c7c9214c661836d8bbad43df828f77f456b08966ca169c85e61847ef716da",
+    "sha256": "67b87d61dff9ff2354d52ed8403f7b88417db9690fcacb81b7f18b20c0710d4b",
+    "pixels": [
+      1410,
+      918
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 10 · 表 1，正式 PDF 物理第 6 页。Llama 3.2 3B 下动态方法 GSM8K 为 75.66 对 CASE 70.00，AquaRAT 为 55.11 对 47.51，WMT19 的 BERTScore 为 78.89 对 71.70。表中的 8.08%、15.99%、10.03% 是相对增幅，最后一个指标也不同于准确率。去边界探索后的 AquaRAT 只得 37.00，替换随机探索得 49.21。表 3 的离线 GSM8K 调用为 2,600 对 10,200，含反馈采集；测试延时另见表 2。不同域的示例可迁移性、候选截断、示例顺序和反馈模型差异均影响结论。[进阶：可微排序](https://arxiv.org/abs/2002.08871)"
+  }
+]

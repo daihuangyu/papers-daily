@@ -1,0 +1,100 @@
+{
+  "dto": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "Official algorithm, optimization appendix and experimental configuration checked. No public paper-specific implementation located.",
+    "experiments_executed": false
+  },
+  "td": {
+    "repository": "https://github.com/facebookresearch/td_jepa",
+    "commit": "840a745455a124f04a58ae7ee31d7d5054e381f5",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "47409febfa24e3574c17e207b5e47b8d83fe76a454efc7dd33e33d93b71dadb0",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/td_jepa/840a745455a124f04a58ae7ee31d7d5054e381f5/README.md"
+      },
+      {
+        "path": "metamotivo/agents/td_jepa/agent.py",
+        "sha256": "86438a114119907bd3eb7573870d055d31bc143ce8cc55b01e6b82d7a7694250",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/td_jepa/840a745455a124f04a58ae7ee31d7d5054e381f5/metamotivo/agents/td_jepa/agent.py"
+      },
+      {
+        "path": "metamotivo/agents/td_jepa/model.py",
+        "sha256": "1329fb4c790be99b2088c86853265992401a590b342521fd7ab0857292074af8",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/td_jepa/840a745455a124f04a58ae7ee31d7d5054e381f5/metamotivo/agents/td_jepa/model.py"
+      },
+      {
+        "path": "scripts/train/pixel/launch_td_jepa_dmc.py",
+        "sha256": "b0aa438adb3b40afd44a10ba063a5c83ee4a557e167da50ce32442b12012adbd",
+        "source_url": "https://raw.githubusercontent.com/facebookresearch/td_jepa/840a745455a124f04a58ae7ee31d7d5054e381f5/scripts/train/pixel/launch_td_jepa_dmc.py"
+      }
+    ],
+    "notes": "Static reading of published policy models, target network updates and RGB runner.",
+    "experiments_executed": false
+  },
+  "ex": {
+    "repository": "https://github.com/yingchengyang/ExDM",
+    "commit": "7e8aafc7208c21dfb1fd43386bf172b8042e94b2",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "b932ed306424a3a9477d23193d28ffaadf0b0cedaaa015c4cc792a882ca72ac6",
+        "source_url": "https://raw.githubusercontent.com/yingchengyang/ExDM/7e8aafc7208c21dfb1fd43386bf172b8042e94b2/README.md"
+      },
+      {
+        "path": "URL/pretrain.py",
+        "sha256": "c17f19b0cd5e6ba42787256ae3686cb639464248e7e8756a80f15609dee20eec",
+        "source_url": "https://raw.githubusercontent.com/yingchengyang/ExDM/7e8aafc7208c21dfb1fd43386bf172b8042e94b2/URL/pretrain.py"
+      },
+      {
+        "path": "URL/agent/exdm.py",
+        "sha256": "04783928a36f5e9483963c968a153330615a087548ee88ae352379dd44344d5e",
+        "source_url": "https://raw.githubusercontent.com/yingchengyang/ExDM/7e8aafc7208c21dfb1fd43386bf172b8042e94b2/URL/agent/exdm.py"
+      },
+      {
+        "path": "URL/configs/agent/exdm_maze.yaml",
+        "sha256": "0ee1c7a36a07a066259d51bb8ba7de0030874ccfb22c53c6e2b5ce692c56b4a9",
+        "source_url": "https://raw.githubusercontent.com/yingchengyang/ExDM/7e8aafc7208c21dfb1fd43386bf172b8042e94b2/URL/configs/agent/exdm_maze.yaml"
+      }
+    ],
+    "notes": "Static reading of the online replay loop, denoising error reward and Maze2d settings.",
+    "experiments_executed": false
+  },
+  "let": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "Formal Algorithm 1, architecture and Appendix G checked. No public paper-specific implementation located.",
+    "experiments_executed": false
+  },
+  "dear": {
+    "repository": "https://github.com/VenkteshV/DearICL",
+    "commit": "d8f5e41409a2ecd1a90d4ff2a90cfac1dc4c17ab",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "f3183d51e6a9a0dc5aa3a95e7d90e45434c19cb4628388a8f9f2a75bedf86d1f",
+        "source_url": "https://raw.githubusercontent.com/VenkteshV/DearICL/d8f5e41409a2ecd1a90d4ff2a90cfac1dc4c17ab/README.md"
+      },
+      {
+        "path": "Code/bandit_run/DearICL_aqua_final.py",
+        "sha256": "784f7785768f21e99f6a314fa0fad5b5d064a10b3d9e9ae0b0341472d86b08f6",
+        "source_url": "https://raw.githubusercontent.com/VenkteshV/DearICL/d8f5e41409a2ecd1a90d4ff2a90cfac1dc4c17ab/Code/bandit_run/DearICL_aqua_final.py"
+      },
+      {
+        "path": "Code/inference/Sealr_wmt_inference_commit_version.py",
+        "sha256": "68a9ed8f027a583f37b6391323be2e77d24f816719fcf1ff70e09924d9f466fe",
+        "source_url": "https://raw.githubusercontent.com/VenkteshV/DearICL/d8f5e41409a2ecd1a90d4ff2a90cfac1dc4c17ab/Code/inference/Sealr_wmt_inference_commit_version.py"
+      },
+      {
+        "path": "Code/evaluation/eval_aqua.py",
+        "sha256": "c35e20f34194271b232f8fba5f47044419dcf7d28a9731d36af4f844a4348cd4",
+        "source_url": "https://raw.githubusercontent.com/VenkteshV/DearICL/d8f5e41409a2ecd1a90d4ff2a90cfac1dc4c17ab/Code/evaluation/eval_aqua.py"
+      }
+    ],
+    "notes": "Read public bandit, offline feedback, WMT inference and evaluation sources. The imported ltr module was not located in the cloned tree.",
+    "experiments_executed": false
+  }
+}
