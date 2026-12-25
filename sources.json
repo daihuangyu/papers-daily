@@ -17650,6 +17650,456 @@
       ]
     },
     {
+      "id": "arxiv:2612.38589",
+      "type": "paper",
+      "title": "Bottleneck Certificates: Counterfactual Distillation for Readiness-Aware Long-Horizon LLM Agents",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.38589",
+      "arxiv_id": "2612.38589",
+      "doi": "10.48550/arXiv.2612.38589",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.38589",
+        "https://doi.org/10.48550/arXiv.2612.38589"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.38589",
+      "listing_category": "cs.AI",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.38589v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000": "00a535839fe23db33355753293f4d290b889c8db830855ff8f8b56977c3f32fa"
+      },
+      "publication_evidence_snapshot_sha256": "e5b48519a837621e12392887363fe3cdf0e0745a314b29e5b75c55c5cd59521d",
+      "arxiv_v1_submitted_at_utc": "2026-12-23T08:39:46+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-23T16:39:46+08:00",
+      "submission_history": "From: Yiyang Zhao [ view email ] [v1] Wed, 23 Dec 2026 08:39:46 UTC (460 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.38589v1",
+      "read_version": "v1",
+      "source_pdf_pages": 24,
+      "source_pdf_sha256": "8b7e18481b5f3de85a12692b34c47da8a4f7fc00bbefaae4149289895b2ad9aa",
+      "code_status": "Author-listed repository returned HTTP 404 on GitHub contents lookup.",
+      "figures": [
+        {
+          "file": "assets/bottle-fig1.png",
+          "arxiv_id": "2612.38589",
+          "page": 3,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.169,
+            0.1,
+            0.833,
+            0.541
+          ],
+          "sha256": "6bbbf9a388fef97310776fc754fe913464fc775b07ca4fd26911d4af5499361f",
+          "source_url": "https://arxiv.org/pdf/2612.38589v1"
+        },
+        {
+          "file": "assets/bottle-fig2.png",
+          "arxiv_id": "2612.38589",
+          "page": 8,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.169,
+            0.264,
+            0.839,
+            0.591
+          ],
+          "sha256": "32102f3eca3f252abff2d542f5230997294565faccb03c9369922f9a2306121b",
+          "source_url": "https://arxiv.org/pdf/2612.38589v1"
+        },
+        {
+          "file": "assets/bottle-table4.png",
+          "arxiv_id": "2612.38589",
+          "page": 10,
+          "paper_figure": "Table 4",
+          "crop_box_normalized": [
+            0.168,
+            0.108,
+            0.836,
+            0.252
+          ],
+          "sha256": "00bc8456a3db79a9e2f0a57ae8c614addc39e23a4da2b29c8f22189a427079db",
+          "source_url": "https://arxiv.org/pdf/2612.38589v1"
+        }
+      ],
+      "code_url": "https://github.com/leonardeee/BOTTLENECK-CERTIFICATES",
+      "code_release_status": "linked_unavailable_at_check",
+      "code_http_status": 404,
+      "folder": "OPSD/2026-12-25",
+      "aliases": [
+        "arxiv:2612.38589",
+        "doi:10.48550/arxiv.2612.38589",
+        "id:arxiv:2612.38589",
+        "title:bottleneckcertificatescounterfactualdistillationforreadinessawarelonghorizonllmagents",
+        "url:https://arxiv.org/abs/2612.38589",
+        "url:https://doi.org/10.48550/arxiv.2612.38589"
+      ]
+    },
+    {
+      "id": "arxiv:2612.33416",
+      "type": "paper",
+      "title": "Escaping the All-Fail Dead Zone: On-Policy Self-Distillation for Agentic Abstention",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.33416",
+      "arxiv_id": "2612.33416",
+      "doi": "10.48550/arXiv.2612.33416",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.33416",
+        "https://doi.org/10.48550/arXiv.2612.33416"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.33416",
+      "listing_category": "cs.AI",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.33416v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000": "00a535839fe23db33355753293f4d290b889c8db830855ff8f8b56977c3f32fa"
+      },
+      "publication_evidence_snapshot_sha256": "0644e6da104f57e2fb7c4f2a5bc47a75717ac9147a97da057f5f8f02bf31ec30",
+      "arxiv_v1_submitted_at_utc": "2026-12-20T15:56:13+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-20T23:56:13+08:00",
+      "submission_history": "From: Jiaxu Li [ view email ] [v1] Sun, 20 Dec 2026 15:56:13 UTC (183 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.33416v1",
+      "read_version": "v1",
+      "source_pdf_pages": 13,
+      "source_pdf_sha256": "792f1bb511b9f445a24f8d117cadde3314c9259165c45691994fbbb06ec0cda9",
+      "code_status": "No author training implementation located in full text, abstract links or exact-title search.",
+      "figures": [
+        {
+          "file": "assets/af-fig1.png",
+          "arxiv_id": "2612.33416",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.11,
+            0.083,
+            0.888,
+            0.351
+          ],
+          "sha256": "6000afd7a5536aee7bb89d37c517739b797c4717206c2500622dc709786fca04",
+          "source_url": "https://arxiv.org/pdf/2612.33416v1"
+        },
+        {
+          "file": "assets/af-fig2.png",
+          "arxiv_id": "2612.33416",
+          "page": 6,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.111,
+            0.247,
+            0.892,
+            0.473
+          ],
+          "sha256": "6ddd0d5d56c371d1e1fc0fd4c7ce770fe13537e5a783b77901f748648b466882",
+          "source_url": "https://arxiv.org/pdf/2612.33416v1"
+        },
+        {
+          "file": "assets/af-table4.png",
+          "arxiv_id": "2612.33416",
+          "page": 8,
+          "paper_figure": "Table 4",
+          "crop_box_normalized": [
+            0.109,
+            0.079,
+            0.889,
+            0.311
+          ],
+          "sha256": "ea60a817357838619f50777909debc23c1fad4955938ddc4211eb22a8ce073b5",
+          "source_url": "https://arxiv.org/pdf/2612.33416v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "folder": "OPSD/2026-12-25",
+      "aliases": [
+        "arxiv:2612.33416",
+        "doi:10.48550/arxiv.2612.33416",
+        "id:arxiv:2612.33416",
+        "title:escapingtheallfaildeadzoneonpolicyselfdistillationforagenticabstention",
+        "url:https://arxiv.org/abs/2612.33416",
+        "url:https://doi.org/10.48550/arxiv.2612.33416"
+      ]
+    },
+    {
+      "id": "arxiv:2612.36734",
+      "type": "paper",
+      "title": "Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning",
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.36734",
+      "arxiv_id": "2612.36734",
+      "doi": "10.48550/arXiv.2612.36734",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.36734",
+        "https://doi.org/10.48550/arXiv.2612.36734"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.36734",
+      "listing_category": "cs.AI",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.36734v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000": "00a535839fe23db33355753293f4d290b889c8db830855ff8f8b56977c3f32fa"
+      },
+      "publication_evidence_snapshot_sha256": "78c25c9e3f1f13dd155db90e7ddbe09dfd2772ef5f7ef7a58cfa59ca9d511cbe",
+      "arxiv_v1_submitted_at_utc": "2026-12-22T10:33:44+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-22T18:33:44+08:00",
+      "submission_history": "From: Augusto B. Corrêa [ view email ] [v1] Tue, 22 Dec 2026 10:33:44 UTC (42 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.36734v1",
+      "read_version": "v1",
+      "source_pdf_pages": 19,
+      "source_pdf_sha256": "132110f6218ea5b207039caabeab8a13fac68921830db01b20b081e0bf7db2bb",
+      "code_status": "Paper links TRL and public IPC benchmarks. No paper-specific training repository located.",
+      "figures": [
+        {
+          "file": "assets/plan-fig4.png",
+          "arxiv_id": "2612.36734",
+          "page": 8,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.168,
+            0.091,
+            0.835,
+            0.306
+          ],
+          "sha256": "600cfd6cd2fd334d496f913f4cb3d560be3667b6907b9268eb0f28654ad25979",
+          "source_url": "https://arxiv.org/pdf/2612.36734v1"
+        },
+        {
+          "file": "assets/plan-table2.png",
+          "arxiv_id": "2612.36734",
+          "page": 8,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.168,
+            0.316,
+            0.838,
+            0.559
+          ],
+          "sha256": "e665eecdfb94de4bef5b2eb286dadf91633d8da65cfd892fc85efa607c0eb2ca",
+          "source_url": "https://arxiv.org/pdf/2612.36734v1"
+        },
+        {
+          "file": "assets/plan-fig5.png",
+          "arxiv_id": "2612.36734",
+          "page": 10,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.515,
+            0.084,
+            0.834,
+            0.349
+          ],
+          "sha256": "d3a90abebae805adba9ab1327e0a4ace0d6d9faa0b01af28bd2770f57332234d",
+          "source_url": "https://arxiv.org/pdf/2612.36734v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "upstream_benchmark_url": "https://github.com/ipc2023-learning/benchmarks",
+      "folder": "OPSD/2026-12-25",
+      "aliases": [
+        "arxiv:2612.36734",
+        "doi:10.48550/arxiv.2612.36734",
+        "id:arxiv:2612.36734",
+        "title:expertsgeneralistsordistillationreinforcementlearningposttrainingrecipesforplanning",
+        "url:https://arxiv.org/abs/2612.36734",
+        "url:https://doi.org/10.48550/arxiv.2612.36734"
+      ]
+    },
+    {
+      "id": "arxiv:2612.36143",
+      "type": "paper",
+      "title": "MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations",
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.36143",
+      "arxiv_id": "2612.36143",
+      "doi": "10.48550/arXiv.2612.36143",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.36143",
+        "https://doi.org/10.48550/arXiv.2612.36143"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.36143",
+      "listing_category": "cs.CL",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.36143v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "ddf80c12a8b4c98e342ffc68d05d71bb8d2240542e974586f649f865d37a1411"
+      },
+      "publication_evidence_snapshot_sha256": "990f9817889ec97a9a2a106c7bb83f52070a76b78f28ec0da06e159bc980ec9e",
+      "arxiv_v1_submitted_at_utc": "2026-12-22T02:29:01+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-22T10:29:01+08:00",
+      "submission_history": "From: Lili Wu [ view email ] [v1] Tue, 22 Dec 2026 02:29:01 UTC (414 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.36143v1",
+      "read_version": "v1",
+      "source_pdf_pages": 36,
+      "source_pdf_sha256": "66f003669cffefe44c8f1e6baa9804962fff83d47167e70fffe529d00f2f9af4",
+      "code_status": "Author-linked public repository has scripts, src and tests. The spelling used in one prose section returns 404. Training was not rerun.",
+      "figures": [
+        {
+          "file": "assets/med-fig2.png",
+          "arxiv_id": "2612.36143",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.169,
+            0.105,
+            0.836,
+            0.445
+          ],
+          "sha256": "8baffde9f728299e50e082a5699962977b982ef3f09f583534a8371ebe544245",
+          "source_url": "https://arxiv.org/pdf/2612.36143v1"
+        },
+        {
+          "file": "assets/med-table1.png",
+          "arxiv_id": "2612.36143",
+          "page": 7,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.167,
+            0.098,
+            0.841,
+            0.286
+          ],
+          "sha256": "a0af5d1316016c27b3117f2b23fc279652a0b591611a80464d66805cb0296f17",
+          "source_url": "https://arxiv.org/pdf/2612.36143v1"
+        },
+        {
+          "file": "assets/med-table4.png",
+          "arxiv_id": "2612.36143",
+          "page": 9,
+          "paper_figure": "Table 4",
+          "crop_box_normalized": [
+            0.169,
+            0.308,
+            0.837,
+            0.481
+          ],
+          "sha256": "98afcb0c1492f572d3cda1b7882cb12ea118b8a7d057ae9d2f9af75f6e78131d",
+          "source_url": "https://arxiv.org/pdf/2612.36143v1"
+        }
+      ],
+      "code_url": "https://github.com/LiliviaWu/MedPreceptor",
+      "code_release_status": "public_source_verified",
+      "code_snapshot_sha256": {
+        "med-LiliviaWu.json": "7e7b06bb8d0c1d81106aadf49035ec3950d92f8c20a58ac3e3659fda4abe9e0d"
+      },
+      "folder": "OPSD/2026-12-25",
+      "aliases": [
+        "arxiv:2612.36143",
+        "doi:10.48550/arxiv.2612.36143",
+        "id:arxiv:2612.36143",
+        "title:medpreceptordecoupledprocesssupervisionforactiveclinicalinquiryinmultiturnmedicalconsultations",
+        "url:https://arxiv.org/abs/2612.36143",
+        "url:https://doi.org/10.48550/arxiv.2612.36143"
+      ]
+    },
+    {
+      "id": "arxiv:2612.38997",
+      "type": "paper",
+      "title": "When Tools Drift: Learning Self-Recovery in Multimodal Agents",
+      "published": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.38997",
+      "arxiv_id": "2612.38997",
+      "doi": "10.48550/arXiv.2612.38997",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.38997",
+        "https://doi.org/10.48550/arXiv.2612.38997"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.38997",
+      "listing_category": "cs.AI",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.38997v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000": "00a535839fe23db33355753293f4d290b889c8db830855ff8f8b56977c3f32fa"
+      },
+      "publication_evidence_snapshot_sha256": "22dc574af0df1917f2e5d387577566700e9882c9bcf0e635cfabd3db87578abd",
+      "arxiv_v1_submitted_at_utc": "2026-12-23T12:33:45+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-23T20:33:45+08:00",
+      "submission_history": "From: Jinyoung Park Dr. [ view email ] [v1] Wed, 23 Dec 2026 12:33:45 UTC (3,100 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.38997v1",
+      "read_version": "v1",
+      "source_pdf_pages": 11,
+      "source_pdf_sha256": "17b7dd4e0c46be8a5cf390fae85a06f9001bc402f668dc7b94a5ac3e9f095d13",
+      "code_status": "No author training repository located in the full text, abstract links or exact-title search.",
+      "figures": [
+        {
+          "file": "assets/drift-fig3.png",
+          "arxiv_id": "2612.38997",
+          "page": 5,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.088,
+            0.085,
+            0.899,
+            0.445
+          ],
+          "sha256": "4f6338707551b235859d822687de2b2e375c11264b1c3b348141480268efeedf",
+          "source_url": "https://arxiv.org/pdf/2612.38997v1"
+        },
+        {
+          "file": "assets/drift-table1.png",
+          "arxiv_id": "2612.38997",
+          "page": 6,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.086,
+            0.086,
+            0.901,
+            0.37
+          ],
+          "sha256": "66ad7537be9f882a8f65fc7f5768d3aed6759f5674703658ffcba3d300a8d01a",
+          "source_url": "https://arxiv.org/pdf/2612.38997v1"
+        },
+        {
+          "file": "assets/drift-table2.png",
+          "arxiv_id": "2612.38997",
+          "page": 6,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.506,
+            0.381,
+            0.902,
+            0.565
+          ],
+          "sha256": "98a53ecefa233634361f2742b8227fd278490d99f59643fc15c3d8ea0a9bfb36",
+          "source_url": "https://arxiv.org/pdf/2612.38997v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located",
+      "folder": "OPSD/2026-12-25",
+      "aliases": [
+        "arxiv:2612.38997",
+        "doi:10.48550/arxiv.2612.38997",
+        "id:arxiv:2612.38997",
+        "title:whentoolsdriftlearningselfrecoveryinmultimodalagents",
+        "url:https://arxiv.org/abs/2612.38997",
+        "url:https://doi.org/10.48550/arxiv.2612.38997"
+      ]
+    },
+    {
       "id": "arxiv:2612.37194",
       "type": "paper",
       "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
@@ -69762,6 +70212,36 @@
     "id:vllm-release:0.33.0": "VLM/2026-11-16",
     "title:vllmv0330release": "VLM/2026-11-16",
     "url:https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "VLM/2026-11-16",
+    "arxiv:2612.38589": "OPSD/2026-12-25",
+    "doi:10.48550/arxiv.2612.38589": "OPSD/2026-12-25",
+    "id:arxiv:2612.38589": "OPSD/2026-12-25",
+    "title:bottleneckcertificatescounterfactualdistillationforreadinessawarelonghorizonllmagents": "OPSD/2026-12-25",
+    "url:https://arxiv.org/abs/2612.38589": "OPSD/2026-12-25",
+    "url:https://doi.org/10.48550/arxiv.2612.38589": "OPSD/2026-12-25",
+    "arxiv:2612.33416": "OPSD/2026-12-25",
+    "doi:10.48550/arxiv.2612.33416": "OPSD/2026-12-25",
+    "id:arxiv:2612.33416": "OPSD/2026-12-25",
+    "title:escapingtheallfaildeadzoneonpolicyselfdistillationforagenticabstention": "OPSD/2026-12-25",
+    "url:https://arxiv.org/abs/2612.33416": "OPSD/2026-12-25",
+    "url:https://doi.org/10.48550/arxiv.2612.33416": "OPSD/2026-12-25",
+    "arxiv:2612.36734": "OPSD/2026-12-25",
+    "doi:10.48550/arxiv.2612.36734": "OPSD/2026-12-25",
+    "id:arxiv:2612.36734": "OPSD/2026-12-25",
+    "title:expertsgeneralistsordistillationreinforcementlearningposttrainingrecipesforplanning": "OPSD/2026-12-25",
+    "url:https://arxiv.org/abs/2612.36734": "OPSD/2026-12-25",
+    "url:https://doi.org/10.48550/arxiv.2612.36734": "OPSD/2026-12-25",
+    "arxiv:2612.36143": "OPSD/2026-12-25",
+    "doi:10.48550/arxiv.2612.36143": "OPSD/2026-12-25",
+    "id:arxiv:2612.36143": "OPSD/2026-12-25",
+    "title:medpreceptordecoupledprocesssupervisionforactiveclinicalinquiryinmultiturnmedicalconsultations": "OPSD/2026-12-25",
+    "url:https://arxiv.org/abs/2612.36143": "OPSD/2026-12-25",
+    "url:https://doi.org/10.48550/arxiv.2612.36143": "OPSD/2026-12-25",
+    "arxiv:2612.38997": "OPSD/2026-12-25",
+    "doi:10.48550/arxiv.2612.38997": "OPSD/2026-12-25",
+    "id:arxiv:2612.38997": "OPSD/2026-12-25",
+    "title:whentoolsdriftlearningselfrecoveryinmultimodalagents": "OPSD/2026-12-25",
+    "url:https://arxiv.org/abs/2612.38997": "OPSD/2026-12-25",
+    "url:https://doi.org/10.48550/arxiv.2612.38997": "OPSD/2026-12-25",
     "arxiv:2612.37194": "OPSD/2026-12-24",
     "doi:10.48550/arxiv.2612.37194": "OPSD/2026-12-24",
     "id:arxiv:2612.37194": "OPSD/2026-12-24",
