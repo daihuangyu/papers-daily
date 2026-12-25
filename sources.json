@@ -2,6 +2,421 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.38204",
+      "type": "paper",
+      "arxiv_id": "2612.38204",
+      "doi": "10.48550/arXiv.2612.38204",
+      "title": "Self-Taught Policy Improvement for Vision-Language Game Agents",
+      "published": "2026-12-23",
+      "submitted_utc": "2026-12-23T02:51:14Z",
+      "url": "https://arxiv.org/abs/2612.38204",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.38204",
+        "https://doi.org/10.48550/arXiv.2612.38204"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.38204v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38204v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "Fixed v1 read. No dedicated public training repository or released checkpoint independently verified. Environment and prompts disclosed in Appendix A.",
+      "pdf_sha256": "b8f5cce946a37c7c0ad12bdc7b0ffe7c365cdd2a729e84d350f1044f5acba6c3",
+      "figures": [
+        {
+          "file": "assets/stpi-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.19,
+            0.0979381443298969,
+            0.7966666666666666,
+            0.4072164948453608
+          ],
+          "size": [
+            835,
+            551
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38204v1",
+          "png_sha256": "353a189b4a960aa860c571dd3fe1e7cdb0443accd5a25b3cbcc727f26b8d8081"
+        },
+        {
+          "file": "assets/stpi-main.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.10333333333333333,
+            0.1056701030927835,
+            0.9,
+            0.42010309278350516
+          ],
+          "size": [
+            1097,
+            561
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38204v1",
+          "png_sha256": "4b8aea2f7d47402a77b6cf9ba8cb2c10cd15d112017e09d8e2855439194aa6fb"
+        },
+        {
+          "file": "assets/stpi-ablation.png",
+          "paper_figure": "Table 3",
+          "page": 9,
+          "crop_normalized": [
+            0.10333333333333333,
+            0.1056701030927835,
+            0.9,
+            0.29896907216494845
+          ],
+          "size": [
+            1097,
+            345
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38204v1",
+          "png_sha256": "1c5f33db9d46445977ec69b32f40a7c465da4bdd6c1a2d0d9c33309aadb8260d"
+        }
+      ],
+      "folder": "VLM/2026-12-25",
+      "aliases": [
+        "arxiv:2612.38204",
+        "doi:10.48550/arxiv.2612.38204",
+        "id:arxiv:2612.38204",
+        "title:selftaughtpolicyimprovementforvisionlanguagegameagents",
+        "url:https://arxiv.org/abs/2612.38204",
+        "url:https://doi.org/10.48550/arxiv.2612.38204"
+      ]
+    },
+    {
+      "id": "arxiv:2612.39713",
+      "type": "paper",
+      "arxiv_id": "2612.39713",
+      "doi": "10.48550/arXiv.2612.39713",
+      "title": "The Geometry of Forgetting Depends on the Optimizer: Effective Interference Spectra in Multimodal LLM Post-Training",
+      "published": "2026-12-22",
+      "submitted_utc": "2026-12-22T03:56:24Z",
+      "url": "https://arxiv.org/abs/2612.39713",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.39713",
+        "https://doi.org/10.48550/arXiv.2612.39713"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.39713v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39713v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "Fixed v1 read. No dedicated public implementation independently verified. Paper includes algorithm, appendices and cost accounting.",
+      "pdf_sha256": "8591d58c515274484d6be8174ed8bb77bc1a1f24967d38bc84c0ae7030d1b977",
+      "figures": [
+        {
+          "file": "assets/geo-method.png",
+          "paper_figure": "Figure 1",
+          "page": 3,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.08505154639175258,
+            0.9233333333333333,
+            0.2190721649484536
+          ],
+          "size": [
+            1142,
+            238
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.39713v1",
+          "png_sha256": "7e94c607bfb4826c5439e41d9b3f8954ce50159b5289b73d7d1cf2c76a1d1b6c"
+        },
+        {
+          "file": "assets/geo-main.png",
+          "paper_figure": "Table 3",
+          "page": 6,
+          "crop_normalized": [
+            0.10333333333333333,
+            0.38917525773195877,
+            0.9133333333333333,
+            0.5824742268041238
+          ],
+          "size": [
+            1116,
+            344
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.39713v1",
+          "png_sha256": "290439f4403eb795722a3067ff80f04676958243c94ba764b2fa0e71c4b82fba"
+        },
+        {
+          "file": "assets/geo-sweep.png",
+          "paper_figure": "Figure 3",
+          "page": 7,
+          "crop_normalized": [
+            0.09666666666666666,
+            0.0979381443298969,
+            0.9166666666666666,
+            0.2654639175257732
+          ],
+          "size": [
+            1129,
+            298
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.39713v1",
+          "png_sha256": "4044b73db6b75e0e31eda5bc3b2c1e670dca4cda60dbf663431200bd61b11bb5"
+        }
+      ],
+      "folder": "VLM/2026-12-25",
+      "aliases": [
+        "arxiv:2612.39713",
+        "doi:10.48550/arxiv.2612.39713",
+        "id:arxiv:2612.39713",
+        "title:thegeometryofforgettingdependsontheoptimizereffectiveinterferencespectrainmultimodalllmposttraining",
+        "url:https://arxiv.org/abs/2612.39713",
+        "url:https://doi.org/10.48550/arxiv.2612.39713"
+      ]
+    },
+    {
+      "id": "arxiv:2612.38390",
+      "type": "paper",
+      "arxiv_id": "2612.38390",
+      "doi": "10.48550/arXiv.2612.38390",
+      "title": "S3D-CLIP: Syntactically-Steered Subspace Distillation for Compositional Vision-Language Models",
+      "published": "2026-12-23",
+      "submitted_utc": "2026-12-23T05:51:38Z",
+      "url": "https://arxiv.org/abs/2612.38390",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.38390",
+        "https://doi.org/10.48550/arXiv.2612.38390"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.38390v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38390v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "Fixed v1 read. No dedicated public code or weights independently verified. Section 4 provides benchmark protocol and main hyperparameters.",
+      "pdf_sha256": "67fdbef63182fa4e5766bd8ddc1a7b4e1d58c69af6bd3f447da902a834183674",
+      "figures": [
+        {
+          "file": "assets/s3d-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.059278350515463915,
+            0.9233333333333333,
+            0.4072164948453608
+          ],
+          "size": [
+            1156,
+            620
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38390v1",
+          "png_sha256": "731d07e5e3067dcc08f16c99465215d6aaffc722c6c20959c68c3a919cdc9a97"
+        },
+        {
+          "file": "assets/s3d-main.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.061855670103092786,
+            0.9233333333333333,
+            0.3402061855670103
+          ],
+          "size": [
+            1156,
+            496
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38390v1",
+          "png_sha256": "57b441ab6983a0662c92e1e18366f044fef6d8af049b7fa45d3f7ff9adfa9ef7"
+        },
+        {
+          "file": "assets/s3d-ablation.png",
+          "paper_figure": "Table 3",
+          "page": 7,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.07216494845360824,
+            0.49666666666666665,
+            0.22422680412371135
+          ],
+          "size": [
+            569,
+            271
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38390v1",
+          "png_sha256": "02593814bdbb80b486b7bb3de60f2a1f804f70c06677dfe8c31f2fee39381b65"
+        }
+      ],
+      "folder": "VLM/2026-12-25",
+      "aliases": [
+        "arxiv:2612.38390",
+        "doi:10.48550/arxiv.2612.38390",
+        "id:arxiv:2612.38390",
+        "title:s3dclipsyntacticallysteeredsubspacedistillationforcompositionalvisionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.38390",
+        "url:https://doi.org/10.48550/arxiv.2612.38390"
+      ]
+    },
+    {
+      "id": "arxiv:2612.39196",
+      "type": "paper",
+      "arxiv_id": "2612.39196",
+      "doi": "10.48550/arXiv.2612.39196",
+      "title": "ConWise-FT: Fine-Tuning and Blending the Image Projector for Few-Shot Biomedical VLM Adaptation",
+      "published": "2026-12-23",
+      "submitted_utc": "2026-12-23T14:26:09Z",
+      "url": "https://arxiv.org/abs/2612.39196",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.39196",
+        "https://doi.org/10.48550/arXiv.2612.39196"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.39196v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39196v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/alperbahcekapili/conwise-ft-midl2027",
+      "code_verification": "Verified public repository and its medical, probes, scripts and results directories through the public GitHub contents API. Experiments not rerun.",
+      "pdf_sha256": "bc44e692896780437cfdf3ce432ea707c22dbfdb3dfe7fe20bc094fa717b8546",
+      "figures": [
+        {
+          "file": "assets/conwise-method.png",
+          "paper_figure": "Figure 1",
+          "page": 4,
+          "crop_normalized": [
+            0.13333333333333333,
+            0.1056701030927835,
+            0.8566666666666667,
+            0.3788659793814433
+          ],
+          "size": [
+            996,
+            487
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.39196v1",
+          "png_sha256": "55a958f1f7dc7bb8695f976b53947f316421ee1ea99ba3882e98b829ab25b7d1"
+        },
+        {
+          "file": "assets/conwise-main.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.37371134020618557,
+            0.8566666666666667,
+            0.7551546391752577
+          ],
+          "size": [
+            1065,
+            680
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.39196v1",
+          "png_sha256": "57dd8acfae99c184d3820c2d67acb20cc5b8c72709140f3845d3f083997ae319"
+        },
+        {
+          "file": "assets/conwise-ablation.png",
+          "paper_figure": "Table 5",
+          "page": 10,
+          "crop_normalized": [
+            0.09,
+            0.12628865979381443,
+            0.9133333333333333,
+            0.41494845360824745
+          ],
+          "size": [
+            1134,
+            514
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.39196v1",
+          "png_sha256": "c774d95d51644ccc3599e84dfeec4adfc0c8926bb87c6a9719debc3e893448c8"
+        }
+      ],
+      "folder": "VLM/2026-12-25",
+      "aliases": [
+        "arxiv:2612.39196",
+        "doi:10.48550/arxiv.2612.39196",
+        "id:arxiv:2612.39196",
+        "title:conwiseftfinetuningandblendingtheimageprojectorforfewshotbiomedicalvlmadaptation",
+        "url:https://arxiv.org/abs/2612.39196",
+        "url:https://doi.org/10.48550/arxiv.2612.39196"
+      ]
+    },
+    {
+      "id": "arxiv:2612.32775",
+      "type": "paper",
+      "arxiv_id": "2612.32775",
+      "doi": "10.48550/arXiv.2612.32775",
+      "title": "Keep What the Answer Needs: Visual Variational Token Compression for Vision-Language Models",
+      "published": "2026-12-20",
+      "submitted_utc": "2026-12-20T03:03:05Z",
+      "url": "https://arxiv.org/abs/2612.32775",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.32775",
+        "https://doi.org/10.48550/arXiv.2612.32775"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.32775v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32775v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "Fixed v1 read. No dedicated training code or checkpoints independently verified. Appendix reports optimizer and greedy selection.",
+      "pdf_sha256": "bbdfddb790c1d00027358d46472385f4f71c575d9a55037f7a105cd0e50f19ff",
+      "figures": [
+        {
+          "file": "assets/viva-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.06958762886597938,
+            0.9133333333333333,
+            0.37628865979381443
+          ],
+          "size": [
+            1129,
+            547
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32775v1",
+          "png_sha256": "9c5a418344a5ad1ca25da89dd69f7cb5a47f2c586e053e79c0b1df4fdb938ca8"
+        },
+        {
+          "file": "assets/viva-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.06701030927835051,
+            0.9133333333333333,
+            0.47164948453608246
+          ],
+          "size": [
+            1129,
+            721
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32775v1",
+          "png_sha256": "a1941cce63896aaf33f6060157cd28d513559819bc48e6e75eb84aeb17eb2dbd"
+        },
+        {
+          "file": "assets/viva-ablation.png",
+          "paper_figure": "Table 5",
+          "page": 8,
+          "crop_normalized": [
+            0.09333333333333334,
+            0.35309278350515466,
+            0.9133333333333333,
+            0.42010309278350516
+          ],
+          "size": [
+            1129,
+            120
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32775v1",
+          "png_sha256": "d87226f65fac8848d60c514ce0d5a664f9712a7ab17a84ba8a3fbce285ae1502"
+        }
+      ],
+      "folder": "VLM/2026-12-25",
+      "aliases": [
+        "arxiv:2612.32775",
+        "doi:10.48550/arxiv.2612.32775",
+        "id:arxiv:2612.32775",
+        "title:keepwhattheanswerneedsvisualvariationaltokencompressionforvisionlanguagemodels",
+        "url:https://arxiv.org/abs/2612.32775",
+        "url:https://doi.org/10.48550/arxiv.2612.32775"
+      ]
+    },
+    {
       "id": "arxiv:2612.36752",
       "type": "paper",
       "arxiv_id": "2612.36752",
@@ -68228,6 +68643,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.38204": "VLM/2026-12-25",
+    "doi:10.48550/arxiv.2612.38204": "VLM/2026-12-25",
+    "id:arxiv:2612.38204": "VLM/2026-12-25",
+    "title:selftaughtpolicyimprovementforvisionlanguagegameagents": "VLM/2026-12-25",
+    "url:https://arxiv.org/abs/2612.38204": "VLM/2026-12-25",
+    "url:https://doi.org/10.48550/arxiv.2612.38204": "VLM/2026-12-25",
+    "arxiv:2612.39713": "VLM/2026-12-25",
+    "doi:10.48550/arxiv.2612.39713": "VLM/2026-12-25",
+    "id:arxiv:2612.39713": "VLM/2026-12-25",
+    "title:thegeometryofforgettingdependsontheoptimizereffectiveinterferencespectrainmultimodalllmposttraining": "VLM/2026-12-25",
+    "url:https://arxiv.org/abs/2612.39713": "VLM/2026-12-25",
+    "url:https://doi.org/10.48550/arxiv.2612.39713": "VLM/2026-12-25",
+    "arxiv:2612.38390": "VLM/2026-12-25",
+    "doi:10.48550/arxiv.2612.38390": "VLM/2026-12-25",
+    "id:arxiv:2612.38390": "VLM/2026-12-25",
+    "title:s3dclipsyntacticallysteeredsubspacedistillationforcompositionalvisionlanguagemodels": "VLM/2026-12-25",
+    "url:https://arxiv.org/abs/2612.38390": "VLM/2026-12-25",
+    "url:https://doi.org/10.48550/arxiv.2612.38390": "VLM/2026-12-25",
+    "arxiv:2612.39196": "VLM/2026-12-25",
+    "doi:10.48550/arxiv.2612.39196": "VLM/2026-12-25",
+    "id:arxiv:2612.39196": "VLM/2026-12-25",
+    "title:conwiseftfinetuningandblendingtheimageprojectorforfewshotbiomedicalvlmadaptation": "VLM/2026-12-25",
+    "url:https://arxiv.org/abs/2612.39196": "VLM/2026-12-25",
+    "url:https://doi.org/10.48550/arxiv.2612.39196": "VLM/2026-12-25",
+    "arxiv:2612.32775": "VLM/2026-12-25",
+    "doi:10.48550/arxiv.2612.32775": "VLM/2026-12-25",
+    "id:arxiv:2612.32775": "VLM/2026-12-25",
+    "title:keepwhattheanswerneedsvisualvariationaltokencompressionforvisionlanguagemodels": "VLM/2026-12-25",
+    "url:https://arxiv.org/abs/2612.32775": "VLM/2026-12-25",
+    "url:https://doi.org/10.48550/arxiv.2612.32775": "VLM/2026-12-25",
     "arxiv:2612.36752": "VLM/2026-12-24",
     "doi:10.48550/arxiv.2612.36752": "VLM/2026-12-24",
     "id:arxiv:2612.36752": "VLM/2026-12-24",
