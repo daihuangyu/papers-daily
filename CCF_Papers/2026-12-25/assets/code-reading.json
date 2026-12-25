@@ -1,0 +1,132 @@
+{
+  "moma": {
+    "repository": "https://github.com/HybridRobotics/MomaGraph",
+    "commit": "aacc96ff274e9601532876b4dea96c83d955f489",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "7f8c08c880508b117c9799a9ed68c3d64cd849d2ab178c796a4c9db9d59420ae",
+        "source_url": "https://raw.githubusercontent.com/HybridRobotics/MomaGraph/aacc96ff274e9601532876b4dea96c83d955f489/README.md"
+      },
+      {
+        "path": "eval.py",
+        "sha256": "76b3dc43c754aa438e1efbfe8283cd6bedbfea1a62509467d2b8539389870ec4",
+        "source_url": "https://raw.githubusercontent.com/HybridRobotics/MomaGraph/aacc96ff274e9601532876b4dea96c83d955f489/eval.py"
+      },
+      {
+        "path": "prompts.py",
+        "sha256": "3496043c515e4a0092ad0795bb54ce00773a48f94b986bad0232a482831d88f7",
+        "source_url": "https://raw.githubusercontent.com/HybridRobotics/MomaGraph/aacc96ff274e9601532876b4dea96c83d955f489/prompts.py"
+      },
+      {
+        "path": "eval_direct.py",
+        "sha256": "71f5a28239391e9bc7bc16915f37e88010f65fbc3c4b36c9c4b4f32de4ab3332",
+        "source_url": "https://raw.githubusercontent.com/HybridRobotics/MomaGraph/aacc96ff274e9601532876b4dea96c83d955f489/eval_direct.py"
+      }
+    ],
+    "notes": "Reviewed graph-first and direct QA evaluation and their prompts. The public repo does not include a full RL training pipeline.",
+    "experiments_executed": false
+  },
+  "edit": {
+    "repository": "https://github.com/adobe-research/EditVerse",
+    "commit": "eeca9ce9f99db2d5c90e775853735025523c9334",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "ef8205fb72aef8a19336ef94562c938b856b6e8b42cea0fb821648efd51fe5a7",
+        "source_url": "https://raw.githubusercontent.com/adobe-research/EditVerse/eeca9ce9f99db2d5c90e775853735025523c9334/README.md"
+      },
+      {
+        "path": "eval.py",
+        "sha256": "d684aadf1f8880d0269c4694e154ebff60f25c6ab8886eada692ae9432030b85",
+        "source_url": "https://raw.githubusercontent.com/adobe-research/EditVerse/eeca9ce9f99db2d5c90e775853735025523c9334/eval.py"
+      },
+      {
+        "path": "automatic_evaluation/dino_temporal_consistency.py",
+        "sha256": "fdd665a7b4c1cb3507ad92a79640412e1ecad64cae83eac7d82bf66713f95039",
+        "source_url": "https://raw.githubusercontent.com/adobe-research/EditVerse/eeca9ce9f99db2d5c90e775853735025523c9334/automatic_evaluation/dino_temporal_consistency.py"
+      },
+      {
+        "path": "automatic_evaluation/editing_vlm_evaluation.py",
+        "sha256": "39b33f6d145784f8c2685c4d0d07ba93ff21f301593010316f619401db06b81a",
+        "source_url": "https://raw.githubusercontent.com/adobe-research/EditVerse/eeca9ce9f99db2d5c90e775853735025523c9334/automatic_evaluation/editing_vlm_evaluation.py"
+      }
+    ],
+    "notes": "Reviewed EditVerseBench evaluation, frame scoring and judge. Public repo scope is evaluation, not full model training.",
+    "experiments_executed": false
+  },
+  "opti": {
+    "repository": "https://github.com/ThomasRupf/opti-bfm",
+    "commit": "19a5e228c1e7290892140d7f301dfbc8a0debb19",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "67a87ecfe8ac95314aa4c5d87f66ff31f6c53d58a0de77b32b50075ac401eca1",
+        "source_url": "https://raw.githubusercontent.com/ThomasRupf/opti-bfm/19a5e228c1e7290892140d7f301dfbc8a0debb19/README.md"
+      },
+      {
+        "path": "agents/optimistic.py",
+        "sha256": "a496880e57e6b9e1b5b4a72c8db006cb555bcc913470c827c6f40da1e57580b1",
+        "source_url": "https://raw.githubusercontent.com/ThomasRupf/opti-bfm/19a5e228c1e7290892140d7f301dfbc8a0debb19/agents/optimistic.py"
+      },
+      {
+        "path": "main.py",
+        "sha256": "d866a8936a1afebc4ee5ec01ea1386395022036bc475a4d3fdc59056089d413c",
+        "source_url": "https://raw.githubusercontent.com/ThomasRupf/opti-bfm/19a5e228c1e7290892140d7f301dfbc8a0debb19/main.py"
+      }
+    ],
+    "notes": "Reviewed optimistic and posterior-sampling actor branches and experiment entry point.",
+    "experiments_executed": false
+  },
+  "diver": {
+    "repository": "https://github.com/NJU-RL/DIVER",
+    "commit": "5870b47c695abdfc3a29b7a50c4b329ba7e4be06",
+    "files": [
+      {
+        "path": "readme.md",
+        "sha256": "b01ca9498736ac4bb2847546ebec258e762b4a37d0e0b854c94c67a9f39cbbb4",
+        "source_url": "https://raw.githubusercontent.com/NJU-RL/DIVER/5870b47c695abdfc3a29b7a50c4b329ba7e4be06/readme.md"
+      },
+      {
+        "path": "verl/div_src/ray_trainer.py",
+        "sha256": "b580aaa541f7ef0aaded832af083184c33ca0b9b25b70ed3ee8810ad577df0c2",
+        "source_url": "https://raw.githubusercontent.com/NJU-RL/DIVER/5870b47c695abdfc3a29b7a50c4b329ba7e4be06/verl/div_src/ray_trainer.py"
+      },
+      {
+        "path": "verl/div_src/reward_fn.py",
+        "sha256": "d78ff4517afecd85b4a02d4c9fd89a3b92f06f88a50d69c4c8ab59915f58aea2",
+        "source_url": "https://raw.githubusercontent.com/NJU-RL/DIVER/5870b47c695abdfc3a29b7a50c4b329ba7e4be06/verl/div_src/reward_fn.py"
+      },
+      {
+        "path": "scripts/train/train_diver.sh",
+        "sha256": "84c1aaa7ac4f4dd66ea241bcdd5e067cea0950988a800ddd4113c616095986c7",
+        "source_url": "https://raw.githubusercontent.com/NJU-RL/DIVER/5870b47c695abdfc3a29b7a50c4b329ba7e4be06/scripts/train/train_diver.sh"
+      }
+    ],
+    "notes": "Reviewed rollout runner, score logging, verifier and launch configuration.",
+    "experiments_executed": false
+  },
+  "dart": {
+    "repository": "https://github.com/fvliang/DART",
+    "commit": "9c059fd772357f4139bfeca0d7f282ed3788eca1",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "7e4db3a6cdcd8ab238560cffdef382003f62dbcd29642feb65a2e20e4c38bafa",
+        "source_url": "https://raw.githubusercontent.com/fvliang/DART/9c059fd772357f4139bfeca0d7f282ed3788eca1/README.md"
+      },
+      {
+        "path": "dart/model/dart_utils.py",
+        "sha256": "1a8b6674a8a9977436a4cb39906d97c1481b66df428c5f39d0ede1c16d4ba8d9",
+        "source_url": "https://raw.githubusercontent.com/fvliang/DART/9c059fd772357f4139bfeca0d7f282ed3788eca1/dart/model/dart_utils.py"
+      },
+      {
+        "path": "dart/tree_search/tree_search.py",
+        "sha256": "c05dff48e779237ef8a18c76eef78ef00e625bab2cb958959101dc4df6cda833",
+        "source_url": "https://raw.githubusercontent.com/fvliang/DART/9c059fd772357f4139bfeca0d7f282ed3788eca1/dart/tree_search/tree_search.py"
+      }
+    ],
+    "notes": "Reviewed target verification and tree construction code. Paper claims on distributional fidelity were not tested.",
+    "experiments_executed": false
+  }
+}

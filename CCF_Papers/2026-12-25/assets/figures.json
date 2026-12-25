@@ -1,0 +1,222 @@
+[
+  {
+    "file": "moma-fig1.png",
+    "paper": "moma",
+    "figure": "fig1",
+    "physical_pdf_page": 1,
+    "crop_points_from_top_left": [
+      104,
+      229,
+      509,
+      427
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9baf31febefde7bd76023c2d2f13cbd7-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "e58e0c0d62cdcc0496cd35c6335b0f7432f4b262ee925fa4d5c17f5a942ed5f6",
+    "sha256": "2dd959828cbb764c31482c9e388e3745d619737a82cce6f4efb178f6f24ee366",
+    "pixels": [
+      1215,
+      594
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1 · 图 1，正式 PDF 物理第 1 页。看中央多视角场景如何按不同指令生成局部图。相同物体可在不同任务下保留不同的功能边。"
+  },
+  {
+    "file": "moma-table2.png",
+    "paper": "moma",
+    "figure": "table2",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      104,
+      79,
+      509,
+      232
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9baf31febefde7bd76023c2d2f13cbd7-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "e58e0c0d62cdcc0496cd35c6335b0f7432f4b262ee925fa4d5c17f5a942ed5f6",
+    "sha256": "48121fdc908bf755b0ff9817f5b8f6759d82b37827badee8d1859157d9e03804",
+    "pixels": [
+      1215,
+      459
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2 · 表 2，正式 PDF 物理第 9 页。对同一模型先横看有图与无图，再比较不同模型。MomaGraph-R1 从 65.1% 到 71.6%，有图的 Qwen 底座为 60.2%，差 11.4 个百分点。Claude-4.5-Sonnet 有图为 73.9%。表 6 改成权重 0.5、0.5、0.5 时整体为 68.2%。真实机器人使用每场景遥操作得到的任务技能，结果不能直接泛化为高层规划带来了通用低层控制。[基础：SceneFun3D](https://scenefun3d.github.io/)"
+  },
+  {
+    "file": "edit-fig2.png",
+    "paper": "edit",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      104,
+      247,
+      509,
+      395
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ddde1b5ea09ec7f4a95352b82ec14979-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "5b4fcd75a75a003b833eda841cbc1bb239959786f33fdc39b23599c844cd6b0f",
+    "sha256": "3db1f7484fec298bc5ecb1deb56a63571314d2eb9df017fbbeadf996fe10a38d",
+    "pixels": [
+      1215,
+      444
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3 · 图 2，正式 PDF 物理第 4 页。左边交错的段先统一线性映射，右边展示序列、时间和空间位置。观察干净参考与带噪目标在网络输入的不同位置。"
+  },
+  {
+    "file": "edit-table2.png",
+    "paper": "edit",
+    "figure": "table2",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      104,
+      75,
+      509,
+      331
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ddde1b5ea09ec7f4a95352b82ec14979-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "5b4fcd75a75a003b833eda841cbc1bb239959786f33fdc39b23599c844cd6b0f",
+    "sha256": "1cbc1b03e7d8c8e5b6d5dfb8b87e4f38cd2eed62ac58fc4a66ba567975116e37",
+    "pixels": [
+      1215,
+      768
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4 · 表 2，正式 PDF 物理第 8 页。200 个编辑对、20 类、横竖各半。EditVerse 的 VLM 编辑忠实度为 7.65、Runway Aleph 7.44，后者在 Pick Score 20.42 对 20.07 等多项领先。商业对照基础模型与训练资源不同。表 4、5 另做 20k 步数据及位置消融，不能直接混同完整模型。内部数据不可直接复现，复杂空间替换和超长输入依然有失效与成本。[进阶：Flow Matching](https://arxiv.org/abs/2210.02747)"
+  },
+  {
+    "file": "opti-fig1.png",
+    "paper": "opti",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      104,
+      76,
+      509,
+      244
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6a616eeef41984f3bb23f81c3b9cb689-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "a79112fe84b40dc7dfa322dc047c2e93d7125d7b9307f30e064a6da3209bac9e",
+    "sha256": "8ee3ea9ed45116026fc229b233673329deb719f457038030ccc2deb390f54970",
+    "pixels": [
+      1215,
+      504
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5 · 图 1，正式 PDF 物理第 2 页。上路线每次交互更新任务信念，下路线预先标一批数据后一次估计。看不同轨迹的观测如何改变下次选取的策略。"
+  },
+  {
+    "file": "opti-fig2.png",
+    "paper": "opti",
+    "figure": "fig2",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      75,
+      509,
+      216
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6a616eeef41984f3bb23f81c3b9cb689-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "a79112fe84b40dc7dfa322dc047c2e93d7125d7b9307f30e064a6da3209bac9e",
+    "sha256": "863340af95b6c17b4d4269f39e4458b36275c7a6d698c44428c28613b7112ddc",
+    "pixels": [
+      1215,
+      423
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 6 · 图 2，正式 PDF 物理第 7 页。横轴交互轮次，纵轴相对 Oracle 的任务表现，阴影为 3 个训练种子的极值区间。论文汇报 UCB 约 5 轮追至 Oracle，Cheetah 上 TS 早期较慢。Oracle 可用约 50k 有标签状态，LoLA 从未知任务起步；这个差异也是实验目的。可信区间取决于奖励可线性表达程度，候选只有有限覆盖，现实任务的反馈滞后也会影响结论。[基础：强化学习教材](http://incompleteideas.net/book/the-book-2nd.html)"
+  },
+  {
+    "file": "diver-fig2.png",
+    "paper": "diver",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      104,
+      76,
+      509,
+      272
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/74164872c24945a391473a8da5415843-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "07d70f026ee37edb787b7c7fbfba3684e13f341035a86f10a740ae3e85442717",
+    "sha256": "4d1eee2b8f7e6ea34f799b5ecb8d295e2a188b5462a6a238c24f161b4cbc1505",
+    "pixels": [
+      1215,
+      588
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 7 · 图 2，正式 PDF 物理第 3 页。从同题样本到互异矩阵，再查验哪几条奖励被遮住，读最右侧的组优势。"
+  },
+  {
+    "file": "diver-table1.png",
+    "paper": "diver",
+    "figure": "table1",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      104,
+      84,
+      509,
+      349
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/74164872c24945a391473a8da5415843-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "07d70f026ee37edb787b7c7fbfba3684e13f341035a86f10a740ae3e85442717",
+    "sha256": "84bbe21e5b27129d00366ee4883b46bbf7af26dc20b99a0711adb3e83b466bc8",
+    "pixels": [
+      1215,
+      795
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 8 · 表 1，正式 PDF 物理第 8 页。按同底座比较，MIX 域内均值 43.1 对 Entropy-RL 41.8，域外 58.8 对 56.0；OlympiadBench 的 46.1 来自 ED、MIX 为 44.0。Minerva 的 MIX 29.4 低于 Entropy-RL 31.6。小集合报 avg@32，较大集合报 pass@1。Pass@k 另用多次生成口径。图 7 的奖励对象消融和图 8 的度量窗口有助于区分奖励与生成长度。结果受正确性判定与公式抽取准确率限制。[进阶：DeepSeekMath 与 GRPO](https://arxiv.org/abs/2402.03300)"
+  },
+  {
+    "file": "dart-fig3.png",
+    "paper": "dart",
+    "figure": "fig3",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      66,
+      66,
+      529,
+      361
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.492.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "d79b5eecc0aba3f852b1ebbc7828cd242e209e9ba9d925b76b4dbeaf18574c75",
+    "sha256": "1a20c7b6c309983766dd06e1a2f5151861bc2c460c7d5bd3d96c4afff98640b1",
+    "pixels": [
+      1389,
+      885
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 9 · 图 3，正式 PDF 物理第 4 页。沿标号看目标隐藏层提取、并行草稿和连续性剪枝、再到目标树注意力。草稿一次前向仍会有掩码位置计算和裁树成本。"
+  },
+  {
+    "file": "dart-table1.png",
+    "paper": "dart",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      67,
+      65,
+      529,
+      453
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.492.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "d79b5eecc0aba3f852b1ebbc7828cd242e209e9ba9d925b76b4dbeaf18574c75",
+    "sha256": "85123dfd810c49b82bd75cc274bcb1571918732ad19e6ea20b1e13b7a3a5366b",
+    "pixels": [
+      1386,
+      1164
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 10 · 表 1，正式 PDF 物理第 7 页。同为 batch 1，Qwen3-14B、温度 0 时 DART 七集均值 2.77 倍、EAGLE3 2.02 倍，平均每轮 3.67 对 3.48。Qwen3-32B 在温度 1 为 2.19 对 1.97 倍，即使 DART 平均每轮 3.55 小于 EAGLE3 3.67。表 2 去 N-gram 后 HumanEval 接受长度从 3.63 降到 3.13。SPS 的草稿长度 5，需和长度 8 的两方法分开理解；低批量与特定硬件下的速度不能直接迁移到多请求服务。保留两版标题和共同 arXiv 号作去重。[基础：推测解码](https://arxiv.org/abs/2211.17192)"
+  }
+]

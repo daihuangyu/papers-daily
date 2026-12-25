@@ -1,0 +1,1151 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "direction": "CCF_Papers",
+  "topic": "任务表征、多样化推理与并行解码",
+  "selection_year": 2026,
+  "selection_basis": "acceptance_year",
+  "window_start": "2026-01-01",
+  "window_end": "2026-12-31",
+  "window_semantics": "Official 2026 main track acceptance; no preprint recency cutoff.",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "composition": {
+    "CCF_A": 4,
+    "CCF_B": 1,
+    "oral": 3,
+    "poster": 2,
+    "spotlight": 0,
+    "unknown": 0
+  },
+  "sources": [
+    {
+      "id": "arxiv:2512.16909",
+      "key": "moma",
+      "type": "paper",
+      "title": "MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Models for Embodied Task Planning",
+      "authors": [
+        "Yuanchen Ju",
+        "Yongyuan Liang",
+        "Yen-Jen Wang",
+        "Gireesh Nandiraju",
+        "Yuanliang Ju",
+        "Seungjae (Jay) Lee",
+        "Qiao Gu",
+        "Elvis Hsieh",
+        "Furong Huang",
+        "Koushil Sreenath"
+      ],
+      "title_aliases": [
+        "MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Model for Embodied Task Planning"
+      ],
+      "published": "2025-12-18",
+      "original_date": "2025-12-18",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/9baf31febefde7bd76023c2d2f13cbd7-Abstract-Conference.html",
+      "arxiv_id": "2512.16909",
+      "doi": "10.48550/arXiv.2512.16909",
+      "canonical_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/9baf31febefde7bd76023c2d2f13cbd7-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/9baf31febefde7bd76023c2d2f13cbd7-Paper-Conference.pdf",
+        "https://iclr.cc/virtual/2026/oral/10011624",
+        "https://openreview.net/forum?id=3eTr9dGwJv",
+        "https://arxiv.org/abs/2512.16909",
+        "https://arxiv.org/abs/2512.16909v1",
+        "https://doi.org/10.48550/arXiv.2512.16909",
+        "https://iclr.cc/virtual/2026/poster/10011623"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2512.16909v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2025-12-18",
+        "arxiv_v1_url": "https://arxiv.org/abs/2512.16909v1",
+        "snapshot": "assets/official-records/moma-first.html",
+        "snapshot_sha256": "d71b3c68e2243e0fb32681ad717e209930189d4de660a8e9807795da814c7179"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-19",
+          "refresh_note": "2026-12-25 download returned an access challenge; used the official PDF saved on 2026-12-19 and confirmed the official release listing and checked the category pages in the saved PDF.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-25",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/9baf31febefde7bd76023c2d2f13cbd7-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/moma-proceedings.html",
+          "snapshot_sha256": "694b1c230e6d4e0a8a1771597067b4395f5197eeaa23818379f96a49462b8864"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-25",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10011624",
+          "event_id": "10011624",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-oral-program.html",
+            "snapshot_sha256": "dfd99c85a3a34ba140e55834b2720806fcc0c897d003b00ccb561adbfa2d53d2"
+          },
+          "snapshot": "assets/official-records/moma-event.html",
+          "snapshot_sha256": "49027695a3e73a0d4f1efdae47d5a735b2b55f551ca16aca83114ecc71274106",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10011623"
+        }
+      },
+      "citation_count": {
+        "value": 23,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4417531502",
+        "queried_at": "2026-12-25",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-22T07:20:16.147310",
+        "snapshot": "assets/citation-records/moma-citation.json",
+        "snapshot_sha256": "b1b010800bf13573ac55e52ed43a1bbfa032b51ac913e1e9ca82aae480da96da"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9baf31febefde7bd76023c2d2f13cbd7-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "e58e0c0d62cdcc0496cd35c6335b0f7432f4b262ee925fa4d5c17f5a942ed5f6",
+      "source_pdf_pages": 26,
+      "code_url": "https://github.com/HybridRobotics/MomaGraph",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Reviewed graph-first and direct QA evaluation and their prompts. The public repo does not include a full RL training pipeline.",
+        "checked_on": "2026-12-25",
+        "record": "assets/code-reading.json",
+        "commit": "aacc96ff274e9601532876b4dea96c83d955f489"
+      },
+      "project_or_author_blog_url": "https://hybridrobotics.github.io/MomaGraph/",
+      "figures": [
+        {
+          "file": "moma-fig1.png",
+          "paper": "moma",
+          "figure": "fig1",
+          "physical_pdf_page": 1,
+          "crop_points_from_top_left": [
+            104,
+            229,
+            509,
+            427
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9baf31febefde7bd76023c2d2f13cbd7-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "e58e0c0d62cdcc0496cd35c6335b0f7432f4b262ee925fa4d5c17f5a942ed5f6",
+          "sha256": "2dd959828cbb764c31482c9e388e3745d619737a82cce6f4efb178f6f24ee366",
+          "pixels": [
+            1215,
+            594
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1 · 图 1，正式 PDF 物理第 1 页。看中央多视角场景如何按不同指令生成局部图。相同物体可在不同任务下保留不同的功能边。"
+        },
+        {
+          "file": "moma-table2.png",
+          "paper": "moma",
+          "figure": "table2",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            104,
+            79,
+            509,
+            232
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9baf31febefde7bd76023c2d2f13cbd7-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "e58e0c0d62cdcc0496cd35c6335b0f7432f4b262ee925fa4d5c17f5a942ed5f6",
+          "sha256": "48121fdc908bf755b0ff9817f5b8f6759d82b37827badee8d1859157d9e03804",
+          "pixels": [
+            1215,
+            459
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2 · 表 2，正式 PDF 物理第 9 页。对同一模型先横看有图与无图，再比较不同模型。MomaGraph-R1 从 65.1% 到 71.6%，有图的 Qwen 底座为 60.2%，差 11.4 个百分点。Claude-4.5-Sonnet 有图为 73.9%。表 6 改成权重 0.5、0.5、0.5 时整体为 68.2%。真实机器人使用每场景遥操作得到的任务技能，结果不能直接泛化为高层规划带来了通用低层控制。[基础：SceneFun3D](https://scenefun3d.github.io/)"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2509.20360",
+      "key": "edit",
+      "type": "paper",
+      "title": "EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning",
+      "authors": [
+        "Xuan Ju",
+        "Tianyu Wang",
+        "Yuqian Zhou",
+        "HE Zhang",
+        "Qing Liu",
+        "Cherry Zhao",
+        "Zhifei Zhang",
+        "Yijun Li",
+        "Yuanhao Cai",
+        "Shaoteng Liu",
+        "Daniil Pakhomov",
+        "Zhe Lin",
+        "Soo Ye Kim",
+        "Qiang Xu"
+      ],
+      "title_aliases": [],
+      "published": "2025-09-24",
+      "original_date": "2025-09-24",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ddde1b5ea09ec7f4a95352b82ec14979-Abstract-Conference.html",
+      "arxiv_id": "2509.20360",
+      "doi": "10.48550/arXiv.2509.20360",
+      "canonical_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ddde1b5ea09ec7f4a95352b82ec14979-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/ddde1b5ea09ec7f4a95352b82ec14979-Paper-Conference.pdf",
+        "https://iclr.cc/virtual/2026/oral/10008584",
+        "https://openreview.net/forum?id=blJXE07r7I",
+        "https://arxiv.org/abs/2509.20360",
+        "https://arxiv.org/abs/2509.20360v1",
+        "https://doi.org/10.48550/arXiv.2509.20360",
+        "https://iclr.cc/virtual/2026/poster/10008583"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2509.20360v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2025-09-24",
+        "arxiv_v1_url": "https://arxiv.org/abs/2509.20360v1",
+        "snapshot": "assets/official-records/edit-first.html",
+        "snapshot_sha256": "680e312520b354a8bd1e28414ffc8318cecba527bfc623ae65e43c169d5ca7e2"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-19",
+          "refresh_note": "2026-12-25 download returned an access challenge; used the official PDF saved on 2026-12-19 and confirmed the official release listing and checked the category pages in the saved PDF.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-25",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ddde1b5ea09ec7f4a95352b82ec14979-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/edit-proceedings.html",
+          "snapshot_sha256": "b574cab42526120f0677fc17080a308f7bb73eefc445596e88b9a7d7adba341f"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-25",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10008584",
+          "event_id": "10008584",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-oral-program.html",
+            "snapshot_sha256": "dfd99c85a3a34ba140e55834b2720806fcc0c897d003b00ccb561adbfa2d53d2"
+          },
+          "snapshot": "assets/official-records/edit-event.html",
+          "snapshot_sha256": "bbe4c92dee7861407195146bbcdebdafefc21b1286513edfa8be1c9fee27d72e",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10008583"
+        }
+      },
+      "citation_count": {
+        "value": 83,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7083306376",
+        "queried_at": "2026-12-25",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-24T06:58:32.768515",
+        "snapshot": "assets/citation-records/edit-citation.json",
+        "snapshot_sha256": "6558ad481e41c01adc6321c13f4f0237a8d535776e10ffda6ee52ed9e2591074"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ddde1b5ea09ec7f4a95352b82ec14979-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "5b4fcd75a75a003b833eda841cbc1bb239959786f33fdc39b23599c844cd6b0f",
+      "source_pdf_pages": 22,
+      "code_url": "https://github.com/adobe-research/EditVerse",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Reviewed EditVerseBench evaluation, frame scoring and judge. Public repo scope is evaluation, not full model training.",
+        "checked_on": "2026-12-25",
+        "record": "assets/code-reading.json",
+        "commit": "eeca9ce9f99db2d5c90e775853735025523c9334"
+      },
+      "project_or_author_blog_url": "https://research.adobe.com/publication/editverse-unifying-image-and-video-editing-and-generation-with-in-context-learning/",
+      "figures": [
+        {
+          "file": "edit-fig2.png",
+          "paper": "edit",
+          "figure": "fig2",
+          "physical_pdf_page": 4,
+          "crop_points_from_top_left": [
+            104,
+            247,
+            509,
+            395
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ddde1b5ea09ec7f4a95352b82ec14979-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "5b4fcd75a75a003b833eda841cbc1bb239959786f33fdc39b23599c844cd6b0f",
+          "sha256": "3db1f7484fec298bc5ecb1deb56a63571314d2eb9df017fbbeadf996fe10a38d",
+          "pixels": [
+            1215,
+            444
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 3 · 图 2，正式 PDF 物理第 4 页。左边交错的段先统一线性映射，右边展示序列、时间和空间位置。观察干净参考与带噪目标在网络输入的不同位置。"
+        },
+        {
+          "file": "edit-table2.png",
+          "paper": "edit",
+          "figure": "table2",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            104,
+            75,
+            509,
+            331
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ddde1b5ea09ec7f4a95352b82ec14979-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "5b4fcd75a75a003b833eda841cbc1bb239959786f33fdc39b23599c844cd6b0f",
+          "sha256": "1cbc1b03e7d8c8e5b6d5dfb8b87e4f38cd2eed62ac58fc4a66ba567975116e37",
+          "pixels": [
+            1215,
+            768
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 4 · 表 2，正式 PDF 物理第 8 页。200 个编辑对、20 类、横竖各半。EditVerse 的 VLM 编辑忠实度为 7.65、Runway Aleph 7.44，后者在 Pick Score 20.42 对 20.07 等多项领先。商业对照基础模型与训练资源不同。表 4、5 另做 20k 步数据及位置消融，不能直接混同完整模型。内部数据不可直接复现，复杂空间替换和超长输入依然有失效与成本。[进阶：Flow Matching](https://arxiv.org/abs/2210.02747)"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2510.20264",
+      "key": "opti",
+      "type": "paper",
+      "title": "Optimistic Task Inference for Behavior Foundation Models",
+      "authors": [
+        "Thomas Rupf",
+        "Marco Bagatella",
+        "Marin Vlastelica",
+        "Andreas Krause"
+      ],
+      "title_aliases": [],
+      "published": "2025-10-23",
+      "original_date": "2025-10-23",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6a616eeef41984f3bb23f81c3b9cb689-Abstract-Conference.html",
+      "arxiv_id": "2510.20264",
+      "doi": "10.48550/arXiv.2510.20264",
+      "canonical_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6a616eeef41984f3bb23f81c3b9cb689-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/6a616eeef41984f3bb23f81c3b9cb689-Paper-Conference.pdf",
+        "https://iclr.cc/virtual/2026/oral/10007614",
+        "https://openreview.net/forum?id=m5byThUSNE",
+        "https://arxiv.org/abs/2510.20264",
+        "https://arxiv.org/abs/2510.20264v1",
+        "https://doi.org/10.48550/arXiv.2510.20264",
+        "https://iclr.cc/virtual/2026/poster/10007613"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2510.20264v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2025-10-23",
+        "arxiv_v1_url": "https://arxiv.org/abs/2510.20264v1",
+        "snapshot": "assets/official-records/opti-first.html",
+        "snapshot_sha256": "58fe2a415a3d8299f6bb264f553f15411d663f47ec91e237170e78a73056cab6"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-19",
+          "refresh_note": "2026-12-25 download returned an access challenge; used the official PDF saved on 2026-12-19 and confirmed the official release listing and checked the category pages in the saved PDF.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-25",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6a616eeef41984f3bb23f81c3b9cb689-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/opti-proceedings.html",
+          "snapshot_sha256": "4f507b89a3ddf0030f2d76b50a0f5894056be14bed8887505c7fa610f7e18ad3"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-25",
+          "label": "oral",
+          "url": "https://iclr.cc/virtual/2026/oral/10007614",
+          "event_id": "10007614",
+          "program_list": "https://iclr.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-oral-program.html",
+            "snapshot_sha256": "dfd99c85a3a34ba140e55834b2720806fcc0c897d003b00ccb561adbfa2d53d2"
+          },
+          "snapshot": "assets/official-records/opti-event.html",
+          "snapshot_sha256": "5fd7be836fe753b553f45d36591e1fc3522de8fc2a56fd5df242290030381832",
+          "companion_poster": "https://iclr.cc/virtual/2026/poster/10007613"
+        }
+      },
+      "citation_count": {
+        "value": 8,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4416245183",
+        "queried_at": "2026-12-25",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-13T07:27:06.082647",
+        "snapshot": "assets/citation-records/opti-citation.json",
+        "snapshot_sha256": "41ee8ba859b2dc537bc0e7a8442090a3673ebf26ee487fd3f1601bc40bf089a2"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6a616eeef41984f3bb23f81c3b9cb689-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "a79112fe84b40dc7dfa322dc047c2e93d7125d7b9307f30e064a6da3209bac9e",
+      "source_pdf_pages": 34,
+      "code_url": "https://github.com/ThomasRupf/opti-bfm",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Reviewed optimistic and posterior-sampling actor branches and experiment entry point.",
+        "checked_on": "2026-12-25",
+        "record": "assets/code-reading.json",
+        "commit": "19a5e228c1e7290892140d7f301dfbc8a0debb19"
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "file": "opti-fig1.png",
+          "paper": "opti",
+          "figure": "fig1",
+          "physical_pdf_page": 2,
+          "crop_points_from_top_left": [
+            104,
+            76,
+            509,
+            244
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6a616eeef41984f3bb23f81c3b9cb689-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "a79112fe84b40dc7dfa322dc047c2e93d7125d7b9307f30e064a6da3209bac9e",
+          "sha256": "8ee3ea9ed45116026fc229b233673329deb719f457038030ccc2deb390f54970",
+          "pixels": [
+            1215,
+            504
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 5 · 图 1，正式 PDF 物理第 2 页。上路线每次交互更新任务信念，下路线预先标一批数据后一次估计。看不同轨迹的观测如何改变下次选取的策略。"
+        },
+        {
+          "file": "opti-fig2.png",
+          "paper": "opti",
+          "figure": "fig2",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            104,
+            75,
+            509,
+            216
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6a616eeef41984f3bb23f81c3b9cb689-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "a79112fe84b40dc7dfa322dc047c2e93d7125d7b9307f30e064a6da3209bac9e",
+          "sha256": "863340af95b6c17b4d4269f39e4458b36275c7a6d698c44428c28613b7112ddc",
+          "pixels": [
+            1215,
+            423
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 6 · 图 2，正式 PDF 物理第 7 页。横轴交互轮次，纵轴相对 Oracle 的任务表现，阴影为 3 个训练种子的极值区间。论文汇报 UCB 约 5 轮追至 Oracle，Cheetah 上 TS 早期较慢。Oracle 可用约 50k 有标签状态，LoLA 从未知任务起步；这个差异也是实验目的。可信区间取决于奖励可线性表达程度，候选只有有限覆盖，现实任务的反馈滞后也会影响结论。[基础：强化学习教材](http://incompleteideas.net/book/the-book-2nd.html)"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2509.26209",
+      "key": "diver",
+      "type": "paper",
+      "title": "Diversity-Incentivized Exploration for Versatile Reasoning",
+      "authors": [
+        "Zican Hu",
+        "Shilin Zhang",
+        "Yafu Li",
+        "Jianhao (Elliott) Yan",
+        "Xuyang Hu",
+        "Leyang Cui",
+        "Xiaoye Qu",
+        "Chunlin Chen",
+        "Yu Cheng",
+        "Zhi Wang"
+      ],
+      "title_aliases": [],
+      "published": "2025-09-30",
+      "original_date": "2025-09-30",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/74164872c24945a391473a8da5415843-Abstract-Conference.html",
+      "arxiv_id": "2509.26209",
+      "doi": "10.48550/arXiv.2509.26209",
+      "canonical_urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/hash/74164872c24945a391473a8da5415843-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/74164872c24945a391473a8da5415843-Paper-Conference.pdf",
+        "https://iclr.cc/virtual/2026/poster/10011130",
+        "https://openreview.net/forum?id=9G7AbBrd27",
+        "https://arxiv.org/abs/2509.26209",
+        "https://arxiv.org/abs/2509.26209v1",
+        "https://doi.org/10.48550/arXiv.2509.26209"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2509.26209v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2025-09-30",
+        "arxiv_v1_url": "https://arxiv.org/abs/2509.26209v1",
+        "snapshot": "assets/official-records/diver-first.html",
+        "snapshot_sha256": "76c37b3cbc7c2e232805632ce367aeb0496dc73a801a3f6b8e4016ee804e35b2"
+      },
+      "venue": "ICLR",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-19",
+          "refresh_note": "2026-12-25 download returned an access challenge; used the official PDF saved on 2026-12-19 and confirmed the official release listing and checked the category pages in the saved PDF.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-25",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/74164872c24945a391473a8da5415843-Abstract-Conference.html",
+          "venue": "ICLR",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/diver-proceedings.html",
+          "snapshot_sha256": "cd654f361db7976fe6d82c4f3b8087213b5b880b6664d01d9904d90bed106c21"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-25",
+          "label": "poster",
+          "url": "https://iclr.cc/virtual/2026/poster/10011130",
+          "event_id": "10011130",
+          "program_list": "https://iclr.cc/virtual/2026/events/poster",
+          "program_record": {
+            "snapshot": "assets/official-records/iclr-poster-program.html",
+            "snapshot_sha256": "67c8d8094b3fefd4bf30f1dd7afada39b60ace9b502d3165f43a8b28aa66efc7"
+          },
+          "snapshot": "assets/official-records/diver-event.html",
+          "snapshot_sha256": "34a0ffb10531e9f859de45c97c2a6d8f5ffa446e75e0a6dca16505c88371607f"
+        }
+      },
+      "citation_count": {
+        "value": 35,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4415338484",
+        "queried_at": "2026-12-25",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-24T06:58:32.768515",
+        "snapshot": "assets/citation-records/diver-citation.json",
+        "snapshot_sha256": "41abd61805bff7ca42b4660d4e05723c457f494bdea4bf71514c313cb029c938"
+      },
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/74164872c24945a391473a8da5415843-Paper-Conference.pdf",
+      "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+      "source_pdf_sha256": "07d70f026ee37edb787b7c7fbfba3684e13f341035a86f10a740ae3e85442717",
+      "source_pdf_pages": 31,
+      "code_url": "https://github.com/NJU-RL/DIVER",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Reviewed rollout runner, score logging, verifier and launch configuration.",
+        "checked_on": "2026-12-25",
+        "record": "assets/code-reading.json",
+        "commit": "5870b47c695abdfc3a29b7a50c4b329ba7e4be06"
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "file": "diver-fig2.png",
+          "paper": "diver",
+          "figure": "fig2",
+          "physical_pdf_page": 3,
+          "crop_points_from_top_left": [
+            104,
+            76,
+            509,
+            272
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/74164872c24945a391473a8da5415843-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "07d70f026ee37edb787b7c7fbfba3684e13f341035a86f10a740ae3e85442717",
+          "sha256": "4d1eee2b8f7e6ea34f799b5ecb8d295e2a188b5462a6a238c24f161b4cbc1505",
+          "pixels": [
+            1215,
+            588
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 7 · 图 2，正式 PDF 物理第 3 页。从同题样本到互异矩阵，再查验哪几条奖励被遮住，读最右侧的组优势。"
+        },
+        {
+          "file": "diver-table1.png",
+          "paper": "diver",
+          "figure": "table1",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            104,
+            84,
+            509,
+            349
+          ],
+          "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/74164872c24945a391473a8da5415843-Paper-Conference.pdf",
+          "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+          "pdf_sha256": "07d70f026ee37edb787b7c7fbfba3684e13f341035a86f10a740ae3e85442717",
+          "sha256": "84bbe21e5b27129d00366ee4883b46bbf7af26dc20b99a0711adb3e83b466bc8",
+          "pixels": [
+            1215,
+            795
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 8 · 表 1，正式 PDF 物理第 8 页。按同底座比较，MIX 域内均值 43.1 对 Entropy-RL 41.8，域外 58.8 对 56.0；OlympiadBench 的 46.1 来自 ED、MIX 为 44.0。Minerva 的 MIX 29.4 低于 Entropy-RL 31.6。小集合报 avg@32，较大集合报 pass@1。Pass@k 另用多次生成口径。图 7 的奖励对象消融和图 8 的度量窗口有助于区分奖励与生成长度。结果受正确性判定与公式抽取准确率限制。[进阶：DeepSeekMath 与 GRPO](https://arxiv.org/abs/2402.03300)"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2601.19278",
+      "key": "dart",
+      "type": "paper",
+      "title": "DART: Low-Latency Parallel Drafting with Continuity-Aware Tree Pruning for Speculative Decoding",
+      "authors": [
+        "Fuliang Liu",
+        "Xue Li",
+        "Ketai Zhao",
+        "Yinxi Gao",
+        "Ziyan Zhou",
+        "Zhonghui Zhang",
+        "Wanchun Dou",
+        "Sheng Zhong",
+        "Zhibin Wang",
+        "Chen Tian"
+      ],
+      "title_aliases": [
+        "DART: Diffusion-Inspired Speculative Decoding for Fast LLM Inference"
+      ],
+      "published": "2026-01-27",
+      "original_date": "2026-01-27",
+      "original_date_note": "Verified arXiv v1 date (UTC) and separate ACL Anthology main proceedings entry.",
+      "url": "https://aclanthology.org/2026.emnlp-main.492/",
+      "arxiv_id": "2601.19278",
+      "doi": "10.18653/2026.emnlp-main.492",
+      "canonical_urls": [
+        "https://aclanthology.org/2026.emnlp-main.492/",
+        "https://aclanthology.org/2026.emnlp-main.492.pdf",
+        "https://doi.org/10.18653/2026.emnlp-main.492",
+        "https://arxiv.org/abs/2601.19278",
+        "https://arxiv.org/abs/2601.19278v1",
+        "https://doi.org/10.48550/arXiv.2601.19278"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2601.19278v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2026-01-27",
+        "arxiv_v1_url": "https://arxiv.org/abs/2601.19278v1",
+        "snapshot": "assets/official-records/dart-first.html",
+        "snapshot_sha256": "2f901ffc076e80020d35d1d09048bd385f73782b973afae4cbb1f8a32ed16790"
+      },
+      "venue": "EMNLP",
+      "acceptance_year": 2026,
+      "ccf_rank": "B",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-19",
+          "refresh_note": "2026-12-25 download returned an access challenge; used the official PDF saved on 2026-12-19 and confirmed the official release listing and checked the category pages in the saved PDF.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-25",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 58
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://aclanthology.org/2026.emnlp-main.492/",
+          "venue": "EMNLP",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/dart-event.html",
+          "snapshot_sha256": "6012c12dda0439f14460d53b70ab66df818b5ef56ae53f086cacbd883e699e6e",
+          "bibtex": {
+            "snapshot": "assets/official-records/dart-official.bib",
+            "snapshot_sha256": "cd0afb9f32e0a5c9b3d8da4fd113c07087567675839610ea7e1c52dab7b200fc"
+          }
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-25",
+          "label": "poster",
+          "url": "https://docs.google.com/spreadsheets/d/1aXGTy_7Xeh-OXIs3iJSbDpUsZ6YhbfA76b17kBZH0Yk/edit?gid=943432490#gid=943432490",
+          "row_id": "1288-MAIN",
+          "session": "Session 6: Poster Session D",
+          "board": "252",
+          "room": "Hall H",
+          "snapshot": "assets/official-records/emnlp-schedule.csv",
+          "snapshot_sha256": "968a4c637f2499ecaaff75f1cd2cab2911750bdd02aacf2eb3fc61cdc612f350"
+        }
+      },
+      "citation_count": {
+        "value": 35,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7125976435",
+        "queried_at": "2026-12-25",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-19T07:32:56.254426",
+        "snapshot": "assets/citation-records/dart-citation.json",
+        "snapshot_sha256": "ebbc345944eee4fbd803eba115fd4ec6edb0583fa84f651a727f3f572b8c5e0b"
+      },
+      "pdf_url": "https://aclanthology.org/2026.emnlp-main.492.pdf",
+      "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+      "source_pdf_sha256": "d79b5eecc0aba3f852b1ebbc7828cd242e209e9ba9d925b76b4dbeaf18574c75",
+      "source_pdf_pages": 16,
+      "code_url": "https://github.com/fvliang/DART",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Reviewed target verification and tree construction code. Paper claims on distributional fidelity were not tested.",
+        "checked_on": "2026-12-25",
+        "record": "assets/code-reading.json",
+        "commit": "9c059fd772357f4139bfeca0d7f282ed3788eca1"
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "file": "dart-fig3.png",
+          "paper": "dart",
+          "figure": "fig3",
+          "physical_pdf_page": 4,
+          "crop_points_from_top_left": [
+            66,
+            66,
+            529,
+            361
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.492.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "d79b5eecc0aba3f852b1ebbc7828cd242e209e9ba9d925b76b4dbeaf18574c75",
+          "sha256": "1a20c7b6c309983766dd06e1a2f5151861bc2c460c7d5bd3d96c4afff98640b1",
+          "pixels": [
+            1389,
+            885
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 9 · 图 3，正式 PDF 物理第 4 页。沿标号看目标隐藏层提取、并行草稿和连续性剪枝、再到目标树注意力。草稿一次前向仍会有掩码位置计算和裁树成本。"
+        },
+        {
+          "file": "dart-table1.png",
+          "paper": "dart",
+          "figure": "table1",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            67,
+            65,
+            529,
+            453
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.492.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "d79b5eecc0aba3f852b1ebbc7828cd242e209e9ba9d925b76b4dbeaf18574c75",
+          "sha256": "85123dfd810c49b82bd75cc274bcb1571918732ad19e6ea20b1e13b7a3a5366b",
+          "pixels": [
+            1386,
+            1164
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 10 · 表 1，正式 PDF 物理第 7 页。同为 batch 1，Qwen3-14B、温度 0 时 DART 七集均值 2.77 倍、EAGLE3 2.02 倍，平均每轮 3.67 对 3.48。Qwen3-32B 在温度 1 为 2.19 对 1.97 倍，即使 DART 平均每轮 3.55 小于 EAGLE3 3.67。表 2 去 N-gram 后 HumanEval 接受长度从 3.63 降到 3.13。SPS 的草稿长度 5，需和长度 8 的两方法分开理解；低批量与特定硬件下的速度不能直接迁移到多请求服务。保留两版标题和共同 arXiv 号作去重。[基础：推测解码](https://arxiv.org/abs/2211.17192)"
+        }
+      ],
+      "reproduction_executed": false
+    }
+  ],
+  "auxiliary_sources": [
+    {
+      "title": "SceneFun3D",
+      "url": "https://scenefun3d.github.io/",
+      "type": "background"
+    },
+    {
+      "title": "Flow Matching",
+      "url": "https://arxiv.org/abs/2210.02747",
+      "type": "background"
+    },
+    {
+      "title": "Reinforcement Learning: An Introduction",
+      "url": "http://incompleteideas.net/book/the-book-2nd.html",
+      "type": "background"
+    },
+    {
+      "title": "GRPO and DeepSeekMath",
+      "url": "https://arxiv.org/abs/2402.03300",
+      "type": "background"
+    },
+    {
+      "title": "Speculative decoding",
+      "url": "https://arxiv.org/abs/2211.17192",
+      "type": "background"
+    }
+  ],
+  "search_log": [
+    {
+      "checked_on": "2026-12-25",
+      "scope": "CCF official catalogue, ICLR 2026 oral and poster programs and proceedings, EMNLP 2026 main track schedule and ACL Anthology",
+      "terms": "task-aware scene graphs, interleaved visual editing, online reward inference, diversity-shaped RLVR, parallel speculative drafting"
+    },
+    {
+      "checked_on": "2026-12-25",
+      "scope": "OpenAlex DOI records, arXiv v1, ACL minutes and public presentation dates",
+      "result": "Exact DOI and title or official landing page with title and author matches. Scores are a secondary selection preference."
+    },
+    {
+      "checked_on": "2026-12-25",
+      "scope": "Repository source index and all dated manifests",
+      "result": "115 prior manifests, 4112 index aliases and nearest-title screening."
+    }
+  ],
+  "exclusion_log": [
+    {
+      "id": "arxiv:2610.02140",
+      "reason": "First issue only."
+    },
+    {
+      "title": "TD-JEPA",
+      "reason": "Already covered on 2026-12-24."
+    },
+    {
+      "title": "MotionStream",
+      "reason": "Alternative oral topic outside the scope of the current set."
+    }
+  ],
+  "source_reading": {
+    "formal_pdfs": 5,
+    "full_pdf_pages": 129,
+    "original_figure_crops": 10,
+    "paper_specific_implementation_snapshots": 5,
+    "experiments_executed": false
+  },
+  "quick_read": {
+    "jump_targets": [
+      "user-content-paper-moma",
+      "user-content-paper-edit",
+      "user-content-paper-opti",
+      "user-content-paper-diver",
+      "user-content-paper-dart"
+    ],
+    "same_content_in_markdown_and_pdf": true
+  },
+  "pdf_quality_check": {
+    "status": "passed",
+    "pages": 10,
+    "visual_review_pages": 10,
+    "missing_lines": [],
+    "font_missing_glyphs": 0,
+    "original_figures_embedded": 10,
+    "pixel_identical_original_images": 10,
+    "total_math_occurrences": 72,
+    "quick_read_jump_links": 5,
+    "markdown_sha256": "18286e59920e5c167c61f043d8941fbc5798e688e6416b14136854ec264df300",
+    "pdf_sha256": "7336c9aa5990568e61665f166eee8ac86b5d8bddf82a4eb507ce0e87f039d0fb",
+    "record": "assets/pdf-check.json",
+    "summary": "assets/QA.md"
+  },
+  "publication_environment": {
+    "branch": "main",
+    "publication_base_commit": "f4a0a825f1d26e885bcd8c1a8fe18b9e3eba680e",
+    "remote": "git@github.com:daihuangyu/papers-daily.git"
+  },
+  "artifacts": [
+    {
+      "path": "assets/QA.md",
+      "bytes": 944,
+      "sha256": "499f02f388d8896237b385c83f7132fea5fe929512d1f5fa9be4c4ca3fea8646"
+    },
+    {
+      "path": "assets/SOURCES.md",
+      "bytes": 3355,
+      "sha256": "6baff5e8a332b568b8ce211161299f4a3fe342c7b398c94c6115949f69627791"
+    },
+    {
+      "path": "assets/ccf-catalogue-evidence.json",
+      "bytes": 922,
+      "sha256": "d78b00e6018211f5c4005eea4abefa57635ae2a97637808fb29499bdfffc88ee"
+    },
+    {
+      "path": "assets/citation-records/dart-citation.json",
+      "bytes": 29497,
+      "sha256": "ebbc345944eee4fbd803eba115fd4ec6edb0583fa84f651a727f3f572b8c5e0b"
+    },
+    {
+      "path": "assets/citation-records/diver-citation.json",
+      "bytes": 26881,
+      "sha256": "41abd61805bff7ca42b4660d4e05723c457f494bdea4bf71514c313cb029c938"
+    },
+    {
+      "path": "assets/citation-records/edit-citation.json",
+      "bytes": 27411,
+      "sha256": "6558ad481e41c01adc6321c13f4f0237a8d535776e10ffda6ee52ed9e2591074"
+    },
+    {
+      "path": "assets/citation-records/moma-citation.json",
+      "bytes": 25866,
+      "sha256": "b1b010800bf13573ac55e52ed43a1bbfa032b51ac913e1e9ca82aae480da96da"
+    },
+    {
+      "path": "assets/citation-records/opti-citation.json",
+      "bytes": 18339,
+      "sha256": "41ee8ba859b2dc537bc0e7a8442090a3673ebf26ee487fd3f1601bc40bf089a2"
+    },
+    {
+      "path": "assets/code-reading.json",
+      "bytes": 6596,
+      "sha256": "b290eb47930a17c09819b1e4303d85f9841d139204ce66b872621da5b832fe00"
+    },
+    {
+      "path": "assets/dart-fig3.png",
+      "bytes": 297677,
+      "sha256": "1a20c7b6c309983766dd06e1a2f5151861bc2c460c7d5bd3d96c4afff98640b1"
+    },
+    {
+      "path": "assets/dart-table1.png",
+      "bytes": 333031,
+      "sha256": "85123dfd810c49b82bd75cc274bcb1571918732ad19e6ea20b1e13b7a3a5366b"
+    },
+    {
+      "path": "assets/dedup-check.json",
+      "bytes": 10744,
+      "sha256": "f7f3ebf00f8167b3b0677aaf81f9208e1e423128d33ca5b6fcba15ebdf990e14"
+    },
+    {
+      "path": "assets/diver-fig2.png",
+      "bytes": 157643,
+      "sha256": "4d1eee2b8f7e6ea34f799b5ecb8d295e2a188b5462a6a238c24f161b4cbc1505"
+    },
+    {
+      "path": "assets/diver-table1.png",
+      "bytes": 234671,
+      "sha256": "84bbe21e5b27129d00366ee4883b46bbf7af26dc20b99a0711adb3e83b466bc8"
+    },
+    {
+      "path": "assets/edit-fig2.png",
+      "bytes": 144138,
+      "sha256": "3db1f7484fec298bc5ecb1deb56a63571314d2eb9df017fbbeadf996fe10a38d"
+    },
+    {
+      "path": "assets/edit-table2.png",
+      "bytes": 255524,
+      "sha256": "1cbc1b03e7d8c8e5b6d5dfb8b87e4f38cd2eed62ac58fc4a66ba567975116e37"
+    },
+    {
+      "path": "assets/emnlp-schedule-evidence.json",
+      "bytes": 866,
+      "sha256": "722db0daef42a9505adf318936f3b2f621168a963880f71ee5ec550b89705f2e"
+    },
+    {
+      "path": "assets/figures.json",
+      "bytes": 10601,
+      "sha256": "e1746bc7cfb57d468b6e53d8287a2a033bfc5e971afb1d0e8a887f9908a1ca53"
+    },
+    {
+      "path": "assets/math-manifest.json",
+      "bytes": 20312,
+      "sha256": "c0abeedc82a3f88b6e7e276dcc98509d4d10ce1fea5035091b1a0b6195164f7d"
+    },
+    {
+      "path": "assets/moma-fig1.png",
+      "bytes": 558641,
+      "sha256": "2dd959828cbb764c31482c9e388e3745d619737a82cce6f4efb178f6f24ee366"
+    },
+    {
+      "path": "assets/moma-table2.png",
+      "bytes": 163641,
+      "sha256": "48121fdc908bf755b0ff9817f5b8f6759d82b37827badee8d1859157d9e03804"
+    },
+    {
+      "path": "assets/official-records/ccf-announcement.html",
+      "bytes": 16124,
+      "sha256": "ca87196743960268c92fea63b7d9753f3858184693be4a5c1bf5c065907f1d15"
+    },
+    {
+      "path": "assets/official-records/ccf-catalogue-2026.pdf",
+      "bytes": 346777,
+      "sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+    },
+    {
+      "path": "assets/official-records/dart-event.html",
+      "bytes": 48211,
+      "sha256": "6012c12dda0439f14460d53b70ab66df818b5ef56ae53f086cacbd883e699e6e"
+    },
+    {
+      "path": "assets/official-records/dart-first.html",
+      "bytes": 41889,
+      "sha256": "2f901ffc076e80020d35d1d09048bd385f73782b973afae4cbb1f8a32ed16790"
+    },
+    {
+      "path": "assets/official-records/dart-main-papers.html",
+      "bytes": 573973,
+      "sha256": "4c9d4d5844adb9debe4d5af45cb1f68fde592bd505dd9a645951474dca6bf23b"
+    },
+    {
+      "path": "assets/official-records/dart-official.bib",
+      "bytes": 893,
+      "sha256": "cd0afb9f32e0a5c9b3d8da4fd113c07087567675839610ea7e1c52dab7b200fc"
+    },
+    {
+      "path": "assets/official-records/diver-event.html",
+      "bytes": 84141,
+      "sha256": "34a0ffb10531e9f859de45c97c2a6d8f5ffa446e75e0a6dca16505c88371607f"
+    },
+    {
+      "path": "assets/official-records/diver-first.html",
+      "bytes": 42220,
+      "sha256": "76c37b3cbc7c2e232805632ce367aeb0496dc73a801a3f6b8e4016ee804e35b2"
+    },
+    {
+      "path": "assets/official-records/diver-proceedings.html",
+      "bytes": 10557,
+      "sha256": "cd654f361db7976fe6d82c4f3b8087213b5b880b6664d01d9904d90bed106c21"
+    },
+    {
+      "path": "assets/official-records/edit-event.html",
+      "bytes": 82562,
+      "sha256": "bbe4c92dee7861407195146bbcdebdafefc21b1286513edfa8be1c9fee27d72e"
+    },
+    {
+      "path": "assets/official-records/edit-first.html",
+      "bytes": 43009,
+      "sha256": "680e312520b354a8bd1e28414ffc8318cecba527bfc623ae65e43c169d5ca7e2"
+    },
+    {
+      "path": "assets/official-records/edit-proceedings.html",
+      "bytes": 10870,
+      "sha256": "b574cab42526120f0677fc17080a308f7bb73eefc445596e88b9a7d7adba341f"
+    },
+    {
+      "path": "assets/official-records/emnlp-program.html",
+      "bytes": 20811,
+      "sha256": "e49f3c65412534b126512d32cc808ad89fd272cb98ed3ce78af9795d48d0fa12"
+    },
+    {
+      "path": "assets/official-records/emnlp-schedule.csv",
+      "bytes": 1014140,
+      "sha256": "968a4c637f2499ecaaff75f1cd2cab2911750bdd02aacf2eb3fc61cdc612f350"
+    },
+    {
+      "path": "assets/official-records/iclr-oral-program.html",
+      "bytes": 1093404,
+      "sha256": "dfd99c85a3a34ba140e55834b2720806fcc0c897d003b00ccb561adbfa2d53d2"
+    },
+    {
+      "path": "assets/official-records/iclr-poster-program.html",
+      "bytes": 758014,
+      "sha256": "67c8d8094b3fefd4bf30f1dd7afada39b60ace9b502d3165f43a8b28aa66efc7"
+    },
+    {
+      "path": "assets/official-records/moma-event.html",
+      "bytes": 82968,
+      "sha256": "49027695a3e73a0d4f1efdae47d5a735b2b55f551ca16aca83114ecc71274106"
+    },
+    {
+      "path": "assets/official-records/moma-first.html",
+      "bytes": 43906,
+      "sha256": "d71b3c68e2243e0fb32681ad717e209930189d4de660a8e9807795da814c7179"
+    },
+    {
+      "path": "assets/official-records/moma-proceedings.html",
+      "bytes": 10922,
+      "sha256": "694b1c230e6d4e0a8a1771597067b4395f5197eeaa23818379f96a49462b8864"
+    },
+    {
+      "path": "assets/official-records/opti-event.html",
+      "bytes": 82502,
+      "sha256": "5fd7be836fe753b553f45d36591e1fc3522de8fc2a56fd5df242290030381832"
+    },
+    {
+      "path": "assets/official-records/opti-first.html",
+      "bytes": 41891,
+      "sha256": "58fe2a415a3d8299f6bb264f553f15411d663f47ec91e237170e78a73056cab6"
+    },
+    {
+      "path": "assets/official-records/opti-proceedings.html",
+      "bytes": 9714,
+      "sha256": "4f507b89a3ddf0030f2d76b50a0f5894056be14bed8887505c7fa610f7e18ad3"
+    },
+    {
+      "path": "assets/opti-fig1.png",
+      "bytes": 143084,
+      "sha256": "8ee3ea9ed45116026fc229b233673329deb719f457038030ccc2deb390f54970"
+    },
+    {
+      "path": "assets/opti-fig2.png",
+      "bytes": 154803,
+      "sha256": "863340af95b6c17b4d4269f39e4458b36275c7a6d698c44428c28613b7112ddc"
+    },
+    {
+      "path": "assets/pdf-check.json",
+      "bytes": 15800,
+      "sha256": "b8092d1ac308c781b248c915c4a0582c3a8bd171520c8bcc28ec71663c40554b"
+    },
+    {
+      "path": "report.md",
+      "bytes": 20700,
+      "sha256": "18286e59920e5c167c61f043d8941fbc5798e688e6416b14136854ec264df300"
+    },
+    {
+      "path": "report.pdf",
+      "bytes": 6392183,
+      "sha256": "7336c9aa5990568e61665f166eee8ac86b5d8bddf82a4eb507ce0e87f039d0fb"
+    }
+  ]
+}
