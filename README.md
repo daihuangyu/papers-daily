@@ -9,7 +9,7 @@
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-25 | 任务表征、多样化推理与并行解码 | [Markdown](CCF_Papers/2026-12-25/report.md) · [PDF](CCF_Papers/2026-12-25/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
-| [OPD / OPSD](OPSD/README.md) | 2026-12-25 | 前置条件、全败纠错与多域规划蒸馏 | [Markdown](OPSD/2026-12-25/report.md) · [PDF](OPSD/2026-12-25/report.pdf) | [按月浏览](OPSD/archive/README.md) |
+| [OPD / OPSD](OPSD/README.md) | 2026-12-26 | 反思对照、令牌筛选与在线自蒸馏 | [Markdown](OPSD/2026-12-26/report.md) · [PDF](OPSD/2026-12-26/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-12-26 | 文档工具与课程奖励、分段信用分配、可见证据监督、视频置信度、可执行布局反馈 | [Markdown](VLM/2026-12-26/report.md) · [PDF](VLM/2026-12-26/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
