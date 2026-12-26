@@ -2,6 +2,421 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.31885",
+      "type": "paper",
+      "arxiv_id": "2612.31885",
+      "doi": "10.48550/arXiv.2612.31885",
+      "title": "DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering",
+      "published": "2026-12-19",
+      "submitted_utc": "2026-12-19T03:26:22Z",
+      "url": "https://arxiv.org/abs/2612.31885",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.31885",
+        "https://doi.org/10.48550/arXiv.2612.31885"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.31885v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31885v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/Zenithwaltzxystus/DFAR",
+      "code_verification": "Checked author repository using GitHub contents API. Includes dfar_agent, scripts, eval, search_engine, tests and verl. Did not rerun.",
+      "pdf_sha256": "02261736326c391270120e32af06764b0e67d901bd7145ffe038fa4981a08d51",
+      "figures": [
+        {
+          "file": "assets/dfar-method.png",
+          "paper_figure": "Figure 3",
+          "page": 3,
+          "crop_normalized": [
+            0.07666666666666666,
+            0.06701030927835051,
+            0.92,
+            0.32989690721649484
+          ],
+          "size": [
+            1161,
+            469
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.31885v1",
+          "png_sha256": "30da23693a6a53e56da3e44b78e916a87b3192eed9556c57928c34aba6989ccd"
+        },
+        {
+          "file": "assets/dfar-main.png",
+          "paper_figure": "Table 2",
+          "page": 5,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.059278350515463915,
+            0.9233333333333333,
+            0.2860824742268041
+          ],
+          "size": [
+            1156,
+            404
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.31885v1",
+          "png_sha256": "24e84d6893cfb2b9d5cc1eeaa964287d9f105817921d3cb09434ffecb5eb4db6"
+        },
+        {
+          "file": "assets/dfar-ablation.png",
+          "paper_figure": "Figure 4",
+          "page": 6,
+          "crop_normalized": [
+            0.08,
+            0.1958762886597938,
+            0.9233333333333333,
+            0.36855670103092786
+          ],
+          "size": [
+            1161,
+            308
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.31885v1",
+          "png_sha256": "0f9665ff69014d6f841dbb5860b1ab90dcf79e1e09478f26933efd044365d5fb"
+        }
+      ],
+      "folder": "VLM/2026-12-26",
+      "aliases": [
+        "arxiv:2612.31885",
+        "doi:10.48550/arxiv.2612.31885",
+        "id:arxiv:2612.31885",
+        "title:dfardemonstrationfreeagenticreinforcementlearningwithcurriculumrewardforvisuallyrichdocumentquestionanswering",
+        "url:https://arxiv.org/abs/2612.31885",
+        "url:https://doi.org/10.48550/arxiv.2612.31885"
+      ]
+    },
+    {
+      "id": "arxiv:2612.36561",
+      "type": "paper",
+      "arxiv_id": "2612.36561",
+      "doi": "10.48550/arXiv.2612.36561",
+      "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+      "published": "2026-12-22",
+      "submitted_utc": "2026-12-22T08:48:18Z",
+      "url": "https://arxiv.org/abs/2612.36561",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.36561",
+        "https://doi.org/10.48550/arXiv.2612.36561"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.36561v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36561v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/csyifan/medtrace",
+      "code_verification": "Checked author repository using GitHub contents API. Includes twi/rl and scripts/rl, configs, and benchmark entry points eval_m3cot.py and eval_medframeqa.py. No benchmark rerun.",
+      "pdf_sha256": "92f67b40949cc340640c73e3a28f62c1247b10f4040269eafa5ec70121bc4718",
+      "figures": [
+        {
+          "file": "assets/medtrace-method.png",
+          "paper_figure": "Figure 2",
+          "page": 5,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.0979381443298969,
+            0.92,
+            0.49742268041237114
+          ],
+          "size": [
+            1152,
+            711
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36561v1",
+          "png_sha256": "603276ffa95189cbea121be2b4418a22c853678e88c52166cf1a514f1e3011e7"
+        },
+        {
+          "file": "assets/medtrace-main.png",
+          "paper_figure": "Table 1",
+          "page": 9,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.19329896907216496,
+            0.9233333333333333,
+            0.6520618556701031
+          ],
+          "size": [
+            1156,
+            818
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36561v1",
+          "png_sha256": "14fab2e40f2d71d70b144bfedef0bef1157813fae0197a57e59f4268e83b8ce6"
+        },
+        {
+          "file": "assets/medtrace-ablation.png",
+          "paper_figure": "Table 3",
+          "page": 11,
+          "crop_normalized": [
+            0.08,
+            0.16752577319587628,
+            0.9233333333333333,
+            0.5438144329896907
+          ],
+          "size": [
+            1161,
+            670
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36561v1",
+          "png_sha256": "b4b16dac5c7a18799e9b4799acc25047dd300c367045c3ed70bdde50a8ab68dc"
+        }
+      ],
+      "folder": "VLM/2026-12-26",
+      "aliases": [
+        "arxiv:2612.36561",
+        "doi:10.48550/arxiv.2612.36561",
+        "id:arxiv:2612.36561",
+        "title:medtracestepverifiabledataandreinforcementlearningformedicalimagereasoning",
+        "url:https://arxiv.org/abs/2612.36561",
+        "url:https://doi.org/10.48550/arxiv.2612.36561"
+      ]
+    },
+    {
+      "id": "arxiv:2612.36183",
+      "type": "paper",
+      "arxiv_id": "2612.36183",
+      "doi": "10.48550/arXiv.2612.36183",
+      "title": "Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents",
+      "published": "2026-12-22",
+      "submitted_utc": "2026-12-22T03:12:42Z",
+      "url": "https://arxiv.org/abs/2612.36183",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.36183",
+        "https://doi.org/10.48550/arXiv.2612.36183"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.36183v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36183v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "Checked paper and authors’ method. OpenHA is the upstream environment; no dedicated public MC-CoT weights or training repository verified.",
+      "pdf_sha256": "ba8a9c2cca330598adb4d793dd5698b4dc2ef124ef742b3069004b963e58e8e1",
+      "figures": [
+        {
+          "file": "assets/minecraft-method.png",
+          "paper_figure": "Figure 1",
+          "page": 3,
+          "crop_normalized": [
+            0.1,
+            0.08247422680412371,
+            0.9166666666666666,
+            0.4329896907216495
+          ],
+          "size": [
+            1124,
+            625
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36183v1",
+          "png_sha256": "d358e9d695c60e6e528a37d6a4595bd18057ea0d826f4ebd7d80b769a563956e"
+        },
+        {
+          "file": "assets/minecraft-main.png",
+          "paper_figure": "Table 3",
+          "page": 7,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.07731958762886598,
+            0.92,
+            0.43041237113402064
+          ],
+          "size": [
+            1148,
+            629
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36183v1",
+          "png_sha256": "f22a5b08074425e2a738c8a67f909638622fea581411323963227ec1bf9c0065"
+        },
+        {
+          "file": "assets/minecraft-ablation.png",
+          "paper_figure": "Table 4",
+          "page": 7,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.4329896907216495,
+            0.92,
+            0.6572164948453608
+          ],
+          "size": [
+            1148,
+            399
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36183v1",
+          "png_sha256": "da62888859896d09ce500a60a56a081024a084ef1d1811957bbd242315132288"
+        }
+      ],
+      "folder": "VLM/2026-12-26",
+      "aliases": [
+        "arxiv:2612.36183",
+        "doi:10.48550/arxiv.2612.36183",
+        "id:arxiv:2612.36183",
+        "title:minecraftcotrethinkingreasoningsupervisionforembodiedagents",
+        "url:https://arxiv.org/abs/2612.36183",
+        "url:https://doi.org/10.48550/arxiv.2612.36183"
+      ]
+    },
+    {
+      "id": "arxiv:2612.40101",
+      "type": "paper",
+      "arxiv_id": "2612.40101",
+      "doi": "10.48550/arXiv.2612.40101",
+      "title": "Confidence Inflation from RL Post-Training in Video Language Models",
+      "published": "2026-12-24",
+      "submitted_utc": "2026-12-24T00:11:56Z",
+      "url": "https://arxiv.org/abs/2612.40101",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.40101",
+        "https://doi.org/10.48550/arXiv.2612.40101"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.40101v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40101v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "Paper diagnoses released Video-R1 checkpoints and describes a separately trained RMA reproduction. No dedicated RMA code verified.",
+      "pdf_sha256": "c8f4696b2fddb7631a77140a27ab72cdc4fdafb64e976733b226985b28d81a2c",
+      "figures": [
+        {
+          "file": "assets/confidence-method.png",
+          "paper_figure": "Figure 3",
+          "page": 6,
+          "crop_normalized": [
+            0.21333333333333335,
+            0.09020618556701031,
+            0.7733333333333333,
+            0.37628865979381443
+          ],
+          "size": [
+            771,
+            510
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.40101v1",
+          "png_sha256": "d6955b1296f1024910949a31fdbde4fcac443a3de7382a261606b9510d691de6"
+        },
+        {
+          "file": "assets/confidence-main.png",
+          "paper_figure": "Figure 4",
+          "page": 8,
+          "crop_normalized": [
+            0.29333333333333333,
+            0.17525773195876287,
+            0.73,
+            0.37371134020618557
+          ],
+          "size": [
+            601,
+            354
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.40101v1",
+          "png_sha256": "0ee0b2afcb554c38ce37f7f872e6f7262d35b2acfab692c9414d2609f630340f"
+        },
+        {
+          "file": "assets/confidence-ablation.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.06666666666666667,
+            0.3479381443298969,
+            0.9366666666666666,
+            0.5283505154639175
+          ],
+          "size": [
+            1198,
+            322
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.40101v1",
+          "png_sha256": "498ed1e6c680ef85c9c811cea36beb9f07158bf1268edb73cd3ac98324eaa1da"
+        }
+      ],
+      "folder": "VLM/2026-12-26",
+      "aliases": [
+        "arxiv:2612.40101",
+        "doi:10.48550/arxiv.2612.40101",
+        "id:arxiv:2612.40101",
+        "title:confidenceinflationfromrlposttraininginvideolanguagemodels",
+        "url:https://arxiv.org/abs/2612.40101",
+        "url:https://doi.org/10.48550/arxiv.2612.40101"
+      ]
+    },
+    {
+      "id": "arxiv:2612.32883",
+      "type": "paper",
+      "arxiv_id": "2612.32883",
+      "doi": "10.48550/arXiv.2612.32883",
+      "title": "VeriWeb-RL: Agentic Reinforcement Learning for Multimodal Web Generation with Verifiable Rewards",
+      "published": "2026-12-20",
+      "submitted_utc": "2026-12-20T05:33:16Z",
+      "url": "https://arxiv.org/abs/2612.32883",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.32883",
+        "https://doi.org/10.48550/arXiv.2612.32883"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.32883v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32883v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "Fixed v1 read. Benchmark data links present; no dedicated public training implementation verified.",
+      "pdf_sha256": "f15c65e5e13fd0556e178334775599b72bfb1122ec3833ffcb34dd9deb187b59",
+      "figures": [
+        {
+          "file": "assets/veriweb-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.016666666666666666,
+            0.09278350515463918,
+            0.99,
+            0.31958762886597936
+          ],
+          "size": [
+            1340,
+            405
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32883v1",
+          "png_sha256": "6dbec66bbc514d7deae0561aa3d74b9e636a91c0aa7ee9f481d065d58a3fe643"
+        },
+        {
+          "file": "assets/veriweb-main.png",
+          "paper_figure": "Table 1",
+          "page": 8,
+          "crop_normalized": [
+            0.016666666666666666,
+            0.15206185567010308,
+            0.99,
+            0.4793814432989691
+          ],
+          "size": [
+            1340,
+            583
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32883v1",
+          "png_sha256": "0e9ee330e2781f986447221ba3362680b30f90fcf9234365d2281f5810bfae19"
+        },
+        {
+          "file": "assets/veriweb-ablation.png",
+          "paper_figure": "Table 3",
+          "page": 10,
+          "crop_normalized": [
+            0.016666666666666666,
+            0.14175257731958762,
+            0.99,
+            0.2422680412371134
+          ],
+          "size": [
+            1340,
+            179
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.32883v1",
+          "png_sha256": "565b3d82c91af726e27688f816778824778a04fdb145f3ac556a9e8cefb65c6e"
+        }
+      ],
+      "folder": "VLM/2026-12-26",
+      "aliases": [
+        "arxiv:2612.32883",
+        "doi:10.48550/arxiv.2612.32883",
+        "id:arxiv:2612.32883",
+        "title:veriwebrlagenticreinforcementlearningformultimodalwebgenerationwithverifiablerewards",
+        "url:https://arxiv.org/abs/2612.32883",
+        "url:https://doi.org/10.48550/arxiv.2612.32883"
+      ]
+    },
+    {
       "id": "arxiv:2612.38204",
       "type": "paper",
       "arxiv_id": "2612.38204",
@@ -69952,6 +70367,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.31885": "VLM/2026-12-26",
+    "doi:10.48550/arxiv.2612.31885": "VLM/2026-12-26",
+    "id:arxiv:2612.31885": "VLM/2026-12-26",
+    "title:dfardemonstrationfreeagenticreinforcementlearningwithcurriculumrewardforvisuallyrichdocumentquestionanswering": "VLM/2026-12-26",
+    "url:https://arxiv.org/abs/2612.31885": "VLM/2026-12-26",
+    "url:https://doi.org/10.48550/arxiv.2612.31885": "VLM/2026-12-26",
+    "arxiv:2612.36561": "VLM/2026-12-26",
+    "doi:10.48550/arxiv.2612.36561": "VLM/2026-12-26",
+    "id:arxiv:2612.36561": "VLM/2026-12-26",
+    "title:medtracestepverifiabledataandreinforcementlearningformedicalimagereasoning": "VLM/2026-12-26",
+    "url:https://arxiv.org/abs/2612.36561": "VLM/2026-12-26",
+    "url:https://doi.org/10.48550/arxiv.2612.36561": "VLM/2026-12-26",
+    "arxiv:2612.36183": "VLM/2026-12-26",
+    "doi:10.48550/arxiv.2612.36183": "VLM/2026-12-26",
+    "id:arxiv:2612.36183": "VLM/2026-12-26",
+    "title:minecraftcotrethinkingreasoningsupervisionforembodiedagents": "VLM/2026-12-26",
+    "url:https://arxiv.org/abs/2612.36183": "VLM/2026-12-26",
+    "url:https://doi.org/10.48550/arxiv.2612.36183": "VLM/2026-12-26",
+    "arxiv:2612.40101": "VLM/2026-12-26",
+    "doi:10.48550/arxiv.2612.40101": "VLM/2026-12-26",
+    "id:arxiv:2612.40101": "VLM/2026-12-26",
+    "title:confidenceinflationfromrlposttraininginvideolanguagemodels": "VLM/2026-12-26",
+    "url:https://arxiv.org/abs/2612.40101": "VLM/2026-12-26",
+    "url:https://doi.org/10.48550/arxiv.2612.40101": "VLM/2026-12-26",
+    "arxiv:2612.32883": "VLM/2026-12-26",
+    "doi:10.48550/arxiv.2612.32883": "VLM/2026-12-26",
+    "id:arxiv:2612.32883": "VLM/2026-12-26",
+    "title:veriwebrlagenticreinforcementlearningformultimodalwebgenerationwithverifiablerewards": "VLM/2026-12-26",
+    "url:https://arxiv.org/abs/2612.32883": "VLM/2026-12-26",
+    "url:https://doi.org/10.48550/arxiv.2612.32883": "VLM/2026-12-26",
     "arxiv:2612.38204": "VLM/2026-12-25",
     "doi:10.48550/arxiv.2612.38204": "VLM/2026-12-25",
     "id:arxiv:2612.38204": "VLM/2026-12-25",
