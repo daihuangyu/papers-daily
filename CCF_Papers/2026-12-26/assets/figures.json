@@ -1,0 +1,222 @@
+[
+  {
+    "file": "motion-fig2.png",
+    "paper": "motion",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      104,
+      83,
+      509,
+      408
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0cece806cd3d1dfad4a893f016ad3d7d-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "34f44ca4671f452a6a5bd85bebcc9f7d1b8593798bbfa26c7bdba828c752c271",
+    "sha256": "3d0a49a7a178a152cef5c434aae2908e0ea11e342ed52dfa5e30482b66c83a23",
+    "pixels": [
+      1215,
+      975
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-1。ICLR 正式论文 Figure 2，PDF 物理第 4 页。顺着上半图读轨迹与潜变量进入双向教师，再沿蒸馏箭头读下半图的因果学生。注意力掩码图区分全因果、局部窗口与保留开头的局部窗口。"
+  },
+  {
+    "file": "motion-table1.png",
+    "paper": "motion",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      102,
+      76,
+      511,
+      210
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0cece806cd3d1dfad4a893f016ad3d7d-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "34f44ca4671f452a6a5bd85bebcc9f7d1b8593798bbfa26c7bdba828c752c271",
+    "sha256": "6da8dce57ac4b7bc18d7fd1d509f452e84f6e558faae2a23741c9990d9dafe51",
+    "pixels": [
+      1227,
+      402
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-2。ICLR 正式论文 Table 1，PDF 物理第 7 页。DAVIS 和 Sora demo 子集做运动重建。先在同一 Wan 主干内比教师与学生，再跨方法看 PSNR 越高越好、LPIPS 和轨迹 EPE 越低越好。Image Conductor、ATI 等的分辨率、输入轨迹形式和上下文长度有差异。"
+  },
+  {
+    "file": "svi-fig3.png",
+    "paper": "svi",
+    "figure": "fig3",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      104,
+      80,
+      509,
+      314
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2858f8c8683aaa8c12d487354cf328dc-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "f123f9090c1a2e66cda0020cece338bdeebeb44ce47072603a57da3282e07b69",
+    "sha256": "677135d22f31f8b56ce63386d87925ee85975b9c7b8a2d1ed87ff4d90e50aa24",
+    "pixels": [
+      1215,
+      702
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-1。ICLR 正式论文 Figure 3，PDF 物理第 5 页。依次看上方错误注入、右下双向端点估计、左下按时间分桶的回放库。区分训练产生的扰动与推理中可选的文本、骨架和音频控制。"
+  },
+  {
+    "file": "svi-table1.png",
+    "paper": "svi",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      74,
+      509,
+      390
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2858f8c8683aaa8c12d487354cf328dc-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "f123f9090c1a2e66cda0020cece338bdeebeb44ce47072603a57da3282e07b69",
+    "sha256": "506e62d002b010995d89adb4c95bcfc6bda894798c70b7940d064b4f96d02691",
+    "pixels": [
+      1215,
+      948
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-2。ICLR 正式论文 Table 1，PDF 物理第 7 页。按固定提示的单场景、随时间变化的创意提示及长短设置分组，对照 StreamingT2V、HistoryGuidance、FramePack。主体与背景一致性越高越好，仍要同时看动态程度和成像质量。"
+  },
+  {
+    "file": "vist-fig3.png",
+    "paper": "vist",
+    "figure": "fig3",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      104,
+      80,
+      509,
+      337
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/40121c4f72e384c6d1d2c1366c39b57e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "04c505c1796332b9f63789250fae4b229677c648ea4f82ee6154d0374c56f105",
+    "sha256": "e0b9b04d6830745613be2b088207bf7306e68474f5b31e3ac4abbb36ff4d189d",
+    "pixels": [
+      1215,
+      771
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-1。ICLR 正式论文 Figure 3，PDF 物理第 4 页。上图找可拼接层，再用伪标签微调接口与下游重建层。下图同时走视频解码和三维渲染，从成像质量、文字相关性、配对视角的一致性反馈给生成器。"
+  },
+  {
+    "file": "vist-table1.png",
+    "paper": "vist",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      75,
+      509,
+      177
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/40121c4f72e384c6d1d2c1366c39b57e-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "04c505c1796332b9f63789250fae4b229677c648ea4f82ee6154d0374c56f105",
+    "sha256": "64a2559c200a57095ab246a3c8f4fc3e45bca70de84f7f547d1c8aead2a4b1f2",
+    "pixels": [
+      1215,
+      306
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-2。ICLR 正式论文 Table 1，PDF 物理第 7 页。T3Bench 使用全部 300 条提示，SceneBench 用 80 条场景提示。对照 VideoRFSplat、Director3D、SplatFlow 等，按数据集分别比较成像、美感、CLIP 和 Unified Reward，多数列度量视觉或语义而非真实几何误差。"
+  },
+  {
+    "file": "floc-fig2.png",
+    "paper": "floc",
+    "figure": "fig2",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      104,
+      74,
+      509,
+      260
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a87d3a6b4884108c0dff392c1c7e2d82-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "8e6fe4e724e0092e659b09ebc92cc14596ba6d63b30ef9c667e635dcb18bac2f",
+    "sha256": "7252006112b592ffdef71ea649c2638a403b5c27f25e7d803054c67ec56bca17",
+    "pixels": [
+      1215,
+      558
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-1。ICLR 正式论文 Figure 2，PDF 物理第 2 页。循左侧视觉编码、中央分块与压缩，到右侧文字和视觉 token 拼接。红色选择标记表示保留的原 token，覆盖来自特征相似度。"
+  },
+  {
+    "file": "floc-table2.png",
+    "paper": "floc",
+    "figure": "table2",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      437,
+      509,
+      613
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a87d3a6b4884108c0dff392c1c7e2d82-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "8e6fe4e724e0092e659b09ebc92cc14596ba6d63b30ef9c667e635dcb18bac2f",
+    "sha256": "66c910be821da7134145e3294e16a7a0d273ae4a775900394e466c289aeee5e7",
+    "pixels": [
+      1215,
+      528
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-2。ICLR 正式论文 Table 2，PDF 物理第 7 页。输入采样率 1 fps。横着看 7B 和 32B 在三组视频问答数据的准确率与平均分。对等长输入应比较 7,200 帧组的 LongVU、DyCoke、PruneVid 等。768 帧未压缩行用于观察延长时间覆盖的收益。"
+  },
+  {
+    "file": "cofie-fig2.png",
+    "paper": "cofie",
+    "figure": "fig2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      66,
+      68,
+      530,
+      376
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.518.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "ee5ac24584e1aa96ee00de8a5d5ae0f43f940ddeef0a33cf10b61ba680bbabcb",
+    "sha256": "e240baec60b1b42d53fb6a6b908ba73348e9370a01f4f2d81b471a8062d2576a",
+    "pixels": [
+      1392,
+      924
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-1。ACL Anthology 正式论文 Figure 2，PDF 物理第 3 页。先看视觉编码之前的红色 NGFF，再看多模态预填充内部的蓝色 QER。底部比较基线与两次删帧的处理顺序。"
+  },
+  {
+    "file": "cofie-table6.png",
+    "paper": "cofie",
+    "figure": "table6",
+    "physical_pdf_page": 11,
+    "crop_points_from_top_left": [
+      301,
+      422,
+      536,
+      571
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.518.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "ee5ac24584e1aa96ee00de8a5d5ae0f43f940ddeef0a33cf10b61ba680bbabcb",
+    "sha256": "08e818ef2b798cdc935f7ef9a3355075863f736538fbb9d667adbf788af37f1a",
+    "pixels": [
+      705,
+      447
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-2。ACL Anthology 正式论文 Table 6，PDF 物理第 11 页。OvO-Bench 的 Real-Time Visual Perception 子集，以 Qwen3-VL-8B 无裁减为速度基线。分别看不同删减比例的端到端均时、相对加速及准确率。TimeChat-Online 为论文复现的末端 token 裁减对照。"
+  }
+]

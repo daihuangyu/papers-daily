@@ -1,0 +1,84 @@
+{
+  "motion": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "Reviewed the official proceedings and project description. No verified public implementation was located on the publication/project pages and in the code search.",
+    "experiments_executed": false
+  },
+  "svi": {
+    "repository": "https://github.com/vita-epfl/Stable-Video-Infinity",
+    "commit": "557afca50d5766514c67ae39000b03e0dd66d6e5",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "819f3e10a07b489f1fc2ee1a5d258a53a36045fc863365475c235b419c793450",
+        "source_url": "https://raw.githubusercontent.com/vita-epfl/Stable-Video-Infinity/557afca50d5766514c67ae39000b03e0dd66d6e5/README.md"
+      },
+      {
+        "path": "train_svi.py",
+        "sha256": "e7436192a6e7eea5fc6a26b60b446f89fe6d4450a111d40b4219218ece11d9a9",
+        "source_url": "https://raw.githubusercontent.com/vita-epfl/Stable-Video-Infinity/557afca50d5766514c67ae39000b03e0dd66d6e5/train_svi.py"
+      },
+      {
+        "path": "test_svi.py",
+        "sha256": "6eaa2ab4bfb5e2fbddc5b51ca4b1eaae8be8394dea88c7e81e6fb1cee6e9c81b",
+        "source_url": "https://raw.githubusercontent.com/vita-epfl/Stable-Video-Infinity/557afca50d5766514c67ae39000b03e0dd66d6e5/test_svi.py"
+      },
+      {
+        "path": "scripts/train/svi_shot.sh",
+        "sha256": "9b59b339617c4e36e4e25d530f8dab31b1fdcf53763045a47d8d0137b3657267",
+        "source_url": "https://raw.githubusercontent.com/vita-epfl/Stable-Video-Infinity/557afca50d5766514c67ae39000b03e0dd66d6e5/scripts/train/svi_shot.sh"
+      }
+    ],
+    "notes": "Reviewed latent and noise perturbation, flow targets, memory updates, and the SVI-Shot training and inference entry points.",
+    "experiments_executed": false
+  },
+  "vist": {
+    "repository": "https://github.com/gohyojun15/VIST3A",
+    "commit": "d50bc2cdf03d84b7856649aa448720a5cdc5c33d",
+    "files": [
+      {
+        "path": "Readme.md",
+        "sha256": "b82c89c0b25174516ec832a3bd8ea3de1d2741f8a64e92a78b87cd9f10bd541b",
+        "source_url": "https://raw.githubusercontent.com/gohyojun15/VIST3A/d50bc2cdf03d84b7856649aa448720a5cdc5c33d/Readme.md"
+      },
+      {
+        "path": "model_stitching_training.py",
+        "sha256": "171eb80ca59b6c47751dc9fdb0ccffd1d6ed84d1f76956cc8b18a9365e7f6f57",
+        "source_url": "https://raw.githubusercontent.com/gohyojun15/VIST3A/d50bc2cdf03d84b7856649aa448720a5cdc5c33d/model_stitching_training.py"
+      },
+      {
+        "path": "train_vdm.py",
+        "sha256": "d1acc184e2d18eeae96ae6e4e2971d2554bf91f147a18ba709f8babe77228936",
+        "source_url": "https://raw.githubusercontent.com/gohyojun15/VIST3A/d50bc2cdf03d84b7856649aa448720a5cdc5c33d/train_vdm.py"
+      },
+      {
+        "path": "inference_t23d.py",
+        "sha256": "5a86c3a2c45435559ca81c0deef7822db9c1ea622e18d64e69e6fac2e934fd6d",
+        "source_url": "https://raw.githubusercontent.com/gohyojun15/VIST3A/d50bc2cdf03d84b7856649aa448720a5cdc5c33d/inference_t23d.py"
+      },
+      {
+        "path": "utils/reward.py",
+        "sha256": "4fd5bb8c8bbaf761014333322717301a0b3388d22fc2a6f63f3a95b1fafa67b9",
+        "source_url": "https://raw.githubusercontent.com/gohyojun15/VIST3A/d50bc2cdf03d84b7856649aa448720a5cdc5c33d/utils/reward.py"
+      }
+    ],
+    "notes": "Reviewed the adapter-training and video-diffusion entry points, reward utilities and text-to-3D inference entry point.",
+    "experiments_executed": false
+  },
+  "floc": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "Reviewed the formal algorithm and Appendix E baseline details. No verified official implementation was located in the proceedings and code search.",
+    "experiments_executed": false
+  },
+  "cofie": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "Reviewed the retention and refinement specification and Appendix A. No verified official implementation was located in the Anthology and code search.",
+    "experiments_executed": false
+  }
+}
