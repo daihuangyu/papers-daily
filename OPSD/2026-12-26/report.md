@@ -2,19 +2,19 @@
 
 ## 先读这五篇
 
-**1. EpiC。** 给老师附上完整解答，老师可能直接照着答案走，学生便学不到检查和纠错。作者让同一个冻结模型分别带着「先验证」和「直接作答」的上下文，看学生写到同一个地方时各自想接什么，再把两种反应的差异放大。两个上下文都只用于训练。 [跳到精读](#1-what-drives-on-policy-self-distillation-from-privileged-information-to-epistemic-contrast)
+**1. EpiC。** 给老师附上完整解答，老师可能直接照着答案走，学生便学不到检查和纠错。作者让同一个冻结模型分别带着「先验证」和「直接作答」的上下文，看学生写到同一个地方时各自想接什么，再把两种反应的差异放大。两个上下文都只用于训练。 [跳到精读](#user-content-1-what-drives-on-policy-self-distillation-from-privileged-information-to-epistemic-contrast)
 
-**2. NormProxy。** 每个词都让老师打分，真正左右训练方向的却常是少数关键位置。作者先逐词测量哪些位置真正推动了模型，再用老师和学生有多不同、学生有多不确定这两个现成信号来筛词。最后验证筛出的词能否接近整段训练的效果。 [跳到精读](#2-why-do-so-few-tokens-suffice-for-on-policy-distillation-a-gradient-based-analysis)
+**2. NormProxy。** 每个词都让老师打分，真正左右训练方向的却常是少数关键位置。作者先逐词测量哪些位置真正推动了模型，再用老师和学生有多不同、学生有多不确定这两个现成信号来筛词。最后验证筛出的词能否接近整段训练的效果。 [跳到精读](#user-content-2-why-do-so-few-tokens-suffice-for-on-policy-distillation-a-gradient-based-analysis)
 
-**3. 多教师软提示。** 只调输入前一小段连续向量，能否让两位老师少打架？作者令「调软提示」和「调模型权重」看到完全相同的学生回答，然后分别量两位老师的建议会把模型往哪里推。解析反例说明，同样小的提示可以缓和冲突，也可以放大冲突。论文没有实跑语言模型。 [跳到精读](#3-do-soft-prompts-reduce-capability-interference-in-multi-teacher-on-policy-distillation)
+**3. 多教师软提示。** 只调输入前一小段连续向量，能否让两位老师少打架？作者令「调软提示」和「调模型权重」看到完全相同的学生回答，然后分别量两位老师的建议会把模型往哪里推。解析反例说明，同样小的提示可以缓和冲突，也可以放大冲突。论文没有实跑语言模型。 [跳到精读](#user-content-3-do-soft-prompts-reduce-capability-interference-in-multi-teacher-on-policy-distillation)
 
-**4. BLUEPEN。** 多轮助手既要问到有用信息，也要知道何时停止。训练时，能看到隐藏用户资料的点评者回看整段对话，指出每个问题漏掉了什么。学生逐词学习怎样提问，另外用整段任务得分学习问到何时为止。 [跳到精读](#4-learning-how-to-ask-closing-the-user-information-gap-through-multi-turn-interactions)
+**4. BLUEPEN。** 多轮助手既要问到有用信息，也要知道何时停止。训练时，能看到隐藏用户资料的点评者回看整段对话，指出每个问题漏掉了什么。学生逐词学习怎样提问，另外用整段任务得分学习问到何时为止。 [跳到精读](#user-content-4-learning-how-to-ask-closing-the-user-information-gap-through-multi-turn-interactions)
 
-**5. PAL。** 模型一边自己产出答案教自己，一边可能逐渐忘掉怎样推理。作者先找出与既有能力关系较弱的网络行，再从这些行中挑对当前题目活跃的来训练。已经写入且应当保留的行会被锁定，让下一批训练换地方写。 [跳到精读](#5-profile-adapt-lock-row-sparse-fine-tuning-for-continual-and-test-time-adaptation)
+**5. PAL。** 模型一边自己产出答案教自己，一边可能逐渐忘掉怎样推理。作者先找出与既有能力关系较弱的网络行，再从这些行中挑对当前题目活跃的来训练。已经写入且应当保留的行会被锁定，让下一批训练换地方写。 [跳到精读](#user-content-5-profile-adapt-lock-row-sparse-fine-tuning-for-continual-and-test-time-adaptation)
 
 检索窗口为北京时间 2026-11-26 00:00 至 2026-12-26 09:15。入选五篇，均核对 arXiv v1 PDF 与官方分类公告。下文日期采用首次公告日期，提交时刻和原文版本见清单。候选使用去版本 arXiv ID、DOI、规范 URL 与标题比对全仓清单和历史日报。博客、文档与教程列在文末。文中「推演」与例题采用教学数值，论文数据附近标明原图表和条件。
 
-<a name="1-what-drives-on-policy-self-distillation-from-privileged-information-to-epistemic-contrast"></a>
+<a name="user-content-1-what-drives-on-policy-self-distillation-from-privileged-information-to-epistemic-contrast"></a>
 
 ## 1. What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast
 
@@ -79,7 +79,7 @@ q_\alpha^*(v)=\frac{q_+(v)\exp(\alpha s(v))}{Z_\alpha}
 
 训练用 OpenThoughts-Math-30K 的题面。六个底座覆盖 Qwen3-1.7B、4B、8B、SmolLM3-3B、Qwen3-4B-Instruct-2507 和 Olmo-3-7B-Instruct，14 个模式配置。附录 C 给出 8 张 H200、BF16、LoRA 秩 64、300 步、有效批 32、每题 rollout 参数 20、最长 1,024 token，默认 $`\alpha=2`$、$`\tau=0.01`$、$`M=3`$。作者仓库可见训练入口、测量脚本和测试。未复跑。原文未给出全套 GPU 小时和训练总费用。题面主要是数学，固定开头、模式分布和词表标记可能限制迁移，域外三项评测只能提供有限覆盖。
 
-<a name="2-why-do-so-few-tokens-suffice-for-on-policy-distillation-a-gradient-based-analysis"></a>
+<a name="user-content-2-why-do-so-few-tokens-suffice-for-on-policy-distillation-a-gradient-based-analysis"></a>
 
 ## 2. Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis
 
@@ -141,7 +141,7 @@ AdamW 更新学生，推理照常生成，无教师或筛词
 
 数学学生 Qwen3-1.7B、教师 Qwen3-4B-Instruct-2507，Math33333 只取题目；代码学生 Qwen3-4B、教师为作者引述的非思考代码 RL 第 1,200 步检查点，用 Eurus-RL-Code 的 G-OPD 发布版 25,276 prompts；工具选择学生 Qwen2.5-Coder-1.5B-Instruct、教师 Hammer2.1-1.5B，用 xLAM-function-calling-60k。四张 H20 141 GB，全量训练学生，批大小 64，三域各 150、150、300 步。原文提供采样和优化设置，未找到作者专用仓库，未披露完整训练成本或端到端加速率。代理可跨这三个教师–学生组合迁移，更大的模型、异词表与不同优化器仍需验证。
 
-<a name="3-do-soft-prompts-reduce-capability-interference-in-multi-teacher-on-policy-distillation"></a>
+<a name="user-content-3-do-soft-prompts-reduce-capability-interference-in-multi-teacher-on-policy-distillation"></a>
 
 ## 3. Do Soft Prompts Reduce Capability Interference in Multi-Teacher On-Policy Distillation?
 
@@ -199,7 +199,7 @@ $`A^H_{ij}>0`$ 意味着另一位老师的损失也下降。两位老师梯度�
 **原表 Table 2，v1 PDF 第 9 页。** 对照其他软提示蒸馏改变的位置。读列「How teachers affect the student」和「What the comparison asks」，可见本文控制的是可训练块以及起始监督。表中没有准确率。原文附录 C 的实验方案包含匹配学习率搜索和保留率检验，作者明示均未实跑。因此没有论文训练的模型规模、数据构造实测、消融准确率、GPU 小时或检查点。未找到作者仓库，可依正文复算两、三上下文。固定前缀理论不能替代自由生成、分词异构和 AdamW 历史下的保留率实验。 [原表](https://arxiv.org/pdf/2612.40580v1#page=9)
 
 
-<a name="4-learning-how-to-ask-closing-the-user-information-gap-through-multi-turn-interactions"></a>
+<a name="user-content-4-learning-how-to-ask-closing-the-user-information-gap-through-multi-turn-interactions"></a>
 
 ## 4. Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions
 
@@ -269,7 +269,7 @@ GRPO 将组内标准化优势分给该对话所有助手生成 token，包含停
 
 每域 800 训练、200 留出。ExercisePred 合成 20 项档案，五项二值变量决定八类之一，下游用树上路径概率归一后给正确类的分数。MediQ 用病例叙述隐藏信息，对选项概率归一。BookRec 取评论与书籍元数据构造历史，按时间隔开保留书籍，每个候选集一个已知喜欢项、九个匹配干扰项；训练得分是目标倒数名次的平均。训练 Qwen2.5-7B-Instruct，冻结 Qwen3.8-27B 作模拟和评分，更新 100 次，每次 8 用户各 8 段；每问最多 128 token、单次 rollout 预算 4096，点评 160 token 上限。代码仓库含 bluepen 包、项目配置和测试。未复跑，未发现完整 GPU 时间和账单。模拟器的措辞与披露偏差可能影响结论，原文人类试验规模小。
 
-<a name="5-profile-adapt-lock-row-sparse-fine-tuning-for-continual-and-test-time-adaptation"></a>
+<a name="user-content-5-profile-adapt-lock-row-sparse-fine-tuning-for-continual-and-test-time-adaptation"></a>
 
 ## 5. Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation
 
