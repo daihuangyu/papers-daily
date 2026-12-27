@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-26 | 长视频生成、三维拼接与证据筛选 | [Markdown](CCF_Papers/2026-12-26/report.md) · [PDF](CCF_Papers/2026-12-26/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-26 | 反思对照、令牌筛选与在线自蒸馏 | [Markdown](OPSD/2026-12-26/report.md) · [PDF](OPSD/2026-12-26/report.pdf) | [按月浏览](OPSD/archive/README.md) |
-| [VLM 后训练](VLM/README.md) | 2026-12-26 | 文档工具与课程奖励、分段信用分配、可见证据监督、视频置信度、可执行布局反馈 | [Markdown](VLM/2026-12-26/report.md) · [PDF](VLM/2026-12-26/report.pdf) | [按月浏览](VLM/archive/README.md) |
+| [VLM 后训练](VLM/README.md) | 2026-12-27 | 三维去偏、注意力蒸馏、导航策略、图文数据蒸馏与机器人推理压缩 | [Markdown](VLM/2026-12-27/report.md) · [PDF](VLM/2026-12-27/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
 

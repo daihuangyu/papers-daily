@@ -2,6 +2,421 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.30240",
+      "type": "paper",
+      "arxiv_id": "2612.30240",
+      "doi": "10.48550/arXiv.2612.30240",
+      "title": "When Debiasing Relocates Shortcuts: Orthogonal Interaction Fine-Tuning for 3D Large Multimodal Models",
+      "published": "2026-12-18",
+      "submitted_utc": "2026-12-18T07:46:51Z",
+      "url": "https://arxiv.org/abs/2612.30240",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.30240",
+        "https://doi.org/10.48550/arXiv.2612.30240"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.30240v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30240v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/lixiangqi707/OIF",
+      "code_verification": "Public author repository verified. Top level contains README only at inspection. Appendix B provides training configuration, but runnable implementation has not been verified.",
+      "pdf_sha256": "c1f468496be458bc4a558b225b107d7497a0a1fbd8aa31f1377da2b18210fc08",
+      "figures": [
+        {
+          "file": "assets/oif-method.png",
+          "paper_figure": "Figure 3",
+          "page": 6,
+          "crop_normalized": [
+            0.16,
+            0.09020618556701031,
+            0.8433333333333334,
+            0.4020618556701031
+          ],
+          "size": [
+            941,
+            555
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.30240v1",
+          "png_sha256": "0eac2957012bb596ba127e86e9efa68c722a242b3401f46a8765dae0622f9b5a"
+        },
+        {
+          "file": "assets/oif-main.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.16,
+            0.15979381443298968,
+            0.8366666666666667,
+            0.3402061855670103
+          ],
+          "size": [
+            932,
+            321
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.30240v1",
+          "png_sha256": "3fac5686f2fd396fef6e73ec690630028419d67bda0404c7efe0e0c684618b6c"
+        },
+        {
+          "file": "assets/oif-ablation.png",
+          "paper_figure": "Table 3",
+          "page": 9,
+          "crop_normalized": [
+            0.17,
+            0.33762886597938147,
+            0.8266666666666667,
+            0.45618556701030927
+          ],
+          "size": [
+            904,
+            211
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.30240v1",
+          "png_sha256": "dde0a47bbfe41503f9d9c3a4ff8c6a36c6c496254279756c36f1c6d3e85cb416"
+        }
+      ],
+      "folder": "VLM/2026-12-27",
+      "aliases": [
+        "arxiv:2612.30240",
+        "doi:10.48550/arxiv.2612.30240",
+        "id:arxiv:2612.30240",
+        "title:whendebiasingrelocatesshortcutsorthogonalinteractionfinetuningfor3dlargemultimodalmodels",
+        "url:https://arxiv.org/abs/2612.30240",
+        "url:https://doi.org/10.48550/arxiv.2612.30240"
+      ]
+    },
+    {
+      "id": "arxiv:2612.40326",
+      "type": "paper",
+      "arxiv_id": "2612.40326",
+      "doi": "10.48550/arXiv.2612.40326",
+      "title": "AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models",
+      "published": "2026-12-24",
+      "submitted_utc": "2026-12-24T05:15:56Z",
+      "url": "https://arxiv.org/abs/2612.40326",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.40326",
+        "https://doi.org/10.48550/arXiv.2612.40326"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.40326v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40326v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/HUST-SLOW/AnomalyPruning",
+      "code_verification": "Public author repository verified. Top level contains LICENSE and README only at inspection. No runnable training entry verified.",
+      "pdf_sha256": "cedaf2ffb1e3385e09de230f4f0b8d5170bc9c5e1bb16cf1fc132e1b5bcad384",
+      "figures": [
+        {
+          "file": "assets/anomaly-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.09020618556701031,
+            0.9166666666666666,
+            0.33505154639175255
+          ],
+          "size": [
+            1147,
+            436
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.40326v1",
+          "png_sha256": "d0d301f03965f7fdb44292aead7175327427d1966f0bd7101b00f9818ed3f989"
+        },
+        {
+          "file": "assets/anomaly-main.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.15463917525773196,
+            0.9066666666666666,
+            0.5360824742268041
+          ],
+          "size": [
+            1133,
+            679
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.40326v1",
+          "png_sha256": "1f496144097555ea5f3a387bb569c98e7935cfb82eb8148f5be5e15c6b92ce80"
+        },
+        {
+          "file": "assets/anomaly-ablation.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.08,
+            0.5773195876288659,
+            0.92,
+            0.7010309278350515
+          ],
+          "size": [
+            1157,
+            220
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.40326v1",
+          "png_sha256": "54910771796fc2c5695f2a0a23c1afd5170247c120f2a5761cfb6f4a80d82d4b"
+        }
+      ],
+      "folder": "VLM/2026-12-27",
+      "aliases": [
+        "arxiv:2612.40326",
+        "doi:10.48550/arxiv.2612.40326",
+        "id:arxiv:2612.40326",
+        "title:anomalypruningcropadaptiveandattentiondistilledtokenpruningforindustrialanomalydetectionwithlargemultimodalmodels",
+        "url:https://arxiv.org/abs/2612.40326",
+        "url:https://doi.org/10.48550/arxiv.2612.40326"
+      ]
+    },
+    {
+      "id": "arxiv:2612.38127",
+      "type": "paper",
+      "arxiv_id": "2612.38127",
+      "doi": "10.48550/arXiv.2612.38127",
+      "title": "Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN",
+      "published": "2026-12-23",
+      "submitted_utc": "2026-12-23T01:19:11Z",
+      "url": "https://arxiv.org/abs/2612.38127",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.38127",
+        "https://doi.org/10.48550/arXiv.2612.38127"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.38127v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38127v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "Paper provides challenge URL and organizer reproducibility confirmation. No standalone public training source or weights verified.",
+      "pdf_sha256": "47d278934772a865ef8771fc84862141622a83aa7e4bf48e3d56bce2f5b27869",
+      "figures": [
+        {
+          "file": "assets/nav-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.08,
+            0.08762886597938144,
+            0.91,
+            0.43041237113402064
+          ],
+          "size": [
+            1143,
+            611
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38127v1",
+          "png_sha256": "badd97f9ed2ddf1772ffd2c9aecd63a794388decc5ee5e998d85143cbe4d9c23"
+        },
+        {
+          "file": "assets/nav-main.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.09,
+            0.17783505154639176,
+            0.49666666666666665,
+            0.2963917525773196
+          ],
+          "size": [
+            560,
+            211
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38127v1",
+          "png_sha256": "f84ab7acb381cb9ff747a4a61cfceca03de4be7bea0709b5c3720e3d67ebbdaa"
+        },
+        {
+          "file": "assets/nav-case.png",
+          "paper_figure": "Figure 2",
+          "page": 6,
+          "crop_normalized": [
+            0.09,
+            0.09278350515463918,
+            0.49,
+            0.36855670103092786
+          ],
+          "size": [
+            551,
+            492
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38127v1",
+          "png_sha256": "9c2221f7abf56873764d99c36278f801633a0e303c849dce58cf2a6c36502c6a"
+        }
+      ],
+      "folder": "VLM/2026-12-27",
+      "aliases": [
+        "arxiv:2612.38127",
+        "doi:10.48550/arxiv.2612.38127",
+        "id:arxiv:2612.38127",
+        "title:proposethenexecuteafinetunedvlmnavigatorwithalatticemapexecutorforhumanawarevln",
+        "url:https://arxiv.org/abs/2612.38127",
+        "url:https://doi.org/10.48550/arxiv.2612.38127"
+      ]
+    },
+    {
+      "id": "arxiv:2612.38161",
+      "type": "paper",
+      "arxiv_id": "2612.38161",
+      "doi": "10.48550/arXiv.2612.38161",
+      "title": "Learning Paired Image-Text Modes for Multimodal Dataset Distillation",
+      "published": "2026-12-23",
+      "submitted_utc": "2026-12-23T02:02:02Z",
+      "url": "https://arxiv.org/abs/2612.38161",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.38161",
+        "https://doi.org/10.48550/arXiv.2612.38161"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.38161v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38161v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/SaharR1372/CM2",
+      "code_verification": "Public author code verified with cm2, configs, train.py, evaluate.py and scripts. No experiments rerun.",
+      "pdf_sha256": "f858aa03a58fb0e2c6f968e8213044041989d67c6846307d64850f492a3a00ce",
+      "figures": [
+        {
+          "file": "assets/cm2-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.17,
+            0.0979381443298969,
+            0.8233333333333334,
+            0.327319587628866
+          ],
+          "size": [
+            900,
+            408
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38161v1",
+          "png_sha256": "8df11d91feec3763b5eb461e9dbfd0a13bbf8fb82de68db559da2b4c26bdcc92"
+        },
+        {
+          "file": "assets/cm2-main.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.16333333333333333,
+            0.22938144329896906,
+            0.8433333333333334,
+            0.33505154639175255
+          ],
+          "size": [
+            936,
+            188
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38161v1",
+          "png_sha256": "c7c4910d7f9cbbbd38e4692182a1a3501fc81c2793a0536c32c2235932f8ac09"
+        },
+        {
+          "file": "assets/cm2-ablation.png",
+          "paper_figure": "Table 2",
+          "page": 8,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.15463917525773196,
+            0.92,
+            0.29896907216494845
+          ],
+          "size": [
+            1152,
+            257
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38161v1",
+          "png_sha256": "1969b5634e82542a431da2b45978adb6398d7d8612cfeddc4c3df305faddfc4a"
+        }
+      ],
+      "folder": "VLM/2026-12-27",
+      "aliases": [
+        "arxiv:2612.38161",
+        "doi:10.48550/arxiv.2612.38161",
+        "id:arxiv:2612.38161",
+        "title:learningpairedimagetextmodesformultimodaldatasetdistillation",
+        "url:https://arxiv.org/abs/2612.38161",
+        "url:https://doi.org/10.48550/arxiv.2612.38161"
+      ]
+    },
+    {
+      "id": "arxiv:2612.36461",
+      "type": "paper",
+      "arxiv_id": "2612.36461",
+      "doi": "10.48550/arXiv.2612.36461",
+      "title": "FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning",
+      "published": "2026-12-22",
+      "submitted_utc": "2026-12-22T07:40:33Z",
+      "url": "https://arxiv.org/abs/2612.36461",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.36461",
+        "https://doi.org/10.48550/arXiv.2612.36461"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.36461v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36461v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/xiyuanyang45/FlashRobo",
+      "code_verification": "Public author code verified. Contains 1_post_training, 2_multi_token_prediction, 3_deployment and evaluation. No experiments rerun.",
+      "pdf_sha256": "96a853c74c5bf28a505e4c2c465f2c31134f5cb390c2a7aea398f1b9c38b7cf0",
+      "figures": [
+        {
+          "file": "assets/flash-method.png",
+          "paper_figure": "Figure 2",
+          "page": 5,
+          "crop_normalized": [
+            0.08,
+            0.0979381443298969,
+            0.91,
+            0.44587628865979384
+          ],
+          "size": [
+            1143,
+            620
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36461v1",
+          "png_sha256": "4e1add303517d86aeda6a0e2069828fd70c67cd5bc7927f9b7dc93437c0f2c0d"
+        },
+        {
+          "file": "assets/flash-main.png",
+          "paper_figure": "Table 3",
+          "page": 10,
+          "crop_normalized": [
+            0.08,
+            0.19329896907216496,
+            0.91,
+            0.38402061855670105
+          ],
+          "size": [
+            1143,
+            340
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36461v1",
+          "png_sha256": "bbc872837e2e36b636857a3f84cc9edaa827103f98b58c88196b04a4947e71d5"
+        },
+        {
+          "file": "assets/flash-ablation.png",
+          "paper_figure": "Figure 6",
+          "page": 9,
+          "crop_normalized": [
+            0.07666666666666666,
+            0.1056701030927835,
+            0.9166666666666666,
+            0.538659793814433
+          ],
+          "size": [
+            1156,
+            772
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.36461v1",
+          "png_sha256": "48ff4bdcfb2b9400dbfcdee75877fdbddc56c3d4664415c6e64b827f7dc7e091"
+        }
+      ],
+      "folder": "VLM/2026-12-27",
+      "aliases": [
+        "arxiv:2612.36461",
+        "doi:10.48550/arxiv.2612.36461",
+        "id:arxiv:2612.36461",
+        "title:flashroboyourvlmisarobotpolicyviarealtimereasoning",
+        "url:https://arxiv.org/abs/2612.36461",
+        "url:https://doi.org/10.48550/arxiv.2612.36461"
+      ]
+    },
+    {
       "id": "arxiv:2612.31885",
       "type": "paper",
       "arxiv_id": "2612.31885",
@@ -71692,6 +72107,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.30240": "VLM/2026-12-27",
+    "doi:10.48550/arxiv.2612.30240": "VLM/2026-12-27",
+    "id:arxiv:2612.30240": "VLM/2026-12-27",
+    "title:whendebiasingrelocatesshortcutsorthogonalinteractionfinetuningfor3dlargemultimodalmodels": "VLM/2026-12-27",
+    "url:https://arxiv.org/abs/2612.30240": "VLM/2026-12-27",
+    "url:https://doi.org/10.48550/arxiv.2612.30240": "VLM/2026-12-27",
+    "arxiv:2612.40326": "VLM/2026-12-27",
+    "doi:10.48550/arxiv.2612.40326": "VLM/2026-12-27",
+    "id:arxiv:2612.40326": "VLM/2026-12-27",
+    "title:anomalypruningcropadaptiveandattentiondistilledtokenpruningforindustrialanomalydetectionwithlargemultimodalmodels": "VLM/2026-12-27",
+    "url:https://arxiv.org/abs/2612.40326": "VLM/2026-12-27",
+    "url:https://doi.org/10.48550/arxiv.2612.40326": "VLM/2026-12-27",
+    "arxiv:2612.38127": "VLM/2026-12-27",
+    "doi:10.48550/arxiv.2612.38127": "VLM/2026-12-27",
+    "id:arxiv:2612.38127": "VLM/2026-12-27",
+    "title:proposethenexecuteafinetunedvlmnavigatorwithalatticemapexecutorforhumanawarevln": "VLM/2026-12-27",
+    "url:https://arxiv.org/abs/2612.38127": "VLM/2026-12-27",
+    "url:https://doi.org/10.48550/arxiv.2612.38127": "VLM/2026-12-27",
+    "arxiv:2612.38161": "VLM/2026-12-27",
+    "doi:10.48550/arxiv.2612.38161": "VLM/2026-12-27",
+    "id:arxiv:2612.38161": "VLM/2026-12-27",
+    "title:learningpairedimagetextmodesformultimodaldatasetdistillation": "VLM/2026-12-27",
+    "url:https://arxiv.org/abs/2612.38161": "VLM/2026-12-27",
+    "url:https://doi.org/10.48550/arxiv.2612.38161": "VLM/2026-12-27",
+    "arxiv:2612.36461": "VLM/2026-12-27",
+    "doi:10.48550/arxiv.2612.36461": "VLM/2026-12-27",
+    "id:arxiv:2612.36461": "VLM/2026-12-27",
+    "title:flashroboyourvlmisarobotpolicyviarealtimereasoning": "VLM/2026-12-27",
+    "url:https://arxiv.org/abs/2612.36461": "VLM/2026-12-27",
+    "url:https://doi.org/10.48550/arxiv.2612.36461": "VLM/2026-12-27",
     "arxiv:2612.31885": "VLM/2026-12-26",
     "doi:10.48550/arxiv.2612.31885": "VLM/2026-12-26",
     "id:arxiv:2612.31885": "VLM/2026-12-26",

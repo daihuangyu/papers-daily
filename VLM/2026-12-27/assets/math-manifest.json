@@ -1,0 +1,897 @@
+{
+  "engine": "MathJax 3.2.2 SVG / svglib",
+  "display": "vector paths",
+  "inline": "transparent 576-DPI PNG, baseline aligned",
+  "source_sha256": "893baf41957748f10d9a1c5b5127c275eeed654d466420e793c7cfdb72a363e1",
+  "rendered_occurrences": 119,
+  "expressions": [
+    {
+      "tex": " A_{i,t}=g_i\\left(R_i-\\frac1{G-1}\\sum_{j\\ne i}R_j+\\delta_{i,t}\\right).",
+      "display": true,
+      "width_pt": 195.69240000000002,
+      "height_pt": 37.497600000000006,
+      "rendered_svg_sha256": "b33148d251f7ae479a1f502593eedca72eb23f23812c0cefdb4520f32f253da9",
+      "inline_png_sha256": null
+    },
+    {
+      "tex": " Q^m=\\arg\\max_Q\\left(\\sum_{k,i} Q_{ki} S^m_{ki}\n                    -\\epsilon\\sum_{k,i}Q_{ki}\\log Q_{ki}\\right),\\qquad\n q_i^m=|B|Q^m_{:,i}.",
+      "display": true,
+      "width_pt": 342.99480000000005,
+      "height_pt": 37.1328,
+      "rendered_svg_sha256": "82cfaed1690170712189d2abd8fb586b76a571e81ca0c829e05548d525c3ba7f",
+      "inline_png_sha256": null
+    },
+    {
+      "tex": " \\Delta h(L,X)=W_O\\big[(W_L\\widetilde\\ell(L))\\odot(W_X\\widetilde s(X))\\big].",
+      "display": true,
+      "width_pt": 216.81840000000003,
+      "height_pt": 16.35,
+      "rendered_svg_sha256": "38a660d532bca0e735c2160a48b20913ca97b5cfae48d41dac4933c847329792",
+      "inline_png_sha256": null
+    },
+    {
+      "tex": " \\mathcal L_i=m_i\\mathcal L_{\\mathrm{CE},i}+\n   (1-m_i)D_{\\mathrm{KL}}\\big(\\mathrm{sg}[p_{C_0,i}]\\|p_{\\mathrm{OIF},i}\\big).",
+      "display": true,
+      "width_pt": 238.44480000000001,
+      "height_pt": 14.388,
+      "rendered_svg_sha256": "91b3e56ec6afa15dddb14b585aceff18c93ca3e2d9330a5857fe574af547a3a1",
+      "inline_png_sha256": null
+    },
+    {
+      "tex": " \\mathcal L_{\\mathrm{KD}}=\\sum_{i\\in\\mathcal V_{\\mathrm{full}}}\n     p_T(i)\\log\\frac{p_T(i)}{p_S(i)} .",
+      "display": true,
+      "width_pt": 144.2796,
+      "height_pt": 33.258,
+      "rendered_svg_sha256": "64c31a0c338a17ad4000073e6c00110fa6e0bbd1404d005a4d9398a974947576",
+      "inline_png_sha256": null
+    },
+    {
+      "tex": " \\mu_k^m=\\frac{\\sum_iQ^m_{ki}e_i^m}{\\sum_iQ^m_{ki}},\\qquad\n \\mathcal L=\\mathcal L_{\\mathrm{swap}}+\\lambda_{\\mathrm{mode}}\\mathcal L_{\\mathrm{CM}}\n       +\\sum_m\\frac1K\\sum_k\n           \\frac{\\|c_k^m-\\mathrm{sg}[\\mu_k^m]\\|_2^2}{\\|\\mathrm{sg}[\\mu_k^m]\\|_2^2}.",
+      "display": true,
+      "width_pt": 393.0228000000001,
+      "height_pt": 33.992399999999996,
+      "rendered_svg_sha256": "842aa96ec8968b0eff75cc7945ea451a3c3ad703d4549a99e750ec709184acec",
+      "inline_png_sha256": null
+    },
+    {
+      "tex": " \\widehat K_c=k_{\\min}+\\min(\\gamma p_c,N-k_{\\min}),\\qquad\n \\sum_c\\widehat K_c=B .",
+      "display": true,
+      "width_pt": 257.508,
+      "height_pt": 26.8656,
+      "rendered_svg_sha256": "f95dda1cfdf200a580f4a761c8e14982c34f675528b99627698473046ba10919",
+      "inline_png_sha256": null
+    },
+    {
+      "tex": " c_{\\mathrm{fwd}}=1+\\overline c_{\\mathrm{clear}}+4u_{\\mathrm{blind}}+160p_{\\mathrm{risk}} .",
+      "display": true,
+      "width_pt": 184.71,
+      "height_pt": 11.436,
+      "rendered_svg_sha256": "7b565025148bd3f31687b7320d7caa949e1209b423537662ec3de9aa735cd1f5",
+      "inline_png_sha256": null
+    },
+    {
+      "tex": " r_i=1-\\lambda(p)\\left[1-\\max\\left(f,\\frac{L_{\\min}}{L_i}\\right)\\right],\n \\qquad A_i=r_i-\\frac1G\\sum_{j=1}^{G}r_j .",
+      "display": true,
+      "width_pt": 317.78880000000004,
+      "height_pt": 36.968399999999995,
+      "rendered_svg_sha256": "740ccaa9e73f221751b7b3cf4de2d74122823853fc65469ab2c2a0206170caf3",
+      "inline_png_sha256": null
+    },
+    {
+      "tex": "(0.2,0.8)",
+      "display": false,
+      "width_pt": 37.787,
+      "height_pt": 10,
+      "rendered_svg_sha256": "7f2f1ebb957717c6b98cec56e591f4baf2343f0519ea6267963978a6167674b5",
+      "inline_png_sha256": "ce7b3adad2f1b81eaab50f62d1ee9460136689ce18e01e24f52b799509cb460f"
+    },
+    {
+      "tex": "(0.3,0.7)",
+      "display": false,
+      "width_pt": 37.787,
+      "height_pt": 10,
+      "rendered_svg_sha256": "72353bc2dc4a97ee90cc466824c0519bcd47c77bfea8c2a0b83742ecf422a1b0",
+      "inline_png_sha256": "2c9f266aa9fece1b5e19b44dcf349f1addb4351c07d867d14f8cdbc8d64dacbd"
+    },
+    {
+      "tex": "(0.5,0.5)",
+      "display": false,
+      "width_pt": 37.787,
+      "height_pt": 10,
+      "rendered_svg_sha256": "5a95342d26284b2899f5f5574650d2cec7690fc493a37814027bee498e3475ad",
+      "inline_png_sha256": "083f531585cf83dae3424d0f750de76271fbe2668b81409b7c4934711146d605"
+    },
+    {
+      "tex": "(0.75,0.25)",
+      "display": false,
+      "width_pt": 47.787,
+      "height_pt": 10,
+      "rendered_svg_sha256": "021a46c6c2ba9a3754b951d7c26f61e016db4dd9a024bad5393834f67b26f5d7",
+      "inline_png_sha256": "bbf610716ce558b90c800cbb586aa33edf477b341d462fe9b45d22fa6d32fd5d"
+    },
+    {
+      "tex": "(0.8,0.2)",
+      "display": false,
+      "width_pt": 37.787,
+      "height_pt": 10,
+      "rendered_svg_sha256": "1e2a61cb3f9d74f07f11f484f7119aa8b0713511d151727bc74d8f5a9f25ddc1",
+      "inline_png_sha256": "8640c5c38518ca888a5253a8720db9e08587bccea7239f28a7f680cb9980d3ff"
+    },
+    {
+      "tex": "(0.9,0.1)",
+      "display": false,
+      "width_pt": 37.787,
+      "height_pt": 10,
+      "rendered_svg_sha256": "ea1f7983dae79152e8f4374288b9d8df84fac31e4e88595c5e2c306f70ff0c22",
+      "inline_png_sha256": "37ae207761e3e06f9a48d351e20288256541246d9a739b8ce8c553664ab75e04"
+    },
+    {
+      "tex": "(1,0)",
+      "display": false,
+      "width_pt": 22.227,
+      "height_pt": 10,
+      "rendered_svg_sha256": "8619fe9dec0a5e65ae5224810c40585d66ff5956ee726b4feb49bf4de3bdf3b6",
+      "inline_png_sha256": "63d1210ec7be1ba86dfca4424d0d4bf4a7203911645646fc9606ce8475d750c4"
+    },
+    {
+      "tex": "(1,0.6,-0.1,0)",
+      "display": false,
+      "width_pt": 64.46,
+      "height_pt": 10,
+      "rendered_svg_sha256": "4a463f83aa20c39536058fa285db8c018c603f29287e66702adb3231d6a19c0a",
+      "inline_png_sha256": "ff72d346642f61e04dda9c122a03d0652ee5f90ec304dc32ff2aa02c5a1914a0"
+    },
+    {
+      "tex": "+1,-1",
+      "display": false,
+      "width_pt": 30.007,
+      "height_pt": 8.6,
+      "rendered_svg_sha256": "83639b4585d63d393fa57614e386e4aa5fc13d57c3b47116b04f1e7addd1c91e",
+      "inline_png_sha256": "f338468a3d330b92a6e8580911d5208ef12edd84c0569f85790c59760d214664"
+    },
+    {
+      "tex": "+2,-2",
+      "display": false,
+      "width_pt": 30.007,
+      "height_pt": 8.6,
+      "rendered_svg_sha256": "a89d4eeb44cf3a01f1f0ac92693d3bfed6acd80eb681c00348904b3e2b587b69",
+      "inline_png_sha256": "48c51fe6d6e2281585aaf8767bb7f3fc26ad2a7e9561e2940718d87106f02530"
+    },
+    {
+      "tex": "0.02",
+      "display": false,
+      "width_pt": 17.78,
+      "height_pt": 6.88,
+      "rendered_svg_sha256": "824236291f3c6ac2592a071cdb88e95900f0835bd7c63d218568e6c4813e9877",
+      "inline_png_sha256": "20808d1ffcea4ddfdd0e610bb6de64cfe936437ee3a74644fd8ec0f385730630"
+    },
+    {
+      "tex": "0.1",
+      "display": false,
+      "width_pt": 12.78,
+      "height_pt": 6.88,
+      "rendered_svg_sha256": "4b1ce0a92e141054f8216b93d8943e46c772f0d7b68fbe1a9aea8c3274ee9ef1",
+      "inline_png_sha256": "4ec645b91bc88151b8896238c38871b539c29329d133a11a8a5998e5939b66a4"
+    },
+    {
+      "tex": "1/K",
+      "display": false,
+      "width_pt": 18.89,
+      "height_pt": 10,
+      "rendered_svg_sha256": "c6d138994ae0d04bc3663455b598dd7cd3d9cf4af10a6dda6a5beb115d0d68aa",
+      "inline_png_sha256": "3f057efcf3e99b7c00938bc440545c3a2d2c61501fe8b62b6f795a5cf176a3a1"
+    },
+    {
+      "tex": "1/|B|",
+      "display": false,
+      "width_pt": 23.15,
+      "height_pt": 10,
+      "rendered_svg_sha256": "0015fce2311aa72228d57a86c85c7f0db5048b30340c319ba32ee0b745f713e8",
+      "inline_png_sha256": "f13319b9d106302d9473ed8dda464de33b0194689538e5fa72edd4d8d6bd4db2"
+    },
+    {
+      "tex": "10^{-4}",
+      "display": false,
+      "width_pt": 19.867,
+      "height_pt": 8.938,
+      "rendered_svg_sha256": "ce3d2fcb95d97798fd4b46110c3971fa865f84086130d504ff7c255ca9aa4610",
+      "inline_png_sha256": "098453a80aa249f1e7c98a1abb3bbe9539d1a68750b18c776250453c59064499"
+    },
+    {
+      "tex": "10^{-5}",
+      "display": false,
+      "width_pt": 19.867,
+      "height_pt": 8.86,
+      "rendered_svg_sha256": "31b0815cb980d58d03fd28b7245cc4cc9b4dfebe66f4842df938257286b7eebd",
+      "inline_png_sha256": "e39f4660e5b339cb99c7bec0fcde66220b2a85c35151841a16448b3651c53a5a"
+    },
+    {
+      "tex": "2\\times10^{-5}",
+      "display": false,
+      "width_pt": 37.091,
+      "height_pt": 8.86,
+      "rendered_svg_sha256": "a6486b051e981bfa184f43f6850d46e5b304948c74d417dfc495bb1dffd87fd0",
+      "inline_png_sha256": "a1667fcf68903f79ae69b9f3d5b89813d75605a82023e44dd752f137143892b4"
+    },
+    {
+      "tex": "5\\times10^{-5}",
+      "display": false,
+      "width_pt": 37.091,
+      "height_pt": 8.86,
+      "rendered_svg_sha256": "e2a38eaebb86d4e34b6091801862e6f4cfe9a299328d0bf38df5031757d1e938",
+      "inline_png_sha256": "30890d06d98583ec5e19ab9f96cd042c09ff782c2595e62cfaf6f7911e03217f"
+    },
+    {
+      "tex": "B",
+      "display": false,
+      "width_pt": 7.59,
+      "height_pt": 6.83,
+      "rendered_svg_sha256": "4d50ed997e6d2739ceedf4d47316b5255d5f0515881d2d8f5787b35e7abd0d8f",
+      "inline_png_sha256": "22fc05d8eba359f44d7481e286a7eb5af5d342db854fdec54b1381371313195c"
+    },
+    {
+      "tex": "B=\\lceil nN(1-\\lambda\\rho)\\rceil",
+      "display": false,
+      "width_pt": 80.69,
+      "height_pt": 10,
+      "rendered_svg_sha256": "9c049277ab867599daf06010c6bcda0626e254f484c045fed3dace8828de0961",
+      "inline_png_sha256": "0c13e7a30c0f5ed958448127d48864c81a9a74c4765dbe7c38819afb32f104fc"
+    },
+    {
+      "tex": "C^m\\in\\mathbb R^{K\\times d}",
+      "display": false,
+      "width_pt": 50.901,
+      "height_pt": 8.937,
+      "rendered_svg_sha256": "9c4c063ecd900ca0be1b99a2c16b6f6b4b1cf27c0d7c7151f3e7d656fea37caa",
+      "inline_png_sha256": "52dbda2be0b9300bafc0f03bd2a0274881861e66223cc359a41992aa297e61c3"
+    },
+    {
+      "tex": "C_0",
+      "display": false,
+      "width_pt": 11.516,
+      "height_pt": 8.706,
+      "rendered_svg_sha256": "43eac04862cef5e21d9abad41c8aaac65c9135d5178c2c722ab3a90321f06156",
+      "inline_png_sha256": "f2f6636844f0fbf51b43825cdb3330fd9ee431f13149838a889d6641a1b95865"
+    },
+    {
+      "tex": "K",
+      "display": false,
+      "width_pt": 8.89,
+      "height_pt": 6.83,
+      "rendered_svg_sha256": "7f51aa8028652b615ad940492df208dd4c9b0ae3461ca266d16607b238d18b69",
+      "inline_png_sha256": "e21882da1cf9b1cac519a6e9a5e100b4c3357fdf1de83c5dd839e633fd9182d1"
+    },
+    {
+      "tex": "K=1000",
+      "display": false,
+      "width_pt": 42.226,
+      "height_pt": 7.65,
+      "rendered_svg_sha256": "c74499dc68c875b503817988fcc4977ba5a6a6f48484eef4809ace65a3a09593",
+      "inline_png_sha256": "510280ab4439511f34064c122fa82f50d10192933217e269c0ee67a78eab01cd"
+    },
+    {
+      "tex": "K=300",
+      "display": false,
+      "width_pt": 37.226,
+      "height_pt": 7.65,
+      "rendered_svg_sha256": "003558b710f851fff5f0a05053b90626c95d90c92af8174e77fd8f460dbeabeb",
+      "inline_png_sha256": "c3778b6beb469764856d6e003b72ca76bb6c4db3e22a2dc6f7db0cc04ff66654"
+    },
+    {
+      "tex": "K=500",
+      "display": false,
+      "width_pt": 37.226,
+      "height_pt": 7.65,
+      "rendered_svg_sha256": "f931e63b84773277510980fc6323025864e28cb5268f29fbb16e6dc72c606eae",
+      "inline_png_sha256": "d4ca0b46c1fb3d694dafb5fde03b96b4dea26969e8ac1f26d950af83afe59766"
+    },
+    {
+      "tex": "L",
+      "display": false,
+      "width_pt": 6.81,
+      "height_pt": 6.83,
+      "rendered_svg_sha256": "857919cdbf18e3280dc21bca8d69a23329f3afd2202fda5d0aaeb78f7dca5759",
+      "inline_png_sha256": "6ea6d929183cfa9d4207cc892eca7c363d6dbd06febb5c1e315fc7bd64589d89"
+    },
+    {
+      "tex": "L_i",
+      "display": false,
+      "width_pt": 10.08,
+      "height_pt": 8.408,
+      "rendered_svg_sha256": "75a9e89011ed2ad7468a131c2b1dc9ea13ee05a71794543931732deeb3f619b2",
+      "inline_png_sha256": "82cdcab86de7e420f30af5fae8496b70e8eeb54c53de1efc28c37a963f464d17"
+    },
+    {
+      "tex": "L_{\\min}",
+      "display": false,
+      "width_pt": 19.427,
+      "height_pt": 8.33,
+      "rendered_svg_sha256": "976a72ad596467ec9f70dfde1c6d7a0e4ece5753f9d825b5c1f48be986a3ac3e",
+      "inline_png_sha256": "c18df699f10513a11fa9098cd75769df97f93801dbd0d3513b4032f9355eb0f0"
+    },
+    {
+      "tex": "N",
+      "display": false,
+      "width_pt": 8.88,
+      "height_pt": 6.83,
+      "rendered_svg_sha256": "d64451429fb942f024e8ec9c662a8becf2d44467c3e9b5d70423903be2b3b010",
+      "inline_png_sha256": "b724de08adffe15274a6fd6d0131b0e141e35e1608ffb7aff21e5fa7ba38e67d"
+    },
+    {
+      "tex": "N_{\\mathrm{gen}}",
+      "display": false,
+      "width_pt": 19.467,
+      "height_pt": 9.787,
+      "rendered_svg_sha256": "696e146c299bb94a26b89bc936d8402b1ec8f7af5140d10e3cab548117d6b198",
+      "inline_png_sha256": "6be32f338809fc00d94649c57ef2e159405df84b304278f4a54a0c1e47a31a39"
+    },
+    {
+      "tex": "Q^m",
+      "display": false,
+      "width_pt": 14.948,
+      "height_pt": 8.98,
+      "rendered_svg_sha256": "23fd6690a8fbda079e55fdcf94eab055b619abf86965991f0591737025ed4380",
+      "inline_png_sha256": "e6d0a000fa77f030551474faf76f085e9b11a588e0fd267320fa7d23ecaf2cd5"
+    },
+    {
+      "tex": "Q_{\\mathrm{ref}}=P_L\\otimes P_X",
+      "display": false,
+      "width_pt": 68.182,
+      "height_pt": 8.98,
+      "rendered_svg_sha256": "ddde38091bafb7550a17114c23eca846dc8da4be66b0eeae28e42ef185acb146",
+      "inline_png_sha256": "d12f404295378373d4fb5574700d6c880c29048dd0f6aa015c9dde87180a5034"
+    },
+    {
+      "tex": "Q_{ki}\\propto u_k\\exp(S_{ki}/\\epsilon)v_i",
+      "display": false,
+      "width_pt": 93.423,
+      "height_pt": 10,
+      "rendered_svg_sha256": "752c98f6bdabb2de88968d9243bb6b0c5c582fd096954f1a72012c98bd721717",
+      "inline_png_sha256": "3e946720035854afe5c3bfbe1bb5a7f3463ba596b95d74b35b1d6fc3d7990a37"
+    },
+    {
+      "tex": "R=512",
+      "display": false,
+      "width_pt": 35.926,
+      "height_pt": 7.65,
+      "rendered_svg_sha256": "b8530c9723e31cdcb46964651eded0c494b244088f68ac302ed744976fbb6f81",
+      "inline_png_sha256": "fc538223341672ebd006f909f491dbdf3448f88c87f22f197a8f62a97218b8e1"
+    },
+    {
+      "tex": "R_c",
+      "display": false,
+      "width_pt": 11.482,
+      "height_pt": 8.408,
+      "rendered_svg_sha256": "465a69f324d76e8d3bd973045bc0746a28ef19bf9eebd04cd9da23240bcc6028",
+      "inline_png_sha256": "8ef5f89f1b3218958578ce02a5e642dde13d4cc4b2a4c1913948113a66a963bf"
+    },
+    {
+      "tex": "R_i",
+      "display": false,
+      "width_pt": 10.86,
+      "height_pt": 8.408,
+      "rendered_svg_sha256": "26aaf46bbbdbb4002dc883cfcd55ea23e4db996a538655d4c29eec1502f4b6ee",
+      "inline_png_sha256": "fb19394dea6f3ee1d93297ad15985d3702119df6aaab1da69da9c8226f8adaa6"
+    },
+    {
+      "tex": "S^m",
+      "display": false,
+      "width_pt": 14.004,
+      "height_pt": 7.27,
+      "rendered_svg_sha256": "f2a48cce9d0035b5cbe1b3c28b31b2532ac1eb9cfc08db20449b5f33bfe7b031",
+      "inline_png_sha256": "7012edde414ddf401ee78ac742b0f20f99a0fb3b3e3d3bf261966f32b79bba3c"
+    },
+    {
+      "tex": "W_L,W_X",
+      "display": false,
+      "width_pt": 35.827,
+      "height_pt": 8.77,
+      "rendered_svg_sha256": "8c0288f169e4a8f14afaf3b68c1e93118e782350df32d441b7d6779f450e8092",
+      "inline_png_sha256": "4f9db2c4791930388842a14e9dab445c0bf861a35b83ea938264949359bfd351"
+    },
+    {
+      "tex": "W_O",
+      "display": false,
+      "width_pt": 15.665,
+      "height_pt": 8.486,
+      "rendered_svg_sha256": "a67e26841de917b01a3b27d5a2cb2c542624bbee543f633bf36e3f38cc6cfd74",
+      "inline_png_sha256": "dc09cf549764b11b04ea364181809c038ee5827a763e10a4b1c72869b02b3157"
+    },
+    {
+      "tex": "W_O=0",
+      "display": false,
+      "width_pt": 34.001,
+      "height_pt": 8.486,
+      "rendered_svg_sha256": "e49b5e6620937728b990b506da4c371c572c64cdaa826e97b3ba1e9509699707",
+      "inline_png_sha256": "a0d5712dc6247d3770c67c7b49c6c7bace3d53ae370296036ffcdc8d5a466702"
+    },
+    {
+      "tex": "X",
+      "display": false,
+      "width_pt": 8.52,
+      "height_pt": 6.83,
+      "rendered_svg_sha256": "fd85f564f4ab6ea4f1e9f03aa5b0ef56820d5c744524ba93e2a96dad604c4dc5",
+      "inline_png_sha256": "16db8e32db99f33588e6dc879a2b9420e2fb69c8de541784c6ccced751bf1f8d"
+    },
+    {
+      "tex": "[0.8,1.3]",
+      "display": false,
+      "width_pt": 35.567,
+      "height_pt": 10,
+      "rendered_svg_sha256": "e2ab06818faac178b0bf24c19834f3a87b4049415d1845209454f810d805c7b9",
+      "inline_png_sha256": "d35a395809d647419b8e52c74c995edf82db729b2d0a691a4ef8005b207547bf"
+    },
+    {
+      "tex": "\\Delta h",
+      "display": false,
+      "width_pt": 14.09,
+      "height_pt": 7.27,
+      "rendered_svg_sha256": "83884d847a1a952b4c1eb689ed7eb34a4c28d5333db71cfc1232ec87b0a03e6f",
+      "inline_png_sha256": "c5c76d858857521e70cc3c50018d08bf64ee628cb4c3fc9cc4555dc21dcccafa"
+    },
+    {
+      "tex": "\\delta_{i,t}",
+      "display": false,
+      "width_pt": 12.228,
+      "height_pt": 10.042,
+      "rendered_svg_sha256": "9321ac539f4fb11fc6acba06766cd6b1daacc7ecd9710922ea69804b4fb78f3f",
+      "inline_png_sha256": "7c2a1ceea8f6c3b967b7f2fdd657ffa7115249d5aed8f6cba793dc8e9a1dde82"
+    },
+    {
+      "tex": "\\ell(L)",
+      "display": false,
+      "width_pt": 18.76,
+      "height_pt": 10,
+      "rendered_svg_sha256": "2a35c5e4166b9bbb97f092c27a92c5d4589dcbe427450056fa92f7f46e0e077b",
+      "inline_png_sha256": "3e87c271092d2aac9fb8334a9341701859aba803efcda5bfe8d44a3fc27524fd"
+    },
+    {
+      "tex": "\\gamma",
+      "display": false,
+      "width_pt": 5.43,
+      "height_pt": 6.57,
+      "rendered_svg_sha256": "88b1678d76052b75658ab4d7e76c07e33b34cb7387d271db5eac53cff564fd91",
+      "inline_png_sha256": "c6b9385e79d9e69152961f66d957b62121ee74fb8fe0c5d82c0e7ef17d830443"
+    },
+    {
+      "tex": "\\lambda",
+      "display": false,
+      "width_pt": 5.83,
+      "height_pt": 7.06,
+      "rendered_svg_sha256": "f7fdce8d9d00405a9597d6fc9b6b8c043cbe0554774ca490af663ab378494cf5",
+      "inline_png_sha256": "cd6167ec972dd7f5f36f4707dec4eb9d427363980bdef4ffe526b8f3c6272221"
+    },
+    {
+      "tex": "\\lambda(p)=0",
+      "display": false,
+      "width_pt": 36.976,
+      "height_pt": 10,
+      "rendered_svg_sha256": "6264f65e2439b5c1754ecc6937daa89beb6ca42487cd80ec853850d7b7d4bbcc",
+      "inline_png_sha256": "f0a84880b4a6c61bd177d9a7c6718ed74b7be0aba97234f9dd2b67ba641e2177"
+    },
+    {
+      "tex": "\\lambda=0.5",
+      "display": false,
+      "width_pt": 31.946,
+      "height_pt": 7.76,
+      "rendered_svg_sha256": "6ddff2a527f0f66d4fb963f1f5ea3bf3578d9e441d0152e5fc910bc6cbca9415",
+      "inline_png_sha256": "1ef9a3948419ee9f31543ade476f1db60c0cb52b6b3e16bc5b7d41c3a49308a3"
+    },
+    {
+      "tex": "\\lceil N(1-\\lambda\\rho)\\rceil",
+      "display": false,
+      "width_pt": 53.764,
+      "height_pt": 10,
+      "rendered_svg_sha256": "8fce5f0516090d7f95a003ce92bb8edb12d73860a54133d772ea2fd0ec58b88c",
+      "inline_png_sha256": "9023256a423a0e52ce09b72e62f4ed69d9327dc7a8e4271a271065cf9addd0f8"
+    },
+    {
+      "tex": "\\lceil N(1-\\rho)\\rceil+\\lceil nN(1-\\rho)\\rceil",
+      "display": false,
+      "width_pt": 114.093,
+      "height_pt": 10,
+      "rendered_svg_sha256": "62d37c9a20fb37c0795998fb4ede2845c7a968be111340cc90320bcbcd9788c4",
+      "inline_png_sha256": "c0fbd64708afd7a0eaee61f5d58d0284dd713bf51898b13535209a7e257fb6ad"
+    },
+    {
+      "tex": "\\log(1+K)",
+      "display": false,
+      "width_pt": 46.674,
+      "height_pt": 10,
+      "rendered_svg_sha256": "b9f9451cc905b3be74d3335ce672cd8fd15c800e923a96fc4963e8fd98711fe7",
+      "inline_png_sha256": "9b38671b06166e702e463eec9f5dbb79d12e2c8872489b1d292a1f7efe770c0f"
+    },
+    {
+      "tex": "\\mathbb E_{Q_{\\mathrm{ref}}}[\\Delta h\\mid L]=0",
+      "display": false,
+      "width_pt": 72.851,
+      "height_pt": 10.372,
+      "rendered_svg_sha256": "979ca5bf22895f2606ff09d4bb15c72dc136b995da6b8bc505f6f85b446d7150",
+      "inline_png_sha256": "899ba8f2a533f71814e07fc7db53d34f3624352af0d60b2370547520bed73990"
+    },
+    {
+      "tex": "\\mathcal L_{\\mathrm{CM}}",
+      "display": false,
+      "width_pt": 19.319,
+      "height_pt": 8.698,
+      "rendered_svg_sha256": "f8d466a83e645a9a3cf495f5dab1a61925d5ab3b937954a0bdfe37c82f0a8cc0",
+      "inline_png_sha256": "ce20f0d05e2ac43f46dc5a9fac71809eaca37e5d95a17291fff5f44963aae178"
+    },
+    {
+      "tex": "\\mathrm{sg}",
+      "display": false,
+      "width_pt": 8.94,
+      "height_pt": 6.59,
+      "rendered_svg_sha256": "e9bdfa5771e9014b56905d5fb813243bf35a1e747de08c20bbd60f6f8de99b01",
+      "inline_png_sha256": "455a35640810873cce50ad69fcfe28944b17b162ea56e019be6e525497a5fdb7"
+    },
+    {
+      "tex": "\\min(1,p(x)/q(x))",
+      "display": false,
+      "width_pt": 75.527,
+      "height_pt": 10,
+      "rendered_svg_sha256": "956be70e34b7ae8cd2d025fe3c4a72677331d3f779b30acf9361314e29bcd0eb",
+      "inline_png_sha256": "5697207dc57b313ddfb6450f3e0c0a9cf29c4bcc3fe79f7769a01d4304588ea6"
+    },
+    {
+      "tex": "\\mu=(1,0)",
+      "display": false,
+      "width_pt": 41.592,
+      "height_pt": 10,
+      "rendered_svg_sha256": "13ffbd0b99685febb584ff2e2a51405b0ef106b9fd13455274b69088d7351c93",
+      "inline_png_sha256": "20ac6d2105ede71071d70eb32f144495a904859057b9c480b12040e00415c4cc"
+    },
+    {
+      "tex": "\\mu_k^m",
+      "display": false,
+      "width_pt": 13.068,
+      "height_pt": 9.988,
+      "rendered_svg_sha256": "619252fc81aecea3f832527f63bb7b837e50b13126eb40f454b1f0b99270dd17",
+      "inline_png_sha256": "66d7bdf58b6525d4ebea3684e6e2bedac16b714bd9508857dca0f4e2c4c09784"
+    },
+    {
+      "tex": "\\odot",
+      "display": false,
+      "width_pt": 7.78,
+      "height_pt": 6.66,
+      "rendered_svg_sha256": "db14a486eb0d8b3158e87637435d34556ca3cc97cca9e37e92739b0c5ccdab27",
+      "inline_png_sha256": "d2765d3ed737accca4c0b51625cff718e7f42d57cf904494da705736bf60ff3f"
+    },
+    {
+      "tex": "\\overline c_{\\mathrm{clear}}",
+      "display": false,
+      "width_pt": 20.382,
+      "height_pt": 9.168,
+      "rendered_svg_sha256": "2336d786a20d93746a7a337fe278c3f5af82af96507715b9b538b497e2e650c4",
+      "inline_png_sha256": "5f9217f14b0b16d89afe77eab62b45501f63b45a546e4e98a35269f8639e0a45"
+    },
+    {
+      "tex": "\\rho",
+      "display": false,
+      "width_pt": 5.17,
+      "height_pt": 6.58,
+      "rendered_svg_sha256": "10d8a942197be0e49bff70c0f1f55ada0b7cbc4aa6b8392a4ced566f1ac4454a",
+      "inline_png_sha256": "f87831b3dc6134263ab33ccb928d98c03dc897ab7ee9c80295ddda6c6398165c"
+    },
+    {
+      "tex": "\\sum_x\\min(p(x),q(x))",
+      "display": false,
+      "width_pt": 82.628,
+      "height_pt": 10.431,
+      "rendered_svg_sha256": "fed4622cb8377ad9073f1d50d3cace5eba49faa46e667a0268e4e48998e9733d",
+      "inline_png_sha256": "d7a77b1db328952ad3d1dafbb24bbcb4d8c564197eb8ce5083f9b321f0872eb0"
+    },
+    {
+      "tex": "\\sum_{j=1}^{7}0.8^j\\approx3.16",
+      "display": false,
+      "width_pt": 72.646,
+      "height_pt": 13.847,
+      "rendered_svg_sha256": "ce08c7653aad3a83217699d28dc2ac5d35d87ec66b6ff7815245be5654edb6fc",
+      "inline_png_sha256": "a0a1e59d7a83a9b431428067bc39af80c3e883794d9698db7f5e753ca90a2b9f"
+    },
+    {
+      "tex": "\\tau=0.05,k_{\\min}=4,\\lambda=0.7",
+      "display": false,
+      "width_pt": 113.287,
+      "height_pt": 8.88,
+      "rendered_svg_sha256": "905f26438d3b6a747ff4985603f5f6f52b83bd53e11ed1c298eff754ae93f186",
+      "inline_png_sha256": "67d7e660daf8663c40bb72553fb12022ef13f32ad10e06a8bd1a627056e67df7"
+    },
+    {
+      "tex": "\\tau_p=\\tau_m=0.1,\\epsilon=0.05",
+      "display": false,
+      "width_pt": 99.238,
+      "height_pt": 9.532,
+      "rendered_svg_sha256": "c15b580c36b966ec23287c83573e9c47646e575aecf2d01fd5d12926c54e9398",
+      "inline_png_sha256": "ee2301310a5a6799aad37336c2ba8b31a39bfe59982dab8a07ab5cf96ca8bdc1"
+    },
+    {
+      "tex": "\\widetilde\\ell,\\widetilde s",
+      "display": false,
+      "width_pt": 13.307,
+      "height_pt": 12.07,
+      "rendered_svg_sha256": "de92bdb4fdc1718687b467ec9f7ad322142d3223ebec474f8c96b7c17c64b1c8",
+      "inline_png_sha256": "13cf178390eb6a9934afeed68b5fe492749382a3d7b702e1e0607353624ac60e"
+    },
+    {
+      "tex": "a",
+      "display": false,
+      "width_pt": 5.29,
+      "height_pt": 4.51,
+      "rendered_svg_sha256": "8e3d535ee6b03107874ff384bfbe7b82c160870fb29b6988d09e787b3422b023",
+      "inline_png_sha256": "770d4f02c776e21d5f0a4e96b8c00b42b9cfb668613cf952b54956031909b93b"
+    },
+    {
+      "tex": "c",
+      "display": false,
+      "width_pt": 4.33,
+      "height_pt": 4.53,
+      "rendered_svg_sha256": "23b583142f515c40d022a3877e40c4773127586341993bf13c4a7198c839677b",
+      "inline_png_sha256": "1884efc0f110f9b5d5747afb1c7ea0c1a392468c2db13cd212c773a49b5a6f91"
+    },
+    {
+      "tex": "c,f",
+      "display": false,
+      "width_pt": 14.277,
+      "height_pt": 9.1,
+      "rendered_svg_sha256": "6f041adb7a5a170d472ac3a4c2cf0918bbca9ddbae2c27264278c0f2d53f5d77",
+      "inline_png_sha256": "501d08afa99541eec5bfa82bed82aba884d8efddfec06da76ce581bc3d33cffc"
+    },
+    {
+      "tex": "c=(2,0)",
+      "display": false,
+      "width_pt": 39.892,
+      "height_pt": 10,
+      "rendered_svg_sha256": "028ee2062833733b9983f1f49a905f1e19e475946d477ab8d1745fd96711236b",
+      "inline_png_sha256": "8758c26a39a2005384e4479c0498d95ad439d1aeaf65a892669956265db174c1"
+    },
+    {
+      "tex": "d=768",
+      "display": false,
+      "width_pt": 33.536,
+      "height_pt": 7.76,
+      "rendered_svg_sha256": "17b08d166ec0f46b3e74f883cf07a1c2299da69bca281c0bedf27d422d208a65",
+      "inline_png_sha256": "e801f3b72eb11e3ad4bfa742ea7f4f6db868563da16f3af6d038d439e1e5e0c2"
+    },
+    {
+      "tex": "e_i^m",
+      "display": false,
+      "width_pt": 11.698,
+      "height_pt": 9.755,
+      "rendered_svg_sha256": "92cdbed83f3adfea8bf810f08c45c3437d8019d45ded21f2bc24f49377d11051",
+      "inline_png_sha256": "f469106dd845073c49bc829329057f147a9cf015e29884c5a6d9d7f4a4003c2b"
+    },
+    {
+      "tex": "f",
+      "display": false,
+      "width_pt": 5.5,
+      "height_pt": 9.1,
+      "rendered_svg_sha256": "8e67fb6a25bf156456bb37f45295b1aa2c63c5f925b3689d8b2e2ee53e476834",
+      "inline_png_sha256": "d3f7b8e2c02d74ccc68b9d69ff1e122c9c4ae00a670118de37ebe80e2968bb80"
+    },
+    {
+      "tex": "f=0.6",
+      "display": false,
+      "width_pt": 31.616,
+      "height_pt": 9.1,
+      "rendered_svg_sha256": "aeecc867ff1843f197df9889937647b9455012ed05844ced529692b35b215ed4",
+      "inline_png_sha256": "69acae94789a17d9e095b34cff6dce2b461249dcf2cdc2368dfcd5ab1d91bae8"
+    },
+    {
+      "tex": "g_i",
+      "display": false,
+      "width_pt": 8.04,
+      "height_pt": 6.47,
+      "rendered_svg_sha256": "d27c52fedb2e68765a1bcec56030b7fb69217aa537e13fb3f0ae58ce4337bea4",
+      "inline_png_sha256": "25594d541e0977196ca5e28780aa5f977c0167f94db40dacba6b9b049bff524b"
+    },
+    {
+      "tex": "i",
+      "display": false,
+      "width_pt": 3.45,
+      "height_pt": 6.72,
+      "rendered_svg_sha256": "63562da2bf2aa9ae9ae482533f0740a7f24ff53a50fc346ce4affe698932a232",
+      "inline_png_sha256": "fe365c13230b0d00276561cb176de234a0c80490ccfd6443fc923b696b2191cc"
+    },
+    {
+      "tex": "k_{\\min}",
+      "display": false,
+      "width_pt": 17.827,
+      "height_pt": 8.44,
+      "rendered_svg_sha256": "526a3192f51f7249aec366e27177f00a7f81e18a363cb8623dc7b75a1eb57c14",
+      "inline_png_sha256": "8241f904773c253a6ccbd508925bac857a0bf04d267d80f508ac0f49729abcf7"
+    },
+    {
+      "tex": "m\\in\\{I,T\\}",
+      "display": false,
+      "width_pt": 47.532,
+      "height_pt": 10,
+      "rendered_svg_sha256": "8c3ca3571fc8f19ddaf4145866d3232bb21bdeda8f8f498fd888e1947e2bf0ea",
+      "inline_png_sha256": "845ea4f0da6b7f3cae549e24c5c6d59feba5366c1539fc4b7216af56781b1e32"
+    },
+    {
+      "tex": "m_i=1",
+      "display": false,
+      "width_pt": 30.385,
+      "height_pt": 8.238,
+      "rendered_svg_sha256": "a9454157da25bb29849d70c683cea72347fa1844a33254dc678ee347fd27b73e",
+      "inline_png_sha256": "5a6f1e15e9df64842faf5ab4eb0e864743a1f07e3b870014a971a073901be7de"
+    },
+    {
+      "tex": "n",
+      "display": false,
+      "width_pt": 6,
+      "height_pt": 4.53,
+      "rendered_svg_sha256": "0522b4ba060d3be1bec8b74c14f78767d25b2a783dec7e9ce8c42811c0397851",
+      "inline_png_sha256": "59e5e94dc84284375d2ea80e02e6188945241086d295249cb9b8b3efaf647734"
+    },
+    {
+      "tex": "p",
+      "display": false,
+      "width_pt": 5.03,
+      "height_pt": 6.36,
+      "rendered_svg_sha256": "abc5882e33e0559cb8d20c93a1c48f014d6a8787ec2369420f6b4a3b027e0620",
+      "inline_png_sha256": "e7275facd03dd41eceab77f88a4f377c08f17553cfeb74fa45d052e22d48daf9"
+    },
+    {
+      "tex": "p(x)",
+      "display": false,
+      "width_pt": 18.53,
+      "height_pt": 10,
+      "rendered_svg_sha256": "056a76fc0c6941d29e9c7505c2efc1aee27452ce61cdc5faf3dde679417a3af8",
+      "inline_png_sha256": "62952e7d0004f46e074535a734b9a414b5e007c97e982f7511e726a996d118c7"
+    },
+    {
+      "tex": "p=(0.7,0.3)",
+      "display": false,
+      "width_pt": 56.152,
+      "height_pt": 10,
+      "rendered_svg_sha256": "7d118ab0271f86e5aa9bab912a1f8826e3aa3759d6b1a26c715764a0eddebd23",
+      "inline_png_sha256": "b9de5d1f05093bb25ed49d0a7ac1df58dea6e67b0b804d0a484f37a0e5e6e213"
+    },
+    {
+      "tex": "p=(0.75,0.25)",
+      "display": false,
+      "width_pt": 66.152,
+      "height_pt": 10,
+      "rendered_svg_sha256": "09d0f7c1787089d52b88ee9ea3af8cbeaedb5299190ee3b1aba0bdb48113c580",
+      "inline_png_sha256": "29f39641d96f5aed399040b13f831cc338cc6143673719263de503cf2b54454f"
+    },
+    {
+      "tex": "p_T(i),p_S(i)",
+      "display": false,
+      "width_pt": 48.166,
+      "height_pt": 10,
+      "rendered_svg_sha256": "f216344f2520c795fd4664809c7dead5ce3a3a443ee9abec1ab4d6b3ae23d4ee",
+      "inline_png_sha256": "e9bee33a1c999a6e916833b19683f49abd9283c3b85e6cb5ae1f29c86a89199d"
+    },
+    {
+      "tex": "p_c=\\mathrm{softmax}_c(-R_c/\\tau)",
+      "display": false,
+      "width_pt": 97.861,
+      "height_pt": 10,
+      "rendered_svg_sha256": "99282a11320037a634057f4dd5531cc88408bc50243a80532170f69cf9bc32b8",
+      "inline_png_sha256": "4ec1309faa13d1f29eed2c9a5473045a44c94bce5c5e3635f8903268c44d56cc"
+    },
+    {
+      "tex": "p_i",
+      "display": false,
+      "width_pt": 8.3,
+      "height_pt": 6.36,
+      "rendered_svg_sha256": "b4f5bacb77eb5d968952e7376a1f851a60c4677f282c4c7fea0d432f21550c90",
+      "inline_png_sha256": "64251f7666cd5374b7199ee25477aed6cfb37a635eab1e469639512e4ee4af23"
+    },
+    {
+      "tex": "p_i^m=\\mathrm{softmax}(C^mz_i^m/\\tau_p)",
+      "display": false,
+      "width_pt": 108.29,
+      "height_pt": 10.5,
+      "rendered_svg_sha256": "7504c9096d5f51641a5cb8782c137c79685afb802b54e9c9f7f29677de7f2291",
+      "inline_png_sha256": "30587f9e67d5cda735db9dcb9a8efcf9a5a6333c8d96f7a493389f45d924061a"
+    },
+    {
+      "tex": "p_{\\mathrm{risk}}",
+      "display": false,
+      "width_pt": 17.117,
+      "height_pt": 6.36,
+      "rendered_svg_sha256": "64a905cafad0478cbd0f054b89458957ae188333c6a642d37ac7eb70ca36df47",
+      "inline_png_sha256": "62b0046f2cfdc69ba4ee9d2df814e63e9fec02b1819569ff46ec6c78a374dc7b"
+    },
+    {
+      "tex": "q",
+      "display": false,
+      "width_pt": 4.6,
+      "height_pt": 6.36,
+      "rendered_svg_sha256": "2e5d78b5cd2f7e8bab00b54cf0cf6c84bc29bcf3bee8d6738288d2dd674b64f3",
+      "inline_png_sha256": "d1d3f9adc9ee6a0a5c5e9d5870403f78614d1443538663baa3d1497f6a4350ff"
+    },
+    {
+      "tex": "q(x)",
+      "display": false,
+      "width_pt": 18.1,
+      "height_pt": 10,
+      "rendered_svg_sha256": "04db02cf6a06681550ddb15a9113ecedf091986cdc0d1a0f457703e4d819ce88",
+      "inline_png_sha256": "c0e7a699cff23dbd46a6bfbc70e998f86c49e9a754dbd5a2847995d03d5bf6d1"
+    },
+    {
+      "tex": "q=(0.5,0.5)",
+      "display": false,
+      "width_pt": 55.722,
+      "height_pt": 10,
+      "rendered_svg_sha256": "b1236b285ac185855b2315a7a0aab43f60d30eb5081d9dfd8fe8b61634279fde",
+      "inline_png_sha256": "0333fe8931a06c78c10e3b5f3583cf70317618be7a2ffc5921da61a37fbafe57"
+    },
+    {
+      "tex": "q_i^I",
+      "display": false,
+      "width_pt": 9.501,
+      "height_pt": 11.381,
+      "rendered_svg_sha256": "df277f8febd3b06e27a58ceb8f69378e2b20886214efab3099126b93c93420e1",
+      "inline_png_sha256": "c23e429b0df3d260e8b73f52bb247c7b04f7782965c8621d62ad7b1df77d435c"
+    },
+    {
+      "tex": "q_i^T",
+      "display": false,
+      "width_pt": 10.915,
+      "height_pt": 11.339,
+      "rendered_svg_sha256": "7e2b8f365d7842a92dfa3d8cdbb98e131432fe1660ea85d8d0e3c1db3af010d8",
+      "inline_png_sha256": "c2d086dc257f3b6884ad8e618dd77a80614c8d413fb10e26fcab0efc073feadf"
+    },
+    {
+      "tex": "s(X)",
+      "display": false,
+      "width_pt": 20.99,
+      "height_pt": 10,
+      "rendered_svg_sha256": "c3bea6adc4be7045465abdf7769b68dcaffdbc03eb4780c66a17b297445a5af1",
+      "inline_png_sha256": "4e32c24e2c8a503623c65b76517bff587c40f923e5e5b6e6c16d8e0056c43c1c"
+    },
+    {
+      "tex": "s=2",
+      "display": false,
+      "width_pt": 23.026,
+      "height_pt": 7.48,
+      "rendered_svg_sha256": "d6f4795cb416e61b921b7bf4feee3230e6ca4067847a2da4487ec307960567a7",
+      "inline_png_sha256": "073d15524860ab20788fc8d126a0fb4029538e028d0107e8ae45967080806e66"
+    },
+    {
+      "tex": "t_{\\mathrm{step}}",
+      "display": false,
+      "width_pt": 17.048,
+      "height_pt": 9.132,
+      "rendered_svg_sha256": "80f18848caf79b774e4a6ede012ff4ac188e26f9baec559e0cdc88ca1a6b1968",
+      "inline_png_sha256": "0485b9d76743e2482b79a63decb157fff988d5e761cb97bc55cec9ecd0edb8fa"
+    },
+    {
+      "tex": "t_{\\mathrm{think}}\\approx(N_{\\mathrm{gen}}/a)t_{\\mathrm{step}}",
+      "display": false,
+      "width_pt": 88.673,
+      "height_pt": 10.457,
+      "rendered_svg_sha256": "c30c7301dcc460cab6082e868504f9bb9b9515359bcffb49c85c784ad7312e19",
+      "inline_png_sha256": "8727ff322f5d77284d31db2a071dd86135b23871d0c0c7a994ae17b15ae485a9"
+    },
+    {
+      "tex": "u_{\\mathrm{blind}}",
+      "display": false,
+      "width_pt": 22.276,
+      "height_pt": 5.998,
+      "rendered_svg_sha256": "9f112c1e5dbdf323d4a53195f04df091d047c198ba92ad9ac19fa173b92f407d",
+      "inline_png_sha256": "cb8f91d1782aa98aa89e30bcafa574d95454bcfc78093ec7501e6c52c8c0cf5a"
+    },
+    {
+      "tex": "x",
+      "display": false,
+      "width_pt": 5.72,
+      "height_pt": 4.53,
+      "rendered_svg_sha256": "4b86e77307bd397b3a92d3750ba83972a1ec397f9fe5bb16bd00026f3b63edd2",
+      "inline_png_sha256": "efc015414ca2fc508a2f8cb6c7cf38ce8d14af23399d959a372cccd1a8da1935"
+    },
+    {
+      "tex": "z_i^m",
+      "display": false,
+      "width_pt": 11.688,
+      "height_pt": 9.755,
+      "rendered_svg_sha256": "0046afe91ddc2a248078ef36360621b02a3d2ef476c4483046fdde5cecf9e68e",
+      "inline_png_sha256": "38ebbadab1aa7b83503078103c7bbe712e83d1fab28f0106749d8a850bdf1400"
+    }
+  ]
+}
