@@ -2,6 +2,421 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.38367",
+      "type": "paper",
+      "arxiv_id": "2612.38367",
+      "doi": "10.48550/arXiv.2612.38367",
+      "title": "Reading More from the Kept Tokens: Receiver-Side Adaptation for Visual Token Compression",
+      "published": "2026-12-23",
+      "submitted_utc": "2026-12-23T05:27:10Z",
+      "url": "https://arxiv.org/abs/2612.38367",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.38367",
+        "https://doi.org/10.48550/arXiv.2612.38367"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.38367v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38367v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "No dedicated author repository independently verified. Paper gives training and evaluation settings in appendices.",
+      "pdf_sha256": "ea9f98cf571e9bf5c0158e596f5c7f31934eb6c585e112fe783883056941202f",
+      "figures": [
+        {
+          "file": "assets/cait-method.png",
+          "paper_figure": "Figure 2",
+          "page": 5,
+          "crop_normalized": [
+            0.11666666666666667,
+            0.0979381443298969,
+            0.8833333333333333,
+            0.43556701030927836
+          ],
+          "size": [
+            1055,
+            601
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38367v1",
+          "png_sha256": "bcda58fc021cef1992336297e9da7ba4d1be1ba9c0cdfcfb18707fe0a5a4d43f"
+        },
+        {
+          "file": "assets/cait-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.12628865979381443,
+            0.8833333333333333,
+            0.5360824742268041
+          ],
+          "size": [
+            1097,
+            730
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38367v1",
+          "png_sha256": "a02f8fffa4949bc55fd2737fc8762318797c60dfdac02eed27d8dbd414e91cea"
+        },
+        {
+          "file": "assets/cait-ablation.png",
+          "paper_figure": "Table 4",
+          "page": 8,
+          "crop_normalized": [
+            0.51,
+            0.08762886597938144,
+            0.9266666666666666,
+            0.46649484536082475
+          ],
+          "size": [
+            574,
+            675
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.38367v1",
+          "png_sha256": "1d5473a9592651a9c783e6d8c74cacd0fd8ec60d4da8fa1fc2827927d09074b4"
+        }
+      ],
+      "folder": "VLM/2026-12-28",
+      "aliases": [
+        "arxiv:2612.38367",
+        "doi:10.48550/arxiv.2612.38367",
+        "id:arxiv:2612.38367",
+        "title:readingmorefromthekepttokensreceiversideadaptationforvisualtokencompression",
+        "url:https://arxiv.org/abs/2612.38367",
+        "url:https://doi.org/10.48550/arxiv.2612.38367"
+      ]
+    },
+    {
+      "id": "arxiv:2612.34209",
+      "type": "paper",
+      "arxiv_id": "2612.34209",
+      "doi": "10.48550/arXiv.2612.34209",
+      "title": "The Value of Training Data Is Not Static: Optimization-Aware Adaptive Selection for Multimodal Instruction Tuning",
+      "published": "2026-12-21",
+      "submitted_utc": "2026-12-21T07:36:03Z",
+      "url": "https://arxiv.org/abs/2612.34209",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.34209",
+        "https://doi.org/10.48550/arXiv.2612.34209"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.34209v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34209v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "No dedicated public author repository independently verified. Paper gives offline and online budget protocols and Algorithm 1.",
+      "pdf_sha256": "870c17a164512c02b6e748e595047e35951ca9f43dd5fa2715e463481b0a6c2a",
+      "figures": [
+        {
+          "file": "assets/dovas-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.16,
+            0.09536082474226804,
+            0.8266666666666667,
+            0.2706185567010309
+          ],
+          "size": [
+            918,
+            312
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.34209v1",
+          "png_sha256": "e48233dedc622b62cc9466d1c806a7b0f611b828076e3997aa70d9d2b739a98f"
+        },
+        {
+          "file": "assets/dovas-main.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.17,
+            0.18041237113402062,
+            0.8266666666666667,
+            0.4639175257731959
+          ],
+          "size": [
+            904,
+            506
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.34209v1",
+          "png_sha256": "7c80a31f0eafb9fdf419f87f5c0afeab91adae7c13d9ce84e8e3e712e969c30e"
+        },
+        {
+          "file": "assets/dovas-ablation.png",
+          "paper_figure": "Table 4",
+          "page": 9,
+          "crop_normalized": [
+            0.17,
+            0.18298969072164947,
+            0.8266666666666667,
+            0.28350515463917525
+          ],
+          "size": [
+            904,
+            179
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.34209v1",
+          "png_sha256": "4947e1d5dc596fb9d32e1d72ca67e93d2e5227d36e771c8f1ed32605b44e92e6"
+        }
+      ],
+      "folder": "VLM/2026-12-28",
+      "aliases": [
+        "arxiv:2612.34209",
+        "doi:10.48550/arxiv.2612.34209",
+        "id:arxiv:2612.34209",
+        "title:thevalueoftrainingdataisnotstaticoptimizationawareadaptiveselectionformultimodalinstructiontuning",
+        "url:https://arxiv.org/abs/2612.34209",
+        "url:https://doi.org/10.48550/arxiv.2612.34209"
+      ]
+    },
+    {
+      "id": "arxiv:2612.41456",
+      "type": "paper",
+      "arxiv_id": "2612.41456",
+      "doi": "10.48550/arXiv.2612.41456",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "published": "2026-12-25",
+      "submitted_utc": "2026-12-24T18:59:56Z",
+      "url": "https://arxiv.org/abs/2612.41456",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.41456",
+        "https://doi.org/10.48550/arXiv.2612.41456"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.41456v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41456v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/H-EmbodVis/Uspace",
+      "code_verification": "Verified public top-level scripts, model, data_process, eval, scene_recon and uspace_infer. Experiments not rerun.",
+      "pdf_sha256": "d2aa58acb5012233614aff9b1d9e315cee85d34a245ae55031b41f7dd6bef46e",
+      "figures": [
+        {
+          "file": "assets/uspace-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.09020618556701031,
+            0.9066666666666666,
+            0.2706185567010309
+          ],
+          "size": [
+            1133,
+            321
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.41456v1",
+          "png_sha256": "b50ad32234f1fa7d71e8d688eaf428779fd63ff77cb382b55a4b37e183b5674c"
+        },
+        {
+          "file": "assets/uspace-main.png",
+          "paper_figure": "Table 2",
+          "page": 6,
+          "crop_normalized": [
+            0.09,
+            0.15721649484536082,
+            0.92,
+            0.422680412371134
+          ],
+          "size": [
+            1143,
+            473
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.41456v1",
+          "png_sha256": "b5959608f8081ae6589883e4fbde255842e56c66ab82c6e3f906f8aa96d7e3c2"
+        },
+        {
+          "file": "assets/uspace-ablation.png",
+          "paper_figure": "Table 5",
+          "page": 7,
+          "crop_normalized": [
+            0.51,
+            0.18041237113402062,
+            0.9166666666666666,
+            0.30412371134020616
+          ],
+          "size": [
+            560,
+            221
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.41456v1",
+          "png_sha256": "e5a316b3d9fad58bca89f184fa121b4b7cc6f2f099a6de225df3363a9bf9f10d"
+        }
+      ],
+      "folder": "VLM/2026-12-28",
+      "aliases": [
+        "arxiv:2612.41456",
+        "doi:10.48550/arxiv.2612.41456",
+        "id:arxiv:2612.41456",
+        "title:onenativemllmtounifystreamingspatialreasoningandreconstruction",
+        "url:https://arxiv.org/abs/2612.41456",
+        "url:https://doi.org/10.48550/arxiv.2612.41456"
+      ]
+    },
+    {
+      "id": "arxiv:2612.39907",
+      "type": "paper",
+      "arxiv_id": "2612.39907",
+      "doi": "10.48550/arXiv.2612.39907",
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "published": "2026-12-24",
+      "submitted_utc": "2026-12-23T19:56:56Z",
+      "url": "https://arxiv.org/abs/2612.39907",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.39907",
+        "https://doi.org/10.48550/arXiv.2612.39907"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.39907v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39907v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/mbzuai-oryx/GeoTENET",
+      "code_verification": "Verified public train, geotenet, benchmarks and configs, plus tool documentation. Experiments not rerun.",
+      "pdf_sha256": "2453962c5c9cb07a489e923cfff1f658b9818c55e201e3a4d9243726c2c69f0c",
+      "figures": [
+        {
+          "file": "assets/geo-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.15,
+            0.08762886597938144,
+            0.8466666666666667,
+            0.3917525773195876
+          ],
+          "size": [
+            959,
+            542
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.39907v1",
+          "png_sha256": "8a1feca71408b81f1f116e4e2ed2a3185eb6fd7e81fbdd7cf1de7da08cad5b1e"
+        },
+        {
+          "file": "assets/geo-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.1211340206185567,
+            0.9233333333333333,
+            0.36082474226804123
+          ],
+          "size": [
+            1156,
+            427
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.39907v1",
+          "png_sha256": "84837ded6edf57d59d22bfe633c0fb6d537a65ffb5f68fe04170e61523813db6"
+        },
+        {
+          "file": "assets/geo-ablation.png",
+          "paper_figure": "Table 6",
+          "page": 8,
+          "crop_normalized": [
+            0.08,
+            0.13144329896907217,
+            0.5066666666666667,
+            0.22938144329896906
+          ],
+          "size": [
+            588,
+            175
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.39907v1",
+          "png_sha256": "27f178e1c4ffe554ddc23ebc9acdbde6be10dd4c29cea60f5f09f21175431263"
+        }
+      ],
+      "folder": "VLM/2026-12-28",
+      "aliases": [
+        "arxiv:2612.39907",
+        "doi:10.48550/arxiv.2612.39907",
+        "id:arxiv:2612.39907",
+        "title:geotenetwhenplansmeetevidenceingeospatialagenticreasoning",
+        "url:https://arxiv.org/abs/2612.39907",
+        "url:https://doi.org/10.48550/arxiv.2612.39907"
+      ]
+    },
+    {
+      "id": "arxiv:2612.40579",
+      "type": "paper",
+      "arxiv_id": "2612.40579",
+      "doi": "10.48550/arXiv.2612.40579",
+      "title": "MMedVLM-GR: A Task-Aware Group-Relative Optimization Framework for Medical Visual Question Answering and Radiology Report Generation",
+      "published": "2026-12-24",
+      "submitted_utc": "2026-12-24T08:34:53Z",
+      "url": "https://arxiv.org/abs/2612.40579",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.40579",
+        "https://doi.org/10.48550/arXiv.2612.40579"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.40579v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40579v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "No dedicated public author implementation independently verified. Paper specifies the algorithm, data and split protocol.",
+      "pdf_sha256": "d5284d154ff1d6c11d227fa4c26e97597205cd937ec728a634b71ab6d62898a8",
+      "figures": [
+        {
+          "file": "assets/mmed-method.png",
+          "paper_figure": "Figure 1",
+          "page": 4,
+          "crop_normalized": [
+            0.03666666666666667,
+            0.08254716981132075,
+            0.95,
+            0.46226415094339623
+          ],
+          "size": [
+            1224,
+            720
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.40579v1",
+          "png_sha256": "b049cd52835f52e0dbc36ce4049096c5e61d6971ba6c1d63322c9e5d4ae423d5"
+        },
+        {
+          "file": "assets/mmed-main.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.03333333333333333,
+            0.1509433962264151,
+            0.96,
+            0.4740566037735849
+          ],
+          "size": [
+            1241,
+            612
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.40579v1",
+          "png_sha256": "c9c40c1aec02515233d65339cbda6dee17d75023f9dca730ea8c8f3ae007a323"
+        },
+        {
+          "file": "assets/mmed-ablation.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.03333333333333333,
+            0.5188679245283019,
+            0.96,
+            0.6179245283018868
+          ],
+          "size": [
+            1241,
+            188
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.40579v1",
+          "png_sha256": "76e28931ce73222edc9068592a98affcba29f52cef1e4821ab13a6589a01a488"
+        }
+      ],
+      "folder": "VLM/2026-12-28",
+      "aliases": [
+        "arxiv:2612.40579",
+        "doi:10.48550/arxiv.2612.40579",
+        "id:arxiv:2612.40579",
+        "title:mmedvlmgrataskawaregrouprelativeoptimizationframeworkformedicalvisualquestionansweringandradiologyreportgeneration",
+        "url:https://arxiv.org/abs/2612.40579",
+        "url:https://doi.org/10.48550/arxiv.2612.40579"
+      ]
+    },
+    {
       "id": "arxiv:2612.30240",
       "type": "paper",
       "arxiv_id": "2612.30240",
@@ -72107,6 +72522,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.38367": "VLM/2026-12-28",
+    "doi:10.48550/arxiv.2612.38367": "VLM/2026-12-28",
+    "id:arxiv:2612.38367": "VLM/2026-12-28",
+    "title:readingmorefromthekepttokensreceiversideadaptationforvisualtokencompression": "VLM/2026-12-28",
+    "url:https://arxiv.org/abs/2612.38367": "VLM/2026-12-28",
+    "url:https://doi.org/10.48550/arxiv.2612.38367": "VLM/2026-12-28",
+    "arxiv:2612.34209": "VLM/2026-12-28",
+    "doi:10.48550/arxiv.2612.34209": "VLM/2026-12-28",
+    "id:arxiv:2612.34209": "VLM/2026-12-28",
+    "title:thevalueoftrainingdataisnotstaticoptimizationawareadaptiveselectionformultimodalinstructiontuning": "VLM/2026-12-28",
+    "url:https://arxiv.org/abs/2612.34209": "VLM/2026-12-28",
+    "url:https://doi.org/10.48550/arxiv.2612.34209": "VLM/2026-12-28",
+    "arxiv:2612.41456": "VLM/2026-12-28",
+    "doi:10.48550/arxiv.2612.41456": "VLM/2026-12-28",
+    "id:arxiv:2612.41456": "VLM/2026-12-28",
+    "title:onenativemllmtounifystreamingspatialreasoningandreconstruction": "VLM/2026-12-28",
+    "url:https://arxiv.org/abs/2612.41456": "VLM/2026-12-28",
+    "url:https://doi.org/10.48550/arxiv.2612.41456": "VLM/2026-12-28",
+    "arxiv:2612.39907": "VLM/2026-12-28",
+    "doi:10.48550/arxiv.2612.39907": "VLM/2026-12-28",
+    "id:arxiv:2612.39907": "VLM/2026-12-28",
+    "title:geotenetwhenplansmeetevidenceingeospatialagenticreasoning": "VLM/2026-12-28",
+    "url:https://arxiv.org/abs/2612.39907": "VLM/2026-12-28",
+    "url:https://doi.org/10.48550/arxiv.2612.39907": "VLM/2026-12-28",
+    "arxiv:2612.40579": "VLM/2026-12-28",
+    "doi:10.48550/arxiv.2612.40579": "VLM/2026-12-28",
+    "id:arxiv:2612.40579": "VLM/2026-12-28",
+    "title:mmedvlmgrataskawaregrouprelativeoptimizationframeworkformedicalvisualquestionansweringandradiologyreportgeneration": "VLM/2026-12-28",
+    "url:https://arxiv.org/abs/2612.40579": "VLM/2026-12-28",
+    "url:https://doi.org/10.48550/arxiv.2612.40579": "VLM/2026-12-28",
     "arxiv:2612.30240": "VLM/2026-12-27",
     "doi:10.48550/arxiv.2612.30240": "VLM/2026-12-27",
     "id:arxiv:2612.30240": "VLM/2026-12-27",
