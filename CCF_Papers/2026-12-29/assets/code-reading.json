@@ -1,0 +1,126 @@
+{
+  "uid": {
+    "repository": "https://github.com/David-cripto/RealUID",
+    "commit": "b61c1c35b0963c6faa3becc74dfc82547995f889",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "0788d12c8793db4490f8953a83d5ff3243411e9a7432580c6ecdbe3950f89285",
+        "source_url": "https://raw.githubusercontent.com/David-cripto/RealUID/b61c1c35b0963c6faa3becc74dfc82547995f889/README.md"
+      },
+      {
+        "path": "train_distil.py",
+        "sha256": "c0de6441238bd88954cdcbae466a6e02ffddca2b29fbdba116b980a667597c39",
+        "source_url": "https://raw.githubusercontent.com/David-cripto/RealUID/b61c1c35b0963c6faa3becc74dfc82547995f889/train_distil.py"
+      },
+      {
+        "path": "src/losses.py",
+        "sha256": "744d3974bc53f1aafb07853dbdac6d7dfed5ef756a7967b5a0ba4af561fdcf6d",
+        "source_url": "https://raw.githubusercontent.com/David-cripto/RealUID/b61c1c35b0963c6faa3becc74dfc82547995f889/src/losses.py"
+      },
+      {
+        "path": "generate_samples.py",
+        "sha256": "d9036da53bd452576c0408965979aac72e2d27add5ddee476f339a090d9525ed",
+        "source_url": "https://raw.githubusercontent.com/David-cripto/RealUID/b61c1c35b0963c6faa3becc74dfc82547995f889/generate_samples.py"
+      }
+    ],
+    "notes": "Reviewed minimax losses, alternating updates and one-step generation.",
+    "experiments_executed": false
+  },
+  "omni": {
+    "repository": "https://github.com/HongbangYuan/OmniReward",
+    "commit": "d2bb40063d46ca71176ddd37c19112d3be0b9905",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "a4f5a3b6e65cc63df6335c5cd4b6d65dc954399192b707c1d2da8c7d4ef1d3ae",
+        "source_url": "https://raw.githubusercontent.com/HongbangYuan/OmniReward/d2bb40063d46ca71176ddd37c19112d3be0b9905/README.md"
+      },
+      {
+        "path": "OmniReward-Factory/scripts/train.sh",
+        "sha256": "bcdc1fde19dc369d2bafb44f08b947bf416c1caed23d2bc6695488c917e1f4d5",
+        "source_url": "https://raw.githubusercontent.com/HongbangYuan/OmniReward/d2bb40063d46ca71176ddd37c19112d3be0b9905/OmniReward-Factory/scripts/train.sh"
+      },
+      {
+        "path": "OmniReward-Factory/src/llamafactory/train/rm/trainer.py",
+        "sha256": "06fe6e2e606f32604d0f65ae99d57aeed4ac8fa849331a13eb91e6f45ad56f7a",
+        "source_url": "https://raw.githubusercontent.com/HongbangYuan/OmniReward/d2bb40063d46ca71176ddd37c19112d3be0b9905/OmniReward-Factory/src/llamafactory/train/rm/trainer.py"
+      }
+    ],
+    "notes": "Reviewed the official BT training loop. The trainer gathers final nonpadding scores and fits pairwise preferences. The full R1 run was not reproduced.",
+    "experiments_executed": false
+  },
+  "graph": {
+    "repository": "https://github.com/JhuoW/MF-GIA",
+    "commit": "9b2946d13af0372323b5e3f3105d822757a87cd9",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "349af5e0703a07136ae1f2dd2f2613e2f2fbe75ae6aea892d04e37791b6aa4c5",
+        "source_url": "https://raw.githubusercontent.com/JhuoW/MF-GIA/9b2946d13af0372323b5e3f3105d822757a87cd9/README.md"
+      },
+      {
+        "path": "model/fingerprint.py",
+        "sha256": "2351bf06cd19bbf014468aff7a0263704a5b70adc9c4ad96152ad8c810f9d76b",
+        "source_url": "https://raw.githubusercontent.com/JhuoW/MF-GIA/9b2946d13af0372323b5e3f3105d822757a87cd9/model/fingerprint.py"
+      },
+      {
+        "path": "model/FiLM.py",
+        "sha256": "5014dbb4525f0630676805316fba4299d1d838cdc11cdc6daedc3c7164860d8e",
+        "source_url": "https://raw.githubusercontent.com/JhuoW/MF-GIA/9b2946d13af0372323b5e3f3105d822757a87cd9/model/FiLM.py"
+      },
+      {
+        "path": "model/pt_model.py",
+        "sha256": "954a7337675fb0368263710802cf038bdb8fdd66c66f0f70381845b5474def44",
+        "source_url": "https://raw.githubusercontent.com/JhuoW/MF-GIA/9b2946d13af0372323b5e3f3105d822757a87cd9/model/pt_model.py"
+      },
+      {
+        "path": "run_ICL_node.py",
+        "sha256": "715553cfd40ed399b36c574126b990ecf8830d7d3483c0cd20db9f54f674b0f4",
+        "source_url": "https://raw.githubusercontent.com/JhuoW/MF-GIA/9b2946d13af0372323b5e3f3105d822757a87cd9/run_ICL_node.py"
+      }
+    ],
+    "notes": "Reviewed gradient fingerprint extraction, FiLM, episodic training and graph-node classification entry point.",
+    "experiments_executed": false
+  },
+  "gumbel": {
+    "repository": "https://github.com/hxixixh/gumbel-distill",
+    "commit": "bd05b12de3cb2ff221834d807b728f71d5cc390b",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "c23894f83a0072e8f9837eb723216cac4bbe3661b72df8de136115a4e15b0a71",
+        "source_url": "https://raw.githubusercontent.com/hxixixh/gumbel-distill/bd05b12de3cb2ff221834d807b728f71d5cc390b/README.md"
+      },
+      {
+        "path": "main_gumbel.py",
+        "sha256": "0c2a12ed54f0075981d17b8a27130f60ee17b52e52feb2ca1a3773704f9bc3ac",
+        "source_url": "https://raw.githubusercontent.com/hxixixh/gumbel-distill/bd05b12de3cb2ff221834d807b728f71d5cc390b/main_gumbel.py"
+      },
+      {
+        "path": "dataloader.py",
+        "sha256": "249c5aeec30a3478e6e4cdcd3d77ceaf359a6a92b4ff3a909496bac7106877fb",
+        "source_url": "https://raw.githubusercontent.com/hxixixh/gumbel-distill/bd05b12de3cb2ff221834d807b728f71d5cc390b/dataloader.py"
+      },
+      {
+        "path": "diffusion.py",
+        "sha256": "52a2cc61d5682c4fd3e800dca299fbf7ac6ed88451b49bd7ca95e430100d9bdb",
+        "source_url": "https://raw.githubusercontent.com/hxixixh/gumbel-distill/bd05b12de3cb2ff221834d807b728f71d5cc390b/diffusion.py"
+      },
+      {
+        "path": "scripts/train/train_lm1b_mdlm_gumbel.sh",
+        "sha256": "c4d3670f0db3f50184c1fbe13ee325831569afd4af657d6e02d8d0f39c8d160d",
+        "source_url": "https://raw.githubusercontent.com/hxixixh/gumbel-distill/bd05b12de3cb2ff221834d807b728f71d5cc390b/scripts/train/train_lm1b_mdlm_gumbel.sh"
+      }
+    ],
+    "notes": "Reviewed training launcher, teacher data loader, stochastic conditioning and decoding paths.",
+    "experiments_executed": false
+  },
+  "art": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "Official project has weights, data and recipe. No verified paper-specific training repository was located. The project and appendix were reviewed.",
+    "experiments_executed": false
+  }
+}

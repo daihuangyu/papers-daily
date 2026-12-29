@@ -1,0 +1,222 @@
+[
+  {
+    "file": "uid-fig1.png",
+    "paper": "uid",
+    "figure": "fig1",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      105,
+      65,
+      508,
+      293
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6ef5b62827e9640cec61f8484b39c0ea-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "d0e3c53e46b011ca53c239e0d5969bb7ac9b01b0b0abf8866f528c1b3419ff88",
+    "sha256": "61cea47cc843c3039de13712dad0a0df736c4cb6916e9db3ac63092f0dcaf6a0",
+    "pixels": [
+      1209,
+      684
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-1。ICLR 正式论文 Figure 1，PDF 物理第 6 页。沿噪声入口追踪一步生成样本，再分辨真实样本与合成样本如何进入同一个去噪回归。蓝色教师冻结，绿色辅助模型随生成分布而变。"
+  },
+  {
+    "file": "uid-fig2.png",
+    "paper": "uid",
+    "figure": "fig2",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      104,
+      581,
+      510,
+      745
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6ef5b62827e9640cec61f8484b39c0ea-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "d0e3c53e46b011ca53c239e0d5969bb7ac9b01b0b0abf8866f528c1b3419ff88",
+    "sha256": "37615abf8d96a128eefb697cb926dcbf7ddda8e42377108b6c57952328305aad",
+    "pixels": [
+      1218,
+      492
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-2。ICLR 正式论文 Figure 2，PDF 物理第 9 页。横轴为 CIFAR-10 蒸馏迭代数，纵轴为 5 万生成样本的 FID，越低越好。左无条件、右有条件，竖线后是继续微调，水平线对应教师和 GAN 对照，需要与曲线分开比较。"
+  },
+  {
+    "file": "omni-fig2.png",
+    "paper": "omni",
+    "figure": "fig2",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      106,
+      75,
+      509,
+      296
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b0832cc57899cfd2d3fedeb3f330ba80-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "80aee1493706228956db1660c21cee8822c753f184a8a011d3fcd953feb452ee",
+    "sha256": "94bf7a6361b12cbfe6d0e652a4268e41a2a2643d326afd097bfed9ddb25374ad",
+    "pixels": [
+      1209,
+      663
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-1。ICLR 正式论文 Figure 2，PDF 物理第 6 页。上半图从解码器和价值头为两候选打分，以分数差训练。下半图让模型对候选共同生成评价说明，再以最终预测是否匹配标签产生奖励。"
+  },
+  {
+    "file": "omni-table3.png",
+    "paper": "omni",
+    "figure": "table3",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      106,
+      66,
+      510,
+      178
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b0832cc57899cfd2d3fedeb3f330ba80-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "80aee1493706228956db1660c21cee8822c753f184a8a011d3fcd953feb452ee",
+    "sha256": "42533a9421c1bbb622d60a80f74eaee0081d110eb119c2ccf8d6937e2fb1ec79",
+    "pixels": [
+      1212,
+      336
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-2。ICLR 正式论文 Table 3，PDF 物理第 9 页。使用含平局的 Omni-RewardBench，按任务看准确率，最后一栏看整体。比较同为 MiniCPM-o-2.6 底座的单一数据类型、完整数据和仅通用偏好数据。整体值按支持的任务平均。"
+  },
+  {
+    "file": "graph-fig1.png",
+    "paper": "graph",
+    "figure": "fig1",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      105,
+      73,
+      510,
+      353
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/23fcc63005ac1a6e460ec4e209d17607-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "0f97f2f5453354b28118aa4b56dffccd1fe906f98a99398e50579371e14309aa",
+    "sha256": "f3be64aaa081be13bd4008e490a3dc4566b27818fd809ff71c502f0660a6b30a",
+    "pixels": [
+      1215,
+      840
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-1。ICLR 正式论文 Figure 1，PDF 物理第 3 页。左为图域对齐，中间为从已知图抽取支持组和查询组训练，右为冻结后的新图预测。图中火焰与雪花用于区分训练与冻结状态。"
+  },
+  {
+    "file": "graph-table2.png",
+    "paper": "graph",
+    "figure": "table2",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      103,
+      76,
+      510,
+      233
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/23fcc63005ac1a6e460ec4e209d17607-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "0f97f2f5453354b28118aa4b56dffccd1fe906f98a99398e50579371e14309aa",
+    "sha256": "3503ef08da7be099f4cf52e11fe8892791e83109673c8ca3a37eddd45de6b98a",
+    "pixels": [
+      1221,
+      471
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-2。ICLR 正式论文 Table 2，PDF 物理第 9 页。五个图各有 1、3、5-shot，记录十次运行的均值及标准差。横向比较时要对齐同一图和 shot 数。短横线表示缺少原始文本或其他条件而不适用。"
+  },
+  {
+    "file": "gumbel-fig1.png",
+    "paper": "gumbel",
+    "figure": "fig1",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      105,
+      67,
+      509,
+      282
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f94fd2bfa6ed18837739950150dc4750-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "48b555b39c73a843614cd79c6cf73d868454c04d8f02490c8691c322784fca72",
+    "sha256": "002f32651e5a2b73ecfea817de096cc29c75d00e5e0b3941f7051d00dc7359bb",
+    "pixels": [
+      1212,
+      645
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-1。ICLR 正式论文 Figure 1，PDF 物理第 4 页。左边展示加上噪声再取最大值，中间用教师构造文本与噪声训练对，右边学生以交叉熵恢复目标位置。按蓝色词块和绿色噪声块追踪输入来源。"
+  },
+  {
+    "file": "gumbel-table1.png",
+    "paper": "gumbel",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      104,
+      72,
+      510,
+      224
+    ],
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f94fd2bfa6ed18837739950150dc4750-Paper-Conference.pdf",
+    "pdf_version": "ICLR 2026 proceedings camera-ready PDF",
+    "pdf_sha256": "48b555b39c73a843614cd79c6cf73d868454c04d8f02490c8691c322784fca72",
+    "sha256": "bbab51847d232c0cff674218b8524ff87bb803671cffe5cd8bd56ff367820366",
+    "pixels": [
+      1218,
+      456
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-2。ICLR 正式论文 Table 1，PDF 物理第 7 页。分别看同训练步数和模型规模的 LM1B、OpenWebText，无条件文本的 MAUVE 越高越好，生成困惑度越低越好。AR 行只用来比较质量，蒸馏教师规模更大。"
+  },
+  {
+    "file": "art-fig1.png",
+    "paper": "art",
+    "figure": "fig1",
+    "physical_pdf_page": 1,
+    "crop_points_from_top_left": [
+      302,
+      223,
+      534,
+      382
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.819.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "c8dd6a688cc7bce7a51101642c170c03eada9c22d1811add94de3df17343394d",
+    "sha256": "10a24241ebdf9fe2dadd72956df9fbfbb4b38c659dbf4a1a83309f27f5e122cc",
+    "pixels": [
+      696,
+      477
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-1。ACL Anthology 正式论文 Figure 1，PDF 物理第 1 页。看一条题目如何得到多条候选，每条通过长度和正确性评分，再由策略梯度更新。图例是流程图，实际动态由正文 Figure 3 给出。"
+  },
+  {
+    "file": "art-table2.png",
+    "paper": "art",
+    "figure": "table2",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      302,
+      72,
+      534,
+      497
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.819.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "c8dd6a688cc7bce7a51101642c170c03eada9c22d1811add94de3df17343394d",
+    "sha256": "e856df00e02bc2a3b46dfcbc23572a048d3e5ad460aa278505e430ca96ad5641",
+    "pixels": [
+      696,
+      1275
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-2。ACL Anthology 正式论文 Table 2，PDF 物理第 8 页。按相同 Qwen3 底座比较 AIME’25 的平均单样本正确率、八次至少答对一次的通过率及长度。读表时区分基础聊天版和 Thinking 版。"
+  }
+]
