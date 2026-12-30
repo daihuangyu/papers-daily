@@ -1,0 +1,222 @@
+[
+  {
+    "file": "policy-fig2.png",
+    "paper": "policy",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      52,
+      66,
+      299,
+      339
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jazbec26a/jazbec26a.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "cb79d95f723ac2f61ca4f337589985ad31fe0f0d978c17a58fd2d16576835f45",
+    "sha256": "a7e5a2828fea50712722f78df0cfa621722086f73bf7420b7f2b1c3073da7941",
+    "pixels": [
+      741,
+      819
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-1。ICML PMLR 正式论文 Figure 2，PDF 物理第 4 页。顺序为冻结语言模型、置信度、一层解掩码策略、二元动作与部分填好的输出。实例仅说明动作如何改变序列。"
+  },
+  {
+    "file": "policy-fig4.png",
+    "paper": "policy",
+    "figure": "fig4",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      51,
+      70,
+      560,
+      262
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jazbec26a/jazbec26a.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "cb79d95f723ac2f61ca4f337589985ad31fe0f0d978c17a58fd2d16576835f45",
+    "sha256": "a1ee6121115c396db5a8b29f70109b4e482e20d913baeff6f75dd126672f053a",
+    "pixels": [
+      1527,
+      576
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1-2。ICML PMLR 正式论文 Figure 4，PDF 物理第 5 页。LLaDA、256 token，横轴是 NFE，越少越快，纵轴为实测准确率。GSM8K 和 MATH-500 各有两幅图，块长分别为 32 和 256，颜色区分随机、高置信、Fast-dLLM 和学习策略；读点时同任务同预算优先。"
+  },
+  {
+    "file": "trap-fig1.png",
+    "paper": "trap",
+    "figure": "fig1",
+    "physical_pdf_page": 1,
+    "crop_points_from_top_left": [
+      304,
+      221,
+      560,
+      378
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ni26e/ni26e.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "7178f81df684c9a9f8f5dfec4dbdef50ffed71dc90bee01dea48ef9cb5708a3c",
+    "sha256": "00aa8f822440e23fb005ef459acffe89ed4554a750651c3eee7ff6b54ada26a8",
+    "pixels": [
+      768,
+      471
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-1。ICML PMLR 正式论文 Figure 1，PDF 物理第 1 页。红节点表示关键不确定位置。上图先决策再走分支，下图先填更有把握的下游位置，随后回填红节点。该图是机制示意，实证趋势见 Figure 3 至 7。"
+  },
+  {
+    "file": "trap-table1.png",
+    "paper": "trap",
+    "figure": "table1",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      52,
+      63,
+      559,
+      316
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ni26e/ni26e.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "7178f81df684c9a9f8f5dfec4dbdef50ffed71dc90bee01dea48ef9cb5708a3c",
+    "sha256": "f5ac2e806713ad39bb2d4216263dd762110d90449d1763ed977f200b8b51313d",
+    "pixels": [
+      1521,
+      759
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2-2。ICML PMLR 正式论文 Table 1，PDF 物理第 8 页。在同列看 128、256 或 512 的长度设置。多数基线数字来自各自论文，解码一步填几个字、LoRA 或全参训练等不同；统一条件须另看同页 Table 2。"
+  },
+  {
+    "file": "we-fig3.png",
+    "paper": "we",
+    "figure": "fig3",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      52,
+      63,
+      558,
+      287
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26av/liu26av.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "9b233645a8aafd2054f65dba3114acd358f4f40d42f7ac54caf26bf4b8085742",
+    "sha256": "d409e80bede7d49406faeb72475178a49132cf4e6ac0d4234678a72a0545afac",
+    "pixels": [
+      1518,
+      672
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-1。ICML PMLR 正式论文 Figure 3，PDF 物理第 6 页。上行整块未完成前等待。下行 A、B 可先提交，追加新空位后继续工作。例示三个前向提交六个词只说明流程。"
+  },
+  {
+    "file": "we-fig1.png",
+    "paper": "we",
+    "figure": "fig1",
+    "physical_pdf_page": 1,
+    "crop_points_from_top_left": [
+      52,
+      217,
+      559,
+      473
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26av/liu26av.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "9b233645a8aafd2054f65dba3114acd358f4f40d42f7ac54caf26bf4b8085742",
+    "sha256": "ce84aa43e09e5c7be357ce9a900856da136abb795ff586890a12423dcb3a068f",
+    "pixels": [
+      1521,
+      768
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3-2。ICML PMLR 正式论文 Figure 1，PDF 物理第 1 页。左图横轴为推理速度、纵轴为 GSM8K 准确率，比较 WeDLM、优化 AR 和扩散基线，右图为多个能力指标。正文 Table 1 的逐步质量协议与附录 Table 3 至 4 的仅解码吞吐使用不同设置。"
+  },
+  {
+    "file": "eso-fig2.png",
+    "paper": "eso",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      51,
+      66,
+      558,
+      280
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sahoo26b/sahoo26b.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "e3fbfe306bf763bc9b322ce0f7b246fcfea33cfd09de5ded884e3cfd779b5217",
+    "sha256": "a52765187e11e055c10d01a5d1415b1fe3ab11a0b66ec8c69471aa2c72387454",
+    "pixels": [
+      1521,
+      642
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-1。ICML PMLR 正式论文 Figure 2，PDF 物理第 4 页。按橙色扩散步骤、绿色顺序步骤读。同轮的新掩码读已完成词，随后新填词进入缓存。图中位置编号可用于追踪物理执行与原始词序的区别。"
+  },
+  {
+    "file": "eso-fig4.png",
+    "paper": "eso",
+    "figure": "fig4",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      304,
+      68,
+      560,
+      310
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sahoo26b/sahoo26b.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "e3fbfe306bf763bc9b322ce0f7b246fcfea33cfd09de5ded884e3cfd779b5217",
+    "sha256": "651ed50c558a51901fd2760e87b5a04d307d776723dd738fb3cf56293b9437c3",
+    "pixels": [
+      768,
+      726
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4-2。ICML PMLR 正式论文 Figure 4，PDF 物理第 8 页。横轴为每 512 样本批量的平均采样秒数，使用对数刻度，纵轴 MAUVE 越高越好。OpenWebText，比较 MDLM、BD3-LM、AR 和多个训练比例，固定 nucleus 参数并跨采样步数取前沿。"
+  },
+  {
+    "file": "csl-fig3.png",
+    "paper": "csl",
+    "figure": "fig3",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      65,
+      67,
+      535,
+      389
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.292.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "c41e7f511c59ca8fe556178515daa291a423e6c5fa952567652778d6cdd081ef",
+    "sha256": "e8c7d358f12950a9b237a6a64e2e584b15f4b4baaa2dfa33f23bb365f44544b0",
+    "pixels": [
+      1410,
+      966
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-1。ACL Anthology 正式论文 Figure 3，PDF 物理第 5 页。左为只计算一次熵变化，一起选多个高分词，往往集中在同一区。右为每选一个词就重算，逐步覆盖后续位置。曲线标记对应分数变化与选中位置。"
+  },
+  {
+    "file": "csl-table2.png",
+    "paper": "csl",
+    "figure": "table2",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      64,
+      65,
+      535,
+      462
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.292.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "c41e7f511c59ca8fe556178515daa291a423e6c5fa952567652778d6cdd081ef",
+    "sha256": "7000f93350c590a68c0d9cbbcbe6e67e8e7c619721746e1094a2054a5e10bd57",
+    "pixels": [
+      1413,
+      1191
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5-2。ACL Anthology 正式论文 Table 2，PDF 物理第 7 页。在同一底座与长度下比 CSL、普通 SFT、DiBT、GIFT 等；Avg 为九列均值。表头第二组仍印 LLaDA-8B-Instruct，正文将其描述为 LLaDA-1.5。"
+  }
+]

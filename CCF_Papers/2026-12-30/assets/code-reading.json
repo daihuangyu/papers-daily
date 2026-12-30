@@ -1,0 +1,147 @@
+{
+  "policy": {
+    "repository": "https://github.com/apple-aiml-research/ml-rl-dllm",
+    "commit": "1309c06470deeea529645efcb79bd0744a16c445",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "ee81af6c3fdfcfcf7c807fff57e612cab4931c147679a3b7c14580fb22d685d8",
+        "source_url": "https://raw.githubusercontent.com/apple-aiml-research/ml-rl-dllm/1309c06470deeea529645efcb79bd0744a16c445/README.md"
+      },
+      {
+        "path": "train/trainer.py",
+        "sha256": "d4292b869585ed69882fa27eaafea1fc0c36ab634a0de5b8d1e249530b2d704e",
+        "source_url": "https://raw.githubusercontent.com/apple-aiml-research/ml-rl-dllm/1309c06470deeea529645efcb79bd0744a16c445/train/trainer.py"
+      },
+      {
+        "path": "train/reward_func.py",
+        "sha256": "f463382e5b3fe9852b06c526cc8c9910a27f0ff066383e9e00c247073c2f748b",
+        "source_url": "https://raw.githubusercontent.com/apple-aiml-research/ml-rl-dllm/1309c06470deeea529645efcb79bd0744a16c445/train/reward_func.py"
+      },
+      {
+        "path": "train/train.py",
+        "sha256": "56c4e08cdb817ec69ec3e06cabe2aae7da1088141c273c5a36241ec076412e9c",
+        "source_url": "https://raw.githubusercontent.com/apple-aiml-research/ml-rl-dllm/1309c06470deeea529645efcb79bd0744a16c445/train/train.py"
+      }
+    ],
+    "notes": "Reviewed the policy training loop, reward scaling, and launch and evaluation configuration. The base checkpoint remains frozen.",
+    "experiments_executed": false
+  },
+  "trap": {
+    "repository": "https://github.com/LeapLabTHU/JustGRPO",
+    "commit": "1a2fddb5c6655597e63081c0af5ebb718a849f39",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "d649c93a2c80f17baf68fb578cc185af6c2f8727fd9a6b0bc155a5ef8a7421ae",
+        "source_url": "https://raw.githubusercontent.com/LeapLabTHU/JustGRPO/1a2fddb5c6655597e63081c0af5ebb718a849f39/README.md"
+      },
+      {
+        "path": "grpo.py",
+        "sha256": "e5358667b058d61993257f48bfc67e69ec2520a8b57a01205ffa45f709617a5e",
+        "source_url": "https://raw.githubusercontent.com/LeapLabTHU/JustGRPO/1a2fddb5c6655597e63081c0af5ebb718a849f39/grpo.py"
+      },
+      {
+        "path": "train.py",
+        "sha256": "be726e8c55e320634a1b59fefa9735f2442d48f2d0c6c58f8efec742a6810b07",
+        "source_url": "https://raw.githubusercontent.com/LeapLabTHU/JustGRPO/1a2fddb5c6655597e63081c0af5ebb718a849f39/train.py"
+      },
+      {
+        "path": "eval.py",
+        "sha256": "41886cb56c03be16c7e7eaba3528a5463f58903439ae31e408b2eb611cfd9c87",
+        "source_url": "https://raw.githubusercontent.com/LeapLabTHU/JustGRPO/1a2fddb5c6655597e63081c0af5ebb718a849f39/eval.py"
+      }
+    ],
+    "notes": "Reviewed masked-prefix probability recomputation, advantage computation, and training and evaluation entry points.",
+    "experiments_executed": false
+  },
+  "we": {
+    "repository": "https://github.com/Tencent/WeDLM",
+    "commit": "8d3f66b18f6a00467f8f87d3ec1f091b1da9204e",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "7c4a208e8cd2d1b8738da0a9a21f1c67564a39d5105d43aa8998b4a8fe614fe6",
+        "source_url": "https://raw.githubusercontent.com/Tencent/WeDLM/8d3f66b18f6a00467f8f87d3ec1f091b1da9204e/README.md"
+      },
+      {
+        "path": "wedlm/engine/wedlm_decoder.py",
+        "sha256": "0da86301b51b5b4dcc9a91ac3bf7fbaed8c303ef37aefc238da4290d2065916a",
+        "source_url": "https://raw.githubusercontent.com/Tencent/WeDLM/8d3f66b18f6a00467f8f87d3ec1f091b1da9204e/wedlm/engine/wedlm_decoder.py"
+      },
+      {
+        "path": "wedlm/engine/model_runner.py",
+        "sha256": "18640ccd81bd1e280f4656ef970bca27f71abe6bf136b1a96a414e7a84d34e91",
+        "source_url": "https://raw.githubusercontent.com/Tencent/WeDLM/8d3f66b18f6a00467f8f87d3ec1f091b1da9204e/wedlm/engine/model_runner.py"
+      },
+      {
+        "path": "finetune/src/trainer.py",
+        "sha256": "2bb4e52156b2417893358c29b383341c68db144797bc12ffc1fde04ad5b26a1b",
+        "source_url": "https://raw.githubusercontent.com/Tencent/WeDLM/8d3f66b18f6a00467f8f87d3ec1f091b1da9204e/finetune/src/trainer.py"
+      }
+    ],
+    "notes": "Reviewed cacheable prefix commitment and streaming decoder, model runner, and SFT trainer.",
+    "experiments_executed": false
+  },
+  "eso": {
+    "repository": "https://github.com/s-sahoo/Eso-LMs",
+    "commit": "92e7982373bc05779ba90d93be3d5760f02469a1",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "420fe3cc193c011f37f62ac39916e8cb21a531e6bc24003e75f894f74b59e8d4",
+        "source_url": "https://raw.githubusercontent.com/s-sahoo/Eso-LMs/92e7982373bc05779ba90d93be3d5760f02469a1/README.md"
+      },
+      {
+        "path": "algo.py",
+        "sha256": "5a344a5f91738b3708bd7f1df677d41e2a828c6695beb417569de9721483aaa2",
+        "source_url": "https://raw.githubusercontent.com/s-sahoo/Eso-LMs/92e7982373bc05779ba90d93be3d5760f02469a1/algo.py"
+      },
+      {
+        "path": "main.py",
+        "sha256": "3ecedc11d277067820d74a79e42ce3b4e13554e0a3d7268a1e24e87965e96431",
+        "source_url": "https://raw.githubusercontent.com/s-sahoo/Eso-LMs/92e7982373bc05779ba90d93be3d5760f02469a1/main.py"
+      },
+      {
+        "path": "scripts/esolm/train_owt_esolmb_alpha0_0d25.sh",
+        "sha256": "51432d27427be8bb3648a0b10149df72bfcfd11d3087b71c38552d03594a97e4",
+        "source_url": "https://raw.githubusercontent.com/s-sahoo/Eso-LMs/92e7982373bc05779ba90d93be3d5760f02469a1/scripts/esolm/train_owt_esolmb_alpha0_0d25.sh"
+      }
+    ],
+    "notes": "Reviewed the hybrid training loss, order-conditioned denoising, and sampling configuration.",
+    "experiments_executed": false
+  },
+  "csl": {
+    "repository": "https://github.com/ZJUDianJin/Causal-Shortcuts-Learning",
+    "commit": "71b30cfbfd9ca9a870b5fa570ba2c28cbd8fe5de",
+    "files": [
+      {
+        "path": "readme.md",
+        "sha256": "7b56eed18a2813c1bc9f97753b903c182a19c50a8c7618eff0a791fc7d4061ad",
+        "source_url": "https://raw.githubusercontent.com/ZJUDianJin/Causal-Shortcuts-Learning/71b30cfbfd9ca9a870b5fa570ba2c28cbd8fe5de/readme.md"
+      },
+      {
+        "path": "train/pre_data.py",
+        "sha256": "a0b7dddf030d340aa194acd99ed0153d46a3d51ce40921560cceb2776b2fd6ea",
+        "source_url": "https://raw.githubusercontent.com/ZJUDianJin/Causal-Shortcuts-Learning/71b30cfbfd9ca9a870b5fa570ba2c28cbd8fe5de/train/pre_data.py"
+      },
+      {
+        "path": "train/generate.py",
+        "sha256": "16defd98daa86ea03f87a5c361c3c1c8fba3667fba5cba155e714407ee310bfc",
+        "source_url": "https://raw.githubusercontent.com/ZJUDianJin/Causal-Shortcuts-Learning/71b30cfbfd9ca9a870b5fa570ba2c28cbd8fe5de/train/generate.py"
+      },
+      {
+        "path": "train/train_score_model.py",
+        "sha256": "1b97c082be03d4fd8480d012cd29b00cbf336752ba8a994ea9033ca2ae2b15d4",
+        "source_url": "https://raw.githubusercontent.com/ZJUDianJin/Causal-Shortcuts-Learning/71b30cfbfd9ca9a870b5fa570ba2c28cbd8fe5de/train/train_score_model.py"
+      },
+      {
+        "path": "train/train.py",
+        "sha256": "f91f95d853dbc73d89e6033a1e97990137ff8fba8af3aa46859d4fddf741c8cb",
+        "source_url": "https://raw.githubusercontent.com/ZJUDianJin/Causal-Shortcuts-Learning/71b30cfbfd9ca9a870b5fa570ba2c28cbd8fe5de/train/train.py"
+      }
+    ],
+    "notes": "Reviewed shortcut scoring, data preparation and supervised training entry points.",
+    "experiments_executed": false
+  }
+}

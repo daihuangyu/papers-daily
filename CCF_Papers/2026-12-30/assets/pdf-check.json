@@ -1,0 +1,587 @@
+{
+  "pages": 11,
+  "original_images": 10,
+  "markdown_characters": 14410,
+  "text_lines_checked": 89,
+  "missing_lines": [],
+  "coverage_method": "All non-math lines matched to extracted PDF text. TeX source and render hashes verified. Each inline formula drawing and original crop matched by decoded pixels. Display math SVG path hashes checked. Page review recorded separately.",
+  "text_characters_per_page": [
+    1483,
+    829,
+    1378,
+    1033,
+    744,
+    956,
+    759,
+    1059,
+    764,
+    918,
+    630
+  ],
+  "out_of_page_characters": [],
+  "out_of_bounds_images": [],
+  "out_of_bounds_vector_curves": [],
+  "markdown_sha256": "e46f29af15014b38cf31570c89fb36efdf6c8d059ac32ae8516863d9beb8fbf8",
+  "pdf_sha256": "78b528a8c5567de6509bc44e2150a415d59c997d2b68a923825a7db195cf0a1a",
+  "math": {
+    "occurrences": 62,
+    "display": 7,
+    "inline": 55,
+    "unique_expressions": 55,
+    "render_errors": 0,
+    "manifest": "assets/math-manifest.json",
+    "checks": [
+      {
+        "tex": "1-\\alpha_t",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "1/t",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "H_i",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "H_i=-\\sum_v p_i(v)\\log p_i(v),\\qquad\n\\tilde H_i=H_i+\\lambda d_i .",
+        "display": true,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "H_j(x_t)",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "M_k",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "M_t",
+        "display": false,
+        "occurrences": 2,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "S",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "T",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "T=10",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\alpha",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\alpha=2",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\alpha_0=0",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\alpha_0=0.5",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\alpha_0=1",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\alpha_s-\\alpha_t",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\alpha_t=\\alpha_0(1-t)",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\gamma_k",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\lambda",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\lambda=0.10",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\mathbf1",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\mathcal C_{k,j}",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\mathcal L_{\\rm CSL}=-\\mathbb E\\!\\left[\\frac1t\n\\sum_i \\mathbf1[i\\in S\\ \\mathrm{or}\\ x_i^t=\\mathrm{MASK}]\n          \\log p_\\theta(x_i^0\\mid p_0,x_t)\\right].",
+        "display": true,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\mathcal L_{\\rm diff}=-\\mathbb E\\sum_k\\frac{1}{\\gamma_k}\\sum_{j\\in M_k}\n        \\log p_\\theta(x_j\\mid \\mathcal C_{k,j}) .",
+        "display": true,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\pi_\\phi(u_t)=\\prod_{k\\in M_t}s_{t,k}^{u_{t,k}}(1-s_{t,k})^{1-u_{t,k}},\\qquad\nR=r(1-n/T)^\\alpha .",
+        "display": true,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\pi_\\theta^{\\rm AR}(\\cdot\\mid o_{\\lt k},q)\n=\\mathrm{softmax}\\bigl(f_{\\theta,k}(\\tilde x_k,q)\\bigr),\\qquad\n\\log\\pi_\\theta^{\\rm AR}(o\\mid q)=\\sum_k\\log\\pi_\\theta^{\\rm AR}(o_k\\mid o_{\\lt k},q).",
+        "display": true,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\rho_{i,k}",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\tau",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "\\tilde x_k",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "d_i",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "f_{\\theta,k}",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "i",
+        "display": false,
+        "occurrences": 2,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "j",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "k",
+        "display": false,
+        "occurrences": 3,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "n",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "o_{\\lt k}",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "p_0",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "p_\\theta(x)=\\sum_{z_0}p_\\theta^{\\rm MDM}(z_0)p_\\theta^{\\rm AR}(x\\mid z_0),\\qquad\np(\\text{unmask between }t\\text{ and }s)=\\frac{\\alpha_s-\\alpha_t}{1-\\alpha_t}.",
+        "display": true,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "p_\\theta^{\\rm AR}",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "p_\\theta^{\\rm MDM}",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "p_i(v)",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "q",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "r",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "s",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "s(i)=\\frac{1}{|M_t|-1}\\sum_{j\\in M_t\\setminus\\{i\\}}\n       [H_j(x_t)-H_j(x_t\\text{ with }x_i^0\\text{ revealed})] .",
+        "display": true,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "s=0.4",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "s_{t,k}",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "t",
+        "display": false,
+        "occurrences": 3,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "t=0.6",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "u_{t,k}\\in\\{0,1\\}",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "v",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "x",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "x_i^0",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "x_t",
+        "display": false,
+        "occurrences": 1,
+        "source_and_render_hash_checked": true
+      },
+      {
+        "tex": "z_0",
+        "display": false,
+        "occurrences": 2,
+        "source_and_render_hash_checked": true
+      }
+    ],
+    "vector_path_operations_per_page": [
+      12,
+      1833,
+      0,
+      2596,
+      0,
+      2735,
+      0,
+      2599,
+      0,
+      3830,
+      0
+    ]
+  },
+  "font_check": {
+    "status": "passed",
+    "missing_glyphs": 0,
+    "embedded_text_fonts": {
+      "/F2+0": "/AAAAAA+STSongti-TC-Bold",
+      "/F2+1": "/AAAAAB+STSongti-TC-Bold",
+      "/F2+2": "/AAAAAC+STSongti-TC-Bold"
+    },
+    "math": "MathJax vector display paths and576dpi inline PNG; no raw TeX fallback"
+  },
+  "image_integrity": {
+    "original_crops": [
+      {
+        "file": "policy-fig2.png",
+        "page": 2,
+        "pixel_identical": true,
+        "dimensions": [
+          741,
+          819
+        ]
+      },
+      {
+        "file": "policy-fig4.png",
+        "page": 3,
+        "pixel_identical": true,
+        "dimensions": [
+          1527,
+          576
+        ]
+      },
+      {
+        "file": "trap-fig1.png",
+        "page": 4,
+        "pixel_identical": true,
+        "dimensions": [
+          768,
+          471
+        ]
+      },
+      {
+        "file": "trap-table1.png",
+        "page": 5,
+        "pixel_identical": true,
+        "dimensions": [
+          1521,
+          759
+        ]
+      },
+      {
+        "file": "we-fig3.png",
+        "page": 6,
+        "pixel_identical": true,
+        "dimensions": [
+          1518,
+          672
+        ]
+      },
+      {
+        "file": "we-fig1.png",
+        "page": 7,
+        "pixel_identical": true,
+        "dimensions": [
+          1521,
+          768
+        ]
+      },
+      {
+        "file": "eso-fig2.png",
+        "page": 8,
+        "pixel_identical": true,
+        "dimensions": [
+          1521,
+          642
+        ]
+      },
+      {
+        "file": "eso-fig4.png",
+        "page": 9,
+        "pixel_identical": true,
+        "dimensions": [
+          768,
+          726
+        ]
+      },
+      {
+        "file": "csl-fig3.png",
+        "page": 10,
+        "pixel_identical": true,
+        "dimensions": [
+          1410,
+          966
+        ]
+      },
+      {
+        "file": "csl-table2.png",
+        "page": 11,
+        "pixel_identical": true,
+        "dimensions": [
+          1413,
+          1191
+        ]
+      }
+    ],
+    "all_originals_pixel_identical": true,
+    "all_inline_formula_images_pixel_identical": true,
+    "inline_draw_occurrences": 55
+  },
+  "rendered_pages": [
+    {
+      "page": 1,
+      "sha256": "88b7ccc70840736e5ff8eba805a9fec0592d7ae6b3b67896d00cc5ef190b4d23"
+    },
+    {
+      "page": 2,
+      "sha256": "ea92ae9bd403e4521acd4e2f1c089dc44fbf04834d1dc9fa77729b50e911604f"
+    },
+    {
+      "page": 3,
+      "sha256": "bf669eef1a7589238e4bbf8b57a7056b0eda454d3a55391c4a1f8b0044033409"
+    },
+    {
+      "page": 4,
+      "sha256": "3e00408a394ecc1ab2648ef6161af1c35572eebc780497b6026d8e69a95812ca"
+    },
+    {
+      "page": 5,
+      "sha256": "35e13ebcd8cf3964772f7afbbf0328a225586bb1053d3c97bd55f3634d218892"
+    },
+    {
+      "page": 6,
+      "sha256": "a63767f4edd92bda2db6f29dad046b96de5bd6671e76f2f2515b583f1cf6254a"
+    },
+    {
+      "page": 7,
+      "sha256": "523f323ea59d6c337d86ff4087169bf77ad646b79a801252f54dc4cfcf110657"
+    },
+    {
+      "page": 8,
+      "sha256": "63d4bdddc139c15a9359d82c81abca1299e129b922ec3664c5c37b8de9aa5309"
+    },
+    {
+      "page": 9,
+      "sha256": "a56147a51173b2c265c5cd7b4f202f3a8cb2db50ffaa1b0f4e94732f135098ed"
+    },
+    {
+      "page": 10,
+      "sha256": "17fc9c7ddb4bd3feece31b13f3e645d0ffcbaf5c00862ee1f4d72eb5a44599c2"
+    },
+    {
+      "page": 11,
+      "sha256": "6f89a9d3aa2bf6860d36b7172ffeed24792683082d96336155ae180de5f77dc2"
+    }
+  ],
+  "visual_inspection_status": "passed",
+  "renderer": {
+    "build_report_sha256": "6427204ed19b8273d28ba419915784d269dd06d468582462d71c5366cdc80a06",
+    "math_render_sha256": "2b2b570c33c983e35d4e9ea1341ea514fd514a272b88c4a6e8fb39d0564b7b12",
+    "render_math_cjs_sha256": "1c767db4c1dac065b3872b9e91b0aa3b2344c192188210d3f56408e200984f5a",
+    "rendering": "pypdfium2 at122.4dpi, pypdf text/images, pdfplumber bounds",
+    "display_height_caps_pt": {
+      "policy-fig2.png": 295,
+      "trap-fig1.png": 245,
+      "eso-fig4.png": 350
+    }
+  },
+  "visual_review": {
+    "rendered_page_count": 11,
+    "method": "Inspected all final-page images in order and checked figure captions, tables, TeX glyphs, code blocks, bounds and footers.",
+    "checked_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "quick_read": {
+    "page": 1,
+    "entries": 5,
+    "internal_links": [
+      {
+        "anchor": "user-content-paper-policy",
+        "target_page": 2
+      },
+      {
+        "anchor": "user-content-paper-trap",
+        "target_page": 3
+      },
+      {
+        "anchor": "user-content-paper-we",
+        "target_page": 5
+      },
+      {
+        "anchor": "user-content-paper-eso",
+        "target_page": 7
+      },
+      {
+        "anchor": "user-content-paper-csl",
+        "target_page": 9
+      }
+    ]
+  }
+}

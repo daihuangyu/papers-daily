@@ -1,0 +1,1165 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "direction": "CCF_Papers",
+  "topic": "扩散语言模型的解掩码与推理",
+  "selection_year": 2026,
+  "selection_basis": "acceptance_year",
+  "window_start": "2026-01-01",
+  "window_end": "2026-12-31",
+  "window_semantics": "Official 2026 main track acceptance; no preprint recency cutoff.",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "composition": {
+    "CCF_A": 4,
+    "CCF_B": 1,
+    "oral": 3,
+    "poster": 2,
+    "spotlight": 0,
+    "unknown": 0
+  },
+  "sources": [
+    {
+      "id": "arxiv:2512.09106",
+      "key": "policy",
+      "type": "paper",
+      "title": "Learning Unmasking Policies for Diffusion Language Models",
+      "authors": [
+        "Metod Jazbec",
+        "Theo X. Olausson",
+        "Louis Béthune",
+        "Pierre Ablin",
+        "Michael Kirchhof",
+        "Joao Monteiro",
+        "Victor Guilherme Turrisi Da Costa",
+        "Jason Ramapuram",
+        "Marco Cuturi"
+      ],
+      "title_aliases": [],
+      "published": "2025-12-09",
+      "original_date": "2025-12-09",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.mlr.press/v306/jazbec26a.html",
+      "arxiv_id": "2512.09106",
+      "doi": "10.48550/arXiv.2512.09106",
+      "canonical_urls": [
+        "https://proceedings.mlr.press/v306/jazbec26a.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jazbec26a/jazbec26a.pdf",
+        "https://icml.cc/virtual/2026/oral/71028",
+        "https://openreview.net/forum?id=F9NDKf5oPy",
+        "https://arxiv.org/abs/2512.09106",
+        "https://arxiv.org/abs/2512.09106v1",
+        "https://doi.org/10.48550/arXiv.2512.09106",
+        "https://icml.cc/virtual/2026/poster/65277"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2512.09106v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2025-12-09",
+        "arxiv_v1_url": "https://arxiv.org/abs/2512.09106v1",
+        "snapshot": "assets/official-records/policy-first.html",
+        "snapshot_sha256": "5371f4d634ead00807a9437a94e3d464428accf88a0a37f9d40f8218340abc14"
+      },
+      "venue": "ICML",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-30",
+          "refresh_note": "Current official catalogue was downloaded and confirmed byte-identical to the previous official edition.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-30",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.mlr.press/v306/jazbec26a.html",
+          "venue": "ICML",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/policy-proceedings.html",
+          "snapshot_sha256": "efef6166f5d270401be5db3b505bb0b259b391d745a486e6518649d60c5fabed"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-30",
+          "label": "oral",
+          "url": "https://icml.cc/virtual/2026/oral/71028",
+          "event_id": "71028",
+          "program_list": "https://icml.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/icml-oral-program.html",
+            "snapshot_sha256": "8aa31a2bad09992387c9d5751e0c19919ffd39e27e086b3a9c645569dc0455de"
+          },
+          "snapshot": "assets/official-records/policy-event.html",
+          "snapshot_sha256": "9d2ffe390fc37670e4d2cc6987cf8a32658fe86afa98630fa4b89841c4711fe6",
+          "companion_poster": "https://icml.cc/virtual/2026/poster/65277"
+        }
+      },
+      "citation_count": {
+        "value": 61,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4417289331",
+        "queried_at": "2026-12-30",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-25T07:10:31.123549",
+        "snapshot": "assets/citation-records/policy-citation.json",
+        "snapshot_sha256": "43ec7043cbda74a322199ee693b1953a7849db24527bb552f524f45cf71e8aef"
+      },
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jazbec26a/jazbec26a.pdf",
+      "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+      "source_pdf_sha256": "cb79d95f723ac2f61ca4f337589985ad31fe0f0d978c17a58fd2d16576835f45",
+      "source_pdf_pages": 35,
+      "code_url": "https://github.com/apple-aiml-research/ml-rl-dllm",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Reviewed the policy training loop, reward scaling, and launch and evaluation configuration. The base checkpoint remains frozen.",
+        "checked_on": "2026-12-30",
+        "record": "assets/code-reading.json",
+        "commit": "1309c06470deeea529645efcb79bd0744a16c445"
+      },
+      "project_or_author_blog_url": "https://machinelearning.apple.com/updates/apple-at-icml-2026",
+      "author_blog_url": null,
+      "other_doi": null,
+      "figures": [
+        {
+          "file": "policy-fig2.png",
+          "paper": "policy",
+          "figure": "fig2",
+          "physical_pdf_page": 4,
+          "crop_points_from_top_left": [
+            52,
+            66,
+            299,
+            339
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jazbec26a/jazbec26a.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "cb79d95f723ac2f61ca4f337589985ad31fe0f0d978c17a58fd2d16576835f45",
+          "sha256": "a7e5a2828fea50712722f78df0cfa621722086f73bf7420b7f2b1c3073da7941",
+          "pixels": [
+            741,
+            819
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1-1。ICML PMLR 正式论文 Figure 2，PDF 物理第 4 页。顺序为冻结语言模型、置信度、一层解掩码策略、二元动作与部分填好的输出。实例仅说明动作如何改变序列。"
+        },
+        {
+          "file": "policy-fig4.png",
+          "paper": "policy",
+          "figure": "fig4",
+          "physical_pdf_page": 5,
+          "crop_points_from_top_left": [
+            51,
+            70,
+            560,
+            262
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jazbec26a/jazbec26a.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "cb79d95f723ac2f61ca4f337589985ad31fe0f0d978c17a58fd2d16576835f45",
+          "sha256": "a1ee6121115c396db5a8b29f70109b4e482e20d913baeff6f75dd126672f053a",
+          "pixels": [
+            1527,
+            576
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1-2。ICML PMLR 正式论文 Figure 4，PDF 物理第 5 页。LLaDA、256 token，横轴是 NFE，越少越快，纵轴为实测准确率。GSM8K 和 MATH-500 各有两幅图，块长分别为 32 和 256，颜色区分随机、高置信、Fast-dLLM 和学习策略；读点时同任务同预算优先。"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2601.15165",
+      "key": "trap",
+      "type": "paper",
+      "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
+      "authors": [
+        "Zanlin Ni",
+        "Shenzhi Wang",
+        "Yang Yue",
+        "Tianyu Yu",
+        "Weilin Zhao",
+        "Yeguo Hua",
+        "Tianyi Chen",
+        "Jun Song",
+        "Cheng Yu",
+        "Bo Zheng",
+        "Gao Huang"
+      ],
+      "title_aliases": [
+        "The Flexibility Trap: Why Arbitrary Order Limits Reasoning Potential in Diffusion Language Models"
+      ],
+      "published": "2026-01-21",
+      "original_date": "2026-01-21",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.mlr.press/v306/ni26e.html",
+      "arxiv_id": "2601.15165",
+      "doi": "10.48550/arXiv.2601.15165",
+      "canonical_urls": [
+        "https://proceedings.mlr.press/v306/ni26e.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ni26e/ni26e.pdf",
+        "https://icml.cc/virtual/2026/oral/71086",
+        "https://openreview.net/forum?id=kpgURPRMGf",
+        "https://arxiv.org/abs/2601.15165",
+        "https://arxiv.org/abs/2601.15165v1",
+        "https://doi.org/10.48550/arXiv.2601.15165",
+        "https://icml.cc/virtual/2026/poster/61998"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2601.15165v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2026-01-21",
+        "arxiv_v1_url": "https://arxiv.org/abs/2601.15165v1",
+        "snapshot": "assets/official-records/trap-first.html",
+        "snapshot_sha256": "ed144ca716aa2c5827cead121c462d09bdb1c908939698cd85e3e3d7dd61b6af"
+      },
+      "venue": "ICML",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-30",
+          "refresh_note": "Current official catalogue was downloaded and confirmed byte-identical to the previous official edition.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-30",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.mlr.press/v306/ni26e.html",
+          "venue": "ICML",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/trap-proceedings.html",
+          "snapshot_sha256": "376328f9210127118f8ef9151f7950c31dfbffab0279dbef28bd26b73b4ad0ac"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-30",
+          "label": "oral",
+          "url": "https://icml.cc/virtual/2026/oral/71086",
+          "event_id": "71086",
+          "program_list": "https://icml.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/icml-oral-program.html",
+            "snapshot_sha256": "8aa31a2bad09992387c9d5751e0c19919ffd39e27e086b3a9c645569dc0455de"
+          },
+          "snapshot": "assets/official-records/trap-event.html",
+          "snapshot_sha256": "1c7cab27287081f99d76babad6e9cc4be808c6c7dc9fa36286b4d6e928bbf9c1",
+          "companion_poster": "https://icml.cc/virtual/2026/poster/61998"
+        }
+      },
+      "citation_count": {
+        "value": 69,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7125406378",
+        "queried_at": "2026-12-30",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-29T07:05:21.630693",
+        "snapshot": "assets/citation-records/trap-citation.json",
+        "snapshot_sha256": "9339111e291abe6970b50d060eddef733eb52c569b31ac7bae911f5144ae5903"
+      },
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ni26e/ni26e.pdf",
+      "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+      "source_pdf_sha256": "7178f81df684c9a9f8f5dfec4dbdef50ffed71dc90bee01dea48ef9cb5708a3c",
+      "source_pdf_pages": 16,
+      "code_url": "https://github.com/LeapLabTHU/JustGRPO",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Reviewed masked-prefix probability recomputation, advantage computation, and training and evaluation entry points.",
+        "checked_on": "2026-12-30",
+        "record": "assets/code-reading.json",
+        "commit": "1a2fddb5c6655597e63081c0af5ebb718a849f39"
+      },
+      "project_or_author_blog_url": "https://nzl-thu.github.io/the-flexibility-trap/",
+      "author_blog_url": null,
+      "other_doi": null,
+      "figures": [
+        {
+          "file": "trap-fig1.png",
+          "paper": "trap",
+          "figure": "fig1",
+          "physical_pdf_page": 1,
+          "crop_points_from_top_left": [
+            304,
+            221,
+            560,
+            378
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ni26e/ni26e.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "7178f81df684c9a9f8f5dfec4dbdef50ffed71dc90bee01dea48ef9cb5708a3c",
+          "sha256": "00aa8f822440e23fb005ef459acffe89ed4554a750651c3eee7ff6b54ada26a8",
+          "pixels": [
+            768,
+            471
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2-1。ICML PMLR 正式论文 Figure 1，PDF 物理第 1 页。红节点表示关键不确定位置。上图先决策再走分支，下图先填更有把握的下游位置，随后回填红节点。该图是机制示意，实证趋势见 Figure 3 至 7。"
+        },
+        {
+          "file": "trap-table1.png",
+          "paper": "trap",
+          "figure": "table1",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            52,
+            63,
+            559,
+            316
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ni26e/ni26e.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "7178f81df684c9a9f8f5dfec4dbdef50ffed71dc90bee01dea48ef9cb5708a3c",
+          "sha256": "f5ac2e806713ad39bb2d4216263dd762110d90449d1763ed977f200b8b51313d",
+          "pixels": [
+            1521,
+            759
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2-2。ICML PMLR 正式论文 Table 1，PDF 物理第 8 页。在同列看 128、256 或 512 的长度设置。多数基线数字来自各自论文，解码一步填几个字、LoRA 或全参训练等不同；统一条件须另看同页 Table 2。"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2512.22737",
+      "key": "we",
+      "type": "paper",
+      "title": "WeDLM: Reconciling Diffusion Language Models with Standard Causal Attention for Fast Inference",
+      "authors": [
+        "Aiwei Liu",
+        "Minghua He",
+        "Shaoxun Zeng",
+        "Sijun Zhang",
+        "Linhao Zhang",
+        "Chuhan Wu",
+        "Wei Jia",
+        "Yuan Liu",
+        "Zhou Xiao",
+        "Jie Zhou"
+      ],
+      "title_aliases": [],
+      "published": "2025-12-28",
+      "original_date": "2025-12-28",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.mlr.press/v306/liu26av.html",
+      "arxiv_id": "2512.22737",
+      "doi": "10.48550/arXiv.2512.22737",
+      "canonical_urls": [
+        "https://proceedings.mlr.press/v306/liu26av.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26av/liu26av.pdf",
+        "https://icml.cc/virtual/2026/oral/71142",
+        "https://openreview.net/forum?id=QwtmbKAOZU",
+        "https://arxiv.org/abs/2512.22737",
+        "https://arxiv.org/abs/2512.22737v1",
+        "https://doi.org/10.48550/arXiv.2512.22737",
+        "https://icml.cc/virtual/2026/poster/64095"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2512.22737v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2025-12-28",
+        "arxiv_v1_url": "https://arxiv.org/abs/2512.22737v1",
+        "snapshot": "assets/official-records/we-first.html",
+        "snapshot_sha256": "027bd7448e7eb0960a45b863ec62879381b82f081181416392090df71d45a954"
+      },
+      "venue": "ICML",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-30",
+          "refresh_note": "Current official catalogue was downloaded and confirmed byte-identical to the previous official edition.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-30",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.mlr.press/v306/liu26av.html",
+          "venue": "ICML",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/we-proceedings.html",
+          "snapshot_sha256": "b12460813b3793195dd6368b4820aa608c20fc0aa19cf7d7560e32e078e3d335"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-30",
+          "label": "oral",
+          "url": "https://icml.cc/virtual/2026/oral/71142",
+          "event_id": "71142",
+          "program_list": "https://icml.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/icml-oral-program.html",
+            "snapshot_sha256": "8aa31a2bad09992387c9d5751e0c19919ffd39e27e086b3a9c645569dc0455de"
+          },
+          "snapshot": "assets/official-records/we-event.html",
+          "snapshot_sha256": "989d9985026993e12f2735d5659dad9521ef66de396404b3c677ca81970c4509",
+          "companion_poster": "https://icml.cc/virtual/2026/poster/64095"
+        }
+      },
+      "citation_count": {
+        "value": 60,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7117673088",
+        "queried_at": "2026-12-30",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-24T06:58:32.768515",
+        "snapshot": "assets/citation-records/we-citation.json",
+        "snapshot_sha256": "778b16ec8b1c6741d07c57f3426af689b2337c9e2af97dc63b4cb36ff34a533d"
+      },
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26av/liu26av.pdf",
+      "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+      "source_pdf_sha256": "9b233645a8aafd2054f65dba3114acd358f4f40d42f7ac54caf26bf4b8085742",
+      "source_pdf_pages": 18,
+      "code_url": "https://github.com/Tencent/WeDLM",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Reviewed cacheable prefix commitment and streaming decoder, model runner, and SFT trainer.",
+        "checked_on": "2026-12-30",
+        "record": "assets/code-reading.json",
+        "commit": "8d3f66b18f6a00467f8f87d3ec1f091b1da9204e"
+      },
+      "project_or_author_blog_url": null,
+      "author_blog_url": null,
+      "other_doi": null,
+      "figures": [
+        {
+          "file": "we-fig3.png",
+          "paper": "we",
+          "figure": "fig3",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            52,
+            63,
+            558,
+            287
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26av/liu26av.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "9b233645a8aafd2054f65dba3114acd358f4f40d42f7ac54caf26bf4b8085742",
+          "sha256": "d409e80bede7d49406faeb72475178a49132cf4e6ac0d4234678a72a0545afac",
+          "pixels": [
+            1518,
+            672
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 3-1。ICML PMLR 正式论文 Figure 3，PDF 物理第 6 页。上行整块未完成前等待。下行 A、B 可先提交，追加新空位后继续工作。例示三个前向提交六个词只说明流程。"
+        },
+        {
+          "file": "we-fig1.png",
+          "paper": "we",
+          "figure": "fig1",
+          "physical_pdf_page": 1,
+          "crop_points_from_top_left": [
+            52,
+            217,
+            559,
+            473
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26av/liu26av.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "9b233645a8aafd2054f65dba3114acd358f4f40d42f7ac54caf26bf4b8085742",
+          "sha256": "ce84aa43e09e5c7be357ce9a900856da136abb795ff586890a12423dcb3a068f",
+          "pixels": [
+            1521,
+            768
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 3-2。ICML PMLR 正式论文 Figure 1，PDF 物理第 1 页。左图横轴为推理速度、纵轴为 GSM8K 准确率，比较 WeDLM、优化 AR 和扩散基线，右图为多个能力指标。正文 Table 1 的逐步质量协议与附录 Table 3 至 4 的仅解码吞吐使用不同设置。"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2506.01928",
+      "key": "eso",
+      "type": "paper",
+      "title": "Esoteric Language Models: A Family of Any-Order Diffusion LLMs",
+      "authors": [
+        "Subham Sekhar Sahoo",
+        "Zhihan Yang",
+        "Yash Akhauri",
+        "Johnna Liu",
+        "Deepansha Singh",
+        "Zhoujun Cheng",
+        "Zhengzhong Liu",
+        "Eric P. Xing",
+        "John Thickstun",
+        "Arash Vahdat"
+      ],
+      "title_aliases": [
+        "Esoteric Language Models"
+      ],
+      "published": "2025-06-02",
+      "original_date": "2025-06-02",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.mlr.press/v306/sahoo26b.html",
+      "arxiv_id": "2506.01928",
+      "doi": "10.48550/arXiv.2506.01928",
+      "canonical_urls": [
+        "https://proceedings.mlr.press/v306/sahoo26b.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sahoo26b/sahoo26b.pdf",
+        "https://icml.cc/virtual/2026/poster/66382",
+        "https://openreview.net/forum?id=4C5lHAIWiF",
+        "https://arxiv.org/abs/2506.01928",
+        "https://arxiv.org/abs/2506.01928v1",
+        "https://doi.org/10.48550/arXiv.2506.01928"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2506.01928v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2025-06-02",
+        "arxiv_v1_url": "https://arxiv.org/abs/2506.01928v1",
+        "snapshot": "assets/official-records/eso-first.html",
+        "snapshot_sha256": "0a0cf96111ddc4342f1e6d8dfc7718645c65f300e45e8898800db56b221609bf"
+      },
+      "venue": "ICML",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-30",
+          "refresh_note": "Current official catalogue was downloaded and confirmed byte-identical to the previous official edition.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-30",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.mlr.press/v306/sahoo26b.html",
+          "venue": "ICML",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/eso-proceedings.html",
+          "snapshot_sha256": "1b8c20327de19ba03f9dcad5a547ffb970d2b8c562bba209493b72c9481e40cb"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-30",
+          "label": "poster",
+          "url": "https://icml.cc/virtual/2026/poster/66382",
+          "event_id": "66382",
+          "program_list": "https://icml.cc/virtual/2026/events/poster",
+          "program_record": {
+            "snapshot": "assets/official-records/icml-poster-program.html",
+            "snapshot_sha256": "ccc188c3e2dd8c65df552994e1116d1177c1db10cf71bb7968cef8d299b54f11"
+          },
+          "snapshot": "assets/official-records/eso-event.html",
+          "snapshot_sha256": "b39673e65065c7605277955ed1e8139ff940a892c2f58a1efaf157da0bb0030b"
+        }
+      },
+      "citation_count": {
+        "value": 54,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4414898959",
+        "queried_at": "2026-12-30",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-23T07:11:59.697180",
+        "snapshot": "assets/citation-records/eso-citation.json",
+        "snapshot_sha256": "4a9ef2d9a58ec0fd6d5d4e7b1b8d7be8c7671eab4be8155e681ad00890944317"
+      },
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sahoo26b/sahoo26b.pdf",
+      "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+      "source_pdf_sha256": "e3fbfe306bf763bc9b322ce0f7b246fcfea33cfd09de5ded884e3cfd779b5217",
+      "source_pdf_pages": 40,
+      "code_url": "https://github.com/s-sahoo/Eso-LMs",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Reviewed the hybrid training loss, order-conditioned denoising, and sampling configuration.",
+        "checked_on": "2026-12-30",
+        "record": "assets/code-reading.json",
+        "commit": "92e7982373bc05779ba90d93be3d5760f02469a1"
+      },
+      "project_or_author_blog_url": "https://s-sahoo.com/Eso-LMs/",
+      "author_blog_url": null,
+      "other_doi": null,
+      "figures": [
+        {
+          "file": "eso-fig2.png",
+          "paper": "eso",
+          "figure": "fig2",
+          "physical_pdf_page": 4,
+          "crop_points_from_top_left": [
+            51,
+            66,
+            558,
+            280
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sahoo26b/sahoo26b.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "e3fbfe306bf763bc9b322ce0f7b246fcfea33cfd09de5ded884e3cfd779b5217",
+          "sha256": "a52765187e11e055c10d01a5d1415b1fe3ab11a0b66ec8c69471aa2c72387454",
+          "pixels": [
+            1521,
+            642
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 4-1。ICML PMLR 正式论文 Figure 2，PDF 物理第 4 页。按橙色扩散步骤、绿色顺序步骤读。同轮的新掩码读已完成词，随后新填词进入缓存。图中位置编号可用于追踪物理执行与原始词序的区别。"
+        },
+        {
+          "file": "eso-fig4.png",
+          "paper": "eso",
+          "figure": "fig4",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            304,
+            68,
+            560,
+            310
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sahoo26b/sahoo26b.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "e3fbfe306bf763bc9b322ce0f7b246fcfea33cfd09de5ded884e3cfd779b5217",
+          "sha256": "651ed50c558a51901fd2760e87b5a04d307d776723dd738fb3cf56293b9437c3",
+          "pixels": [
+            768,
+            726
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 4-2。ICML PMLR 正式论文 Figure 4，PDF 物理第 8 页。横轴为每 512 样本批量的平均采样秒数，使用对数刻度，纵轴 MAUVE 越高越好。OpenWebText，比较 MDLM、BD3-LM、AR 和多个训练比例，固定 nucleus 参数并跨采样步数取前沿。"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2609.28272",
+      "key": "csl",
+      "type": "paper",
+      "title": "Towards Efficient Reasoning: Learning Causal Shortcuts for Diffusion Language Models",
+      "authors": [
+        "Dian Jin",
+        "Kairong Han",
+        "Baohong Li",
+        "Xinpeng Dong",
+        "Zijing Hu",
+        "Nuanqiao Shan",
+        "Fei Wu",
+        "Kun Kuang"
+      ],
+      "title_aliases": [],
+      "published": "2026-09-23",
+      "original_date": "2026-09-23",
+      "original_date_note": "Verified arXiv v1 date (UTC) and separate ACL Anthology main proceedings entry.",
+      "url": "https://aclanthology.org/2026.emnlp-main.292/",
+      "arxiv_id": "2609.28272",
+      "doi": "10.18653/2026.emnlp-main.292",
+      "canonical_urls": [
+        "https://aclanthology.org/2026.emnlp-main.292/",
+        "https://aclanthology.org/2026.emnlp-main.292.pdf",
+        "https://doi.org/10.18653/2026.emnlp-main.292",
+        "https://arxiv.org/abs/2609.28272",
+        "https://arxiv.org/abs/2609.28272v1",
+        "https://doi.org/10.48550/arXiv.2609.28272"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2609.28272v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2026-09-23",
+        "arxiv_v1_url": "https://arxiv.org/abs/2609.28272v1",
+        "snapshot": "assets/official-records/csl-first.html",
+        "snapshot_sha256": "48632315dc3a74bf813ee574be1d8f2664acc895ddb8d0efb305ffc6c0bde473"
+      },
+      "venue": "EMNLP",
+      "acceptance_year": 2026,
+      "ccf_rank": "B",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-30",
+          "refresh_note": "Current official catalogue was downloaded and confirmed byte-identical to the previous official edition.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-30",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 58
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://aclanthology.org/2026.emnlp-main.292/",
+          "venue": "EMNLP",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/csl-event.html",
+          "snapshot_sha256": "de21552a46b6aebacbf592f5cd52f7d50376d90cb45ab4190939d3db83847383",
+          "bibtex": {
+            "snapshot": "assets/official-records/csl-official.bib",
+            "snapshot_sha256": "55fb1115ead9ebe0eff3336d8e57157e2ea23da5d1aee6782865bf6b67c9301f"
+          }
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-30",
+          "label": "poster",
+          "url": "https://docs.google.com/spreadsheets/d/1aXGTy_7Xeh-OXIs3iJSbDpUsZ6YhbfA76b17kBZH0Yk/edit?gid=943432490#gid=943432490",
+          "row_id": "785-MAIN",
+          "session": "Session 10: Poster Session F",
+          "board": "168",
+          "room": "Hall H",
+          "snapshot": "assets/official-records/emnlp-schedule.csv",
+          "snapshot_sha256": "968a4c637f2499ecaaff75f1cd2cab2911750bdd02aacf2eb3fc61cdc612f350"
+        }
+      },
+      "citation_count": {
+        "value": 1,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7214192392",
+        "queried_at": "2026-12-30",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-20T07:20:27.704170",
+        "snapshot": "assets/citation-records/csl-citation.json",
+        "snapshot_sha256": "32e65e478f25beec9c3f80cf3df35fa213b380b7335f9f324dafbcccc9722692"
+      },
+      "pdf_url": "https://aclanthology.org/2026.emnlp-main.292.pdf",
+      "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+      "source_pdf_sha256": "c41e7f511c59ca8fe556178515daa291a423e6c5fa952567652778d6cdd081ef",
+      "source_pdf_pages": 19,
+      "code_url": "https://github.com/ZJUDianJin/Causal-Shortcuts-Learning",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Reviewed shortcut scoring, data preparation and supervised training entry points.",
+        "checked_on": "2026-12-30",
+        "record": "assets/code-reading.json",
+        "commit": "71b30cfbfd9ca9a870b5fa570ba2c28cbd8fe5de"
+      },
+      "project_or_author_blog_url": null,
+      "author_blog_url": null,
+      "other_doi": null,
+      "figures": [
+        {
+          "file": "csl-fig3.png",
+          "paper": "csl",
+          "figure": "fig3",
+          "physical_pdf_page": 5,
+          "crop_points_from_top_left": [
+            65,
+            67,
+            535,
+            389
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.292.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "c41e7f511c59ca8fe556178515daa291a423e6c5fa952567652778d6cdd081ef",
+          "sha256": "e8c7d358f12950a9b237a6a64e2e584b15f4b4baaa2dfa33f23bb365f44544b0",
+          "pixels": [
+            1410,
+            966
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 5-1。ACL Anthology 正式论文 Figure 3，PDF 物理第 5 页。左为只计算一次熵变化，一起选多个高分词，往往集中在同一区。右为每选一个词就重算，逐步覆盖后续位置。曲线标记对应分数变化与选中位置。"
+        },
+        {
+          "file": "csl-table2.png",
+          "paper": "csl",
+          "figure": "table2",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            64,
+            65,
+            535,
+            462
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.292.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "c41e7f511c59ca8fe556178515daa291a423e6c5fa952567652778d6cdd081ef",
+          "sha256": "7000f93350c590a68c0d9cbbcbe6e67e8e7c619721746e1094a2054a5e10bd57",
+          "pixels": [
+            1413,
+            1191
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 5-2。ACL Anthology 正式论文 Table 2，PDF 物理第 7 页。在同一底座与长度下比 CSL、普通 SFT、DiBT、GIFT 等；Avg 为九列均值。表头第二组仍印 LLaDA-8B-Instruct，正文将其描述为 LLaDA-1.5。"
+        }
+      ],
+      "reproduction_executed": false
+    }
+  ],
+  "auxiliary_sources": [
+    {
+      "title": "Discrete Diffusion and D3PM",
+      "url": "https://arxiv.org/abs/2107.03006",
+      "type": "background"
+    },
+    {
+      "title": "DeepSeekMath and GRPO",
+      "url": "https://arxiv.org/abs/2402.03300",
+      "type": "background"
+    },
+    {
+      "title": "PagedAttention and vLLM",
+      "url": "https://arxiv.org/abs/2309.06180",
+      "type": "background"
+    },
+    {
+      "title": "Simplified and Generalized Masked Diffusion",
+      "url": "https://arxiv.org/abs/2406.07524",
+      "type": "background"
+    },
+    {
+      "title": "Information Theory, Inference and Learning Algorithms",
+      "url": "https://www.inference.org.uk/mackay/itila/",
+      "type": "background"
+    }
+  ],
+  "search_log": [
+    {
+      "checked_on": "2026-12-30",
+      "scope": "CCF official catalogue, ICML 2026 oral and poster programs and proceedings, EMNLP 2026 main track schedule and ACL Anthology",
+      "terms": "learned unmasking, exact autoregressive reinforcement learning, causal prefix caching, hybrid any-order generation, entropy-based causal shortcuts"
+    },
+    {
+      "checked_on": "2026-12-30",
+      "scope": "OpenAlex DOI records, arXiv v1, ACL minutes and public presentation dates",
+      "result": "Exact DOI and title or official landing page with title and author matches. Scores are a secondary selection preference."
+    },
+    {
+      "checked_on": "2026-12-30",
+      "scope": "Repository source index and all dated manifests",
+      "result": "124 prior manifests, 4456 index aliases and nearest-title screening."
+    }
+  ],
+  "exclusion_log": [
+    {
+      "id": "arxiv:2610.02140",
+      "reason": "First issue only."
+    },
+    {
+      "title": "Gumbel Distillation for Parallel Text Generation",
+      "reason": "Already covered on 2026-12-29."
+    },
+    {
+      "title": "Learning Unmasking Policies for Diffusion Language Models (DeLTa workshop edition)",
+      "reason": "Used the 2026 ICML main proceedings edition as the sole record."
+    },
+    {
+      "title": "Esoteric Language Models (ICLR workshop edition)",
+      "reason": "Used the 2026 ICML main proceedings edition as the sole record."
+    }
+  ],
+  "source_reading": {
+    "formal_pdfs": 5,
+    "full_pdf_pages": 128,
+    "original_figure_crops": 10,
+    "paper_specific_implementation_snapshots": 5,
+    "experiments_executed": false
+  },
+  "quick_read": {
+    "jump_targets": [
+      "user-content-paper-policy",
+      "user-content-paper-trap",
+      "user-content-paper-we",
+      "user-content-paper-eso",
+      "user-content-paper-csl"
+    ],
+    "same_content_in_markdown_and_pdf": true
+  },
+  "pdf_quality_check": {
+    "status": "passed",
+    "pages": 11,
+    "visual_review_pages": 11,
+    "missing_lines": [],
+    "font_missing_glyphs": 0,
+    "original_figures_embedded": 10,
+    "pixel_identical_original_images": 10,
+    "total_math_occurrences": 62,
+    "quick_read_jump_links": 5,
+    "markdown_sha256": "e46f29af15014b38cf31570c89fb36efdf6c8d059ac32ae8516863d9beb8fbf8",
+    "pdf_sha256": "78b528a8c5567de6509bc44e2150a415d59c997d2b68a923825a7db195cf0a1a",
+    "record": "assets/pdf-check.json",
+    "summary": "assets/QA.md"
+  },
+  "publication_environment": {
+    "branch": "main",
+    "publication_base_commit": "1b024dfdf33be23dc4029d9c69e58fb481eb7d24",
+    "remote": "git@github.com:daihuangyu/papers-daily.git"
+  },
+  "artifacts": [
+    {
+      "path": "assets/QA.md",
+      "bytes": 944,
+      "sha256": "c0b768e93a8a79e0897c2487417286f0ba863aaf5220eb2d4834b4b27690c63a"
+    },
+    {
+      "path": "assets/SOURCES.md",
+      "bytes": 2843,
+      "sha256": "48cae463a78b2f9e0a8e0bf13433316baa5fb4d764450895585d648ca4372a20"
+    },
+    {
+      "path": "assets/ccf-catalogue-evidence.json",
+      "bytes": 843,
+      "sha256": "b701ed4dc3bad733fd6bfbfa2060a08a9d394aec19292a06e88d88942706dfb1"
+    },
+    {
+      "path": "assets/citation-records/csl-citation.json",
+      "bytes": 23717,
+      "sha256": "32e65e478f25beec9c3f80cf3df35fa213b380b7335f9f324dafbcccc9722692"
+    },
+    {
+      "path": "assets/citation-records/eso-citation.json",
+      "bytes": 22757,
+      "sha256": "4a9ef2d9a58ec0fd6d5d4e7b1b8d7be8c7671eab4be8155e681ad00890944317"
+    },
+    {
+      "path": "assets/citation-records/policy-citation.json",
+      "bytes": 23575,
+      "sha256": "43ec7043cbda74a322199ee693b1953a7849db24527bb552f524f45cf71e8aef"
+    },
+    {
+      "path": "assets/citation-records/trap-citation.json",
+      "bytes": 26924,
+      "sha256": "9339111e291abe6970b50d060eddef733eb52c569b31ac7bae911f5144ae5903"
+    },
+    {
+      "path": "assets/citation-records/we-citation.json",
+      "bytes": 24304,
+      "sha256": "778b16ec8b1c6741d07c57f3426af689b2337c9e2af97dc63b4cb36ff34a533d"
+    },
+    {
+      "path": "assets/code-reading.json",
+      "bytes": 7409,
+      "sha256": "5702c7349b53c310dcd405a223e110dd5b3ed5402ce4c5a9019688d81949a595"
+    },
+    {
+      "path": "assets/csl-fig3.png",
+      "bytes": 303761,
+      "sha256": "e8c7d358f12950a9b237a6a64e2e584b15f4b4baaa2dfa33f23bb365f44544b0"
+    },
+    {
+      "path": "assets/csl-table2.png",
+      "bytes": 376015,
+      "sha256": "7000f93350c590a68c0d9cbbcbe6e67e8e7c619721746e1094a2054a5e10bd57"
+    },
+    {
+      "path": "assets/dedup-check.json",
+      "bytes": 10394,
+      "sha256": "83229f1b5943ef48a4fbf16051bac7ab5bda7aed1527016f340f834add28e847"
+    },
+    {
+      "path": "assets/emnlp-schedule-evidence.json",
+      "bytes": 852,
+      "sha256": "dfce13a425bf39b0aee06970c751501b61ae0fe5fb07186c51b01af98b41df77"
+    },
+    {
+      "path": "assets/eso-fig2.png",
+      "bytes": 238018,
+      "sha256": "a52765187e11e055c10d01a5d1415b1fe3ab11a0b66ec8c69471aa2c72387454"
+    },
+    {
+      "path": "assets/eso-fig4.png",
+      "bytes": 80561,
+      "sha256": "651ed50c558a51901fd2760e87b5a04d307d776723dd738fb3cf56293b9437c3"
+    },
+    {
+      "path": "assets/figures.json",
+      "bytes": 9439,
+      "sha256": "857427b0d376871bda733f4f56f907de23088008eab13f8b2bbce5339784dff5"
+    },
+    {
+      "path": "assets/math-manifest.json",
+      "bytes": 17509,
+      "sha256": "a2e7fa0ba682bc5e96d860186727f8a372e3f65b041290a4a9815d0b8a57f6f1"
+    },
+    {
+      "path": "assets/official-records/ccf-announcement.html",
+      "bytes": 16392,
+      "sha256": "7875c9cb27dd4d6f8a940b6256fc29675be8f3652f4c1f3157828d3bb718e634"
+    },
+    {
+      "path": "assets/official-records/ccf-catalogue-2026.pdf",
+      "bytes": 346777,
+      "sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+    },
+    {
+      "path": "assets/official-records/csl-event.html",
+      "bytes": 48279,
+      "sha256": "de21552a46b6aebacbf592f5cd52f7d50376d90cb45ab4190939d3db83847383"
+    },
+    {
+      "path": "assets/official-records/csl-first.html",
+      "bytes": 42226,
+      "sha256": "48632315dc3a74bf813ee574be1d8f2664acc895ddb8d0efb305ffc6c0bde473"
+    },
+    {
+      "path": "assets/official-records/csl-main-papers.html",
+      "bytes": 573973,
+      "sha256": "4c9d4d5844adb9debe4d5af45cb1f68fde592bd505dd9a645951474dca6bf23b"
+    },
+    {
+      "path": "assets/official-records/csl-official.bib",
+      "bytes": 831,
+      "sha256": "55fb1115ead9ebe0eff3336d8e57157e2ea23da5d1aee6782865bf6b67c9301f"
+    },
+    {
+      "path": "assets/official-records/emnlp-program.html",
+      "bytes": 20811,
+      "sha256": "e49f3c65412534b126512d32cc808ad89fd272cb98ed3ce78af9795d48d0fa12"
+    },
+    {
+      "path": "assets/official-records/emnlp-schedule.csv",
+      "bytes": 1014140,
+      "sha256": "968a4c637f2499ecaaff75f1cd2cab2911750bdd02aacf2eb3fc61cdc612f350"
+    },
+    {
+      "path": "assets/official-records/eso-event.html",
+      "bytes": 88047,
+      "sha256": "b39673e65065c7605277955ed1e8139ff940a892c2f58a1efaf157da0bb0030b"
+    },
+    {
+      "path": "assets/official-records/eso-first.html",
+      "bytes": 41826,
+      "sha256": "0a0cf96111ddc4342f1e6d8dfc7718645c65f300e45e8898800db56b221609bf"
+    },
+    {
+      "path": "assets/official-records/eso-proceedings.html",
+      "bytes": 16837,
+      "sha256": "1b8c20327de19ba03f9dcad5a547ffb970d2b8c562bba209493b72c9481e40cb"
+    },
+    {
+      "path": "assets/official-records/icml-oral-program.html",
+      "bytes": 817747,
+      "sha256": "8aa31a2bad09992387c9d5751e0c19919ffd39e27e086b3a9c645569dc0455de"
+    },
+    {
+      "path": "assets/official-records/icml-poster-program.html",
+      "bytes": 903909,
+      "sha256": "ccc188c3e2dd8c65df552994e1116d1177c1db10cf71bb7968cef8d299b54f11"
+    },
+    {
+      "path": "assets/official-records/policy-event.html",
+      "bytes": 87795,
+      "sha256": "9d2ffe390fc37670e4d2cc6987cf8a32658fe86afa98630fa4b89841c4711fe6"
+    },
+    {
+      "path": "assets/official-records/policy-first.html",
+      "bytes": 44975,
+      "sha256": "5371f4d634ead00807a9437a94e3d464428accf88a0a37f9d40f8218340abc14"
+    },
+    {
+      "path": "assets/official-records/policy-proceedings.html",
+      "bytes": 17126,
+      "sha256": "efef6166f5d270401be5db3b505bb0b259b391d745a486e6518649d60c5fabed"
+    },
+    {
+      "path": "assets/official-records/trap-event.html",
+      "bytes": 87641,
+      "sha256": "1c7cab27287081f99d76babad6e9cc4be808c6c7dc9fa36286b4d6e928bbf9c1"
+    },
+    {
+      "path": "assets/official-records/trap-first.html",
+      "bytes": 43918,
+      "sha256": "ed144ca716aa2c5827cead121c462d09bdb1c908939698cd85e3e3d7dd61b6af"
+    },
+    {
+      "path": "assets/official-records/trap-proceedings.html",
+      "bytes": 17230,
+      "sha256": "376328f9210127118f8ef9151f7950c31dfbffab0279dbef28bd26b73b4ad0ac"
+    },
+    {
+      "path": "assets/official-records/we-event.html",
+      "bytes": 88196,
+      "sha256": "989d9985026993e12f2735d5659dad9521ef66de396404b3c677ca81970c4509"
+    },
+    {
+      "path": "assets/official-records/we-first.html",
+      "bytes": 43810,
+      "sha256": "027bd7448e7eb0960a45b863ec62879381b82f081181416392090df71d45a954"
+    },
+    {
+      "path": "assets/official-records/we-proceedings.html",
+      "bytes": 17674,
+      "sha256": "b12460813b3793195dd6368b4820aa608c20fc0aa19cf7d7560e32e078e3d335"
+    },
+    {
+      "path": "assets/pdf-check.json",
+      "bytes": 14746,
+      "sha256": "7740385f016cf65051f5f29108deb16c988466fefe9d001bb11f4592a751542a"
+    },
+    {
+      "path": "assets/policy-fig2.png",
+      "bytes": 65339,
+      "sha256": "a7e5a2828fea50712722f78df0cfa621722086f73bf7420b7f2b1c3073da7941"
+    },
+    {
+      "path": "assets/policy-fig4.png",
+      "bytes": 240729,
+      "sha256": "a1ee6121115c396db5a8b29f70109b4e482e20d913baeff6f75dd126672f053a"
+    },
+    {
+      "path": "assets/trap-fig1.png",
+      "bytes": 107846,
+      "sha256": "00aa8f822440e23fb005ef459acffe89ed4554a750651c3eee7ff6b54ada26a8"
+    },
+    {
+      "path": "assets/trap-table1.png",
+      "bytes": 302220,
+      "sha256": "f5ac2e806713ad39bb2d4216263dd762110d90449d1763ed977f200b8b51313d"
+    },
+    {
+      "path": "assets/we-fig1.png",
+      "bytes": 281090,
+      "sha256": "ce84aa43e09e5c7be357ce9a900856da136abb795ff586890a12423dcb3a068f"
+    },
+    {
+      "path": "assets/we-fig3.png",
+      "bytes": 177881,
+      "sha256": "d409e80bede7d49406faeb72475178a49132cf4e6ac0d4234678a72a0545afac"
+    },
+    {
+      "path": "report.md",
+      "bytes": 24581,
+      "sha256": "e46f29af15014b38cf31570c89fb36efdf6c8d059ac32ae8516863d9beb8fbf8"
+    },
+    {
+      "path": "report.pdf",
+      "bytes": 4515154,
+      "sha256": "78b528a8c5567de6509bc44e2150a415d59c997d2b68a923825a7db195cf0a1a"
+    }
+  ]
+}
