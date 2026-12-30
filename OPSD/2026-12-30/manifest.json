@@ -1,0 +1,591 @@
+{
+  "date": "2026-12-30",
+  "direction": "OPSD",
+  "topic": "优势符号、异步对齐与推理自蒸馏",
+  "timezone": "Asia/Shanghai",
+  "window_start": "2026-11-30",
+  "window_end": "2026-12-30",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "search": {
+    "as_of_beijing": "2026-12-30T09:15:00+08:00",
+    "arxiv_submitted_queries": {
+      "A": "(ti:\"on-policy distillation\" OR abs:\"on-policy distillation\" OR abs:\"on-policy self-distillation\" OR abs:\"on-policy knowledge distillation\" OR ti:\"self-distillation\" OR abs:\"on policy self distillation\") AND submittedDate:[202611291600 TO 202612300115]",
+      "B": "(abs:\"online distillation\" OR abs:\"online self-distillation\" OR abs:\"rollout distillation\" OR abs:\"on-policy imitation learning\" OR abs:\"DAgger\" OR abs:\"on-policy distill\" OR abs:\"distill on-policy\" OR abs:\"student-generated trajectories\" OR abs:\"loss on student\" OR abs:\"privileged teacher\") AND submittedDate:[202611291600 TO 202612300115]",
+      "C": "(abs:\"student rollouts\" OR abs:\"on-policy supervision\" OR abs:\"teacher logits\" OR abs:\"teacher feedback\" OR abs:\"self-distillation\" OR abs:\"distribution matching\" OR abs:\"diffusion distillation\") AND submittedDate:[202611291600 TO 202612300115]"
+    },
+    "arxiv_api": {
+      "A": {
+        "count_retrieved": 201,
+        "count_in_window": 201,
+        "already_indexed": 117,
+        "earlier_publications_revised_in_window": 0,
+        "snapshot_sha256": "1074b8a9f6535cd093ff79ac907d6f3d91da056d87469c67e31f38c63c6d3813"
+      },
+      "B": {
+        "count_retrieved": 222,
+        "count_in_window": 222,
+        "already_indexed": 87,
+        "earlier_publications_revised_in_window": 0,
+        "snapshot_sha256": "cf25da1d05ba8178a2588a6e7ce7c46c03b5f9efa20bd6261ba733776c6a431b"
+      },
+      "C": {
+        "count_retrieved": 198,
+        "count_in_window": 198,
+        "already_indexed": 57,
+        "earlier_publications_revised_in_window": 0,
+        "snapshot_sha256": "d384ffffcaf8bcf13b0aa977b2ca87fd994d3118a2eb16952520354dccab2655"
+      }
+    },
+    "arxiv_updated_date_query": "(ti:\"on-policy distillation\" OR abs:\"on-policy distillation\" OR abs:\"on-policy self-distillation\" OR abs:\"on-policy knowledge distillation\" OR ti:\"self-distillation\" OR abs:\"on policy self distillation\")",
+    "arxiv_updated_date_scan": {
+      "count_retrieved": 350,
+      "count_in_window": 295,
+      "already_indexed": 132,
+      "earlier_publications_revised_in_window": 94,
+      "snapshot_sha256": "08a166e2847a5571688c8775071c001a62028f6f763b9e5422dbd07cbf5ceb8d"
+    },
+    "scan_basis": "Current arXiv submission and revision Atom feeds plus literature search. All selected v1 abstracts and PDFs were verified. See each source for the date evidence and category first announcements and original submission timestamps.",
+    "nearest_historical_title_by_arxiv_id": {
+      "2612.44503": {
+        "similarity": 0.66,
+        "title": "Student Decisions Also Matter in On-Policy Distillation"
+      },
+      "2612.42984": {
+        "similarity": 0.591,
+        "title": "ATI-OPD: Adaptive Teacher Intervention for Stable Long-Sequence On-Policy Distillation"
+      },
+      "2612.42562": {
+        "similarity": 0.614,
+        "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation"
+      },
+      "2612.42559": {
+        "similarity": 0.642,
+        "title": "R-OPSD: Realizable On-Policy Self-Distillation for Diffusion Models"
+      },
+      "2612.45180": {
+        "similarity": 0.571,
+        "title": "Zero-Data On-Policy Self-Evolution of Large Language Models"
+      }
+    },
+    "compared_global_manifests": 123,
+    "compared_global_records": 615,
+    "eligibility_decisions": [
+      "Exclude matches by version-free arXiv ID, DOI, normalized title and canonical URL across all directions.",
+      "Included papers focus on student-generated prefixes or closed-loop self-generated labels, and investigate how training states and supervision affect model outcomes.",
+      "All five selected v1 preprints have an official December 29 category entry. Unrelated research and matches in historical manifests were excluded."
+    ]
+  },
+  "sources": [
+    {
+      "id": "arxiv:2612.44503",
+      "type": "paper",
+      "title": "A Few Advantage Signs Can Make or Break On-Policy Distillation",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.44503",
+      "arxiv_id": "2612.44503",
+      "doi": "10.48550/arXiv.2612.44503",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.44503",
+        "https://doi.org/10.48550/arXiv.2612.44503"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.44503",
+      "listing_category": "cs.CL",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.44503v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "1c4359d813277b199c241a23c5fb691f4fb694f1d64f98aef743e5b55709f9a4"
+      },
+      "publication_evidence_snapshot_sha256": "2256169d8ebb8cfe1d145c9685b3c971656d2e095ce3f212ed4019096320366d",
+      "arxiv_v1_submitted_at_utc": "2026-12-28T08:46:58+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-28T16:46:58+08:00",
+      "submission_history": "From: Yanquan Chen [ view email ] [v1] Mon, 28 Dec 2026 08:46:58 UTC (1,091 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.44503v1",
+      "read_version": "v1",
+      "source_pdf_pages": 41,
+      "source_pdf_sha256": "7132553079275d089acb873ca4ed49bb65b9fdd7d05e017975ece40262b775dc",
+      "code_status": "Paper links a project page and public training repository. Code contents checked, not run.",
+      "figures": [
+        {
+          "file": "assets/sign-fig1.png",
+          "arxiv_id": "2612.44503",
+          "page": 1,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.098,
+            0.582,
+            0.904,
+            0.899
+          ],
+          "sha256": "0d141cb9c3a29729ac8976ff085615505752cf158f8fce401fe47f16689979ea",
+          "source_url": "https://arxiv.org/pdf/2612.44503v1"
+        },
+        {
+          "file": "assets/sign-fig7.png",
+          "arxiv_id": "2612.44503",
+          "page": 7,
+          "paper_figure": "Figure 7",
+          "crop_box_normalized": [
+            0.095,
+            0.25,
+            0.905,
+            0.541
+          ],
+          "sha256": "f33e194283cd50fa7f963b50bdcdf832eb575bf5c07ca3262087702aff5b4562",
+          "source_url": "https://arxiv.org/pdf/2612.44503v1"
+        },
+        {
+          "file": "assets/sign-fig8.png",
+          "arxiv_id": "2612.44503",
+          "page": 7,
+          "paper_figure": "Figure 8",
+          "crop_box_normalized": [
+            0.095,
+            0.696,
+            0.905,
+            0.895
+          ],
+          "sha256": "228aceaff36005aba78ace647c830019ff26d8d1a6268d04a08dfb3bf2883431",
+          "source_url": "https://arxiv.org/pdf/2612.44503v1"
+        },
+        {
+          "file": "assets/sign-fig9.png",
+          "arxiv_id": "2612.44503",
+          "page": 8,
+          "paper_figure": "Figure 9",
+          "crop_box_normalized": [
+            0.098,
+            0.565,
+            0.905,
+            0.786
+          ],
+          "sha256": "40a3e1f60332ee67716d6ce4ce2767187c4cbda23564e49e4be5dc121ae1faa8",
+          "source_url": "https://arxiv.org/pdf/2612.44503v1"
+        }
+      ],
+      "code_url": "https://github.com/NJUNLP/Signs",
+      "code_snapshot_sha256": {
+        "sign-repo.json": "c94572f5e186ad75257d222fd7b293f265f18d041e75600cc54c401e2251bf2a"
+      },
+      "code_release_status": "public_source_verified",
+      "code_root_entries": [
+        ".env.example",
+        ".github",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "assets",
+        "configs",
+        "examples",
+        "opd",
+        "pyproject.toml",
+        "requirements-gpu.txt",
+        "requirements.txt",
+        "scripts",
+        "tests",
+        "third_party"
+      ]
+    },
+    {
+      "id": "arxiv:2612.42984",
+      "type": "paper",
+      "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.42984",
+      "arxiv_id": "2612.42984",
+      "doi": "10.48550/arXiv.2612.42984",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.42984",
+        "https://doi.org/10.48550/arXiv.2612.42984"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.42984",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.42984v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "a5f34442dcf6774d7999415c9adc8a4fc935b80245df04c63744ea9f020a2c5b"
+      },
+      "publication_evidence_snapshot_sha256": "31844f094abff4454ab5750bab7a5c2b8db1c2fe2e74fa66cf7b18a47c9b0b31",
+      "arxiv_v1_submitted_at_utc": "2026-12-26T18:55:42+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-27T02:55:42+08:00",
+      "submission_history": "From: Hejian Sang [ view email ] [v1] Sat, 26 Dec 2026 18:55:42 UTC (51 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.42984v1",
+      "read_version": "v1",
+      "source_pdf_pages": 25,
+      "source_pdf_sha256": "4c70b69125d840e361bd999a462191b43c96c5445e080843596f22011ce324e7",
+      "code_status": "Paper refers to logs in repository history without an identifiable public paper repository.",
+      "figures": [
+        {
+          "file": "assets/live-fig2.png",
+          "arxiv_id": "2612.42984",
+          "page": 2,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.108,
+            0.08,
+            0.892,
+            0.282
+          ],
+          "sha256": "2bd5e95312b248aabd702f42cfaed715d632b9ac817d6f303bfa14e997597535",
+          "source_url": "https://arxiv.org/pdf/2612.42984v1"
+        },
+        {
+          "file": "assets/live-fig3.png",
+          "arxiv_id": "2612.42984",
+          "page": 6,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.107,
+            0.09,
+            0.896,
+            0.343
+          ],
+          "sha256": "b295ca7965c21a61d2ed44ad7f43783df2ad211da4e6bee14533092e213fea90",
+          "source_url": "https://arxiv.org/pdf/2612.42984v1"
+        },
+        {
+          "file": "assets/live-table5.png",
+          "arxiv_id": "2612.42984",
+          "page": 7,
+          "paper_figure": "Table 5",
+          "crop_box_normalized": [
+            0.108,
+            0.337,
+            0.888,
+            0.534
+          ],
+          "sha256": "ecd24b3ad63a04d33c64462feda2242f72ba615a6e18fd0095a552116042a0cc",
+          "source_url": "https://arxiv.org/pdf/2612.42984v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located"
+    },
+    {
+      "id": "arxiv:2612.42562",
+      "type": "paper",
+      "title": "Pointwise KL Clipping and Late-Training Drift in On-Policy Self-Distillation",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.42562",
+      "arxiv_id": "2612.42562",
+      "doi": "10.48550/arXiv.2612.42562",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.42562",
+        "https://doi.org/10.48550/arXiv.2612.42562"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.42562",
+      "listing_category": "cs.CL",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.42562v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "1c4359d813277b199c241a23c5fb691f4fb694f1d64f98aef743e5b55709f9a4"
+      },
+      "publication_evidence_snapshot_sha256": "5aa9945af7d7db5027bc0bfd74bc454105d78ec7386e145e28ae84e6f23ccc83",
+      "arxiv_v1_submitted_at_utc": "2026-12-26T06:19:42+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-26T14:19:42+08:00",
+      "submission_history": "From: Shangquan Sun [ view email ] [v1] Sat, 26 Dec 2026 06:19:42 UTC (117 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.42562v1",
+      "read_version": "v1",
+      "source_pdf_pages": 21,
+      "source_pdf_sha256": "0fa9c357cd9927c16bd965ab1ae6afa11981eb035ebc683719bebf45285c86cc",
+      "code_status": "No author-specific release located. The work reproduces and audits the public OPSD recipe.",
+      "figures": [
+        {
+          "file": "assets/clip-fig1.png",
+          "arxiv_id": "2612.42562",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.14,
+            0.086,
+            0.862,
+            0.437
+          ],
+          "sha256": "e76e7968a31160a13ba46999d0ee235e9748c9009c9b524586e3f6ab10814109",
+          "source_url": "https://arxiv.org/pdf/2612.42562v1"
+        },
+        {
+          "file": "assets/clip-fig23.png",
+          "arxiv_id": "2612.42562",
+          "page": 6,
+          "paper_figure": "Figures 2–3",
+          "crop_box_normalized": [
+            0.14,
+            0.091,
+            0.862,
+            0.561
+          ],
+          "sha256": "fe97d14b2f8658e6b4becfc543b61e396518ce6f60ecc2dcf0158d0b410609cc",
+          "source_url": "https://arxiv.org/pdf/2612.42562v1"
+        },
+        {
+          "file": "assets/clip-table5.png",
+          "arxiv_id": "2612.42562",
+          "page": 7,
+          "paper_figure": "Table 5",
+          "crop_box_normalized": [
+            0.143,
+            0.254,
+            0.858,
+            0.435
+          ],
+          "sha256": "d472fc63371c09d4ee600d4ba777da705086cf81a1ce5c90dac8a4530bcb32a7",
+          "source_url": "https://arxiv.org/pdf/2612.42562v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located"
+    },
+    {
+      "id": "arxiv:2612.42559",
+      "type": "paper",
+      "title": "Sharpen-OPSD: Future-Mass-Guided On-Policy Self-Distillation from Sharpened Distributions",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.42559",
+      "arxiv_id": "2612.42559",
+      "doi": "10.48550/arXiv.2612.42559",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.42559",
+        "https://doi.org/10.48550/arXiv.2612.42559"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.42559",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.42559v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "a5f34442dcf6774d7999415c9adc8a4fc935b80245df04c63744ea9f020a2c5b"
+      },
+      "publication_evidence_snapshot_sha256": "235bd1109ba36b73fca3c773535ea96b1ea177eb1c4acfb0833eaccfcb3c6c60",
+      "arxiv_v1_submitted_at_utc": "2026-12-26T06:10:35+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-26T14:10:35+08:00",
+      "submission_history": "From: Yu Zhang [ view email ] [v1] Sat, 26 Dec 2026 06:10:35 UTC (1,379 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.42559v1",
+      "read_version": "v1",
+      "source_pdf_pages": 25,
+      "source_pdf_sha256": "62425735d9bd398d7fc1952575f9c35bf7bb2d031073f4bc8bd531e9d8652733",
+      "code_status": "No author repository linked in the preprint or arXiv record.",
+      "figures": [
+        {
+          "file": "assets/sharp-fig2.png",
+          "arxiv_id": "2612.42559",
+          "page": 6,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.108,
+            0.09,
+            0.895,
+            0.475
+          ],
+          "sha256": "c76bbfbd4eb493480d177a0d0ea8a638c5e9e66ec8ceeed356cfe27fda1d9af0",
+          "source_url": "https://arxiv.org/pdf/2612.42559v1"
+        },
+        {
+          "file": "assets/sharp-table1.png",
+          "arxiv_id": "2612.42559",
+          "page": 9,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.106,
+            0.086,
+            0.899,
+            0.457
+          ],
+          "sha256": "90ba01fb9a2adae9e355cdb9386457e4b613fe3f157b0463e3b210c3f4676306",
+          "source_url": "https://arxiv.org/pdf/2612.42559v1"
+        },
+        {
+          "file": "assets/sharp-fig4.png",
+          "arxiv_id": "2612.42559",
+          "page": 10,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.522,
+            0.596,
+            0.909,
+            0.89
+          ],
+          "sha256": "358888af3568b617907f04fb32a8c35b60b19c7a3c5ea8b07003154782b69b94",
+          "source_url": "https://arxiv.org/pdf/2612.42559v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located"
+    },
+    {
+      "id": "arxiv:2612.45180",
+      "type": "paper",
+      "title": "Learn from Your Better Self: On-Policy Recovery for Sparse Language Models",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.45180",
+      "arxiv_id": "2612.45180",
+      "doi": "10.48550/arXiv.2612.45180",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.45180",
+        "https://doi.org/10.48550/arXiv.2612.45180"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.45180",
+      "listing_category": "cs.CL",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.45180v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "1c4359d813277b199c241a23c5fb691f4fb694f1d64f98aef743e5b55709f9a4"
+      },
+      "publication_evidence_snapshot_sha256": "bd2ab004b6614a4cc7c6411206ea7d4d6e1336ea9207af5b9eda562c8350440e",
+      "arxiv_v1_submitted_at_utc": "2026-12-28T17:19:47+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-29T01:19:47+08:00",
+      "submission_history": "From: Zhiyi Hong [ view email ] [v1] Mon, 28 Dec 2026 17:19:47 UTC (815 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.45180v1",
+      "read_version": "v1",
+      "source_pdf_pages": 34,
+      "source_pdf_sha256": "f32ae4596552698ccceef254f4a9b45679b7cd5f9dd430a8ca905c9e638ef4c9",
+      "code_status": "Paper links a project page and public GitHub repository. Code contents checked, not run.",
+      "figures": [
+        {
+          "file": "assets/sparse-fig3.png",
+          "arxiv_id": "2612.45180",
+          "page": 5,
+          "paper_figure": "Figure 3",
+          "crop_box_normalized": [
+            0.11,
+            0.091,
+            0.893,
+            0.373
+          ],
+          "sha256": "aec7ce4b0b068f8bf844aefbc36839ae6efe2381621e4fdeb3741be6bed62c4e",
+          "source_url": "https://arxiv.org/pdf/2612.45180v1"
+        },
+        {
+          "file": "assets/sparse-table2.png",
+          "arxiv_id": "2612.45180",
+          "page": 7,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.107,
+            0.081,
+            0.895,
+            0.534
+          ],
+          "sha256": "b7c03ed0d6dd828e66423199618b02bb4efb44264cb9d732641c09e2b1fbdcb4",
+          "source_url": "https://arxiv.org/pdf/2612.45180v1"
+        },
+        {
+          "file": "assets/sparse-fig4.png",
+          "arxiv_id": "2612.45180",
+          "page": 8,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.105,
+            0.215,
+            0.898,
+            0.466
+          ],
+          "sha256": "1e9d7a553ef46441008dc09c5b2cdc365951ddba51a398be70c0f61ed666d9e2",
+          "source_url": "https://arxiv.org/pdf/2612.45180v1"
+        }
+      ],
+      "code_url": "https://github.com/ACEEE-1222/sparseOPD",
+      "code_snapshot_sha256": {
+        "sparse-repo.json": "178cb1aafa231f147a5f213fa600caf46f4ace124f1e51834446e56005fd8a5b"
+      },
+      "code_release_status": "public_source_verified",
+      "code_root_entries": [
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "README.zh-CN.md",
+        "THIRD_PARTY_NOTICES.md",
+        "configs",
+        "docs",
+        "pyproject.toml",
+        "scripts",
+        "sparse_opd",
+        "tests"
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://thinkingmachines.ai/blog/on-policy-distillation/",
+    "https://huggingface.co/docs/trl/distillation_trainer",
+    "https://docs.pytorch.org/tutorials/beginner/knowledge_distillation_tutorial.html",
+    "https://proceedings.mlr.press/v15/ross11a.html",
+    "https://njunlp.github.io/Signs/",
+    "https://aceee-1222.github.io/sparseOPD/"
+  ],
+  "review": {
+    "pages": 14,
+    "prose_code_table_fragments_checked": 234,
+    "original_figures_and_tables": 16,
+    "original_image_pixels_matched": 16,
+    "unique_formulas": 115,
+    "math_occurrences": 138,
+    "display_formula_occurrences": 9,
+    "embedded_cjk_fonts": [
+      "/AAAAAA+STSongti-TC-Bold",
+      "/AAAAAB+STSongti-TC-Bold",
+      "/AAAAAC+STSongti-TC-Bold",
+      "/AAAAAD+STSongti-TC-Bold"
+    ],
+    "quick_read_link_destination_pages": [
+      1,
+      4,
+      6,
+      9,
+      12
+    ],
+    "page_bounds_checked": true,
+    "all_pages_rendered": true,
+    "page_renderer": "PDFium",
+    "markdown_sha256": "333039691a2c3ca26b27e013e856748a06210d2a51671c43e90d04cba163733e",
+    "pdf_sha256": "e6f5f875edda62c98bf9b87f86be13e2746279309b20e328eeb900563d8a173a"
+  },
+  "artifact_sha256": {
+    "assets/QA.md": "4558ef57307debf16b6f5a43ccb2d2936a6ec4cea51299bc0214210b76c9afd6",
+    "assets/SOURCES.md": "e258ca4882c86c628ee5dbc83ae7cd61038454a675da54cac424d64234f72da7",
+    "assets/clip-fig1.png": "e76e7968a31160a13ba46999d0ee235e9748c9009c9b524586e3f6ab10814109",
+    "assets/clip-fig23.png": "fe97d14b2f8658e6b4becfc543b61e396518ce6f60ecc2dcf0158d0b410609cc",
+    "assets/clip-table5.png": "d472fc63371c09d4ee600d4ba777da705086cf81a1ce5c90dac8a4530bcb32a7",
+    "assets/live-fig2.png": "2bd5e95312b248aabd702f42cfaed715d632b9ac817d6f303bfa14e997597535",
+    "assets/live-fig3.png": "b295ca7965c21a61d2ed44ad7f43783df2ad211da4e6bee14533092e213fea90",
+    "assets/live-table5.png": "ecd24b3ad63a04d33c64462feda2242f72ba615a6e18fd0095a552116042a0cc",
+    "assets/math-manifest.json": "2c5d6a28b7c746db01805e5b8d98d0610841473f367958cb79b204b50dbef190",
+    "assets/render_report.py": "cb3e070ecbede04e133de7bde2d8c9e77b339aef8e7cb7b8841841453d00f11c",
+    "assets/sharp-fig2.png": "c76bbfbd4eb493480d177a0d0ea8a638c5e9e66ec8ceeed356cfe27fda1d9af0",
+    "assets/sharp-fig4.png": "358888af3568b617907f04fb32a8c35b60b19c7a3c5ea8b07003154782b69b94",
+    "assets/sharp-table1.png": "90ba01fb9a2adae9e355cdb9386457e4b613fe3f157b0463e3b210c3f4676306",
+    "assets/sign-fig1.png": "0d141cb9c3a29729ac8976ff085615505752cf158f8fce401fe47f16689979ea",
+    "assets/sign-fig7.png": "f33e194283cd50fa7f963b50bdcdf832eb575bf5c07ca3262087702aff5b4562",
+    "assets/sign-fig8.png": "228aceaff36005aba78ace647c830019ff26d8d1a6268d04a08dfb3bf2883431",
+    "assets/sign-fig9.png": "40a3e1f60332ee67716d6ce4ce2767187c4cbda23564e49e4be5dc121ae1faa8",
+    "assets/sparse-fig3.png": "aec7ce4b0b068f8bf844aefbc36839ae6efe2381621e4fdeb3741be6bed62c4e",
+    "assets/sparse-fig4.png": "1e9d7a553ef46441008dc09c5b2cdc365951ddba51a398be70c0f61ed666d9e2",
+    "assets/sparse-table2.png": "b7c03ed0d6dd828e66423199618b02bb4efb44264cb9d732641c09e2b1fbdcb4",
+    "report.md": "333039691a2c3ca26b27e013e856748a06210d2a51671c43e90d04cba163733e",
+    "report.pdf": "e6f5f875edda62c98bf9b87f86be13e2746279309b20e328eeb900563d8a173a"
+  }
+}

@@ -9,7 +9,7 @@
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-29 | 蒸馏、奖励建模与高效推理 | [Markdown](CCF_Papers/2026-12-29/report.md) · [PDF](CCF_Papers/2026-12-29/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
-| [OPD / OPSD](OPSD/README.md) | 2026-12-26 | 反思对照、令牌筛选与在线自蒸馏 | [Markdown](OPSD/2026-12-26/report.md) · [PDF](OPSD/2026-12-26/report.pdf) | [按月浏览](OPSD/archive/README.md) |
+| [OPD / OPSD](OPSD/README.md) | 2026-12-30 | 优势符号、异步对齐与推理自蒸馏 | [Markdown](OPSD/2026-12-30/report.md) · [PDF](OPSD/2026-12-30/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2026-12-30 | 视觉 OPD、工具调用、图像偏好、时空记忆和无标签视觉定位 | [Markdown](VLM/2026-12-30/report.md) · [PDF](VLM/2026-12-30/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
