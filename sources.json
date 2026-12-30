@@ -2,6 +2,421 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.42664",
+      "type": "paper",
+      "arxiv_id": "2612.42664",
+      "doi": "10.48550/arXiv.2612.42664",
+      "title": "Duet-OPD: Seeing with VLM, Reasoning with LLM",
+      "published": "2026-12-26",
+      "submitted_utc": "2026-12-26T09:10:49Z",
+      "url": "https://arxiv.org/abs/2612.42664",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.42664",
+        "https://doi.org/10.48550/arXiv.2612.42664"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.42664v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.42664v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/WenxuanZhu1103/Duet-OPD",
+      "code_verification": "Verified public duet, configs and evaluation directories. Training not rerun.",
+      "pdf_sha256": "10c0f9f12f3c36a79e3d16dfe315077cda02fb7e1dd1eb971ef19a37ad815d7f",
+      "figures": [
+        {
+          "file": "assets/duet-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.08247422680412371,
+            0.9,
+            0.35309278350515466
+          ],
+          "size": [
+            1120,
+            482
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.42664v1",
+          "png_sha256": "661fd3f9bbf3a5defcb18a7c7c6607d58e59ca117cb1c731a846034552f8f8c3"
+        },
+        {
+          "file": "assets/duet-main.png",
+          "paper_figure": "Table 2",
+          "page": 5,
+          "crop_normalized": [
+            0.08,
+            0.08247422680412371,
+            0.9133333333333333,
+            0.4020618556701031
+          ],
+          "size": [
+            1148,
+            569
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.42664v1",
+          "png_sha256": "a2a0c5e34395e2f8d7f448d48f03637d097ae248433fcd5c26be4a7cc463f85c"
+        },
+        {
+          "file": "assets/duet-ablation.png",
+          "paper_figure": "Tables 4 and 5",
+          "page": 7,
+          "crop_normalized": [
+            0.07333333333333333,
+            0.08247422680412371,
+            0.5033333333333333,
+            0.4896907216494845
+          ],
+          "size": [
+            592,
+            726
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.42664v1",
+          "png_sha256": "57037f09f688a0f18cd2b04da38a53835133bab45b2fea9152acda706f0102ee"
+        }
+      ],
+      "folder": "VLM/2026-12-30",
+      "aliases": [
+        "arxiv:2612.42664",
+        "doi:10.48550/arxiv.2612.42664",
+        "id:arxiv:2612.42664",
+        "title:duetopdseeingwithvlmreasoningwithllm",
+        "url:https://arxiv.org/abs/2612.42664",
+        "url:https://doi.org/10.48550/arxiv.2612.42664"
+      ]
+    },
+    {
+      "id": "arxiv:2612.45386",
+      "type": "paper",
+      "arxiv_id": "2612.45386",
+      "doi": "10.48550/arXiv.2612.45386",
+      "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+      "published": "2026-12-29",
+      "submitted_utc": "2026-12-28T18:59:05Z",
+      "url": "https://arxiv.org/abs/2612.45386",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.45386",
+        "https://doi.org/10.48550/arXiv.2612.45386"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.45386v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45386v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "No dedicated author training repository verified. Original paper specifies two SFT stages, data and D-GRPO.",
+      "pdf_sha256": "7866d03034b44d371999e6d43ac9a625b43553b2348b9688bf83d0417828adaf",
+      "figures": [
+        {
+          "file": "assets/codeplot-method.png",
+          "paper_figure": "Figure 7",
+          "page": 8,
+          "crop_normalized": [
+            0.06666666666666667,
+            0.05412371134020619,
+            0.9266666666666666,
+            0.38917525773195877
+          ],
+          "size": [
+            1184,
+            598
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.45386v1",
+          "png_sha256": "23cac50b119a018f5c2b2c2cb2067937496b12bc2a99a0cd143315b227f11a89"
+        },
+        {
+          "file": "assets/codeplot-main.png",
+          "paper_figure": "Table III",
+          "page": 11,
+          "crop_normalized": [
+            0.07,
+            0.06701030927835051,
+            0.92,
+            0.5670103092783505
+          ],
+          "size": [
+            1171,
+            891
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.45386v1",
+          "png_sha256": "89d758651c6da8d4f89ed0ec39b7577d409891e5f287e48b969ce832e34e6a0e"
+        },
+        {
+          "file": "assets/codeplot-ablation.png",
+          "paper_figure": "Table VI",
+          "page": 11,
+          "crop_normalized": [
+            0.49,
+            0.5670103092783505,
+            0.93,
+            0.7603092783505154
+          ],
+          "size": [
+            606,
+            345
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.45386v1",
+          "png_sha256": "fe4461085c6a0ea7545a149a127693d2185cba00adbcf1cf1bc0873ecb081a97"
+        }
+      ],
+      "folder": "VLM/2026-12-30",
+      "aliases": [
+        "arxiv:2612.45386",
+        "doi:10.48550/arxiv.2612.45386",
+        "id:arxiv:2612.45386",
+        "title:codeplotcotr1reinforcedmathematicalvisualreasoningbythinkingwithcodedrivenimages",
+        "url:https://arxiv.org/abs/2612.45386",
+        "url:https://doi.org/10.48550/arxiv.2612.45386"
+      ]
+    },
+    {
+      "id": "arxiv:2612.45136",
+      "type": "paper",
+      "arxiv_id": "2612.45136",
+      "doi": "10.48550/arXiv.2612.45136",
+      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+      "published": "2026-12-29",
+      "submitted_utc": "2026-12-28T16:49:40Z",
+      "url": "https://arxiv.org/abs/2612.45136",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.45136",
+        "https://doi.org/10.48550/arXiv.2612.45136"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.45136v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45136v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "Author homepage verified at https://tyxiong23.github.io/code2pref/. No dedicated author repository verified.",
+      "pdf_sha256": "f8beec73ce83b3be8114d049fad7f018a47cfbd3a06ca12cf5b9d10c3110c11c",
+      "figures": [
+        {
+          "file": "assets/code2pref-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.1,
+            0.06443298969072164,
+            0.8966666666666666,
+            0.3479381443298969
+          ],
+          "size": [
+            1097,
+            505
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.45136v1",
+          "png_sha256": "cd3b6a6b756fbf3f930240c821c03bc00490640f55a88003b71663832936f0e3"
+        },
+        {
+          "file": "assets/code2pref-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.06958762886597938,
+            0.9033333333333333,
+            0.41237113402061853
+          ],
+          "size": [
+            1125,
+            611
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.45136v1",
+          "png_sha256": "fd91562d63d1fecbe84cf12a5298592394eb8179b8e4068d54ddab92b3aff876"
+        },
+        {
+          "file": "assets/code2pref-ablation.png",
+          "paper_figure": "Table 3",
+          "page": 9,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.07216494845360824,
+            0.48333333333333334,
+            0.24484536082474226
+          ],
+          "size": [
+            547,
+            307
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.45136v1",
+          "png_sha256": "034c56e299e190ebeaccf2b2cd0ea0f2e71f213de04fdb7a3b50dc5201b06e66"
+        }
+      ],
+      "folder": "VLM/2026-12-30",
+      "aliases": [
+        "arxiv:2612.45136",
+        "doi:10.48550/arxiv.2612.45136",
+        "id:arxiv:2612.45136",
+        "title:code2prefvisualcodeasaninterfaceforconstructingmultimodalpreference",
+        "url:https://arxiv.org/abs/2612.45136",
+        "url:https://doi.org/10.48550/arxiv.2612.45136"
+      ]
+    },
+    {
+      "id": "arxiv:2612.44164",
+      "type": "paper",
+      "arxiv_id": "2612.44164",
+      "doi": "10.48550/arXiv.2612.44164",
+      "title": "STaR-VL: Capability-Aligned Reinforcement Learning for Visual-Temporal Memory",
+      "published": "2026-12-28",
+      "submitted_utc": "2026-12-28T03:09:23Z",
+      "url": "https://arxiv.org/abs/2612.44164",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.44164",
+        "https://doi.org/10.48550/arXiv.2612.44164"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.44164v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44164v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "No dedicated public author training repository verified. The appendices document training controls and splits.",
+      "pdf_sha256": "8b3d1a434c2cf06e8398e0ec17d39409b4233e505ca744cd8a7fafbee9639c66",
+      "figures": [
+        {
+          "file": "assets/star-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.15333333333333332,
+            0.09278350515463918,
+            0.83,
+            0.38917525773195877
+          ],
+          "size": [
+            932,
+            529
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.44164v1",
+          "png_sha256": "04ab380e005e762342f872e76062666c127179c1a38b1ddbb75a99862a7fa023"
+        },
+        {
+          "file": "assets/star-main.png",
+          "paper_figure": "Table 4",
+          "page": 6,
+          "crop_normalized": [
+            0.15,
+            0.09278350515463918,
+            0.8266666666666667,
+            0.770618556701031
+          ],
+          "size": [
+            931,
+            1208
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.44164v1",
+          "png_sha256": "3cd6e269b1127d24dcdc08761d9f85fa99344161c74c948463367744199fc40b"
+        },
+        {
+          "file": "assets/star-ablation.png",
+          "paper_figure": "Figure 4",
+          "page": 9,
+          "crop_normalized": [
+            0.14,
+            0.10051546391752578,
+            0.85,
+            0.22938144329896906
+          ],
+          "size": [
+            977,
+            230
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.44164v1",
+          "png_sha256": "914fb3d61dfa58bb1b270af4d4f37bf0427b90dd6342f72314902a0140151fdd"
+        }
+      ],
+      "folder": "VLM/2026-12-30",
+      "aliases": [
+        "arxiv:2612.44164",
+        "doi:10.48550/arxiv.2612.44164",
+        "id:arxiv:2612.44164",
+        "title:starvlcapabilityalignedreinforcementlearningforvisualtemporalmemory",
+        "url:https://arxiv.org/abs/2612.44164",
+        "url:https://doi.org/10.48550/arxiv.2612.44164"
+      ]
+    },
+    {
+      "id": "arxiv:2612.44342",
+      "type": "paper",
+      "arxiv_id": "2612.44342",
+      "doi": "10.48550/arXiv.2612.44342",
+      "title": "DualCon-VG: Test-Time Reinforcement Learning for Visual Grounding via Dual Consistency",
+      "published": "2026-12-28",
+      "submitted_utc": "2026-12-28T06:47:48Z",
+      "url": "https://arxiv.org/abs/2612.44342",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.44342",
+        "https://doi.org/10.48550/arXiv.2612.44342"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.44342v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44342v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/deng-ai-lab/DualCon-VG",
+      "code_verification": "Author-declared future release URL. GitHub repository API returned 404 on the report date.",
+      "pdf_sha256": "170fd9968bd5f618c7a14b89397a41f22ede806675e30895279f429fef01580b",
+      "figures": [
+        {
+          "file": "assets/dualcon-method.png",
+          "paper_figure": "Figure 2",
+          "page": 6,
+          "crop_normalized": [
+            0.11,
+            0.08018867924528301,
+            0.9,
+            0.36792452830188677
+          ],
+          "size": [
+            1059,
+            545
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.44342v1",
+          "png_sha256": "d1dd6692124f471778064a78e644b0ea02f949782e2a643ca2b8dbcebc735817"
+        },
+        {
+          "file": "assets/dualcon-main.png",
+          "paper_figure": "Table 4",
+          "page": 11,
+          "crop_normalized": [
+            0.08,
+            0.4056603773584906,
+            0.9233333333333333,
+            0.5825471698113207
+          ],
+          "size": [
+            1130,
+            335
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.44342v1",
+          "png_sha256": "8fd42cdac4956679ff4d912ed27adb3dafd539c534e65852b3cb0bbdc78dea9b"
+        },
+        {
+          "file": "assets/dualcon-ablation.png",
+          "paper_figure": "Table 12",
+          "page": 16,
+          "crop_normalized": [
+            0.10666666666666667,
+            0.07547169811320754,
+            0.8933333333333333,
+            0.18867924528301888
+          ],
+          "size": [
+            1054,
+            215
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.44342v1",
+          "png_sha256": "4bd09df5b2039bef57e8cae28f36ee0fd6b97af4b2f7ac8d8aa85586fe3ce579"
+        }
+      ],
+      "folder": "VLM/2026-12-30",
+      "aliases": [
+        "arxiv:2612.44342",
+        "doi:10.48550/arxiv.2612.44342",
+        "id:arxiv:2612.44342",
+        "title:dualconvgtesttimereinforcementlearningforvisualgroundingviadualconsistency",
+        "url:https://arxiv.org/abs/2612.44342",
+        "url:https://doi.org/10.48550/arxiv.2612.44342"
+      ]
+    },
+    {
       "id": "arxiv:2612.38367",
       "type": "paper",
       "arxiv_id": "2612.38367",
@@ -73378,6 +73793,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.42664": "VLM/2026-12-30",
+    "doi:10.48550/arxiv.2612.42664": "VLM/2026-12-30",
+    "id:arxiv:2612.42664": "VLM/2026-12-30",
+    "title:duetopdseeingwithvlmreasoningwithllm": "VLM/2026-12-30",
+    "url:https://arxiv.org/abs/2612.42664": "VLM/2026-12-30",
+    "url:https://doi.org/10.48550/arxiv.2612.42664": "VLM/2026-12-30",
+    "arxiv:2612.45386": "VLM/2026-12-30",
+    "doi:10.48550/arxiv.2612.45386": "VLM/2026-12-30",
+    "id:arxiv:2612.45386": "VLM/2026-12-30",
+    "title:codeplotcotr1reinforcedmathematicalvisualreasoningbythinkingwithcodedrivenimages": "VLM/2026-12-30",
+    "url:https://arxiv.org/abs/2612.45386": "VLM/2026-12-30",
+    "url:https://doi.org/10.48550/arxiv.2612.45386": "VLM/2026-12-30",
+    "arxiv:2612.45136": "VLM/2026-12-30",
+    "doi:10.48550/arxiv.2612.45136": "VLM/2026-12-30",
+    "id:arxiv:2612.45136": "VLM/2026-12-30",
+    "title:code2prefvisualcodeasaninterfaceforconstructingmultimodalpreference": "VLM/2026-12-30",
+    "url:https://arxiv.org/abs/2612.45136": "VLM/2026-12-30",
+    "url:https://doi.org/10.48550/arxiv.2612.45136": "VLM/2026-12-30",
+    "arxiv:2612.44164": "VLM/2026-12-30",
+    "doi:10.48550/arxiv.2612.44164": "VLM/2026-12-30",
+    "id:arxiv:2612.44164": "VLM/2026-12-30",
+    "title:starvlcapabilityalignedreinforcementlearningforvisualtemporalmemory": "VLM/2026-12-30",
+    "url:https://arxiv.org/abs/2612.44164": "VLM/2026-12-30",
+    "url:https://doi.org/10.48550/arxiv.2612.44164": "VLM/2026-12-30",
+    "arxiv:2612.44342": "VLM/2026-12-30",
+    "doi:10.48550/arxiv.2612.44342": "VLM/2026-12-30",
+    "id:arxiv:2612.44342": "VLM/2026-12-30",
+    "title:dualconvgtesttimereinforcementlearningforvisualgroundingviadualconsistency": "VLM/2026-12-30",
+    "url:https://arxiv.org/abs/2612.44342": "VLM/2026-12-30",
+    "url:https://doi.org/10.48550/arxiv.2612.44342": "VLM/2026-12-30",
     "arxiv:2612.38367": "VLM/2026-12-28",
     "doi:10.48550/arxiv.2612.38367": "VLM/2026-12-28",
     "id:arxiv:2612.38367": "VLM/2026-12-28",
