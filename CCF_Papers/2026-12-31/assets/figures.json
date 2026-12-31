@@ -1,0 +1,222 @@
+[
+  {
+    "file": "adam-fig1.png",
+    "paper": "adam",
+    "figure": "fig1",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      51,
+      61,
+      561,
+      199
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/mukherjee26c/mukherjee26c.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "ab40852e63d42bc716e13ca6334fe2712f988f0d7d28e705ac6ba014a53a2ed2",
+    "sha256": "52f1950ebd156365d3738dc899418a48006946e191a66fe67a70491162b2bfda",
+    "pixels": [
+      1530,
+      414
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 1 · 论文 Figure 1，PDF 物理第 3 页。左两格为数学、右两格为代码，每组分别显示训练与验证奖励。对比同一小图中的两种优化器；数学与代码的奖励口径不同。"
+  },
+  {
+    "file": "adam-table2.png",
+    "paper": "adam",
+    "figure": "table2",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      51,
+      64,
+      562,
+      382
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/mukherjee26c/mukherjee26c.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "ab40852e63d42bc716e13ca6334fe2712f988f0d7d28e705ac6ba014a53a2ed2",
+    "sha256": "5b17a88a5747f6fd2fe9033d6cc9aecf7dedcbd2c49c40efcf9a361f56b88311",
+    "pixels": [
+      1533,
+      954
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 2 · 论文 Table 2，PDF 物理第 5 页。按模型和响应长度读相同条件下的 GRPO 行。Qwen3-8B、3K 时六测平均 SGD 55.8、AdamW 55.6，8K 时 70.0 对 69.5；Qwen3-1.7B、8K 时 SGD 56.8 低于 AdamW 的 58.2。动量和 RMSProp 的收益也会随模型和长度变化。"
+  },
+  {
+    "file": "bll-fig2.png",
+    "paper": "bll",
+    "figure": "fig2",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      51,
+      63,
+      300,
+      271
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bz/zhao26bz.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "fa0538b4106a4e4662d05a0838c139dcb20d46574532f83c23ac25f144db6394",
+    "sha256": "40de61a87d4a14adf69860ac6fed285234c0811f7ca8fbd4d0f17fd8cff5b16f",
+    "pixels": [
+      747,
+      624
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 3 · 论文 Figure 2，PDF 物理第 4 页。Qwen2.5-Math-1.5B 与原 SFT 比，折线表示屏蔽 5%、10%、15% 低概率词元。分左右比较困难任务和一般任务，左右刻度范围不同。这个图检验硬筛选作为动机；正式 BLL 用连续权重。"
+  },
+  {
+    "file": "bll-table1.png",
+    "paper": "bll",
+    "figure": "table1",
+    "physical_pdf_page": 7,
+    "crop_points_from_top_left": [
+      51,
+      62,
+      561,
+      378
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bz/zhao26bz.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "fa0538b4106a4e4662d05a0838c139dcb20d46574532f83c23ac25f144db6394",
+    "sha256": "88b59a0146927d1f1a277163d81680d8f43ca716f1c21a61df5ead94d49fb948",
+    "pixels": [
+      1530,
+      948
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 4 · 论文 Table 1，PDF 物理第 7 页。每个模型内部比较 Base、GEM、NEFT、SFT 和 BLL。最右总体平均中，Qwen2.5-Math-1.5B 的 SFT 28.36、BLL 41.56；不要与表 2 的五项平均 31.72 和 46.41 直接相减。表 2 在自身口径下还显示降低学习率得到 23.43，训练两轮为 33.93，普通的全局梯度缩放解释不了该对照中的差距。"
+  },
+  {
+    "file": "local-fig3.png",
+    "paper": "local",
+    "figure": "fig3",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      51,
+      347,
+      561,
+      603
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/just26a/just26a.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "7252b38bb24742994e039bc3fbf80b0a891613efbdbac93fb5c44bcfabe6dde0",
+    "sha256": "5fe75fdc2d3659941329cfb3da74c9461d6d2cebcdbe757d5952e84f4887e40b",
+    "pixels": [
+      1530,
+      768
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 5 · 论文 Figure 3，PDF 物理第 5 页。横轴是局部上下文窗口比例，纵轴是平均对数概率。追踪三条教师曲线的相对位置，短窗与下游最好教师的排序更一致；纵轴数值本身不是准确率。"
+  },
+  {
+    "file": "local-table3.png",
+    "paper": "local",
+    "figure": "table3",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      304,
+      267,
+      562,
+      474
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/just26a/just26a.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "7252b38bb24742994e039bc3fbf80b0a891613efbdbac93fb5c44bcfabe6dde0",
+    "sha256": "660a7e14859fd4bd0e6838e5537e07795f3f72f64ade3fd7a8c8f46137f35f41",
+    "pixels": [
+      774,
+      621
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 6 · 论文 Table 3，PDF 物理第 6 页。固定学生及 817 道题，比较随机选、GALP 最高、LALP 最低和 LALP 最高。32B 下 LALP 0.726 对 GALP 0.632，提升 9.4 个百分点，单一最佳教师是同文表 2 的 0.719。关键对照是同题候选池和同学生下的结果。"
+  },
+  {
+    "file": "early-fig1.png",
+    "paper": "early",
+    "figure": "fig1",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      51,
+      62,
+      561,
+      296
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jin26o/jin26o.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "fc97fe4e3a3de6801fd126b16f7473a68d46adc3734ddc0275363114a998f3eb",
+    "sha256": "4a14e73cc0193f001fa9327744ee26584c8ad3c07416a80f30b059d9476304f5",
+    "pixels": [
+      1530,
+      702
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 7 · 论文 Figure 1，PDF 物理第 2 页。从左往右区分多数据源、开头 100 词元过滤和推理段聚类。灰流是筛选时停止继续处理的样本。"
+  },
+  {
+    "file": "early-fig10.png",
+    "paper": "early",
+    "figure": "fig10",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      51,
+      252,
+      299,
+      468
+    ],
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jin26o/jin26o.pdf",
+    "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+    "pdf_sha256": "fc97fe4e3a3de6801fd126b16f7473a68d46adc3734ddc0275363114a998f3eb",
+    "sha256": "62e2af534821a705ec02bb9e30a05a476cf038c26179e774c50c5141b5f43aa3",
+    "pixels": [
+      744,
+      648
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 8 · 论文 Figure 10，PDF 物理第 8 页。固定选 1,000 条，M23k 需要处理 12.1M 对 37.3M 词元，OpenThoughts-Math 是 30.3M 对 352.9M。柱高按数据集内部比较；单位是筛选需处理的词元，生成候选轨迹、准备检查点和训练各自还有开销。"
+  },
+  {
+    "file": "syrup-fig2.png",
+    "paper": "syrup",
+    "figure": "fig2",
+    "physical_pdf_page": 2,
+    "crop_points_from_top_left": [
+      65,
+      64,
+      550,
+      348
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1537.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "27eb2e9afbdcbb44c47083b2164b3ef8f97f489a3907690704d10e7b930e5f8c",
+    "sha256": "8e6056b0f44f36220aecc53614e9f8b357b7d89531059d1e7d498020e0fafc69",
+    "pixels": [
+      1455,
+      852
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 9 · 论文 Figure 2，PDF 物理第 2 页。上排读训练配对及注意力数据流；下排从冻结模型的候选到附加奖励、对照差分、重排序，区分绿色和橙色信号。"
+  },
+  {
+    "file": "syrup-table1.png",
+    "paper": "syrup",
+    "figure": "table1",
+    "physical_pdf_page": 6,
+    "crop_points_from_top_left": [
+      66,
+      63,
+      552,
+      331
+    ],
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.1537.pdf",
+    "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+    "pdf_sha256": "27eb2e9afbdcbb44c47083b2164b3ef8f97f489a3907690704d10e7b930e5f8c",
+    "sha256": "5a38b9cf6b0d8cc65701a59589e09d3817df3fd7cefa9c5ece05578f8e638d55",
+    "pixels": [
+      1458,
+      804
+    ],
+    "modification": "216 dpi raster crop from the official proceedings PDF.",
+    "caption_conditions_and_reading_guide": "图 10 · 论文 Table 1，PDF 物理第 6 页。Multifaceted-Bench 五子集，按同一底座的 1–5 分评审得分比较，Qwen2.5-1.5B 从 Base 3.25、GenARM 3.74 到 SyRuP 3.95。其余两底座同样列出对照；这张表的评分口径和 IFEval 的严格通过率不同。"
+  }
+]

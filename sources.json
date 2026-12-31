@@ -39082,6 +39082,845 @@
       ]
     },
     {
+      "id": "arxiv:2602.07729",
+      "key": "adam",
+      "type": "paper",
+      "title": "Do We Need Adam? Surprisingly Strong and Sparse Reinforcement Learning with SGD in LLMs",
+      "authors": [
+        "Sagnik Mukherjee",
+        "Lifan Yuan",
+        "Pavan Jayasinha",
+        "Dilek Hakkani-Tür",
+        "Hao Peng"
+      ],
+      "title_aliases": [],
+      "published": "2026-02-07",
+      "original_date": "2026-02-07",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.mlr.press/v306/mukherjee26c.html",
+      "arxiv_id": "2602.07729",
+      "doi": "10.48550/arXiv.2602.07729",
+      "canonical_urls": [
+        "https://proceedings.mlr.press/v306/mukherjee26c.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/mukherjee26c/mukherjee26c.pdf",
+        "https://icml.cc/virtual/2026/oral/71027",
+        "https://openreview.net/forum?id=z31fdV4WRu",
+        "https://arxiv.org/abs/2602.07729",
+        "https://arxiv.org/abs/2602.07729v1",
+        "https://doi.org/10.48550/arXiv.2602.07729",
+        "https://icml.cc/virtual/2026/poster/60553"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2602.07729v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2026-02-07",
+        "arxiv_v1_url": "https://arxiv.org/abs/2602.07729v1",
+        "snapshot": "assets/official-records/adam-first.html",
+        "snapshot_sha256": "f94954b8f6861c3dc0a328c700cafc232c53d6e917b33dfbbeed765f8a0f322c"
+      },
+      "venue": "ICML",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-31",
+          "refresh_note": "Retrieved the official catalogue on 2026-12-31 and matched the official snapshot by SHA-256.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-31",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.mlr.press/v306/mukherjee26c.html",
+          "venue": "ICML",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/adam-proceedings.html",
+          "snapshot_sha256": "9cba05ff977389b5812b70f7e25dafc3f72d5ea9d2e9efa5a78d1084101bd8de"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-31",
+          "label": "oral",
+          "url": "https://icml.cc/virtual/2026/oral/71027",
+          "event_id": "71027",
+          "program_list": "https://icml.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/icml-oral-program.html",
+            "snapshot_sha256": "8aa31a2bad09992387c9d5751e0c19919ffd39e27e086b3a9c645569dc0455de"
+          },
+          "snapshot": "assets/official-records/adam-event.html",
+          "snapshot_sha256": "633fc5e80b4768410aeabed43aa88e41fc988c7d924cb82006c093aa056e085f",
+          "companion_poster": "https://icml.cc/virtual/2026/poster/60553"
+        }
+      },
+      "citation_count": {
+        "value": 11,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7128547559",
+        "queried_at": "2026-12-31",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-30T07:25:40.243907",
+        "snapshot": "assets/citation-records/adam-citation.json",
+        "snapshot_sha256": "9b9e7c7211d58012cac66ae5b62fef1bc65fb182de43df755efa51f0a9a2b1fe"
+      },
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/mukherjee26c/mukherjee26c.pdf",
+      "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+      "source_pdf_sha256": "ab40852e63d42bc716e13ca6334fe2712f988f0d7d28e705ac6ba014a53a2ed2",
+      "source_pdf_pages": 18,
+      "code_url": "https://github.com/SagnikMukherjee/sgd_adam_rlvr",
+      "code_availability": {
+        "status": "placeholder_only",
+        "notes": "The repository linked in the official PDF contains one blank README at the retrieved commit. No experiment source was available.",
+        "checked_on": "2026-12-31",
+        "record": "assets/code-reading.json",
+        "commit": null
+      },
+      "project_or_author_blog_url": null,
+      "author_blog_url": null,
+      "other_doi": null,
+      "figures": [
+        {
+          "file": "adam-fig1.png",
+          "paper": "adam",
+          "figure": "fig1",
+          "physical_pdf_page": 3,
+          "crop_points_from_top_left": [
+            51,
+            61,
+            561,
+            199
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/mukherjee26c/mukherjee26c.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "ab40852e63d42bc716e13ca6334fe2712f988f0d7d28e705ac6ba014a53a2ed2",
+          "sha256": "52f1950ebd156365d3738dc899418a48006946e191a66fe67a70491162b2bfda",
+          "pixels": [
+            1530,
+            414
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 1 · 论文 Figure 1，PDF 物理第 3 页。左两格为数学、右两格为代码，每组分别显示训练与验证奖励。对比同一小图中的两种优化器；数学与代码的奖励口径不同。"
+        },
+        {
+          "file": "adam-table2.png",
+          "paper": "adam",
+          "figure": "table2",
+          "physical_pdf_page": 5,
+          "crop_points_from_top_left": [
+            51,
+            64,
+            562,
+            382
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/mukherjee26c/mukherjee26c.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "ab40852e63d42bc716e13ca6334fe2712f988f0d7d28e705ac6ba014a53a2ed2",
+          "sha256": "5b17a88a5747f6fd2fe9033d6cc9aecf7dedcbd2c49c40efcf9a361f56b88311",
+          "pixels": [
+            1533,
+            954
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 2 · 论文 Table 2，PDF 物理第 5 页。按模型和响应长度读相同条件下的 GRPO 行。Qwen3-8B、3K 时六测平均 SGD 55.8、AdamW 55.6，8K 时 70.0 对 69.5；Qwen3-1.7B、8K 时 SGD 56.8 低于 AdamW 的 58.2。动量和 RMSProp 的收益也会随模型和长度变化。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-31",
+      "aliases": [
+        "arxiv:2602.07729",
+        "doi:10.48550/arxiv.2602.07729",
+        "id:arxiv:2602.07729",
+        "title:doweneedadamsurprisinglystrongandsparsereinforcementlearningwithsgdinllms",
+        "url:https://arxiv.org/abs/2602.07729",
+        "url:https://doi.org/10.48550/arxiv.2602.07729",
+        "url:https://icml.cc/virtual/2026/oral/71027",
+        "url:https://icml.cc/virtual/2026/poster/60553",
+        "url:https://openreview.net/forum?id=z31fdV4WRu",
+        "url:https://proceedings.mlr.press/v306/mukherjee26c.html",
+        "url:https://raw.githubusercontent.com/mlresearch/v306/main/assets/mukherjee26c/mukherjee26c.pdf"
+      ]
+    },
+    {
+      "id": "openreview:mTMA9yvsnx",
+      "key": "bll",
+      "type": "paper",
+      "title": "Don’t Force the Fit: Bounded Log-Likelihood Loss for Enhanced Reasoning in Large Language Models",
+      "authors": [
+        "Feng Zhao",
+        "Hong Zhang",
+        "Yu Yang",
+        "Ruilin Zhao",
+        "Guandong Xu"
+      ],
+      "title_aliases": [
+        "Don't Force the Fit: Bounded Log-Likelihood Loss for Enhanced Reasoning in Large Language Models"
+      ],
+      "published": "2026-05-05",
+      "original_date": "2026-05-05",
+      "original_date_note": "Date from the ICML companion poster page metadata. No earlier public manuscript was located; the page date does not establish when the full paper was public.",
+      "url": "https://proceedings.mlr.press/v306/zhao26bz.html",
+      "arxiv_id": null,
+      "doi": null,
+      "canonical_urls": [
+        "https://proceedings.mlr.press/v306/zhao26bz.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bz/zhao26bz.pdf",
+        "https://icml.cc/virtual/2026/oral/71059",
+        "https://openreview.net/forum?id=mTMA9yvsnx",
+        "https://icml.cc/virtual/2026/poster/61840"
+      ],
+      "publication_evidence_url": "https://icml.cc/virtual/2026/poster/61840",
+      "first_release_evidence": {
+        "program_page_published": "2026-05-05",
+        "source_url": "https://icml.cc/virtual/2026/poster/61840",
+        "basis": "Date from the ICML companion poster page metadata. No earlier public manuscript was located; the page date does not establish when the full paper was public.",
+        "snapshot": "assets/official-records/bll-poster.html",
+        "snapshot_sha256": "456e83405a5f89cb3d246bde08c42684157b5790c9ae1e5df8269d21a7822501"
+      },
+      "venue": "ICML",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-31",
+          "refresh_note": "Retrieved the official catalogue on 2026-12-31 and matched the official snapshot by SHA-256.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-31",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.mlr.press/v306/zhao26bz.html",
+          "venue": "ICML",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/bll-proceedings.html",
+          "snapshot_sha256": "8cbc08ad5a73560cce4d701305a1486d59d0d6f31c4ea1ea6bda1011772a0b49"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-31",
+          "label": "oral",
+          "url": "https://icml.cc/virtual/2026/oral/71059",
+          "event_id": "71059",
+          "program_list": "https://icml.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/icml-oral-program.html",
+            "snapshot_sha256": "8aa31a2bad09992387c9d5751e0c19919ffd39e27e086b3a9c645569dc0455de"
+          },
+          "snapshot": "assets/official-records/bll-event.html",
+          "snapshot_sha256": "8b53b857aa203e21375cb082a0df747f3bb5a106ed5db541bcd97ca19242c700",
+          "companion_poster": "https://icml.cc/virtual/2026/poster/61840"
+        }
+      },
+      "citation_count": {
+        "value": 1,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7238554520",
+        "queried_at": "2026-12-31",
+        "timezone": "Asia/Shanghai",
+        "match": "Official proceedings URL, normalized title and corresponding author-name variants",
+        "record_updated_at": "2026-12-15T07:48:57.085620",
+        "snapshot": "assets/citation-records/bll-citation.json",
+        "snapshot_sha256": "84d1f6b5ddf4c67f7bc60e216162e8e5694abae280e9f1ba9da422ed1fd08395"
+      },
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bz/zhao26bz.pdf",
+      "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+      "source_pdf_sha256": "fa0538b4106a4e4662d05a0838c139dcb20d46574532f83c23ac25f144db6394",
+      "source_pdf_pages": 23,
+      "code_url": null,
+      "code_availability": {
+        "status": "not_located",
+        "notes": "No paper-specific code link was identified in the final PDF, the ICML page or an exact-title search. The authors report LLaMA-Factory for SFT.",
+        "checked_on": "2026-12-31",
+        "record": "assets/code-reading.json",
+        "commit": null
+      },
+      "project_or_author_blog_url": null,
+      "author_blog_url": null,
+      "other_doi": null,
+      "figures": [
+        {
+          "file": "bll-fig2.png",
+          "paper": "bll",
+          "figure": "fig2",
+          "physical_pdf_page": 4,
+          "crop_points_from_top_left": [
+            51,
+            63,
+            300,
+            271
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bz/zhao26bz.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "fa0538b4106a4e4662d05a0838c139dcb20d46574532f83c23ac25f144db6394",
+          "sha256": "40de61a87d4a14adf69860ac6fed285234c0811f7ca8fbd4d0f17fd8cff5b16f",
+          "pixels": [
+            747,
+            624
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 3 · 论文 Figure 2，PDF 物理第 4 页。Qwen2.5-Math-1.5B 与原 SFT 比，折线表示屏蔽 5%、10%、15% 低概率词元。分左右比较困难任务和一般任务，左右刻度范围不同。这个图检验硬筛选作为动机；正式 BLL 用连续权重。"
+        },
+        {
+          "file": "bll-table1.png",
+          "paper": "bll",
+          "figure": "table1",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            51,
+            62,
+            561,
+            378
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bz/zhao26bz.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "fa0538b4106a4e4662d05a0838c139dcb20d46574532f83c23ac25f144db6394",
+          "sha256": "88b59a0146927d1f1a277163d81680d8f43ca716f1c21a61df5ead94d49fb948",
+          "pixels": [
+            1530,
+            948
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 4 · 论文 Table 1，PDF 物理第 7 页。每个模型内部比较 Base、GEM、NEFT、SFT 和 BLL。最右总体平均中，Qwen2.5-Math-1.5B 的 SFT 28.36、BLL 41.56；不要与表 2 的五项平均 31.72 和 46.41 直接相减。表 2 在自身口径下还显示降低学习率得到 23.43，训练两轮为 33.93，普通的全局梯度缩放解释不了该对照中的差距。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-31",
+      "aliases": [
+        "id:openreview:mtma9yvsnx",
+        "title:dontforcethefitboundedloglikelihoodlossforenhancedreasoninginlargelanguagemodels",
+        "url:https://icml.cc/virtual/2026/oral/71059",
+        "url:https://icml.cc/virtual/2026/poster/61840",
+        "url:https://openreview.net/forum?id=mTMA9yvsnx",
+        "url:https://proceedings.mlr.press/v306/zhao26bz.html",
+        "url:https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bz/zhao26bz.pdf"
+      ]
+    },
+    {
+      "id": "arxiv:2510.03988",
+      "key": "local",
+      "type": "paper",
+      "title": "The Signal is in the Steps: Local Scoring for Reasoning Data Selection",
+      "authors": [
+        "Hoang Anh Just",
+        "Myeongseob Ko",
+        "Ruoxi Jia"
+      ],
+      "title_aliases": [
+        "Distilling Reasoning into Student LLMs: Local Naturalness for Selecting Teacher Data"
+      ],
+      "published": "2025-10-05",
+      "original_date": "2025-10-05",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.mlr.press/v306/just26a.html",
+      "arxiv_id": "2510.03988",
+      "doi": "10.48550/arXiv.2510.03988",
+      "canonical_urls": [
+        "https://proceedings.mlr.press/v306/just26a.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/just26a/just26a.pdf",
+        "https://icml.cc/virtual/2026/oral/71145",
+        "https://openreview.net/forum?id=GcB3a6IonG",
+        "https://arxiv.org/abs/2510.03988",
+        "https://arxiv.org/abs/2510.03988v1",
+        "https://doi.org/10.48550/arXiv.2510.03988",
+        "https://icml.cc/virtual/2026/poster/65123",
+        "https://openreview.net/forum?id=XDvWbLD5vB"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2510.03988v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2025-10-05",
+        "arxiv_v1_url": "https://arxiv.org/abs/2510.03988v1",
+        "snapshot": "assets/official-records/local-first.html",
+        "snapshot_sha256": "7c5ba6f698386ed7d99109aa4961d94500b71eedb1052380f86aa244cd60f779"
+      },
+      "venue": "ICML",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "oral",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-31",
+          "refresh_note": "Retrieved the official catalogue on 2026-12-31 and matched the official snapshot by SHA-256.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-31",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.mlr.press/v306/just26a.html",
+          "venue": "ICML",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/local-proceedings.html",
+          "snapshot_sha256": "03ba1a7936c08b9a76699a3e774f748a77536151807e017ba9188fb6e7ec43ef"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-31",
+          "label": "oral",
+          "url": "https://icml.cc/virtual/2026/oral/71145",
+          "event_id": "71145",
+          "program_list": "https://icml.cc/virtual/2026/events/oral",
+          "program_record": {
+            "snapshot": "assets/official-records/icml-oral-program.html",
+            "snapshot_sha256": "8aa31a2bad09992387c9d5751e0c19919ffd39e27e086b3a9c645569dc0455de"
+          },
+          "snapshot": "assets/official-records/local-event.html",
+          "snapshot_sha256": "9953ec721d96269428928f092a685598123c20a387abceba6a8ca33418b7dd0a",
+          "companion_poster": "https://icml.cc/virtual/2026/poster/65123"
+        }
+      },
+      "citation_count": {
+        "value": 17,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4416373197",
+        "queried_at": "2026-12-31",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-23T07:11:59.697180",
+        "snapshot": "assets/citation-records/local-citation.json",
+        "snapshot_sha256": "cfa9d4cfc6985b5ce5bc2347c875135b1377f8eb299d8601cb0adc8d11f02aed"
+      },
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/just26a/just26a.pdf",
+      "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+      "source_pdf_sha256": "7252b38bb24742994e039bc3fbf80b0a891613efbdbac93fb5c44bcfabe6dde0",
+      "source_pdf_pages": 31,
+      "code_url": "https://anonymous.4open.science/r/lalp-5272/",
+      "code_availability": {
+        "status": "submission_link_unavailable",
+        "notes": "The official PDF links an anonymous submission repository. The listed anonymous submission link returned HTTP 401 on 2026-12-31. Appendix B names LLaMA-Factory and LIMO evaluation code.",
+        "checked_on": "2026-12-31",
+        "record": "assets/code-reading.json",
+        "commit": null
+      },
+      "project_or_author_blog_url": null,
+      "author_blog_url": null,
+      "other_doi": null,
+      "figures": [
+        {
+          "file": "local-fig3.png",
+          "paper": "local",
+          "figure": "fig3",
+          "physical_pdf_page": 5,
+          "crop_points_from_top_left": [
+            51,
+            347,
+            561,
+            603
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/just26a/just26a.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "7252b38bb24742994e039bc3fbf80b0a891613efbdbac93fb5c44bcfabe6dde0",
+          "sha256": "5fe75fdc2d3659941329cfb3da74c9461d6d2cebcdbe757d5952e84f4887e40b",
+          "pixels": [
+            1530,
+            768
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 5 · 论文 Figure 3，PDF 物理第 5 页。横轴是局部上下文窗口比例，纵轴是平均对数概率。追踪三条教师曲线的相对位置，短窗与下游最好教师的排序更一致；纵轴数值本身不是准确率。"
+        },
+        {
+          "file": "local-table3.png",
+          "paper": "local",
+          "figure": "table3",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            304,
+            267,
+            562,
+            474
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/just26a/just26a.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "7252b38bb24742994e039bc3fbf80b0a891613efbdbac93fb5c44bcfabe6dde0",
+          "sha256": "660a7e14859fd4bd0e6838e5537e07795f3f72f64ade3fd7a8c8f46137f35f41",
+          "pixels": [
+            774,
+            621
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 6 · 论文 Table 3，PDF 物理第 6 页。固定学生及 817 道题，比较随机选、GALP 最高、LALP 最低和 LALP 最高。32B 下 LALP 0.726 对 GALP 0.632，提升 9.4 个百分点，单一最佳教师是同文表 2 的 0.719。关键对照是同题候选池和同学生下的结果。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-31",
+      "aliases": [
+        "arxiv:2510.03988",
+        "doi:10.48550/arxiv.2510.03988",
+        "id:arxiv:2510.03988",
+        "title:distillingreasoningintostudentllmslocalnaturalnessforselectingteacherdata",
+        "title:thesignalisinthestepslocalscoringforreasoningdataselection",
+        "url:https://arxiv.org/abs/2510.03988",
+        "url:https://doi.org/10.48550/arxiv.2510.03988",
+        "url:https://icml.cc/virtual/2026/oral/71145",
+        "url:https://icml.cc/virtual/2026/poster/65123",
+        "url:https://openreview.net/forum?id=GcB3a6IonG",
+        "url:https://openreview.net/forum?id=XDvWbLD5vB",
+        "url:https://proceedings.mlr.press/v306/just26a.html",
+        "url:https://raw.githubusercontent.com/mlresearch/v306/main/assets/just26a/just26a.pdf"
+      ]
+    },
+    {
+      "id": "arxiv:2606.26797",
+      "key": "early",
+      "type": "paper",
+      "title": "Reasoning Quality Emerges Early: Data Curation for Reasoning Models",
+      "authors": [
+        "Hongyi Henry Jin",
+        "Wenhan Yang",
+        "Meysam Ghaffari",
+        "Carlos Morato",
+        "Baharan Mirzasoleiman"
+      ],
+      "title_aliases": [],
+      "published": "2026-06-25",
+      "original_date": "2026-06-25",
+      "original_date_note": "Verified arXiv v1 date (UTC).",
+      "url": "https://proceedings.mlr.press/v306/jin26o.html",
+      "arxiv_id": "2606.26797",
+      "doi": "10.48550/arXiv.2606.26797",
+      "canonical_urls": [
+        "https://proceedings.mlr.press/v306/jin26o.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jin26o/jin26o.pdf",
+        "https://icml.cc/virtual/2026/poster/66359",
+        "https://openreview.net/forum?id=4Mu4AA14jr",
+        "https://arxiv.org/abs/2606.26797",
+        "https://arxiv.org/abs/2606.26797v1",
+        "https://doi.org/10.48550/arXiv.2606.26797"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2606.26797v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2026-06-25",
+        "arxiv_v1_url": "https://arxiv.org/abs/2606.26797v1",
+        "snapshot": "assets/official-records/early-first.html",
+        "snapshot_sha256": "394f2abcd8ea246bc587e7feb18ebac170202c58ec52e486826543e6abc5e244",
+        "earlier_event_page_metadata": "2026-05-05",
+        "event_metadata_note": "The ICML poster page has an earlier page date; the public full-text date is the arXiv v1 date."
+      },
+      "venue": "ICML",
+      "acceptance_year": 2026,
+      "ccf_rank": "A",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-31",
+          "refresh_note": "Retrieved the official catalogue on 2026-12-31 and matched the official snapshot by SHA-256.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-31",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 57
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://proceedings.mlr.press/v306/jin26o.html",
+          "venue": "ICML",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/early-proceedings.html",
+          "snapshot_sha256": "852c7a0fd1c29bd43b85355c213872c2d4ec70e27d7c37f8e1d20eff5fd2a222"
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-31",
+          "label": "poster",
+          "url": "https://icml.cc/virtual/2026/poster/66359",
+          "event_id": "66359",
+          "program_list": "https://icml.cc/virtual/2026/events/poster",
+          "program_record": {
+            "snapshot": "assets/official-records/icml-poster-program.html",
+            "snapshot_sha256": "ccc188c3e2dd8c65df552994e1116d1177c1db10cf71bb7968cef8d299b54f11"
+          },
+          "snapshot": "assets/official-records/early-event.html",
+          "snapshot_sha256": "1c548b7867e28daabff01e4252b860a94b5fd8472ec3c0f78213b9b73f0d2726"
+        }
+      },
+      "citation_count": {
+        "value": 3,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7166029884",
+        "queried_at": "2026-12-31",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-18T07:30:05.520858",
+        "snapshot": "assets/citation-records/early-citation.json",
+        "snapshot_sha256": "63fd68d43e6c5c9b1c427ffec61d07b1dfc6409dc17e2ec78b3fe5bba7b4b54c"
+      },
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jin26o/jin26o.pdf",
+      "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+      "source_pdf_sha256": "fc97fe4e3a3de6801fd126b16f7473a68d46adc3734ddc0275363114a998f3eb",
+      "source_pdf_pages": 21,
+      "code_url": "https://github.com/BigML-CS-UCLA/TEMP-ICML",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read the published selection CLI, selector, evaluation code, default arguments and reproduction instructions. No training run.",
+        "checked_on": "2026-12-31",
+        "record": "assets/code-reading.json",
+        "commit": "b2a08eccbf45379bbf1ff06c97cedc4caaabb430"
+      },
+      "project_or_author_blog_url": "https://bigml-cs-ucla.github.io/TEMP-project-page/",
+      "author_blog_url": null,
+      "other_doi": null,
+      "figures": [
+        {
+          "file": "early-fig1.png",
+          "paper": "early",
+          "figure": "fig1",
+          "physical_pdf_page": 2,
+          "crop_points_from_top_left": [
+            51,
+            62,
+            561,
+            296
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jin26o/jin26o.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "fc97fe4e3a3de6801fd126b16f7473a68d46adc3734ddc0275363114a998f3eb",
+          "sha256": "4a14e73cc0193f001fa9327744ee26584c8ad3c07416a80f30b059d9476304f5",
+          "pixels": [
+            1530,
+            702
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 7 · 论文 Figure 1，PDF 物理第 2 页。从左往右区分多数据源、开头 100 词元过滤和推理段聚类。灰流是筛选时停止继续处理的样本。"
+        },
+        {
+          "file": "early-fig10.png",
+          "paper": "early",
+          "figure": "fig10",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            51,
+            252,
+            299,
+            468
+          ],
+          "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jin26o/jin26o.pdf",
+          "pdf_version": "ICML 2026 PMLR volume 306 proceedings PDF",
+          "pdf_sha256": "fc97fe4e3a3de6801fd126b16f7473a68d46adc3734ddc0275363114a998f3eb",
+          "sha256": "62e2af534821a705ec02bb9e30a05a476cf038c26179e774c50c5141b5f43aa3",
+          "pixels": [
+            744,
+            648
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 8 · 论文 Figure 10，PDF 物理第 8 页。固定选 1,000 条，M23k 需要处理 12.1M 对 37.3M 词元，OpenThoughts-Math 是 30.3M 对 352.9M。柱高按数据集内部比较；单位是筛选需处理的词元，生成候选轨迹、准备检查点和训练各自还有开销。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-31",
+      "aliases": [
+        "arxiv:2606.26797",
+        "doi:10.48550/arxiv.2606.26797",
+        "id:arxiv:2606.26797",
+        "title:reasoningqualityemergesearlydatacurationforreasoningmodels",
+        "url:https://arxiv.org/abs/2606.26797",
+        "url:https://doi.org/10.48550/arxiv.2606.26797",
+        "url:https://icml.cc/virtual/2026/poster/66359",
+        "url:https://openreview.net/forum?id=4Mu4AA14jr",
+        "url:https://proceedings.mlr.press/v306/jin26o.html",
+        "url:https://raw.githubusercontent.com/mlresearch/v306/main/assets/jin26o/jin26o.pdf"
+      ]
+    },
+    {
+      "id": "arxiv:2607.23991",
+      "key": "syrup",
+      "type": "paper",
+      "title": "SyRuP: Enhancing System-Prompt Following via Reward-Guided Prediction in LLM Decoding",
+      "authors": [
+        "Seoyeon Kim",
+        "Minjae Kang",
+        "Jaehyung Kim"
+      ],
+      "title_aliases": [],
+      "published": "2026-07-27",
+      "original_date": "2026-07-27",
+      "original_date_note": "Verified arXiv v1 date (UTC) and separate ACL Anthology main proceedings entry.",
+      "url": "https://aclanthology.org/2026.emnlp-main.1537/",
+      "arxiv_id": "2607.23991",
+      "doi": "10.18653/2026.emnlp-main.1537",
+      "canonical_urls": [
+        "https://aclanthology.org/2026.emnlp-main.1537/",
+        "https://aclanthology.org/2026.emnlp-main.1537.pdf",
+        "https://doi.org/10.18653/2026.emnlp-main.1537",
+        "https://arxiv.org/abs/2607.23991",
+        "https://arxiv.org/abs/2607.23991v1",
+        "https://doi.org/10.48550/arXiv.2607.23991"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2607.23991v1",
+      "first_release_evidence": {
+        "arxiv_v1_date": "2026-07-27",
+        "arxiv_v1_url": "https://arxiv.org/abs/2607.23991v1",
+        "snapshot": "assets/official-records/syrup-first.html",
+        "snapshot_sha256": "96a4d332869ce9d5f19d7e7f460e33bb355fb0d043108a707ac38b982b61b5ab"
+      },
+      "venue": "EMNLP",
+      "acceptance_year": 2026,
+      "ccf_rank": "B",
+      "paper_type": "main_conference_full_regular",
+      "presentation_type": "poster",
+      "official_evidence": {
+        "ccf_classification": {
+          "snapshot_retrieved_on": "2026-12-31",
+          "refresh_note": "Retrieved the official catalogue on 2026-12-31 and matched the official snapshot by SHA-256.",
+          "edition": "2026 seventh edition, official",
+          "announcement": "2026-03-31",
+          "erratum": "2026-04-09",
+          "checked_on": "2026-12-31",
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "verified": true,
+          "physical_pdf_page": 58
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://aclanthology.org/2026.emnlp-main.1537/",
+          "venue": "EMNLP",
+          "year": 2026,
+          "basis": "Official main proceedings",
+          "snapshot": "assets/official-records/syrup-event.html",
+          "snapshot_sha256": "55281361a551f34fa8bae99feb92a5dd3b24aca04ed8826810d714c0b1eb6743",
+          "bibtex": {
+            "snapshot": "assets/official-records/syrup-official.bib",
+            "snapshot_sha256": "464e0c48a1f19a40041885239c546a3ebb0ba794021b6d8617c7bc900b2c2b19"
+          }
+        },
+        "presentation": {
+          "verified": true,
+          "checked_on": "2026-12-31",
+          "label": "poster",
+          "url": "https://docs.google.com/spreadsheets/d/1aXGTy_7Xeh-OXIs3iJSbDpUsZ6YhbfA76b17kBZH0Yk/edit?gid=943432490#gid=943432490",
+          "row_id": "4567-MAIN",
+          "session": "Session 2: Poster Session A",
+          "board": "67",
+          "room": "Hall H",
+          "snapshot": "assets/official-records/emnlp-schedule.csv",
+          "snapshot_sha256": "968a4c637f2499ecaaff75f1cd2cab2911750bdd02aacf2eb3fc61cdc612f350"
+        }
+      },
+      "citation_count": {
+        "value": 0,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7171564427",
+        "queried_at": "2026-12-31",
+        "timezone": "Asia/Shanghai",
+        "match": "DOI and normalized paper title",
+        "record_updated_at": "2026-12-07T08:38:52.554165",
+        "snapshot": "assets/citation-records/syrup-citation.json",
+        "snapshot_sha256": "e7f1eeb2bdd01e51c27ce32d3695aa7347211ff5b0f2a7de3995942d27238206"
+      },
+      "pdf_url": "https://aclanthology.org/2026.emnlp-main.1537.pdf",
+      "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+      "source_pdf_sha256": "27eb2e9afbdcbb44c47083b2164b3ef8f97f489a3907690704d10e7b930e5f8c",
+      "source_pdf_pages": 28,
+      "code_url": "https://github.com/ssseoyneee/EMNLP26_SyRuP",
+      "code_availability": {
+        "status": "available_static_review",
+        "notes": "Read the cross-attention head, pairwise training and preference data path, cached decoding, inference and shell entry point. No training run.",
+        "checked_on": "2026-12-31",
+        "record": "assets/code-reading.json",
+        "commit": "2695d2b4e98081a2bfa95a6cbe03b7f5690d8478"
+      },
+      "project_or_author_blog_url": null,
+      "author_blog_url": null,
+      "other_doi": null,
+      "figures": [
+        {
+          "file": "syrup-fig2.png",
+          "paper": "syrup",
+          "figure": "fig2",
+          "physical_pdf_page": 2,
+          "crop_points_from_top_left": [
+            65,
+            64,
+            550,
+            348
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.1537.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "27eb2e9afbdcbb44c47083b2164b3ef8f97f489a3907690704d10e7b930e5f8c",
+          "sha256": "8e6056b0f44f36220aecc53614e9f8b357b7d89531059d1e7d498020e0fafc69",
+          "pixels": [
+            1455,
+            852
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 9 · 论文 Figure 2，PDF 物理第 2 页。上排读训练配对及注意力数据流；下排从冻结模型的候选到附加奖励、对照差分、重排序，区分绿色和橙色信号。"
+        },
+        {
+          "file": "syrup-table1.png",
+          "paper": "syrup",
+          "figure": "table1",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            66,
+            63,
+            552,
+            331
+          ],
+          "pdf_url": "https://aclanthology.org/2026.emnlp-main.1537.pdf",
+          "pdf_version": "EMNLP 2026 ACL Anthology final PDF",
+          "pdf_sha256": "27eb2e9afbdcbb44c47083b2164b3ef8f97f489a3907690704d10e7b930e5f8c",
+          "sha256": "5a38b9cf6b0d8cc65701a59589e09d3817df3fd7cefa9c5ece05578f8e638d55",
+          "pixels": [
+            1458,
+            804
+          ],
+          "modification": "216 dpi raster crop from the official proceedings PDF.",
+          "caption_conditions_and_reading_guide": "图 10 · 论文 Table 1，PDF 物理第 6 页。Multifaceted-Bench 五子集，按同一底座的 1–5 分评审得分比较，Qwen2.5-1.5B 从 Base 3.25、GenARM 3.74 到 SyRuP 3.95。其余两底座同样列出对照；这张表的评分口径和 IFEval 的严格通过率不同。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2026-12-31",
+      "aliases": [
+        "arxiv:2607.23991",
+        "doi:10.18653/2026.emnlp-main.1537",
+        "doi:10.48550/arxiv.2607.23991",
+        "id:arxiv:2607.23991",
+        "title:syrupenhancingsystempromptfollowingviarewardguidedpredictioninllmdecoding",
+        "url:https://aclanthology.org/2026.emnlp-main.1537",
+        "url:https://aclanthology.org/2026.emnlp-main.1537.pdf",
+        "url:https://arxiv.org/abs/2607.23991",
+        "url:https://doi.org/10.18653/2026.emnlp-main.1537",
+        "url:https://doi.org/10.48550/arxiv.2607.23991"
+      ]
+    },
+    {
       "id": "arxiv:2512.09106",
       "key": "policy",
       "type": "paper",
@@ -78582,6 +79421,57 @@
     "id:arxiv:2611.12411": "OPSD/2026-11-16",
     "title:physopsdcodeasprivilegeforphysicallyplausiblevideogeneration": "OPSD/2026-11-16",
     "url:https://arxiv.org/abs/2611.12411": "OPSD/2026-11-16",
+    "arxiv:2602.07729": "CCF_Papers/2026-12-31",
+    "doi:10.48550/arxiv.2602.07729": "CCF_Papers/2026-12-31",
+    "id:arxiv:2602.07729": "CCF_Papers/2026-12-31",
+    "title:doweneedadamsurprisinglystrongandsparsereinforcementlearningwithsgdinllms": "CCF_Papers/2026-12-31",
+    "url:https://arxiv.org/abs/2602.07729": "CCF_Papers/2026-12-31",
+    "url:https://doi.org/10.48550/arxiv.2602.07729": "CCF_Papers/2026-12-31",
+    "url:https://icml.cc/virtual/2026/oral/71027": "CCF_Papers/2026-12-31",
+    "url:https://icml.cc/virtual/2026/poster/60553": "CCF_Papers/2026-12-31",
+    "url:https://openreview.net/forum?id=z31fdV4WRu": "CCF_Papers/2026-12-31",
+    "url:https://proceedings.mlr.press/v306/mukherjee26c.html": "CCF_Papers/2026-12-31",
+    "url:https://raw.githubusercontent.com/mlresearch/v306/main/assets/mukherjee26c/mukherjee26c.pdf": "CCF_Papers/2026-12-31",
+    "id:openreview:mtma9yvsnx": "CCF_Papers/2026-12-31",
+    "title:dontforcethefitboundedloglikelihoodlossforenhancedreasoninginlargelanguagemodels": "CCF_Papers/2026-12-31",
+    "url:https://icml.cc/virtual/2026/oral/71059": "CCF_Papers/2026-12-31",
+    "url:https://icml.cc/virtual/2026/poster/61840": "CCF_Papers/2026-12-31",
+    "url:https://openreview.net/forum?id=mTMA9yvsnx": "CCF_Papers/2026-12-31",
+    "url:https://proceedings.mlr.press/v306/zhao26bz.html": "CCF_Papers/2026-12-31",
+    "url:https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bz/zhao26bz.pdf": "CCF_Papers/2026-12-31",
+    "arxiv:2510.03988": "CCF_Papers/2026-12-31",
+    "doi:10.48550/arxiv.2510.03988": "CCF_Papers/2026-12-31",
+    "id:arxiv:2510.03988": "CCF_Papers/2026-12-31",
+    "title:distillingreasoningintostudentllmslocalnaturalnessforselectingteacherdata": "CCF_Papers/2026-12-31",
+    "title:thesignalisinthestepslocalscoringforreasoningdataselection": "CCF_Papers/2026-12-31",
+    "url:https://arxiv.org/abs/2510.03988": "CCF_Papers/2026-12-31",
+    "url:https://doi.org/10.48550/arxiv.2510.03988": "CCF_Papers/2026-12-31",
+    "url:https://icml.cc/virtual/2026/oral/71145": "CCF_Papers/2026-12-31",
+    "url:https://icml.cc/virtual/2026/poster/65123": "CCF_Papers/2026-12-31",
+    "url:https://openreview.net/forum?id=GcB3a6IonG": "CCF_Papers/2026-12-31",
+    "url:https://openreview.net/forum?id=XDvWbLD5vB": "CCF_Papers/2026-12-31",
+    "url:https://proceedings.mlr.press/v306/just26a.html": "CCF_Papers/2026-12-31",
+    "url:https://raw.githubusercontent.com/mlresearch/v306/main/assets/just26a/just26a.pdf": "CCF_Papers/2026-12-31",
+    "arxiv:2606.26797": "CCF_Papers/2026-12-31",
+    "doi:10.48550/arxiv.2606.26797": "CCF_Papers/2026-12-31",
+    "id:arxiv:2606.26797": "CCF_Papers/2026-12-31",
+    "title:reasoningqualityemergesearlydatacurationforreasoningmodels": "CCF_Papers/2026-12-31",
+    "url:https://arxiv.org/abs/2606.26797": "CCF_Papers/2026-12-31",
+    "url:https://doi.org/10.48550/arxiv.2606.26797": "CCF_Papers/2026-12-31",
+    "url:https://icml.cc/virtual/2026/poster/66359": "CCF_Papers/2026-12-31",
+    "url:https://openreview.net/forum?id=4Mu4AA14jr": "CCF_Papers/2026-12-31",
+    "url:https://proceedings.mlr.press/v306/jin26o.html": "CCF_Papers/2026-12-31",
+    "url:https://raw.githubusercontent.com/mlresearch/v306/main/assets/jin26o/jin26o.pdf": "CCF_Papers/2026-12-31",
+    "arxiv:2607.23991": "CCF_Papers/2026-12-31",
+    "doi:10.18653/2026.emnlp-main.1537": "CCF_Papers/2026-12-31",
+    "doi:10.48550/arxiv.2607.23991": "CCF_Papers/2026-12-31",
+    "id:arxiv:2607.23991": "CCF_Papers/2026-12-31",
+    "title:syrupenhancingsystempromptfollowingviarewardguidedpredictioninllmdecoding": "CCF_Papers/2026-12-31",
+    "url:https://aclanthology.org/2026.emnlp-main.1537": "CCF_Papers/2026-12-31",
+    "url:https://aclanthology.org/2026.emnlp-main.1537.pdf": "CCF_Papers/2026-12-31",
+    "url:https://arxiv.org/abs/2607.23991": "CCF_Papers/2026-12-31",
+    "url:https://doi.org/10.18653/2026.emnlp-main.1537": "CCF_Papers/2026-12-31",
+    "url:https://doi.org/10.48550/arxiv.2607.23991": "CCF_Papers/2026-12-31",
     "arxiv:2512.09106": "CCF_Papers/2026-12-30",
     "doi:10.48550/arxiv.2512.09106": "CCF_Papers/2026-12-30",
     "id:arxiv:2512.09106": "CCF_Papers/2026-12-30",

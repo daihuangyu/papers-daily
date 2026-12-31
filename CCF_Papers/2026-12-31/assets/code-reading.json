@@ -1,0 +1,109 @@
+{
+  "adam": {
+    "repository": "https://github.com/SagnikMukherjee/sgd_adam_rlvr",
+    "commit": "9e932356da2f7d2263ed6af1097e70782fb4b5f4",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      }
+    ],
+    "notes": "The repository linked in the official PDF contains one blank README at the retrieved commit. No experiment source was available.",
+    "experiments_executed": false
+  },
+  "bll": {
+    "repository": null,
+    "commit": null,
+    "files": [],
+    "notes": "No paper-specific code link was identified in the final PDF, the ICML page or an exact-title search. The authors report LLaMA-Factory for SFT.",
+    "experiments_executed": false
+  },
+  "local": {
+    "repository": "https://anonymous.4open.science/r/lalp-5272/",
+    "commit": null,
+    "files": [],
+    "notes": "The official PDF links an anonymous submission repository. The listed anonymous submission link returned HTTP 401 on 2026-12-31. Appendix B names LLaMA-Factory and LIMO evaluation code.",
+    "experiments_executed": false
+  },
+  "early": {
+    "repository": "https://github.com/BigML-CS-UCLA/TEMP-ICML",
+    "commit": "b2a08eccbf45379bbf1ff06c97cedc4caaabb430",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "436d8912f8409d4f4dd8082fc13b939223a5d2d96d2d5ce55fd0e52c626aa629",
+        "source_url": "https://raw.githubusercontent.com/BigML-CS-UCLA/TEMP-ICML/b2a08eccbf45379bbf1ff06c97cedc4caaabb430/README.md"
+      },
+      {
+        "path": "docs/REPRODUCTION.md",
+        "sha256": "5a0dd1fca25f8893878bbb341fc17395b96a577c505a5f7f6c3a002ca202d797",
+        "source_url": "https://raw.githubusercontent.com/BigML-CS-UCLA/TEMP-ICML/b2a08eccbf45379bbf1ff06c97cedc4caaabb430/docs/REPRODUCTION.md"
+      },
+      {
+        "path": "configs/default-selection-args.yml",
+        "sha256": "9b019bb354c78a8454dd1883133907434350a36b66f24e7fc31da2403c1498b0",
+        "source_url": "https://raw.githubusercontent.com/BigML-CS-UCLA/TEMP-ICML/b2a08eccbf45379bbf1ff06c97cedc4caaabb430/configs/default-selection-args.yml"
+      },
+      {
+        "path": "TEMP/src/selection/selection.py",
+        "sha256": "42038829e9b2af2c2f388606f4fd1ecfd0ef476a947d858868ce00c6a7dae19a",
+        "source_url": "https://raw.githubusercontent.com/BigML-CS-UCLA/TEMP-ICML/b2a08eccbf45379bbf1ff06c97cedc4caaabb430/TEMP/src/selection/selection.py"
+      },
+      {
+        "path": "TEMP/src/selection/selector.py",
+        "sha256": "f14d916b794abef35c334d0c0f782be3eb1d657a898946c44ca5e17a4581e6fd",
+        "source_url": "https://raw.githubusercontent.com/BigML-CS-UCLA/TEMP-ICML/b2a08eccbf45379bbf1ff06c97cedc4caaabb430/TEMP/src/selection/selector.py"
+      },
+      {
+        "path": "TEMP/src/eval/score.py",
+        "sha256": "e949093e719eb252a94a13d1519f6e2fa90790849a717458e374f6cd7e25bb56",
+        "source_url": "https://raw.githubusercontent.com/BigML-CS-UCLA/TEMP-ICML/b2a08eccbf45379bbf1ff06c97cedc4caaabb430/TEMP/src/eval/score.py"
+      }
+    ],
+    "notes": "Read the published selection CLI, selector, evaluation code, default arguments and reproduction instructions. No training run.",
+    "experiments_executed": false
+  },
+  "syrup": {
+    "repository": "https://github.com/ssseoyneee/EMNLP26_SyRuP",
+    "commit": "2695d2b4e98081a2bfa95a6cbe03b7f5690d8478",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "dd3eeddb8c62ff901f5992165470798a2fed85fa765c7657e73436de73048779",
+        "source_url": "https://raw.githubusercontent.com/ssseoyneee/EMNLP26_SyRuP/2695d2b4e98081a2bfa95a6cbe03b7f5690d8478/README.md"
+      },
+      {
+        "path": "syrup/modeling.py",
+        "sha256": "a935a3f0c5c7a9277297b827f7914e03488b3623e47f28de65a8ceeccb6eee79",
+        "source_url": "https://raw.githubusercontent.com/ssseoyneee/EMNLP26_SyRuP/2695d2b4e98081a2bfa95a6cbe03b7f5690d8478/syrup/modeling.py"
+      },
+      {
+        "path": "syrup/data.py",
+        "sha256": "2ebb2c42fca572238d74929f6630b3912e1fb1e7e0ada873ac486626c8c6baf3",
+        "source_url": "https://raw.githubusercontent.com/ssseoyneee/EMNLP26_SyRuP/2695d2b4e98081a2bfa95a6cbe03b7f5690d8478/syrup/data.py"
+      },
+      {
+        "path": "syrup/train.py",
+        "sha256": "8200f45c637c6840bc59d40febefcfc963cb8b7a5b039db8b4a7bda81f44fb3e",
+        "source_url": "https://raw.githubusercontent.com/ssseoyneee/EMNLP26_SyRuP/2695d2b4e98081a2bfa95a6cbe03b7f5690d8478/syrup/train.py"
+      },
+      {
+        "path": "syrup/generate.py",
+        "sha256": "ed4ba2c12889a11f5f34458dab39014947081dfa385bba53e76b5cd29e0ead5f",
+        "source_url": "https://raw.githubusercontent.com/ssseoyneee/EMNLP26_SyRuP/2695d2b4e98081a2bfa95a6cbe03b7f5690d8478/syrup/generate.py"
+      },
+      {
+        "path": "syrup/inference.py",
+        "sha256": "15d0cbd63f2b70868b3eb86be530f9872a488ea31093d1e9328eec5125c4188b",
+        "source_url": "https://raw.githubusercontent.com/ssseoyneee/EMNLP26_SyRuP/2695d2b4e98081a2bfa95a6cbe03b7f5690d8478/syrup/inference.py"
+      },
+      {
+        "path": "scripts/run_syrup.sh",
+        "sha256": "9002737d3136e47732e574897cd144844082a6d6638eaa3bdc25db0a2f7f222b",
+        "source_url": "https://raw.githubusercontent.com/ssseoyneee/EMNLP26_SyRuP/2695d2b4e98081a2bfa95a6cbe03b7f5690d8478/scripts/run_syrup.sh"
+      }
+    ],
+    "notes": "Read the cross-attention head, pairwise training and preference data path, cached decoding, inference and shell entry point. The implementation scores tokens with the base input embeddings in both training and decoding, whereas the paper describes the frozen output projection. The generation function defaults to a repetition penalty of 1.03. No training run.",
+    "experiments_executed": false
+  }
+}
