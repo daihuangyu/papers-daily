@@ -1,0 +1,455 @@
+{
+  "date": "2026-12-31",
+  "direction": "VLM",
+  "topic": "小型 VLM 蒸馏、工具验算、并行视觉定位、拓扑 RL 与质量评估",
+  "window_start": "2026-11-30",
+  "window_end": "2026-12-31",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "sources": [
+    {
+      "id": "arxiv:2612.46155",
+      "type": "paper",
+      "arxiv_id": "2612.46155",
+      "doi": "10.48550/arXiv.2612.46155",
+      "title": "Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation",
+      "published": "2026-12-29",
+      "submitted_utc": "2026-12-29T08:02:43Z",
+      "url": "https://arxiv.org/abs/2612.46155",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.46155",
+        "https://doi.org/10.48550/arXiv.2612.46155"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.46155v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46155v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/jet-ai-projects/Lightning-Vision",
+      "code_verification": "Author-listed repository. GitHub API returned 404 on the report date.",
+      "pdf_sha256": "1b19183a0ec1d5ab216db9de209f840d829ae8a6ecd78a487e8dc325b61ebf04",
+      "figures": [
+        {
+          "file": "assets/light-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.08762886597938144,
+            0.91,
+            0.2963917525773196
+          ],
+          "size": [
+            1138,
+            372
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.46155v1",
+          "png_sha256": "72b8bd9f0d12de6a621d486c7d7e8f5df69ccf810114453cc51a9a89285c3081"
+        },
+        {
+          "file": "assets/light-main.png",
+          "paper_figure": "Table 7",
+          "page": 7,
+          "crop_normalized": [
+            0.08,
+            0.08762886597938144,
+            0.91,
+            0.7422680412371134
+          ],
+          "size": [
+            1143,
+            1167
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.46155v1",
+          "png_sha256": "49dd8503e73ee8411d742880eeb6b974123741d61138fc6580c7ab6b3a4e8d30"
+        },
+        {
+          "file": "assets/light-ablation.png",
+          "paper_figure": "Table 6",
+          "page": 6,
+          "crop_normalized": [
+            0.4866666666666667,
+            0.5025773195876289,
+            0.9133333333333333,
+            0.6958762886597938
+          ],
+          "size": [
+            588,
+            344
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.46155v1",
+          "png_sha256": "1d2aec5d070d7c7b89310b905bec058c15ed597a1a41aecbd52287169ed6528f"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.46157",
+      "type": "paper",
+      "arxiv_id": "2612.46157",
+      "doi": "10.48550/arXiv.2612.46157",
+      "title": "VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning",
+      "published": "2026-12-29",
+      "submitted_utc": "2026-12-29T08:03:58Z",
+      "url": "https://arxiv.org/abs/2612.46157",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.46157",
+        "https://doi.org/10.48550/arXiv.2612.46157"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.46157v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46157v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "No dedicated public author training repository verified. The paper documents the verification pipeline and learning objectives.",
+      "pdf_sha256": "93500421cfd10df272087e4b3a8e19a34107e468a40507660aef883845e5c292",
+      "figures": [
+        {
+          "file": "assets/vispo-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.06666666666666667,
+            0.061855670103092786,
+            0.92,
+            0.3917525773195876
+          ],
+          "size": [
+            1175,
+            588
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.46157v1",
+          "png_sha256": "865786dbd85b2dfe721e35522c490a92bd22871d4d50257da8e285f68567d52e"
+        },
+        {
+          "file": "assets/vispo-main.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.07333333333333333,
+            0.061855670103092786,
+            0.9166666666666666,
+            0.42010309278350516
+          ],
+          "size": [
+            1161,
+            639
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.46157v1",
+          "png_sha256": "8cb9edcdc6f388971edc445fc8e53c1433623e69dbfcede2d630eca6d50bf9c3"
+        },
+        {
+          "file": "assets/vispo-ablation.png",
+          "paper_figure": "Figures 3–4",
+          "page": 7,
+          "crop_normalized": [
+            0.07666666666666666,
+            0.3479381443298969,
+            0.9166666666666666,
+            0.5412371134020618
+          ],
+          "size": [
+            1156,
+            344
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.46157v1",
+          "png_sha256": "23f50bcbf7fad1b66506dadeebdf80cdd057781bf770b8125bc81c18539ed1e7"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.42564",
+      "type": "paper",
+      "arxiv_id": "2612.42564",
+      "doi": "10.48550/arXiv.2612.42564",
+      "title": "ReferAnything: Free-form Visual Grounding with Latent Reasoning and Parallel Decoding",
+      "published": "2026-12-26",
+      "submitted_utc": "2026-12-26T06:20:33Z",
+      "url": "https://arxiv.org/abs/2612.42564",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.42564",
+        "https://doi.org/10.48550/arXiv.2612.42564"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.42564v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.42564v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": "https://github.com/V-Insight-AI/ReferAnything",
+      "code_verification": "Official repository and project page returned HTTP 200. Repository root exposes README, assets and docs; full training code not independently verified.",
+      "pdf_sha256": "4acf8523fa77b06e7e04567daebcee21a4e2a185e8f3a2d371ea01f365dae6b2",
+      "figures": [
+        {
+          "file": "assets/refer-method.png",
+          "paper_figure": "Figure 3",
+          "page": 8,
+          "crop_normalized": [
+            0.1,
+            0.07989690721649484,
+            0.9,
+            0.39948453608247425
+          ],
+          "size": [
+            1101,
+            570
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.42564v1",
+          "png_sha256": "db5c2a582d7079367a05c7d17e0c3114853d80eebac33e37a5be3f7b534ed537"
+        },
+        {
+          "file": "assets/refer-teachers.png",
+          "paper_figure": "Figure 4",
+          "page": 11,
+          "crop_normalized": [
+            0.1,
+            0.33762886597938147,
+            0.8966666666666666,
+            0.6262886597938144
+          ],
+          "size": [
+            1097,
+            514
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.42564v1",
+          "png_sha256": "f44ba1350f4b005b5be1be2a0f214fe6c81ebb2419fc44d564c5500b6a93bd9f"
+        },
+        {
+          "file": "assets/refer-main.png",
+          "paper_figure": "Table 4",
+          "page": 18,
+          "crop_normalized": [
+            0.11,
+            0.07731958762886598,
+            0.85,
+            0.49742268041237114
+          ],
+          "size": [
+            1019,
+            748
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.42564v1",
+          "png_sha256": "a2c5f27f186916feb698be5c125251afe0c81e4b5fb81769a2f1196d20cd079b"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.46826",
+      "type": "paper",
+      "arxiv_id": "2612.46826",
+      "doi": "10.48550/arXiv.2612.46826",
+      "title": "TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps",
+      "published": "2026-12-29",
+      "submitted_utc": "2026-12-29T15:43:47Z",
+      "url": "https://arxiv.org/abs/2612.46826",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.46826",
+        "https://doi.org/10.48550/arXiv.2612.46826"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.46826v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46826v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "Paper promises public release. No dedicated author training repository verified.",
+      "pdf_sha256": "6af7a01198fed68219dc5731252c99a7a92cc6ea777609784097029739216db6",
+      "figures": [
+        {
+          "file": "assets/topo-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.07666666666666666,
+            0.11082474226804123,
+            0.92,
+            0.35309278350515466
+          ],
+          "size": [
+            1161,
+            432
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.46826v1",
+          "png_sha256": "87468685fc76c9e762c88cddddea1303c27af40166bec6d73d96df1f1b303b98"
+        },
+        {
+          "file": "assets/topo-main.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.07,
+            0.10051546391752578,
+            0.9266666666666666,
+            0.5077319587628866
+          ],
+          "size": [
+            1180,
+            726
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.46826v1",
+          "png_sha256": "d277ced30cec711b1c8c25066f91b58bd62cf22ba37177115c215e65fd72b2aa"
+        },
+        {
+          "file": "assets/topo-ablation.png",
+          "paper_figure": "Table 2",
+          "page": 6,
+          "crop_normalized": [
+            0.07333333333333333,
+            0.10309278350515463,
+            0.92,
+            0.3427835051546392
+          ],
+          "size": [
+            1166,
+            427
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.46826v1",
+          "png_sha256": "a0e956e4dfe85b4e55147871256287b191f0e3083e52c64229eaece9fe393dc6"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.43271",
+      "type": "paper",
+      "arxiv_id": "2612.43271",
+      "doi": "10.48550/arXiv.2612.43271",
+      "title": "Q-Dual: Decoupled Fast-Slow Visual Reinforcement Learning for Image Quality Assessment",
+      "published": "2026-12-27",
+      "submitted_utc": "2026-12-27T06:15:56Z",
+      "url": "https://arxiv.org/abs/2612.43271",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.43271",
+        "https://doi.org/10.48550/arXiv.2612.43271"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.43271v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43271v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "No dedicated author implementation verified. The original paper describes rewards, LoRA configuration and benchmarks.",
+      "pdf_sha256": "93f74b7e9d7dce68901694f995234f1ba170753c2e97027028963acd44eed09d",
+      "figures": [
+        {
+          "file": "assets/qdual-method.png",
+          "paper_figure": "Figure 2",
+          "page": 3,
+          "crop_normalized": [
+            0.06666666666666667,
+            0.06443298969072164,
+            0.9333333333333333,
+            0.25257731958762886
+          ],
+          "size": [
+            1193,
+            335
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.43271v1",
+          "png_sha256": "a837d60586dd994412aff236c9e3ea5fc5b1499d69107c00c61c6c839fd1518e"
+        },
+        {
+          "file": "assets/qdual-main.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.06666666666666667,
+            0.05670103092783505,
+            0.9333333333333333,
+            0.39948453608247425
+          ],
+          "size": [
+            1193,
+            611
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.43271v1",
+          "png_sha256": "87d0dad4a594b19779e277435a642b42dff27e7cfed6e2efc293eadacab8b4cf"
+        },
+        {
+          "file": "assets/qdual-ablation.png",
+          "paper_figure": "Figure 3",
+          "page": 4,
+          "crop_normalized": [
+            0.49333333333333335,
+            0.061855670103092786,
+            0.9266666666666666,
+            0.422680412371134
+          ],
+          "size": [
+            597,
+            643
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.43271v1",
+          "png_sha256": "d9ede7fc57084248de909d7301ac19b7121968ada8b26f8c6b80a45ed0595331"
+        }
+      ]
+    }
+  ],
+  "auxiliary_sources": [
+    "https://docs.pytorch.org/docs/stable/generated/torch.nn.functional.softmax.html",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linear_sum_assignment.html",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.spearmanr.html",
+    "https://github.com/V-Insight-AI/ReferAnything",
+    "https://github.com/jet-ai-projects/Lightning-Vision",
+    "https://huggingface.co/docs/peft/main/conceptual_guides/lora",
+    "https://huggingface.co/docs/trl/grpo_trainer",
+    "https://networkx.org/documentation/stable/tutorial.html",
+    "https://v-insight-ai.github.io/ReferAnything/"
+  ],
+  "execution_environment": {
+    "actual": "local macOS fallback, existing authorized SSH",
+    "cloud_schedule": "Paused. Dedicated automation peek returned no resolved environment and no run history.",
+    "migration_thread": "Read migration conversation 6afaf053-3b64-83ec-9e22-28f2cc04d0a2 and latest remote AUTOMATION.md.",
+    "cloud_same_day_report_verified": false,
+    "credentials_copied": false
+  },
+  "search_log": [
+    {
+      "date": "2026-12-31",
+      "unique_feed_ids_before_screening": 3515,
+      "official_lists": [
+        "https://arxiv.org/list/cs.CV/recent?show=2000",
+        "https://arxiv.org/list/cs.AI/recent?show=2000",
+        "https://arxiv.org/list/cs.CL/recent?show=2000",
+        "https://arxiv.org/list/cs.LG/recent?show=2000"
+      ],
+      "queries": [
+        "visual on-policy distillation and concise reasoning",
+        "agentic verifier multimodal policy optimization",
+        "anchor grounded latent reasoning",
+        "topological map graph verification",
+        "fast slow image quality reinforcement learning"
+      ],
+      "index_records_checked": 625,
+      "historical_manifests_checked": 125,
+      "verification": "Screened subjects, titles and v1 dates. Read fixed v1 papers, checked all prior manifests and sources by unversioned arXiv ID, DOI, URL, Unicode-normalized titles, and manually reviewed near titles."
+    },
+    {
+      "candidate": "arxiv:2612.45237",
+      "decision": "Reserve candidate. Prioritized fresh multi-backbone tests for map topology and visual grounding."
+    },
+    {
+      "candidate": "arxiv:2612.44294",
+      "decision": "Prioritized methods with a directly tested post-training contribution."
+    },
+    {
+      "candidate": "arxiv:2612.43191",
+      "decision": "Reserve candidate on visual reward and image generation; prioritized direct evaluation of 3B/7B dual-pathway VLM post-training."
+    }
+  ],
+  "checks": {
+    "original_figure_crops": 15,
+    "primary_pdfs": 5,
+    "primary_pdf_physical_pages": 96,
+    "trained_models": false,
+    "pdf": {
+      "pages": 16,
+      "paper_figures": 15,
+      "display_blocks": 14,
+      "unique_math_expressions": 117,
+      "math_occurrences": 132,
+      "markdown_chars": 19868,
+      "pdf_sha256": "84881da142e1fafda0ae12da3ec7ac9592aeb7dfb7077d96e643c77ba8150241",
+      "non_math_full_text": "all prose/code/table lines matched after Markdown/whitespace normalization and removing only rendered math",
+      "math_verification": "every TeX source covered by render manifest; invalid TeX aborts; original paper crops pixel-match all embedded images",
+      "internal_links": 10,
+      "anchors": 5,
+      "embedded_font_subsets": 4
+    },
+    "repository_test_count": 21
+  }
+}
