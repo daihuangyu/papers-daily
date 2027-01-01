@@ -2,6 +2,421 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.49023",
+      "type": "paper",
+      "arxiv_id": "2612.49023",
+      "doi": "10.48550/arXiv.2612.49023",
+      "title": "Judge the Image, Not the Words: Label-Free Self-Distillation against Text Bias in VLM Quality Judges",
+      "published": "2026-12-31",
+      "submitted_utc": "2026-12-30T18:14:25Z",
+      "url": "https://arxiv.org/abs/2612.49023",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.49023",
+        "https://doi.org/10.48550/arXiv.2612.49023"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.49023v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49023v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "No dedicated public author training repository verified. The original paper specifies data, claim bank and LoRA training details.",
+      "pdf_sha256": "69a3cf811d32154baf206624c24fbed19c70e3096e5f32872ae3058c68b83e3f",
+      "figures": [
+        {
+          "file": "assets/csd-method.png",
+          "paper_figure": "Figure 3",
+          "page": 5,
+          "crop_normalized": [
+            0.09666666666666666,
+            0.08247422680412371,
+            0.9033333333333333,
+            0.2860824742268041
+          ],
+          "size": [
+            1111,
+            363
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.49023v1",
+          "png_sha256": "20dacb3983d846fb0feecfa6b8faa80e8258687837d563d0705ae3221e0b5382"
+        },
+        {
+          "file": "assets/csd-main.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.08,
+            0.08247422680412371,
+            0.9166666666666666,
+            0.4587628865979381
+          ],
+          "size": [
+            1152,
+            671
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.49023v1",
+          "png_sha256": "a09084ca08d2bf86c8659c1b8911305780feb57cfda9dd536ef636636baa8160"
+        },
+        {
+          "file": "assets/csd-ablation.png",
+          "paper_figure": "Figure 4",
+          "page": 7,
+          "crop_normalized": [
+            0.5033333333333333,
+            0.4639175257731959,
+            0.9166666666666666,
+            0.6262886597938144
+          ],
+          "size": [
+            569,
+            289
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.49023v1",
+          "png_sha256": "177b3674ee24e988299e0e34ae7ac47b50fb361dced1c3a19a29fb5cb6ea7f4c"
+        }
+      ],
+      "folder": "VLM/2027-01-01",
+      "aliases": [
+        "arxiv:2612.49023",
+        "doi:10.48550/arxiv.2612.49023",
+        "id:arxiv:2612.49023",
+        "title:judgetheimagenotthewordslabelfreeselfdistillationagainsttextbiasinvlmqualityjudges",
+        "url:https://arxiv.org/abs/2612.49023",
+        "url:https://doi.org/10.48550/arxiv.2612.49023"
+      ]
+    },
+    {
+      "id": "arxiv:2612.48287",
+      "type": "paper",
+      "arxiv_id": "2612.48287",
+      "doi": "10.48550/arXiv.2612.48287",
+      "title": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions",
+      "published": "2026-12-30",
+      "submitted_utc": "2026-12-30T11:41:01Z",
+      "url": "https://arxiv.org/abs/2612.48287",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.48287",
+        "https://doi.org/10.48550/arXiv.2612.48287"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.48287v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48287v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "No dedicated public repository verified. Supplemental sections contain score rubrics, prompts and training settings.",
+      "pdf_sha256": "e452ba6106a8b4cea2a125e287d84c320ec994715bbf5594d1eff4a4e96dfa7b",
+      "figures": [
+        {
+          "file": "assets/seg-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.07474226804123711,
+            0.9066666666666666,
+            0.3634020618556701
+          ],
+          "size": [
+            1133,
+            515
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.48287v1",
+          "png_sha256": "b43538fccc97c13fde17149df52b2038d724126828fa612f98d5850ba9aab0c1"
+        },
+        {
+          "file": "assets/seg-main.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.07666666666666666,
+            0.08247422680412371,
+            0.9166666666666666,
+            0.5077319587628866
+          ],
+          "size": [
+            1156,
+            758
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.48287v1",
+          "png_sha256": "0d88d39749de85ec4390e314fd098b933a518bc4bbbe489e5048a2237e6d8397"
+        },
+        {
+          "file": "assets/seg-ablation.png",
+          "paper_figure": "Figure 3",
+          "page": 8,
+          "crop_normalized": [
+            0.49666666666666665,
+            0.08247422680412371,
+            0.9166666666666666,
+            0.2422680412371134
+          ],
+          "size": [
+            578,
+            285
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.48287v1",
+          "png_sha256": "df5a7d17ef583e8f1ab837fb5114cfad227fe1915691b943996c679e34c40ba7"
+        }
+      ],
+      "folder": "VLM/2027-01-01",
+      "aliases": [
+        "arxiv:2612.48287",
+        "doi:10.48550/arxiv.2612.48287",
+        "id:arxiv:2612.48287",
+        "title:segmentlevelrewardoptimizationfortemporallygroundedandfinegrainedvideodescriptions",
+        "url:https://arxiv.org/abs/2612.48287",
+        "url:https://doi.org/10.48550/arxiv.2612.48287"
+      ]
+    },
+    {
+      "id": "arxiv:2612.43259",
+      "type": "paper",
+      "arxiv_id": "2612.43259",
+      "doi": "10.48550/arXiv.2612.43259",
+      "title": "You Cannot Distill What You Cannot See: Fast Pre-LLM Visual Token Routing for Multimodal LLMs",
+      "published": "2026-12-27",
+      "submitted_utc": "2026-12-27T05:43:49Z",
+      "url": "https://arxiv.org/abs/2612.43259",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.43259",
+        "https://doi.org/10.48550/arXiv.2612.43259"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.43259v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43259v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "Author abstract states code will be released. No dedicated implementation verified.",
+      "pdf_sha256": "56a580eccc3c7577eb460a3ddbdcb9d3387ffcfbdae7a7d66d68c8515e3ef99d",
+      "figures": [
+        {
+          "file": "assets/fore-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.12666666666666668,
+            0.08254716981132075,
+            0.8833333333333333,
+            0.375
+          ],
+          "size": [
+            1014,
+            555
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.43259v1",
+          "png_sha256": "4924d87e575fd3e85118110748a87fb747f490c04c2758db4df73ff4ffd4709a"
+        },
+        {
+          "file": "assets/fore-main.png",
+          "paper_figure": "Table 2",
+          "page": 5,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.07783018867924528,
+            0.9066666666666666,
+            0.49764150943396224
+          ],
+          "size": [
+            1103,
+            796
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.43259v1",
+          "png_sha256": "100dd2ba31fb974b4ca05bc9a8b73c46b02c123a35d6cb207a32ca6ac4ea0307"
+        },
+        {
+          "file": "assets/fore-ablation.png",
+          "paper_figure": "Table 4",
+          "page": 7,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.4009433962264151,
+            0.51,
+            0.6863207547169812
+          ],
+          "size": [
+            567,
+            541
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.43259v1",
+          "png_sha256": "d5ad2d135c58d20c02da62db069c841feeac5806a39e7d5bb8d98243e6336be9"
+        }
+      ],
+      "folder": "VLM/2027-01-01",
+      "aliases": [
+        "arxiv:2612.43259",
+        "doi:10.48550/arxiv.2612.43259",
+        "id:arxiv:2612.43259",
+        "title:youcannotdistillwhatyoucannotseefastprellmvisualtokenroutingformultimodalllms",
+        "url:https://arxiv.org/abs/2612.43259",
+        "url:https://doi.org/10.48550/arxiv.2612.43259"
+      ]
+    },
+    {
+      "id": "arxiv:2612.45237",
+      "type": "paper",
+      "arxiv_id": "2612.45237",
+      "doi": "10.48550/arXiv.2612.45237",
+      "title": "SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation",
+      "published": "2026-12-29",
+      "submitted_utc": "2026-12-28T17:46:59Z",
+      "url": "https://arxiv.org/abs/2612.45237",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.45237",
+        "https://doi.org/10.48550/arXiv.2612.45237"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.45237v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45237v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "Official project page verified HTTP 200. No dedicated complete implementation verified.",
+      "pdf_sha256": "50894ed01f9f481fc144ad982f3c4ebada96aa35587841a4d9f9c2c1b3abbaf6",
+      "figures": [
+        {
+          "file": "assets/solid-engine.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.11,
+            0.07989690721649484,
+            0.8966666666666666,
+            0.33505154639175255
+          ],
+          "size": [
+            1084,
+            455
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.45237v1",
+          "png_sha256": "82135dd13ae72584e2fd90717b75e35c1f2f8342b3df0fe415aa1cf7adc3a492"
+        },
+        {
+          "file": "assets/solid-method.png",
+          "paper_figure": "Figure 4",
+          "page": 8,
+          "crop_normalized": [
+            0.10666666666666667,
+            0.07989690721649484,
+            0.8966666666666666,
+            0.33762886597938147
+          ],
+          "size": [
+            1088,
+            460
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.45237v1",
+          "png_sha256": "4f71db18920f135a3d2bc3537e212aa6b79549c7fbb4f75b71cbb0483a32d5f8"
+        },
+        {
+          "file": "assets/solid-main.png",
+          "paper_figure": "Table 3",
+          "page": 10,
+          "crop_normalized": [
+            0.10333333333333333,
+            0.07989690721649484,
+            0.9,
+            0.3943298969072165
+          ],
+          "size": [
+            1097,
+            561
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.45237v1",
+          "png_sha256": "e76ba1c20e367de6f702feb5a9d4fde171bc337e6d7d3da32e57c123f3ac368d"
+        }
+      ],
+      "folder": "VLM/2027-01-01",
+      "aliases": [
+        "arxiv:2612.45237",
+        "doi:10.48550/arxiv.2612.45237",
+        "id:arxiv:2612.45237",
+        "title:solidgeogenadvancingmultimodalsolidgeometryandspatialreasoningthroughverifiablesymbolicgeneration",
+        "url:https://arxiv.org/abs/2612.45237",
+        "url:https://doi.org/10.48550/arxiv.2612.45237"
+      ]
+    },
+    {
+      "id": "arxiv:2612.47409",
+      "type": "paper",
+      "arxiv_id": "2612.47409",
+      "doi": "10.48550/arXiv.2612.47409",
+      "title": "DECOY: Decoy Image Pairs for Robust Vision-Language Judge Rewards",
+      "published": "2026-12-30",
+      "submitted_utc": "2026-12-29T22:11:43Z",
+      "url": "https://arxiv.org/abs/2612.47409",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.47409",
+        "https://doi.org/10.48550/arXiv.2612.47409"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.47409v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47409v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "No dedicated public author implementation verified. The original paper documents figures, datasets, scoring and training controls.",
+      "pdf_sha256": "672201280aa7213b80fc0f4cfdc73a65fdd5d39e7926db36de5e38cf0232818a",
+      "figures": [
+        {
+          "file": "assets/decoy-method.png",
+          "paper_figure": "Figure 2",
+          "page": 4,
+          "crop_normalized": [
+            0.11,
+            0.06839622641509434,
+            0.8933333333333333,
+            0.3443396226415094
+          ],
+          "size": [
+            1050,
+            523
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.47409v1",
+          "png_sha256": "7db4425e1dedbf52fed8b151dd5b6f281994431a4fe172cd13ea80ec9a7d1b9a"
+        },
+        {
+          "file": "assets/decoy-main.png",
+          "paper_figure": "Table 1",
+          "page": 6,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.06132075471698113,
+            0.9166666666666666,
+            0.3443396226415094
+          ],
+          "size": [
+            1112,
+            537
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.47409v1",
+          "png_sha256": "aacc039f96c9ae4fdfdb2c159249b371ac531eb81413b62d02ca0e734998112e"
+        },
+        {
+          "file": "assets/decoy-ablation.png",
+          "paper_figure": "Figure 3",
+          "page": 9,
+          "crop_normalized": [
+            0.10666666666666667,
+            0.08254716981132075,
+            0.9033333333333333,
+            0.22641509433962265
+          ],
+          "size": [
+            1067,
+            273
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.47409v1",
+          "png_sha256": "3340f3ce724f4eed1d16c229923f6c4406272b3a4f45158fdcadafcabc70fb83"
+        }
+      ],
+      "folder": "VLM/2027-01-01",
+      "aliases": [
+        "arxiv:2612.47409",
+        "doi:10.48550/arxiv.2612.47409",
+        "id:arxiv:2612.47409",
+        "title:decoydecoyimagepairsforrobustvisionlanguagejudgerewards",
+        "url:https://arxiv.org/abs/2612.47409",
+        "url:https://doi.org/10.48550/arxiv.2612.47409"
+      ]
+    },
+    {
       "id": "arxiv:2612.46155",
       "type": "paper",
       "arxiv_id": "2612.46155",
@@ -76901,6 +77316,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.49023": "VLM/2027-01-01",
+    "doi:10.48550/arxiv.2612.49023": "VLM/2027-01-01",
+    "id:arxiv:2612.49023": "VLM/2027-01-01",
+    "title:judgetheimagenotthewordslabelfreeselfdistillationagainsttextbiasinvlmqualityjudges": "VLM/2027-01-01",
+    "url:https://arxiv.org/abs/2612.49023": "VLM/2027-01-01",
+    "url:https://doi.org/10.48550/arxiv.2612.49023": "VLM/2027-01-01",
+    "arxiv:2612.48287": "VLM/2027-01-01",
+    "doi:10.48550/arxiv.2612.48287": "VLM/2027-01-01",
+    "id:arxiv:2612.48287": "VLM/2027-01-01",
+    "title:segmentlevelrewardoptimizationfortemporallygroundedandfinegrainedvideodescriptions": "VLM/2027-01-01",
+    "url:https://arxiv.org/abs/2612.48287": "VLM/2027-01-01",
+    "url:https://doi.org/10.48550/arxiv.2612.48287": "VLM/2027-01-01",
+    "arxiv:2612.43259": "VLM/2027-01-01",
+    "doi:10.48550/arxiv.2612.43259": "VLM/2027-01-01",
+    "id:arxiv:2612.43259": "VLM/2027-01-01",
+    "title:youcannotdistillwhatyoucannotseefastprellmvisualtokenroutingformultimodalllms": "VLM/2027-01-01",
+    "url:https://arxiv.org/abs/2612.43259": "VLM/2027-01-01",
+    "url:https://doi.org/10.48550/arxiv.2612.43259": "VLM/2027-01-01",
+    "arxiv:2612.45237": "VLM/2027-01-01",
+    "doi:10.48550/arxiv.2612.45237": "VLM/2027-01-01",
+    "id:arxiv:2612.45237": "VLM/2027-01-01",
+    "title:solidgeogenadvancingmultimodalsolidgeometryandspatialreasoningthroughverifiablesymbolicgeneration": "VLM/2027-01-01",
+    "url:https://arxiv.org/abs/2612.45237": "VLM/2027-01-01",
+    "url:https://doi.org/10.48550/arxiv.2612.45237": "VLM/2027-01-01",
+    "arxiv:2612.47409": "VLM/2027-01-01",
+    "doi:10.48550/arxiv.2612.47409": "VLM/2027-01-01",
+    "id:arxiv:2612.47409": "VLM/2027-01-01",
+    "title:decoydecoyimagepairsforrobustvisionlanguagejudgerewards": "VLM/2027-01-01",
+    "url:https://arxiv.org/abs/2612.47409": "VLM/2027-01-01",
+    "url:https://doi.org/10.48550/arxiv.2612.47409": "VLM/2027-01-01",
     "arxiv:2612.46155": "VLM/2026-12-31",
     "doi:10.48550/arxiv.2612.46155": "VLM/2026-12-31",
     "id:arxiv:2612.46155": "VLM/2026-12-31",

@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-31 | 大模型推理训练的数据、损失与奖励 | [Markdown](CCF_Papers/2026-12-31/report.md) · [PDF](CCF_Papers/2026-12-31/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2026-12-31 | 递归精炼、选择性纠错与蒸馏恢复 | [Markdown](OPSD/2026-12-31/report.md) · [PDF](OPSD/2026-12-31/report.pdf) | [按月浏览](OPSD/archive/README.md) |
-| [VLM 后训练](VLM/README.md) | 2026-12-31 | 小型 VLM 蒸馏、工具验算、并行视觉定位、拓扑 RL 与质量评估 | [Markdown](VLM/2026-12-31/report.md) · [PDF](VLM/2026-12-31/report.pdf) | [按月浏览](VLM/archive/README.md) |
+| [VLM 后训练](VLM/README.md) | 2027-01-01 | 无标签视觉自蒸馏、视频描述奖励、视觉证据路由、立体几何训练和图表奖励 | [Markdown](VLM/2027-01-01/report.md) · [PDF](VLM/2027-01-01/report.pdf) | [按月浏览](VLM/archive/README.md) |
 
 点方向名称查看最近 7 期。历年日报和每篇论文的标题都可在对应方向的历史月份中找到。
 
