@@ -8,7 +8,7 @@
 
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
-| [CCF-A/B 论文](CCF_Papers/README.md) | 2026-12-31 | 大模型推理训练的数据、损失与奖励 | [Markdown](CCF_Papers/2026-12-31/report.md) · [PDF](CCF_Papers/2026-12-31/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
+| [CCF-A/B 论文](CCF_Papers/README.md) | 2027-01-01 | 多模态推理与逐步奖励 | [Markdown](CCF_Papers/2027-01-01/report.md) · [PDF](CCF_Papers/2027-01-01/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2027-01-01 | 教师风格、工具代理归因与知识编辑 | [Markdown](OPSD/2027-01-01/report.md) · [PDF](OPSD/2027-01-01/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2027-01-01 | 无标签视觉自蒸馏、视频描述奖励、视觉证据路由、立体几何训练和图表奖励 | [Markdown](VLM/2027-01-01/report.md) · [PDF](VLM/2027-01-01/report.pdf) | [按月浏览](VLM/archive/README.md) |
 

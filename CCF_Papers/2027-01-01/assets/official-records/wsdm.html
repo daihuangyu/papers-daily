@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WSDM 2027</title>
+  <!-- 基础样式（无媒体查询） -->
+  <link rel="stylesheet" href="css/base.css">
+
+  <!-- 响应式样式（按从大到小顺序） -->
+  <link rel="stylesheet" href="css/desktop-xl.css" media="(min-width: 2560px)">
+  <link rel="stylesheet" href="css/desktop-lg.css" media="(min-width: 1920px)">
+  <link rel="stylesheet" href="css/desktop-md.css" media="(min-width: 1600px)">
+  <link rel="stylesheet" href="css/desktop-sm.css" media="(min-width: 1200px)">
+  <link rel="stylesheet" href="css/tablet.css" media="(max-width: 1199px)">
+  <link rel="stylesheet" href="css/mobile.css" media="(max-width: 480px)">
+  <style>
+    .speakers-section > h2 { margin-bottom: 6px; }
+    .speakers-section .speaker-order { margin-bottom: 24px; color: #fce6e2; font-size: 14px; }
+    .speakers-section .speakers-grid { margin-top: 0; }
+    .speakers-section a.speaker { text-decoration: none; cursor: pointer; }
+    .speakers-section .speaker:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+    .speakers-section .speaker:is(:hover, :focus-visible) h3 { text-decoration: underline; text-underline-offset: 4px; }
+    .speakers-section .keynotes-link { display: inline-block; margin-top: 24px; color: white; text-underline-offset: 5px; }
+
+    /* Homepage keynote speakers: all seven in one row on desktop. */
+    @media (min-width: 1200px) {
+      .speakers-section .speakers-grid {
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+        gap: 0.75rem;
+      }
+
+      .speakers-section .speaker {
+        width: 100%;
+        height: auto;
+        min-height: 340px;
+        padding: 1.25rem 0.75rem 1rem;
+        background-size: 100% 100%;
+      }
+
+      .speakers-section .speaker img {
+        width: min(100%, 180px);
+        height: auto;
+        aspect-ratio: 1;
+        border-width: 4px;
+        margin-bottom: 0.75rem;
+      }
+
+      .speakers-section .speaker h3 {
+        font-size: clamp(16px, 1.3vw, 22px);
+      }
+
+      .speakers-section .speaker p {
+        font-size: clamp(12px, 0.95vw, 16px);
+      }
+    }
+    @media (min-width: 700px) and (max-width: 1199px) {
+      .speakers-section .speakers-grid {
+        grid-template-columns: repeat(2, minmax(0, 300px));
+        justify-content: center;
+      }
+    }
+
+    /* Compact chair cards, scoped to these two homepage sections. */
+    .homepage-chairs {
+      padding: 40px 24px;
+    }
+
+    .homepage-chairs .container {
+      width: 100%;
+      max-width: 1120px;
+    }
+
+    .homepage-chairs .chairs-category {
+      margin: 0;
+    }
+
+    .homepage-chairs .chairs-title {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      width: 100%;
+      padding: 0;
+      margin: 0 0 28px;
+      font-size: 32px;
+      line-height: 1.25;
+    }
+
+    .homepage-chairs .chairs-title::before,
+    .homepage-chairs .chairs-title::after {
+      position: static;
+      flex: 1;
+      width: auto;
+      height: 1px;
+      transform: none;
+      opacity: 0.4;
+    }
+
+    .homepage-chairs .chairs-grid {
+      width: 100%;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      margin: 0;
+    }
+
+    .homepage-chairs .chair-card {
+      width: 100%;
+      max-width: none;
+      height: auto;
+      min-height: 290px;
+      padding: 28px 24px 32px;
+      background-size: 100% 100%;
+      cursor: default;
+    }
+
+    .homepage-chairs .chair-card:hover {
+      transform: none;
+    }
+
+    .homepage-chairs .chair-card .chair-image {
+      width: 132px;
+      height: 132px;
+      flex-shrink: 0;
+      border-width: 3px;
+      margin: 0 0 18px;
+    }
+
+    .homepage-chairs .chair-name {
+      font-size: 22px;
+      line-height: 1.3;
+      margin: 0 0 8px;
+    }
+
+    .homepage-chairs .chair-affiliation {
+      max-width: 260px;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    @media (max-width: 700px) {
+      .homepage-chairs {
+        padding: 32px 20px;
+      }
+
+      .homepage-chairs .chairs-title {
+        font-size: 26px;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+
+      .homepage-chairs .chairs-grid {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 440px;
+        gap: 16px;
+      }
+
+      .homepage-chairs .chair-card {
+        display: grid;
+        grid-template-columns: 88px minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        column-gap: 18px;
+        min-height: 144px;
+        padding: 24px;
+        text-align: left;
+      }
+
+      .homepage-chairs .chair-card .chair-image {
+        grid-row: 1 / 3;
+        width: 88px;
+        height: 88px;
+        margin: 0;
+      }
+
+      .homepage-chairs .chair-name {
+        align-self: end;
+        font-size: 20px;
+        margin-bottom: 4px;
+      }
+
+      .homepage-chairs .chair-affiliation {
+        align-self: start;
+        font-size: 14px;
+      }
+    }
+    /* Homepage calls overview and author updates. */
+    .home-calls {
+      padding: 64px 24px 40px;
+      background: #fff;
+    }
+
+    .home-calls .calls-container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .home-calls h2 {
+      font-size: 36px;
+      font-weight: 900;
+      line-height: 1.25;
+      margin: 0 0 16px;
+      color: #961F12;
+      text-align: center;
+    }
+
+    .home-calls .calls-intro {
+      max-width: 720px;
+      margin: 0 auto 32px;
+      color: #484848;
+      font-size: 18px;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .home-calls .calls-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      border-top: 2px solid #961F12;
+    }
+
+    .home-calls .call-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 180px 120px;
+      gap: 24px;
+      align-items: center;
+      padding: 24px;
+      border-bottom: 1px solid #e6dfdd;
+    }
+
+    .home-calls .call-row:first-child {
+      background: #faf2f0;
+    }
+
+    .home-calls h3 {
+      color: #961F12;
+      font-size: 21px;
+      line-height: 1.3;
+      margin: 0 0 6px;
+    }
+
+    .home-calls .call-description {
+      color: #555;
+      font-size: 16px;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .home-calls .call-deadline {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      color: #333;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .home-calls .deadline-label {
+      color: #666;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .home-calls .tentative-label {
+      color: #666;
+      font-size: 13px;
+      font-weight: 400;
+    }
+
+    .home-calls .call-link {
+      justify-self: end;
+      color: #961F12;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 10px 0;
+    }
+
+    .home-calls .call-link:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .home-calls .calls-note {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.5;
+      margin: 16px 0 0;
+    }
+
+    .home-calls a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 700px) {
+      .home-calls {
+        padding: 40px 20px 32px;
+      }
+
+      .home-calls h2 {
+        font-size: 28px;
+      }
+
+      .home-calls .calls-intro {
+        font-size: 16px;
+      }
+
+      .home-calls .call-row {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 16px;
+        padding: 20px 16px;
+      }
+
+      .home-calls .call-summary {
+        grid-column: 1 / -1;
+      }
+
+      .home-calls h3 {
+        font-size: 20px;
+      }
+
+      .home-calls .call-deadline {
+        font-size: 16px;
+      }
+    }
+    /* A quieter homepage contact area and footer. */
+    .homepage-chairs .home-organizers-link {
+      display: inline-block;
+      padding: 10px 4px;
+      color: #961F12;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 5px;
+    }
+
+    .home-contact {
+      padding: 48px 24px;
+      min-height: 260px;
+      display: flex;
+      align-items: center;
+    }
+
+    .home-contact::before {
+      background: rgba(222, 81, 65, 0.18);
+    }
+
+    .home-contact .contact-content {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .home-contact .contact-card {
+      width: fit-content;
+      max-width: 100%;
+      padding: 24px 28px;
+      background: rgba(255, 255, 255, 0.94);
+      border-left: 3px solid #961F12;
+    }
+
+    .home-contact h2 {
+      color: #961F12;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin: 0 0 8px;
+    }
+
+    .home-contact .contact-content p {
+      color: #555;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.5;
+      margin: 0 0 12px;
+    }
+
+    .home-contact .contact-email {
+      display: inline-block;
+      color: #961F12;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.5;
+      padding: 4px 0;
+      overflow-wrap: anywhere;
+      text-underline-offset: 4px;
+    }
+
+    .home-footer {
+      background: #fff;
+      color: #666;
+      padding: 20px 24px;
+      border-top: 1px solid #eee4e1;
+      text-align: left;
+    }
+
+    .home-footer .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+    }
+
+    .home-footer .footer-name {
+      color: #961F12;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .home-footer .footer-copyright {
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .home-organizers-link:focus-visible,
+    .home-contact a:focus-visible {
+      outline: 2px solid #961F12;
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 700px) {
+      .home-contact {
+        padding: 32px 20px;
+        min-height: 240px;
+      }
+
+      .home-contact .contact-card {
+        padding: 20px;
+      }
+
+      .home-contact h2 {
+        font-size: 18px;
+      }
+
+      .home-footer {
+        padding: 20px;
+      }
+    }
+    .home-calls .call-notification {
+      color: #666;
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+
+    .hero .info-link {
+      color: inherit;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    .hero .info-link:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 4px;
+    }
+  </style>
+  <link rel="stylesheet" href="css/index-typography.css?v=043db30e03f8">
+  <link rel="preload" href="fonts/inter/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/navigation.css?v=5396f1c85e2e">
+  <link rel="stylesheet" href="css/readability.css?v=209e7ea4b887">
+  <link rel="stylesheet" href="css/home-layout.css?v=06a8d071119e">
+  <link rel="stylesheet" href="css/home-cup.css?v=87fe7cf3ff82">
+  <link rel="stylesheet" href="css/footer.css?v=2d027e2271c1">
+  <script src="js/navigation.js?v=c21d33d245ab" defer></script>
+</head>
+
+<body class="home-typography">
+  <!-- Header -->
+  <header class="header" id="site-top">
+    <div class="logo">
+      <a href="./index.html">
+        <div class="logo-container">
+          <img src="./images/wsdm-2027.svg" alt="WSDM 2027 home" width="165" height="56" class="logo-rectangle">
+        </div>
+      </a>
+    </div>
+
+    <!-- Desktop navigation -->
+    <div class="nav">
+      <div class="nav-item">
+        <a href="./index.html" aria-current="page">Home</a>
+      </div>
+      <div class="nav-item">
+        <a href="#">Program</a>
+        <span class="dropdown-icon"></span>
+        <div class="dropdown-menu">
+          <a href="./program-overview.html">Overview</a>
+          <a href="./keynotes.html">Keynotes</a>
+          <a href="./program-committee.html">Program Committee</a>
+          <a href="./accepted-workshops.html">Accepted Workshops</a>
+          <a href="./accepted-tutorials.html">Accepted Tutorials</a>
+          <a href="./accepted-demonstrations.html">Accepted Demonstrations</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="#">Attend</a>
+        <span class="dropdown-icon"></span>
+        <div class="dropdown-menu">
+          <a href="./registration.html">Registration</a>
+          <a href="./travel-venue.html">Venue &amp; Hotels</a>
+          <a href="./visa.html">Visa</a>
+          <a href="https://partnernet.hktb.com/en/destination/hong_kong_experiences/index.html" target="_blank" rel="noopener noreferrer">What to
+            do in HK</a>
+          <a href="./sigir-travel-grant.html">SIGIR Travel Grant</a>
+        </div>
+
+
+
+      </div>
+      <div class="nav-item">
+        <a href="#">WSDM Cup</a>
+        <span class="dropdown-icon" aria-hidden="true"></span>
+        <div class="dropdown-menu">
+          <a href="https://wsdmcup2027.github.io">Writing Agents for Community Notes</a>
+          <a href="https://wsdm2027-cup.github.io/agenticsearch/">Agentic Search over Instruction Trajectories</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="#">Calls</a>
+        <span class="dropdown-icon"></span>
+        <div class="dropdown-menu">
+          <a href="./cffp.html">Call for Full Papers</a>
+          <a href="./cfsp.html">Call for Short Papers</a>
+          <a href="./cfdemo.html">Call for Demonstrations</a>
+          <a href="./cfworkshops.html">Call for Workshops</a>
+          <a href="./cftutorial.html">Call for Tutorials</a>
+          <a href="./cfidt.html">Call for Industry Day Talks</a>
+		  <a href="./cfdc.html">Call for Doctoral Consortium</a>
+		  <a href="./cfwc.html">Call for WSDM Cup Proposals</a>
+		  <a href="./cfp.html">Call for WSDM Day Presentations</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="#">Sponsors</a>
+        <span class="dropdown-icon"></span>
+        <div class="dropdown-menu">
+          <a href="./official-sponsors-partners.html">Sponsors</a>
+          <a href="./sponsoring.html">Become a Sponsor</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="./organizers.html">Organizers</a>
+      </div>
+    </div>
+
+    <!-- Desktop search -->
+    <div class="desktop-search">
+      <div class="search">
+      </div>
+    </div>
+
+    <!-- Right side container for search and menu -->
+    <div class="header-right">
+      <div class="search">
+      </div>
+
+      <!-- Mobile menu button -->
+      <div class="mobile-menu-button">
+        <div class="menu-icon">
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation -->
+  <div class="mobile-nav">
+    <div class="mobile-nav-content">
+      <div class="mobile-nav-header">
+        <div class="logo">
+          <a href="./index.html">WSDM 2027</a>
+        </div>
+        <div class="close-button">
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+      <div class="mobile-nav-items">
+        <div class="mobile-nav-item">
+          <a href="./index.html" aria-current="page">Home</a>
+        </div>
+        <div class="mobile-nav-item">
+          <a href="#">Program</a>
+          <div class="mobile-dropdown">
+            <a href="./program-overview.html">Overview</a>
+            <a href="./keynotes.html">Keynotes</a>
+            <a href="./program-committee.html">Program Committee</a>
+            <a href="./accepted-workshops.html">Accepted Workshops</a>
+            <a href="./accepted-tutorials.html">Accepted Tutorials</a>
+            <a href="./accepted-demonstrations.html">Accepted Demonstrations</a>
+          </div>
+        </div>
+        <div class="mobile-nav-item">
+          <a href="#">Attend</a>
+          <div class="mobile-dropdown">
+            <a href="./registration.html">Registration</a>
+            <a href="./travel-venue.html">Venue &amp; Hotels</a>
+            <a href="./visa.html">Visa</a>
+            <a href="https://partnernet.hktb.com/en/destination/hong_kong_experiences/index.html" target="_blank" rel="noopener noreferrer">What
+              to do in HK</a>
+            <a href="./sigir-travel-grant.html">SIGIR Travel Grant</a>
+          </div>
+
+        </div>
+        <div class="mobile-nav-item">
+          <a href="#">WSDM Cup</a>
+          <div class="mobile-dropdown">
+            <a href="https://wsdmcup2027.github.io">Writing Agents for Community Notes</a>
+            <a href="https://wsdm2027-cup.github.io/agenticsearch/">Agentic Search over Instruction Trajectories</a>
+          </div>
+        </div>
+        <div class="mobile-nav-item">
+          <a href="#">Calls</a>
+          <div class="mobile-dropdown">
+            <a href="./cffp.html">Call for Full Papers</a>
+            <a href="./cfsp.html">Call for Short Papers</a>
+            <a href="./cfdemo.html">Call for Demonstrations</a>
+            <a href="./cfworkshops.html">Call for Workshops</a>
+            <a href="./cftutorial.html">Call for Tutorials</a>
+            <a href="./cfidt.html">Call for Industry Day Talks</a>
+			<a href="./cfdc.html">Call for Doctoral Consortium</a>
+			<a href="./cfwc.html">Call for WSDM Cup Proposals</a>
+			<a href="./cfp.html">Call for WSDM Day Presentations</a>
+          </div>
+        </div>
+        <div class="mobile-nav-item">
+          <a href="#">Sponsors</a>
+          <div class="mobile-dropdown">
+            <a href="./official-sponsors-partners.html">Sponsors</a>
+            <a href="./sponsoring.html">Become a Sponsor</a>
+          </div>
+        </div>
+        <div class="mobile-nav-item">
+          <a href="./organizers.html">Organizers</a>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- Main content -->
+  <main class="main-content">
+    <!-- Hero section -->
+    <section class="hero">
+      <h1>The WSDM 2027 @ Hong&nbsp;Kong</h1>
+      <p>The 20th ACM International Conference on Web Search and Data Mining</p>
+
+      <!-- Info section embedded in hero -->
+      <div class="info-container">
+        <div class="info-left">
+          <div class="box box1">
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" stroke="#ffffff" stroke-width="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" stroke="#ffffff" stroke-width="2" />
+                  <line x1="8" y1="2" x2="8" y2="6" stroke="#ffffff" stroke-width="2" />
+                  <line x1="3" y1="10" x2="21" y2="10" stroke="#ffffff" stroke-width="2" />
+                </svg>
+              </div>
+              <div class="info-content">
+                <p><span class="info-label info-label-date">Date:</span> <span class="info-value"> February 15–19, 2027</span></p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
+                    stroke="#ffffff" stroke-width="2" />
+                </svg>
+              </div>
+              <div class="info-content">
+                <p><span class="info-label">Location:</span> <span class="info-value"><a class="info-link" href="./travel-venue.html">Cordis, Hong Kong, 555 Shanghai
+                    St, Mong Kok</a></span></p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+                    stroke="#ffffff" stroke-width="2" />
+                </svg>
+              </div>
+              <div class="info-content">
+                <p><span class="info-label">Contact:</span> <span class="info-value"> <a class="info-link" href="mailto:wsdm2027.acm@polyu.edu.hk">wsdm2027.acm@<wbr>polyu.edu.hk</a></span></p>
+              </div>
+            </div>
+          </div>
+          <div class="box box2" style="display:none;">
+            <div class="registration-section">
+              <div class="registration-content">
+                <div class="registration-text">
+                  <h3>Registration</h3>
+                  <p>Explore registration fees, pass options and policies for joining WSDM 2027 in Hong Kong.</p>
+                </div>
+                <div class="registration-button">
+                  <span class="border-top-left"></span>
+                  <span class="border-top-right"></span>
+                  <span class="border-bottom-left"></span>
+                  <span class="border-bottom-right"></span>
+                  <span class="border-left-top"></span>
+                  <span class="border-left-bottom"></span>
+                  <span class="border-right-top"></span>
+                  <span class="border-right-bottom"></span>
+                  <a href="./registration.html">VIEW REGISTRATION</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-right">
+          <div class="box box3">
+            <div class="intro-section">
+              <p>WSDM (pronounced "wisdom") is one of the premier conferences on web-inspired research involving search
+                and data mining. WSDM is a highly selective conference that includes invited talks, as well as refereed
+                full papers. WSDM publishes original, high-quality papers related to search and data mining on the Web
+                and the Social Web, with an emphasis on practical yet principled novel models of search and data mining,
+                algorithm design and analysis, economic implications, and in-depth experimental analysis of accuracy and
+                performance.</p>
+              <a class="hero-register" href="https://cvent.me/a90bbe">
+                Register for WSDM 2027 <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keynote Speakers -->
+    <section class="speakers-section">
+      <h2>Keynote Speakers</h2>
+      <p class="speaker-order">Listed in order of presentation.</p>
+      <div class="speakers-grid">
+        <a class="speaker" href="./keynotes.html#bowen-zhou">
+          <img src="./images/speaker/bowenzhou.jpg" alt="" loading="lazy">
+          <h3>Bowen Zhou</h3>
+          <p>IEEE Fellow &amp; CAAI Fellow; Director &amp; Chief Scientist of Shanghai AI Lab, Chair Professor at Tsinghua University</p>
+        </a>
+        <a class="speaker" href="./keynotes.html#jimmy-huang">
+          <img src="./images/speaker/jimmy.jpg" alt="" loading="lazy">
+          <h3>Jimmy Huang</h3>
+          <p>Fellow of Canadian Academy of Engineering; Tier 1 York Research Chair Professor, York University</p>
+        </a>
+        <a class="speaker" href="./keynotes.html#jingrui-he">
+          <img src="./images/speaker/Jingrui-He-2022.jpg" alt="" loading="lazy">
+          <h3>Jingrui He</h3>
+          <p>Professor, University of Illinois Urbana-Champaign</p>
+        </a>
+        <a class="speaker" href="./keynotes.html#tat-seng-chua">
+          <img src="./images/speaker/chua.jpg" alt="" loading="lazy">
+          <h3>Tat-Seng Chua</h3>
+          <p>Professor, National University of Singapore; Fellow of the Singapore National Academy of Science</p>
+        </a>
+        <a class="speaker" href="./keynotes.html#aristides-gionis">
+          <img src="./images/speaker/gionis.jpg" alt="" loading="lazy">
+          <h3>Aristides Gionis</h3>
+          <p>WASP Professor, KTH Royal Institute of Technology</p>
+        </a>
+        <a class="speaker" href="./keynotes.html#ricardo-baeza-yates">
+          <img src="./images/speaker/baeza-yates.jpg" alt="" loading="lazy">
+          <h3>Ricardo Baeza&#8209;Yates</h3>
+          <p>Search Chief Scientist at You.com<br>ACM Fellow &amp; IEEE Fellow</p>
+        </a>
+        <a class="speaker" href="./keynotes.html#lars-backstrom">
+          <img src="./images/speaker/backstrom.jpg" alt="" loading="lazy">
+          <h3>Lars Backstrom</h3>
+          <p>Vice President of Meta</p>
+        </a>
+      </div>
+      <a class="keynotes-link" href="./keynotes.html">View keynote schedule <span aria-hidden="true">&rarr;</span></a>
+    </section>
+
+    <section class="home-cup" aria-labelledby="cup-title">
+      <div class="cup-inner">
+        <header class="cup-heading">
+          <div>
+            <h2 id="cup-title">
+              <svg class="cup-trophy" viewBox="0 0 54 54" fill="none" aria-hidden="true">
+                <g stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 10H6v6c0 7 5 11 13 11m20-17h9v6c0 7-5 11-13 11"/>
+                  <path d="M15 7h24l-2 14c-.9 6.7-5.1 11-10 11s-9.1-4.3-10-11Z" fill="currentColor" fill-opacity=".13"/>
+                  <path d="M27 32v7m-8 5h16l-3-5H22Zm-4 4h24"/>
+                </g>
+                <path d="m27 12 1.7 3.5 3.8.6-2.8 2.7.7 3.8L27 20.8l-3.4 1.8.7-3.8-2.8-2.7 3.8-.6Z" fill="currentColor"/>
+              </svg>
+              WSDM Cup 2027
+            </h2>
+            <p>Choose a challenge and build your entry.</p>
+          </div>
+          <p class="cup-total">
+            <strong><small>US$</small>20,000</strong>
+            <span>Combined prize pool across two competitions</span>
+          </p>
+        </header>
+
+        <div class="cup-challenges">
+          <article class="cup-card">
+            <div class="cup-art">
+              <svg viewBox="0 0 380 132" role="img" aria-labelledby="cup-notes-diagram">
+                <title id="cup-notes-diagram">A post on X and a cited source inform a Community Note.</title>
+                <g fill="none" stroke="#98783e" stroke-width="1.5" stroke-dasharray="3 4">
+                  <path d="M152 40h45q10 0 10 10v14m88-25v25"/>
+                </g>
+                <rect x="15" y="20" width="149" height="88" rx="7" fill="#243451" opacity=".09"/>
+                <rect x="15" y="16" width="149" height="88" rx="7" fill="#fffdf7" stroke="#aa987b"/>
+                <rect x="28" y="28" width="23" height="23" rx="5" fill="#1a2a3b"/>
+                <path d="m34 33 9.8 13h2l-9.8-13Zm11 0-4.2 5.1m-2.2 3L34 46" fill="none" stroke="#fff" stroke-width="1.25"/>
+                <text x="60" y="45" fill="#223147" font-size="15" font-weight="650">Post on X</text>
+                <path d="M29 62h106m-106 9h94m-94 9h62" stroke="#c2c9c9" stroke-width="3" stroke-linecap="round"/>
+                <rect x="241" y="12" width="105" height="30" rx="15" fill="#fdf7e6" stroke="#ac8f5a"/>
+                <g fill="none" stroke="#816020" stroke-width="1.6" stroke-linecap="round">
+                  <path d="m256 28 4-4m-2 7-1 1a3.2 3.2 0 0 1-4.5-4.5l3-3m4.5 3 1-1a3.2 3.2 0 0 0-4.5-4.5l-2 2" transform="translate(2 0)"/>
+                </g>
+                <text x="271" y="32" fill="#694f24" font-size="14" font-weight="600">Source</text>
+                <rect x="135" y="60" width="222" height="61" rx="7" fill="#26364a" opacity=".12"/>
+                <rect x="135" y="56" width="222" height="61" rx="7" fill="#fdfcf7" stroke="#8e8068"/>
+                <rect x="146" y="68" width="25" height="25" rx="6" fill="#ecdbac"/>
+                <path d="M152 74h13v9h-6l-4 3v-3h-3Zm3 3h7m-7 3h5" fill="none" stroke="#755520" stroke-width="1.3" stroke-linejoin="round"/>
+                <text x="180" y="81" fill="#223147" font-size="16" font-weight="650">Community Note</text>
+                <path d="M181 93h152m-152 9h103" stroke="#c2c9c9" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="cup-card-body">
+              <h3>Writing Agents for Community Notes</h3>
+              <p>Build an agent that checks claims in posts on X and writes Community Notes. Real users rate how helpful the notes are.</p>
+              <div class="cup-card-footer">
+                <p class="cup-prize"><strong>US$10,000</strong> prize pool</p>
+                <a class="cup-register" href="https://wsdmcup2027.github.io/#participate">Register your agent <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="cup-card">
+            <div class="cup-art">
+              <svg viewBox="0 0 380 132" role="img" aria-labelledby="cup-search-diagram">
+                <title id="cup-search-diagram">Retrieve past trajectories for the current task to guide the agent's next action.</title>
+                <g fill="none" stroke="#6d91ac" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M75 58h60m-5-4 5 4-5 4m115-4h59m-5-4 5 4-5 4" />
+                </g>
+                <rect x="22" y="32" width="55" height="55" rx="11" fill="#93a9b5" opacity=".24"/>
+                <rect x="22" y="29" width="55" height="55" rx="11" fill="#f6fcff" stroke="#7c9bae"/>
+                <g fill="none" stroke="#3d637d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M40 43h13l7 7v20H40Zm13 0v7h7m-15 6h9m-9 6h6"/>
+                </g>
+                <rect x="140" y="24" width="100" height="69" rx="12" fill="#718fa4" opacity=".26"/>
+                <rect x="140" y="20" width="100" height="69" rx="12" fill="#253e58" stroke="#49657f"/>
+                <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M154 66h10c10 0 11-30 24-30h17m-24 18c11 0 11 17 23 17h18" stroke="#7190a8" stroke-width="1.6"/>
+                  <path d="M154 66h10c11 0 10-12 20-12h13c11 0 11-13 23-13h7" stroke="#f0cf81" stroke-width="2.8"/>
+                </g>
+                <g fill="#eed28b"><circle cx="154" cy="66" r="3"/><circle cx="190" cy="54" r="3"/><circle cx="226" cy="41" r="3"/></g>
+                <g fill="#95b3c7"><circle cx="205" cy="36" r="2.5"/><circle cx="222" cy="71" r="2.5"/></g>
+                <rect x="305" y="32" width="55" height="55" rx="11" fill="#93a9b5" opacity=".24"/>
+                <rect x="305" y="29" width="55" height="55" rx="11" fill="#f6fcff" stroke="#7c9bae"/>
+                <path d="M320 66v-6a9 9 0 0 1 9-9h14m-7-7 7 7-7 7" fill="none" stroke="#3d637d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <g fill="#29465b" font-size="14" font-weight="600" text-anchor="middle">
+                  <text x="49" y="110">Current task</text>
+                  <text x="190" y="110">Past trajectories</text>
+                  <text x="332" y="110">Next action</text>
+                </g>
+              </svg>
+            </div>
+            <div class="cup-card-body">
+              <h3>Agentic Search over Instruction Trajectories</h3>
+              <p>Design a retrieval method that finds useful steps in past tasks and adapts them to guide an agent’s next action on a new task.</p>
+              <div class="cup-card-footer">
+                <p class="cup-prize"><strong>US$10,000</strong> prize pool</p>
+                <a class="cup-register" href="https://wsdm2027-cup.github.io/agenticsearch/#participation">Register your team <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chairs Section -->
+    <div class="home-chair-overview">
+    <section class="chairs-section general-chairs homepage-chairs">
+      <div class="container">
+        <!-- General Chairs -->
+        <div class="chairs-category">
+          <h2 class="chairs-title">General Chairs</h2>
+          <div class="chairs-grid">
+            <div class="chair-card">
+              <div class="chair-image">
+                <img src="./images/chairs/HUANGXiao.jpg" alt="Xiao Huang" loading="lazy">
+              </div>
+              <h3 class="chair-name">Xiao Huang</h3>
+              <p class="chair-affiliation">The Hong Kong Polytechnic University</p>
+            </div>
+            <div class="chair-card">
+              <div class="chair-image">
+                <img src="./images/chairs/yanghongxia.jpg" alt="Hongxia Yang" loading="lazy">
+              </div>
+              <h3 class="chair-name">Hongxia Yang</h3>
+              <p class="chair-affiliation">The Hong Kong Polytechnic University</p>
+            </div>
+            <div class="chair-card">
+              <div class="chair-image">
+                <img src="./images/chairs/songyang.jpg" alt="Yang Song" loading="lazy">
+              </div>
+              <h3 class="chair-name">Yang Song</h3>
+              <p class="chair-affiliation">Meta</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+    <section class="chairs-section program-chairs homepage-chairs">
+      <div class="container">
+
+
+        <!-- Program Chairs -->
+        <div class="chairs-category">
+          <h2 class="chairs-title">Program Chairs</h2>
+          <div class="chairs-grid">
+            <div class="chair-card chair-card-1">
+              <div class="chair-image">
+                <img src="./images/chairs/huxia.jpg" alt="Xia Hu" loading="lazy">
+              </div>
+              <h3 class="chair-name chair-name-1">Xia Hu</h3>
+              <p class="chair-affiliation chair-name-1">Shanghai AI Lab</p>
+            </div>
+            <div class="chair-card chair-card-1">
+              <div class="chair-image">
+                <img src="./images/chairs/jamescaverlee.jpg" alt="James Caverlee" loading="lazy">
+              </div>
+              <h3 class="chair-name chair-name-1">James Caverlee</h3>
+              <p class="chair-affiliation chair-name-1">Texas A&M University</p>
+            </div>
+            <div class="chair-card chair-card-1">
+              <div class="chair-image">
+                <img src="./images/chairs/changyi.jpg" alt="Yi Chang" loading="lazy">
+              </div>
+              <h3 class="chair-name chair-name-1">Yi Chang</h3>
+              <p class="chair-affiliation chair-name-1">Jilin University</p>
+            </div>
+          </div>
+        </div>
+
+
+
+
+      </div>
+      <!-- Contact Section -->
+
+    </section>
+        <div class="more-organizers">
+          <a href="./organizers.html" class="home-organizers-link">View all organizers &rarr;</a>
+        </div>
+    </div>
+    <section class="contact-section home-contact" aria-labelledby="home-contact-title">
+      <div class="contact-content">
+        <div class="contact-card">
+          <h2 id="home-contact-title">Questions about WSDM 2027?</h2>
+          <p>Get in touch with the organizing team.</p>
+          <a href="mailto:wsdm2027.acm@polyu.edu.hk" class="contact-email">wsdm2027.acm@polyu.edu.hk</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <p class="site-footer-copyright">© 2027 WSDM 2027. All rights reserved.</p>
+        <a class="site-footer-top" href="#site-top">Back to top ↑</a>
+      </div>
+    </footer>
+
+  </main>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const mobileMenuBtn = document.querySelector('.mobile-menu-button');
+        const closeBtn = document.querySelector('.close-button');
+        const mobileNav = document.querySelector('.mobile-nav');
+
+        if (mobileMenuBtn) {
+          mobileMenuBtn.addEventListener('click', function () {
+            mobileNav.classList.add('active');
+          });
+        }
+
+        if (closeBtn) {
+          closeBtn.addEventListener('click', function () {
+            mobileNav.classList.remove('active');
+          });
+        }
+
+        // 点击菜单外部关闭菜单
+        document.addEventListener('click', function (event) {
+          if (mobileNav.classList.contains('active') &&
+            !mobileNav.contains(event.target) &&
+            !mobileMenuBtn.contains(event.target)) {
+            mobileNav.classList.remove('active');
+          }
+        });
+
+        // 移动端下拉菜单切换
+        const mobileNavItems = document.querySelectorAll('.mobile-nav-item');
+        mobileNavItems.forEach(item => {
+          const link = item.querySelector('a');
+          if (link.nextElementSibling && link.nextElementSibling.classList.contains('mobile-dropdown')) {
+            link.addEventListener('click', function (e) {
+              e.preventDefault();
+              item.classList.toggle('active');
+            });
+          }
+        });
+      });
+    </script>
+</body>
+
+</html>

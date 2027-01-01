@@ -7,16 +7,16 @@
 引用数保留来源与查询日，跨所有方向和日期按论文ID、DOI、URL、标题及改题别名去重。
 计划北京时间每天10:00；运行和发布约定见 [AUTOMATION.md](AUTOMATION.md)，日程启用状态由调度端核验。
 
-[仓库首页](../README.md) · [全部历史月份](archive/README.md) · [最新月份 2026-12](archive/2026-12.md)
+[仓库首页](../README.md) · [全部历史月份](archive/README.md) · [最新月份 2027-01](archive/2027-01.md)
 
 ## 最近 7 期
 
 | 日期 | 主题 | 篇数 | 阅读 |
 | --- | --- | ---: | --- |
+| 2027-01-01 | 多模态推理与逐步奖励 | 5 | [Markdown](2027-01-01/report.md) · [PDF](2027-01-01/report.pdf) |
 | 2026-12-31 | 大模型推理训练的数据、损失与奖励 | 5 | [Markdown](2026-12-31/report.md) · [PDF](2026-12-31/report.pdf) |
 | 2026-12-30 | 扩散语言模型的解掩码与推理 | 5 | [Markdown](2026-12-30/report.md) · [PDF](2026-12-30/report.pdf) |
 | 2026-12-29 | 蒸馏、奖励建模与高效推理 | 5 | [Markdown](2026-12-29/report.md) · [PDF](2026-12-29/report.pdf) |
 | 2026-12-26 | 长视频生成、三维拼接与证据筛选 | 5 | [Markdown](2026-12-26/report.md) · [PDF](2026-12-26/report.pdf) |
 | 2026-12-25 | 任务表征、多样化推理与并行解码 | 5 | [Markdown](2026-12-25/report.md) · [PDF](2026-12-25/report.pdf) |
 | 2026-12-24 | 蒸馏取舍与高效探索 | 5 | [Markdown](2026-12-24/report.md) · [PDF](2026-12-24/report.pdf) |
-| 2026-12-23 | 模型评估、空间推理与训练 | 5 | [Markdown](2026-12-23/report.md) · [PDF](2026-12-23/report.pdf) |

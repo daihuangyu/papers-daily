@@ -1,0 +1,111 @@
+{
+  "eye": {
+    "repository": "https://github.com/chen-xw/BEE-Official-Code",
+    "project": "https://self-improvement-tool.github.io/bee.github.io/",
+    "commit": "ef82bd15668f8bf6500dfbf0a93ea67e986b5a61",
+    "status": "available_static_review",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "10d0ecf9b8cc753bd2c8e52935c52f212ecaf93974d06694cd089abdaaf7d9d7",
+        "source_url": "https://raw.githubusercontent.com/chen-xw/BEE-Official-Code/ef82bd15668f8bf6500dfbf0a93ea67e986b5a61/README.md"
+      },
+      {
+        "path": "EasyR1-main/examples/reward_function/bee_reward_adaptive.py",
+        "sha256": "9b04cffed75c98f2b2fde51c3ced7c756d8d181443ab89c75b9b533d4459a76d",
+        "source_url": "https://raw.githubusercontent.com/chen-xw/BEE-Official-Code/ef82bd15668f8bf6500dfbf0a93ea67e986b5a61/EasyR1-main/examples/reward_function/bee_reward_adaptive.py"
+      },
+      {
+        "path": "EasyR1-main/verl/trainer/ray_trainer.py",
+        "sha256": "118176196c51c16c775cab6ee14763946a11578fb162d1f553112677aef1aea9",
+        "source_url": "https://raw.githubusercontent.com/chen-xw/BEE-Official-Code/ef82bd15668f8bf6500dfbf0a93ea67e986b5a61/EasyR1-main/verl/trainer/ray_trainer.py"
+      },
+      {
+        "path": "LlamaFactory-main/configs/train_full/qwen3vl_4b/BEE_SFT.yaml",
+        "sha256": "cf92e3eb15d4ee43a2ecadf07ba404c92256e18112ee185d98c183792c8937dd",
+        "source_url": "https://raw.githubusercontent.com/chen-xw/BEE-Official-Code/ef82bd15668f8bf6500dfbf0a93ea67e986b5a61/LlamaFactory-main/configs/train_full/qwen3vl_4b/BEE_SFT.yaml"
+      }
+    ],
+    "notes": "Reviewed BEE SFT configuration, adaptive reward, per-group correctness cache in Ray trainer and release notes.",
+    "experiments_executed": false
+  },
+  "think": {
+    "repository": "https://github.com/chenhaoqcdyq/lmr-codes",
+    "project": "https://chenhaoqcdyq.github.io/LMR/",
+    "commit": "7ec24d3e23a3f6d60826956bb384614e778cef3b",
+    "status": "available_static_review",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "82ace68df926c5a5de2792dc5601f0803c14f0b87de2938902bb0afe318e9633",
+        "source_url": "https://raw.githubusercontent.com/chenhaoqcdyq/lmr-codes/7ec24d3e23a3f6d60826956bb384614e778cef3b/README.md"
+      },
+      {
+        "path": "generate.py",
+        "sha256": "b1aa097266ccc75aa40b9a70a7c507f09fe30c0098373616fcb8aef81c71fef6",
+        "source_url": "https://raw.githubusercontent.com/chenhaoqcdyq/lmr-codes/7ec24d3e23a3f6d60826956bb384614e778cef3b/generate.py"
+      },
+      {
+        "path": "models/t2m_trans_cache.py",
+        "sha256": "5dcf8d9c7d1188e7e2d4a118bf952dede792e68be6f834eb1872fbbb6930253e",
+        "source_url": "https://raw.githubusercontent.com/chenhaoqcdyq/lmr-codes/7ec24d3e23a3f6d60826956bb384614e778cef3b/models/t2m_trans_cache.py"
+      },
+      {
+        "path": "models/vqvae.py",
+        "sha256": "e2dfe4fc8f96dd2fab6879f47849046e0b539db88964a1607a212d629418f5b9",
+        "source_url": "https://raw.githubusercontent.com/chenhaoqcdyq/lmr-codes/7ec24d3e23a3f6d60826956bb384614e778cef3b/models/vqvae.py"
+      }
+    ],
+    "notes": "Reviewed public generation, cached autoregressive transformer and motion VQ-VAE. Public files concentrate on generation, rather than all training stages.",
+    "experiments_executed": false
+  },
+  "motion": {
+    "repository": "https://github.com/Xiaofeng-Tan/MotionRFT",
+    "project": "https://xiaofeng-tan.github.io/projects/MotionRFT/",
+    "commit": "a68c5f7dbac5c57e8a54cfe50c2161ef4856be1e",
+    "status": "available_static_review",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "42e5e53ee7d9c6cd5c9dba944c2eb78855537d9b43a76711d252065e6ac96367",
+        "source_url": "https://raw.githubusercontent.com/Xiaofeng-Tan/MotionRFT/a68c5f7dbac5c57e8a54cfe50c2161ef4856be1e/README.md"
+      },
+      {
+        "path": "RFT_MLD/motionrft_mld.py",
+        "sha256": "f85210f5e70f501a3efdae8e843e559a7b1d5d2ffaf1c47b54467f78a0f4ac4b",
+        "source_url": "https://raw.githubusercontent.com/Xiaofeng-Tan/MotionRFT/a68c5f7dbac5c57e8a54cfe50c2161ef4856be1e/RFT_MLD/motionrft_mld.py"
+      },
+      {
+        "path": "RFT_MLD/reward_adapter.py",
+        "sha256": "1d9bb112420f6a3f6ff72ab9789a6112378e83e78bd284d8908bae8f7a96a224",
+        "source_url": "https://raw.githubusercontent.com/Xiaofeng-Tan/MotionRFT/a68c5f7dbac5c57e8a54cfe50c2161ef4856be1e/RFT_MLD/reward_adapter.py"
+      },
+      {
+        "path": "motionreward/models/multi_repr_retrieval.py",
+        "sha256": "8253168cce88f3d5ea602a3ddc6d32017d39d6f2f519fe754877978c84c29ea5",
+        "source_url": "https://raw.githubusercontent.com/Xiaofeng-Tan/MotionRFT/a68c5f7dbac5c57e8a54cfe50c2161ef4856be1e/motionreward/models/multi_repr_retrieval.py"
+      }
+    ],
+    "notes": "Reviewed public MotionReward multi-representation scoring and MLD tuning entrypoint. The repository also provides settings for other motion backbones.",
+    "experiments_executed": false
+  },
+  "trace": {
+    "repository": null,
+    "project": null,
+    "commit": null,
+    "status": "not_located",
+    "files": [],
+    "notes": "No paper-specific repository was linked in the author manuscript or found by exact-title search. Algorithm and appendix were reviewed.",
+    "experiments_executed": false
+  },
+  "tam": {
+    "repository": "https://anonymous.4open.science/r/TAMTRL-F1F8",
+    "project": null,
+    "commit": null,
+    "status": "submission_link_unavailable",
+    "files": [],
+    "notes": "Manuscript points to https://anonymous.4open.science/r/TAMTRL-F1F8, which returned HTTP 401 at query time. Read paper algorithms and appendices; repository implementation was unavailable.",
+    "experiments_executed": false,
+    "access_status_code": 401
+  }
+}

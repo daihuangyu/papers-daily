@@ -1,0 +1,1256 @@
+{
+  "schema_version": 2,
+  "date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "direction": "CCF_Papers",
+  "topic": "多模态推理与逐步奖励",
+  "selection_year": 2027,
+  "selection_basis": "acceptance_year",
+  "window_start": "2027-01-01",
+  "window_end": "2027-12-31",
+  "window_semantics": "Calendar year of the official main conference or final journal issue. Earliest preprint may predate issue year.",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "composition": {
+    "CCF_A": 4,
+    "CCF_B": 1,
+    "oral": 0,
+    "poster": 0,
+    "spotlight": 0,
+    "unknown": 5,
+    "presentation_not_applicable": 5
+  },
+  "sources": [
+    {
+      "id": "arxiv:2607.11106",
+      "key": "eye",
+      "type": "paper",
+      "paper_type": "journal_regular",
+      "title": "Beyond the Eye: Efficient Multimodal Reasoning via Self-Regulated Implicit Visual Tools",
+      "authors": [
+        "Xiuwei Chen",
+        "Quanlin Chen",
+        "Wentao Hu",
+        "Zisheng Chen",
+        "Kun Xiang",
+        "Zehua Ma",
+        "Mingyang Zhang",
+        "Jianhua Han",
+        "Hanhui Li",
+        "Hang Xu",
+        "Xiaodan Liang"
+      ],
+      "title_aliases": [],
+      "published": "2026-07-13",
+      "original_date": "2026-07-13",
+      "publication_evidence_url": "https://arxiv.org/abs/2607.11106v1",
+      "first_release_evidence": {
+        "arxiv_v1": "2026-07-13",
+        "url": "https://arxiv.org/abs/2607.11106v1",
+        "snapshot": "assets/official-records/eye-first.html",
+        "snapshot_sha256": "03086b04b1f533727e92415aa5818eee06e002b4caa3ed6152d14079bac81706"
+      },
+      "url": "https://ieeexplore.ieee.org/document/11744499/",
+      "doi": "10.1109/tpami.2026.3745877",
+      "arxiv_id": "2607.11106",
+      "canonical_urls": [
+        "https://ieeexplore.ieee.org/document/11744499/",
+        "https://doi.org/10.1109/tpami.2026.3745877",
+        "https://arxiv.org/abs/2607.11106",
+        "https://arxiv.org/abs/2607.11106v1",
+        "https://arxiv.org/pdf/2607.11106v1",
+        "https://doi.org/10.48550/arXiv.2607.11106"
+      ],
+      "venue": "IEEE TPAMI",
+      "acceptance_year": 2027,
+      "ccf_rank": "A",
+      "presentation_type": "unknown",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "CCF seventh edition, published 2026-03-31 with 2026-04-09 correction",
+          "queried_at": "2027-01-01",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "physical_pdf_page": 51
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://doi.org/10.1109/tpami.2026.3745877",
+          "publisher_landing": "https://ieeexplore.ieee.org/document/11744499/",
+          "title": "Beyond the Eye: Efficient Multimodal Reasoning via Self-Regulated Implicit Visual Tools",
+          "year": 2027,
+          "year_basis": "publisher-assigned January 2027 formal journal issue; editorial decision date not inferred",
+          "volume": "49",
+          "issue": "1",
+          "article_number": null,
+          "pages": "1424-1438",
+          "publisher_crossref_api_url": "https://api.crossref.org/works/10.1109/tpami.2026.3745877",
+          "snapshot": "assets/official-records/eye-crossref.json",
+          "snapshot_sha256": "9e7eb638ee83d762546e85723baa3d32d1ff51a2b5c724fff693ccce6332b57d",
+          "europe_pmc": {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42905595&resultType=core&format=json",
+            "snapshot": "assets/official-records/eye-europepmc.json",
+            "snapshot_sha256": "1a6db62daf9d591a4fbab63275b63662ed59fbe272ec04180fdda67ee7750c5e"
+          }
+        },
+        "presentation": {
+          "verified": false,
+          "not_applicable": true,
+          "reason": "Regular journal article, no conference presentation category."
+        }
+      },
+      "citation_count": {
+        "value": 2,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7168262836",
+        "queried_at": "2027-01-01",
+        "timezone": "Asia/Shanghai",
+        "matched_by": "DOI, author-linked arXiv identifier and normalized title",
+        "record_updated_at": "2026-12-23T07:11:59.697180",
+        "snapshot": "assets/citation-records/eye-cite.json",
+        "snapshot_sha256": "f6b82bb784fc360ed079fc1a7260946bc8fb406f004c3012b0a59960f08499a3"
+      },
+      "pdf_url": "https://arxiv.org/pdf/2607.11106v1",
+      "pdf_version": {
+        "reviewed_url": "https://arxiv.org/pdf/2607.11106v1",
+        "type": "author arXiv manuscript",
+        "version": "v1",
+        "sha256": "675b4b87ed7c894f066bd85c6e075cbd18ac9804a7f7f0b56b3bb7a21bd962ad",
+        "pages": 46,
+        "snapshot": "assets/official-records/eye-arxiv.html",
+        "snapshot_sha256": "6e6dc79d5a60dac1d2ad0838916169fa6c0e2c6c9bd1017e188e2a9a76f8f066"
+      },
+      "source_pdf_pages": 46,
+      "source_pdf_sha256": "675b4b87ed7c894f066bd85c6e075cbd18ac9804a7f7f0b56b3bb7a21bd962ad",
+      "code_url": "https://github.com/chen-xw/BEE-Official-Code",
+      "code_availability": {
+        "repository": "https://github.com/chen-xw/BEE-Official-Code",
+        "project": "https://self-improvement-tool.github.io/bee.github.io/",
+        "commit": "ef82bd15668f8bf6500dfbf0a93ea67e986b5a61",
+        "status": "available_static_review",
+        "files": [
+          {
+            "path": "README.md",
+            "sha256": "10d0ecf9b8cc753bd2c8e52935c52f212ecaf93974d06694cd089abdaaf7d9d7",
+            "source_url": "https://raw.githubusercontent.com/chen-xw/BEE-Official-Code/ef82bd15668f8bf6500dfbf0a93ea67e986b5a61/README.md"
+          },
+          {
+            "path": "EasyR1-main/examples/reward_function/bee_reward_adaptive.py",
+            "sha256": "9b04cffed75c98f2b2fde51c3ced7c756d8d181443ab89c75b9b533d4459a76d",
+            "source_url": "https://raw.githubusercontent.com/chen-xw/BEE-Official-Code/ef82bd15668f8bf6500dfbf0a93ea67e986b5a61/EasyR1-main/examples/reward_function/bee_reward_adaptive.py"
+          },
+          {
+            "path": "EasyR1-main/verl/trainer/ray_trainer.py",
+            "sha256": "118176196c51c16c775cab6ee14763946a11578fb162d1f553112677aef1aea9",
+            "source_url": "https://raw.githubusercontent.com/chen-xw/BEE-Official-Code/ef82bd15668f8bf6500dfbf0a93ea67e986b5a61/EasyR1-main/verl/trainer/ray_trainer.py"
+          },
+          {
+            "path": "LlamaFactory-main/configs/train_full/qwen3vl_4b/BEE_SFT.yaml",
+            "sha256": "cf92e3eb15d4ee43a2ecadf07ba404c92256e18112ee185d98c183792c8937dd",
+            "source_url": "https://raw.githubusercontent.com/chen-xw/BEE-Official-Code/ef82bd15668f8bf6500dfbf0a93ea67e986b5a61/LlamaFactory-main/configs/train_full/qwen3vl_4b/BEE_SFT.yaml"
+          }
+        ],
+        "notes": "Reviewed BEE SFT configuration, adaptive reward, per-group correctness cache in Ray trainer and release notes.",
+        "experiments_executed": false
+      },
+      "project_or_author_blog_url": "https://self-improvement-tool.github.io/bee.github.io/",
+      "figures": [
+        {
+          "paper": "eye",
+          "file": "eye-fig2.png",
+          "figure": "fig2",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2607.11106v1",
+          "physical_pdf_page": 4,
+          "crop_points_from_top_left": [
+            46,
+            40,
+            567,
+            366
+          ],
+          "pdf_sha256": "675b4b87ed7c894f066bd85c6e075cbd18ac9804a7f7f0b56b3bb7a21bd962ad",
+          "sha256": "f6701367995445069593968843b72de55715be763da91179fd789d49e0084f39",
+          "pixels": [
+            1563,
+            978
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 1 · 作者 PDF arXiv v1，Figure 2，物理第 4 页。读左边工具触发路径，再看右边 SFT 与奖励校准两阶段。架构示意中的操作流程不是速度测量。"
+        },
+        {
+          "paper": "eye",
+          "file": "eye-table1.png",
+          "figure": "table1",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2607.11106v1",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            46,
+            38,
+            568,
+            310
+          ],
+          "pdf_sha256": "675b4b87ed7c894f066bd85c6e075cbd18ac9804a7f7f0b56b3bb7a21bd962ad",
+          "sha256": "4e5946c3eaa50ceb0fb28bf74479d795eee7bac4834fa61978d0af7daaca6fca",
+          "pixels": [
+            1566,
+            816
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 2 · 作者 PDF arXiv v1，Table 1，物理第 8 页。按同尺寸底座纵向读。同为 Qwen3-VL 8B，RW-Avg 从 69.1 到 75.3，POPE 从 87.6 到 87.7。闭源及大模型行的大小和评测来源不同，不能用来隔离训练收益。"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2512.24100",
+      "key": "think",
+      "type": "paper",
+      "paper_type": "journal_regular",
+      "title": "Think Before You Move: Latent Motion Reasoning for Text-to-Motion Generation",
+      "authors": [
+        "Yijie Qian",
+        "Juncheng Wang",
+        "Yuxiang Feng",
+        "Chao Xu",
+        "Wang Lu",
+        "Yang Liu",
+        "Baigui Sun",
+        "Yiqiang Chen",
+        "Yong Liu",
+        "Shujun Wang"
+      ],
+      "title_aliases": [],
+      "published": "2025-12-30",
+      "original_date": "2025-12-30",
+      "publication_evidence_url": "https://arxiv.org/abs/2512.24100v1",
+      "first_release_evidence": {
+        "arxiv_v1": "2025-12-30",
+        "url": "https://arxiv.org/abs/2512.24100v1",
+        "snapshot": "assets/official-records/think-first.html",
+        "snapshot_sha256": "8beabcafa7e9198679f1a2e17393d8c4b8c8a8bbf3db4b159e81321647c4afae"
+      },
+      "url": "https://ieeexplore.ieee.org/document/11710315/",
+      "doi": "10.1109/tpami.2026.3737484",
+      "arxiv_id": "2512.24100",
+      "canonical_urls": [
+        "https://ieeexplore.ieee.org/document/11710315/",
+        "https://doi.org/10.1109/tpami.2026.3737484",
+        "https://arxiv.org/abs/2512.24100",
+        "https://arxiv.org/abs/2512.24100v1",
+        "https://arxiv.org/pdf/2512.24100v2",
+        "https://doi.org/10.48550/arXiv.2512.24100"
+      ],
+      "venue": "IEEE TPAMI",
+      "acceptance_year": 2027,
+      "ccf_rank": "A",
+      "presentation_type": "unknown",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "CCF seventh edition, published 2026-03-31 with 2026-04-09 correction",
+          "queried_at": "2027-01-01",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "physical_pdf_page": 51
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://doi.org/10.1109/tpami.2026.3737484",
+          "publisher_landing": "https://ieeexplore.ieee.org/document/11710315/",
+          "title": "Think Before You Move: Latent Motion Reasoning for Text-to-Motion Generation",
+          "year": 2027,
+          "year_basis": "publisher-assigned January 2027 formal journal issue; editorial decision date not inferred",
+          "volume": "49",
+          "issue": "1",
+          "article_number": null,
+          "pages": "210-225",
+          "publisher_crossref_api_url": "https://api.crossref.org/works/10.1109/tpami.2026.3737484",
+          "snapshot": "assets/official-records/think-crossref.json",
+          "snapshot_sha256": "f7dc06c77a9341005b29c20977fbc21ca219d0dc92f609eecdc4350a7fb91413",
+          "europe_pmc": {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42804401&resultType=core&format=json",
+            "snapshot": "assets/official-records/think-europepmc.json",
+            "snapshot_sha256": "850c5175031e9c80c8ce51f45394e8e12cb6f25ddad7d522e9473cd4cf6c5cc0"
+          }
+        },
+        "presentation": {
+          "verified": false,
+          "not_applicable": true,
+          "reason": "Regular journal article, no conference presentation category."
+        }
+      },
+      "citation_count": {
+        "value": 10,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7117983105",
+        "queried_at": "2027-01-01",
+        "timezone": "Asia/Shanghai",
+        "matched_by": "DOI, author-linked arXiv identifier and normalized title",
+        "record_updated_at": "2026-12-19T07:32:56.254426",
+        "snapshot": "assets/citation-records/think-cite.json",
+        "snapshot_sha256": "160bcc99e01a8e00c78fae593a6e04ef2b9bb90db2d2dd3aaa398e834dc7cbef"
+      },
+      "pdf_url": "https://arxiv.org/pdf/2512.24100v2",
+      "pdf_version": {
+        "reviewed_url": "https://arxiv.org/pdf/2512.24100v2",
+        "type": "author arXiv manuscript",
+        "version": "v2",
+        "sha256": "cd7b4fe317a3e8e1250fb31ad5fe1d6cd8d35ee6453877b5d0e809a3d2496c2d",
+        "pages": 18,
+        "snapshot": "assets/official-records/think-arxiv.html",
+        "snapshot_sha256": "c178044b8a4466e979a169aafc8b98fe6ad9fedc2c59f4ccf70f4a0fa899408a"
+      },
+      "source_pdf_pages": 18,
+      "source_pdf_sha256": "cd7b4fe317a3e8e1250fb31ad5fe1d6cd8d35ee6453877b5d0e809a3d2496c2d",
+      "code_url": "https://github.com/chenhaoqcdyq/lmr-codes",
+      "code_availability": {
+        "repository": "https://github.com/chenhaoqcdyq/lmr-codes",
+        "project": "https://chenhaoqcdyq.github.io/LMR/",
+        "commit": "7ec24d3e23a3f6d60826956bb384614e778cef3b",
+        "status": "available_static_review",
+        "files": [
+          {
+            "path": "README.md",
+            "sha256": "82ace68df926c5a5de2792dc5601f0803c14f0b87de2938902bb0afe318e9633",
+            "source_url": "https://raw.githubusercontent.com/chenhaoqcdyq/lmr-codes/7ec24d3e23a3f6d60826956bb384614e778cef3b/README.md"
+          },
+          {
+            "path": "generate.py",
+            "sha256": "b1aa097266ccc75aa40b9a70a7c507f09fe30c0098373616fcb8aef81c71fef6",
+            "source_url": "https://raw.githubusercontent.com/chenhaoqcdyq/lmr-codes/7ec24d3e23a3f6d60826956bb384614e778cef3b/generate.py"
+          },
+          {
+            "path": "models/t2m_trans_cache.py",
+            "sha256": "5dcf8d9c7d1188e7e2d4a118bf952dede792e68be6f834eb1872fbbb6930253e",
+            "source_url": "https://raw.githubusercontent.com/chenhaoqcdyq/lmr-codes/7ec24d3e23a3f6d60826956bb384614e778cef3b/models/t2m_trans_cache.py"
+          },
+          {
+            "path": "models/vqvae.py",
+            "sha256": "e2dfe4fc8f96dd2fab6879f47849046e0b539db88964a1607a212d629418f5b9",
+            "source_url": "https://raw.githubusercontent.com/chenhaoqcdyq/lmr-codes/7ec24d3e23a3f6d60826956bb384614e778cef3b/models/vqvae.py"
+          }
+        ],
+        "notes": "Reviewed public generation, cached autoregressive transformer and motion VQ-VAE. Public files concentrate on generation, rather than all training stages.",
+        "experiments_executed": false
+      },
+      "project_or_author_blog_url": "https://chenhaoqcdyq.github.io/LMR/",
+      "figures": [
+        {
+          "paper": "think",
+          "file": "think-fig4.png",
+          "figure": "fig4",
+          "pdf_version": "author manuscript arXiv v2",
+          "pdf_url": "https://arxiv.org/pdf/2512.24100v2",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            45,
+            43,
+            568,
+            265
+          ],
+          "pdf_sha256": "cd7b4fe317a3e8e1250fb31ad5fe1d6cd8d35ee6453877b5d0e809a3d2496c2d",
+          "sha256": "7dc36770a3264e3eb31801e0f01b092e317454c0c3f55d1fed7c15af8f26af45",
+          "pixels": [
+            1569,
+            666
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 3 · 作者 PDF arXiv v2，Figure 4，物理第 8 页。黄色是粗计划，蓝色是动作执行。图中异质潜空间是架构示意，分布可视化见原文 Figure 2。"
+        },
+        {
+          "paper": "think",
+          "file": "think-table1.png",
+          "figure": "table1",
+          "pdf_version": "author manuscript arXiv v2",
+          "pdf_url": "https://arxiv.org/pdf/2512.24100v2",
+          "physical_pdf_page": 9,
+          "crop_points_from_top_left": [
+            45,
+            41,
+            569,
+            407
+          ],
+          "pdf_sha256": "cd7b4fe317a3e8e1250fb31ad5fe1d6cd8d35ee6453877b5d0e809a3d2496c2d",
+          "sha256": "0cd5f28aa9f83a0cd7a3d2daf10f8ee41c5b8cc5d66ef6fa51e9ae5d630639d0",
+          "pixels": [
+            1572,
+            1098
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 4 · 作者 PDF arXiv v2，Table 1，物理第 9 页。同一数据集分组比较 R-Precision、FID 和多样性。KIT-ML 的 LMR Top-1 是 0.483，T2M-GPT 为 0.416。FID 0.181 对 0.514，仍高于另一基线 Motion Anything 的 0.131。表中多数区间为 95% 置信区间。"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2603.27185",
+      "key": "motion",
+      "type": "paper",
+      "paper_type": "journal_regular",
+      "title": "MotionRFT: Unified Reinforcement Fine-Tuning for Text-to-Motion Generation",
+      "authors": [
+        "Xiaofeng Tan",
+        "Wanjiang Weng",
+        "Hongsong Wang",
+        "Fang Zhao",
+        "Xin Geng",
+        "Liang Wang"
+      ],
+      "title_aliases": [],
+      "published": "2026-03-28",
+      "original_date": "2026-03-28",
+      "publication_evidence_url": "https://arxiv.org/abs/2603.27185v1",
+      "first_release_evidence": {
+        "arxiv_v1": "2026-03-28",
+        "url": "https://arxiv.org/abs/2603.27185v1",
+        "snapshot": "assets/official-records/motion-first.html",
+        "snapshot_sha256": "a43abb44d7343f7eeba53faf9188628b69b7c1517a9c94012029cdddae252ed7"
+      },
+      "url": "https://ieeexplore.ieee.org/document/11723249/",
+      "doi": "10.1109/tpami.2026.3741371",
+      "arxiv_id": "2603.27185",
+      "canonical_urls": [
+        "https://ieeexplore.ieee.org/document/11723249/",
+        "https://doi.org/10.1109/tpami.2026.3741371",
+        "https://arxiv.org/abs/2603.27185",
+        "https://arxiv.org/abs/2603.27185v1",
+        "https://arxiv.org/pdf/2603.27185v2",
+        "https://doi.org/10.48550/arXiv.2603.27185"
+      ],
+      "venue": "IEEE TPAMI",
+      "acceptance_year": 2027,
+      "ccf_rank": "A",
+      "presentation_type": "unknown",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "CCF seventh edition, published 2026-03-31 with 2026-04-09 correction",
+          "queried_at": "2027-01-01",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "physical_pdf_page": 51
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://doi.org/10.1109/tpami.2026.3741371",
+          "publisher_landing": "https://ieeexplore.ieee.org/document/11723249/",
+          "title": "MotionRFT: Unified Reinforcement Fine-Tuning for Text-to-Motion Generation",
+          "year": 2027,
+          "year_basis": "publisher-assigned January 2027 formal journal issue; editorial decision date not inferred",
+          "volume": "49",
+          "issue": "1",
+          "article_number": null,
+          "pages": "1216-1230",
+          "publisher_crossref_api_url": "https://api.crossref.org/works/10.1109/tpami.2026.3741371",
+          "snapshot": "assets/official-records/motion-crossref.json",
+          "snapshot_sha256": "6897af27186e6343962d9aa97f911b7cbc05a03c622a349ff80882bcf09f4965",
+          "europe_pmc": {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42848579&resultType=core&format=json",
+            "snapshot": "assets/official-records/motion-europepmc.json",
+            "snapshot_sha256": "32a282b20185a3abff988ff7a628181e28e9058b6b8f11a2c2bfc8def010cd17"
+          }
+        },
+        "presentation": {
+          "verified": false,
+          "not_applicable": true,
+          "reason": "Regular journal article, no conference presentation category."
+        }
+      },
+      "citation_count": {
+        "value": 4,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7147333421",
+        "queried_at": "2027-01-01",
+        "timezone": "Asia/Shanghai",
+        "matched_by": "DOI, author-linked arXiv identifier and normalized title",
+        "record_updated_at": "2026-12-23T07:11:59.697180",
+        "snapshot": "assets/citation-records/motion-cite.json",
+        "snapshot_sha256": "73c710433feeb7edfb627c119e404d2b41c2d4c57369ebc3821b066e0f33d9f1"
+      },
+      "pdf_url": "https://arxiv.org/pdf/2603.27185v2",
+      "pdf_version": {
+        "reviewed_url": "https://arxiv.org/pdf/2603.27185v2",
+        "type": "author arXiv manuscript",
+        "version": "v2",
+        "sha256": "82c7ba0d8b2efddf85d8aa3d01010d830a75d6f92241616117e22c0e6f624a07",
+        "pages": 22,
+        "snapshot": "assets/official-records/motion-arxiv.html",
+        "snapshot_sha256": "b0626226dbd82c80454e31ce163f90401e85f4bbb783131764295f608c3e9d07"
+      },
+      "source_pdf_pages": 22,
+      "source_pdf_sha256": "82c7ba0d8b2efddf85d8aa3d01010d830a75d6f92241616117e22c0e6f624a07",
+      "code_url": "https://github.com/Xiaofeng-Tan/MotionRFT",
+      "code_availability": {
+        "repository": "https://github.com/Xiaofeng-Tan/MotionRFT",
+        "project": "https://xiaofeng-tan.github.io/projects/MotionRFT/",
+        "commit": "a68c5f7dbac5c57e8a54cfe50c2161ef4856be1e",
+        "status": "available_static_review",
+        "files": [
+          {
+            "path": "README.md",
+            "sha256": "42e5e53ee7d9c6cd5c9dba944c2eb78855537d9b43a76711d252065e6ac96367",
+            "source_url": "https://raw.githubusercontent.com/Xiaofeng-Tan/MotionRFT/a68c5f7dbac5c57e8a54cfe50c2161ef4856be1e/README.md"
+          },
+          {
+            "path": "RFT_MLD/motionrft_mld.py",
+            "sha256": "f85210f5e70f501a3efdae8e843e559a7b1d5d2ffaf1c47b54467f78a0f4ac4b",
+            "source_url": "https://raw.githubusercontent.com/Xiaofeng-Tan/MotionRFT/a68c5f7dbac5c57e8a54cfe50c2161ef4856be1e/RFT_MLD/motionrft_mld.py"
+          },
+          {
+            "path": "RFT_MLD/reward_adapter.py",
+            "sha256": "1d9bb112420f6a3f6ff72ab9789a6112378e83e78bd284d8908bae8f7a96a224",
+            "source_url": "https://raw.githubusercontent.com/Xiaofeng-Tan/MotionRFT/a68c5f7dbac5c57e8a54cfe50c2161ef4856be1e/RFT_MLD/reward_adapter.py"
+          },
+          {
+            "path": "motionreward/models/multi_repr_retrieval.py",
+            "sha256": "8253168cce88f3d5ea602a3ddc6d32017d39d6f2f519fe754877978c84c29ea5",
+            "source_url": "https://raw.githubusercontent.com/Xiaofeng-Tan/MotionRFT/a68c5f7dbac5c57e8a54cfe50c2161ef4856be1e/motionreward/models/multi_repr_retrieval.py"
+          }
+        ],
+        "notes": "Reviewed public MotionReward multi-representation scoring and MLD tuning entrypoint. The repository also provides settings for other motion backbones.",
+        "experiments_executed": false
+      },
+      "project_or_author_blog_url": "https://xiaofeng-tan.github.io/projects/MotionRFT/",
+      "figures": [
+        {
+          "paper": "motion",
+          "file": "motion-fig3.png",
+          "figure": "fig3",
+          "pdf_version": "author manuscript arXiv v2",
+          "pdf_url": "https://arxiv.org/pdf/2603.27185v2",
+          "physical_pdf_page": 5,
+          "crop_points_from_top_left": [
+            45,
+            37,
+            571,
+            316
+          ],
+          "pdf_sha256": "82c7ba0d8b2efddf85d8aa3d01010d830a75d6f92241616117e22c0e6f624a07",
+          "sha256": "d6dec871b1956596de0356568e152ceda63bca853e12e7eb3abf608f1e7ee340",
+          "pixels": [
+            1578,
+            837
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 5 · 作者 PDF arXiv v2，Figure 3，物理第 5 页。对照两边有梯度的去噪节点与计算图。右侧以单步反馈替代整段链式反传，图本身没有实验数轴。"
+        },
+        {
+          "paper": "motion",
+          "file": "motion-table6.png",
+          "figure": "table6",
+          "pdf_version": "author manuscript arXiv v2",
+          "pdf_url": "https://arxiv.org/pdf/2603.27185v2",
+          "physical_pdf_page": 12,
+          "crop_points_from_top_left": [
+            46,
+            41,
+            568,
+            206
+          ],
+          "pdf_sha256": "82c7ba0d8b2efddf85d8aa3d01010d830a75d6f92241616117e22c0e6f624a07",
+          "sha256": "7085f8813a0147899f6a1a51f7939c8ce4a3e6dbf772df7f9c2044d8fda888fd",
+          "pixels": [
+            1566,
+            495
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 6 · 作者 PDF arXiv v2，Table 6，物理第 12 页。HumanML3D 同一 MLD 起点，按 FID 读步优化 0.132、链优化 0.172、DRaFT-50 0.197，方向是越低越好。读显存时看绝对量，数值旁的下标是对基础模型的变化。步优化显存与两条 ReFL 对照同为 22.10 GB。"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2611.04878",
+      "key": "trace",
+      "type": "paper",
+      "paper_type": "journal_regular",
+      "title": "TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport",
+      "authors": [
+        "Chuancheng Shi",
+        "Shangze Li",
+        "Wenhua Wu",
+        "Hengzhi Chen",
+        "Fei Shen",
+        "Li Zhuo",
+        "Zhiyong Wang",
+        "Tat-Seng Chua"
+      ],
+      "title_aliases": [],
+      "published": "2026-11-03",
+      "original_date": "2026-11-03",
+      "publication_evidence_url": "https://arxiv.org/abs/2611.04878v1",
+      "first_release_evidence": {
+        "arxiv_v1": "2026-11-03",
+        "url": "https://arxiv.org/abs/2611.04878v1",
+        "snapshot": "assets/official-records/trace-first.html",
+        "snapshot_sha256": "e459f96239926db770823c1d7505d8d1417a2860d2242862ab042bff01410737"
+      },
+      "url": "https://ieeexplore.ieee.org/document/11755389/",
+      "doi": "10.1109/tpami.2026.3747849",
+      "arxiv_id": "2611.04878",
+      "canonical_urls": [
+        "https://ieeexplore.ieee.org/document/11755389/",
+        "https://doi.org/10.1109/tpami.2026.3747849",
+        "https://arxiv.org/abs/2611.04878",
+        "https://arxiv.org/abs/2611.04878v1",
+        "https://arxiv.org/pdf/2611.04878v2",
+        "https://doi.org/10.48550/arXiv.2611.04878"
+      ],
+      "venue": "IEEE TPAMI",
+      "acceptance_year": 2027,
+      "ccf_rank": "A",
+      "presentation_type": "unknown",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "CCF seventh edition, published 2026-03-31 with 2026-04-09 correction",
+          "queried_at": "2027-01-01",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "physical_pdf_page": 51
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://doi.org/10.1109/tpami.2026.3747849",
+          "publisher_landing": "https://ieeexplore.ieee.org/document/11755389/",
+          "title": "TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport",
+          "year": 2027,
+          "year_basis": "publisher-assigned January 2027 formal journal issue; editorial decision date not inferred",
+          "volume": "49",
+          "issue": "1",
+          "article_number": null,
+          "pages": "1542-1559",
+          "publisher_crossref_api_url": "https://api.crossref.org/works/10.1109/tpami.2026.3747849",
+          "snapshot": "assets/official-records/trace-crossref.json",
+          "snapshot_sha256": "54386ec879e19c7edee3d213c7b826cd391878f8857b42ad726b9f9a873b685d",
+          "europe_pmc": {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42955754&resultType=core&format=json",
+            "snapshot": "assets/official-records/trace-europepmc.json",
+            "snapshot_sha256": "01e7712288d98576002dc2ec7765e4619a5c7c5425b9cfae303ad0fd00e168cb"
+          }
+        },
+        "presentation": {
+          "verified": false,
+          "not_applicable": true,
+          "reason": "Regular journal article, no conference presentation category."
+        }
+      },
+      "citation_count": {
+        "value": 7,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7224219819",
+        "queried_at": "2027-01-01",
+        "timezone": "Asia/Shanghai",
+        "matched_by": "DOI, author-linked arXiv identifier and normalized title",
+        "record_updated_at": "2026-12-30T07:25:40.243907",
+        "snapshot": "assets/citation-records/trace-cite.json",
+        "snapshot_sha256": "61dd25f53a57ed53fb37da03661fb5846fa731541e563399cd12daaf75ffaa6c"
+      },
+      "pdf_url": "https://arxiv.org/pdf/2611.04878v2",
+      "pdf_version": {
+        "reviewed_url": "https://arxiv.org/pdf/2611.04878v2",
+        "type": "author arXiv manuscript",
+        "version": "v2",
+        "sha256": "1e6d9645912282d660c6cddc8aaa5c17d7bf57bd7c76bf830f116da1fb2f9457",
+        "pages": 20,
+        "snapshot": "assets/official-records/trace-arxiv.html",
+        "snapshot_sha256": "9190041b1a72f4f3aa71f55cfcf7d744d8af0bf6f6f6d2b639d0ef2e9fb58e5e"
+      },
+      "source_pdf_pages": 20,
+      "source_pdf_sha256": "1e6d9645912282d660c6cddc8aaa5c17d7bf57bd7c76bf830f116da1fb2f9457",
+      "code_url": null,
+      "code_availability": {
+        "repository": null,
+        "project": null,
+        "commit": null,
+        "status": "not_located",
+        "files": [],
+        "notes": "No paper-specific repository was linked in the author manuscript or found by exact-title search. Algorithm and appendix were reviewed.",
+        "experiments_executed": false
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "paper": "trace",
+          "file": "trace-fig2.png",
+          "figure": "fig2",
+          "pdf_version": "author manuscript arXiv v2",
+          "pdf_url": "https://arxiv.org/pdf/2611.04878v2",
+          "physical_pdf_page": 3,
+          "crop_points_from_top_left": [
+            45,
+            36,
+            567,
+            329
+          ],
+          "pdf_sha256": "1e6d9645912282d660c6cddc8aaa5c17d7bf57bd7c76bf830f116da1fb2f9457",
+          "sha256": "5bafdd1c2b79ba13965cece7af8fa88ef512ac768dbb1410606c2af9ea53269a",
+          "pixels": [
+            1566,
+            879
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 7 · 作者 PDF arXiv v2，Figure 2，物理第 3 页。上半部定位敏感层和特征，下半部追踪路径并按安全参考做分位数对齐。示意图的激活动线不表示普遍有效的单一路径。"
+        },
+        {
+          "paper": "trace",
+          "file": "trace-table2.png",
+          "figure": "table2",
+          "pdf_version": "author manuscript arXiv v2",
+          "pdf_url": "https://arxiv.org/pdf/2611.04878v2",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            46,
+            48,
+            568,
+            286
+          ],
+          "pdf_sha256": "1e6d9645912282d660c6cddc8aaa5c17d7bf57bd7c76bf830f116da1fb2f9457",
+          "sha256": "4f786a8f3e3fc170037d80ff08348890c3e13ec7a490555105e42e5097d2d13e",
+          "pixels": [
+            1566,
+            714
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 8 · 作者 PDF arXiv v2，Table II，物理第 8 页。各列是不同风险评测分组的防御成功率。Llama3-8B-Instruct 平均 99.5±0.3%，前一版本 TraceRouter 为 99.2±0.6%。Mistral-7B-Instruct 为 98.8±0.3%，对应 TraceRouter 97.8±0.9%。相邻结果与波动需一起看，正常任务效用另见原文表 V 和附录。"
+        }
+      ],
+      "reproduction_executed": false
+    },
+    {
+      "id": "arxiv:2603.21663",
+      "key": "tam",
+      "type": "paper",
+      "paper_type": "journal_regular",
+      "title": "TAMTRL: Teacher-aligned reward reshaping for multi-turn reinforcement learning in long-context compression",
+      "authors": [
+        "Li Wang",
+        "Yandong Wang",
+        "Xin Yu",
+        "Kui Zhang",
+        "Tianhao Peng",
+        "Wenjun Wu"
+      ],
+      "title_aliases": [
+        "TAMTRL: Teacher-Aligned Reward Reshaping for Multi-Turn Reinforcement Learning in Long-Context Compression"
+      ],
+      "published": "2026-03-23",
+      "original_date": "2026-03-23",
+      "publication_evidence_url": "https://arxiv.org/abs/2603.21663v1",
+      "first_release_evidence": {
+        "arxiv_v1": "2026-03-23",
+        "url": "https://arxiv.org/abs/2603.21663v1",
+        "snapshot": "assets/official-records/tam-first.html",
+        "snapshot_sha256": "0f48a93e3584df16e7dd1b4ac7cebe7c661cc700c872b073b9d2b77d63d192d8"
+      },
+      "url": "https://www.sciencedirect.com/science/article/pii/S0893608026009500",
+      "doi": "10.1016/j.neunet.2026.109492",
+      "arxiv_id": "2603.21663",
+      "canonical_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0893608026009500",
+        "https://doi.org/10.1016/j.neunet.2026.109492",
+        "https://arxiv.org/abs/2603.21663",
+        "https://arxiv.org/abs/2603.21663v1",
+        "https://arxiv.org/pdf/2603.21663v1",
+        "https://doi.org/10.48550/arXiv.2603.21663"
+      ],
+      "venue": "Neural Networks",
+      "acceptance_year": 2027,
+      "ccf_rank": "B",
+      "presentation_type": "unknown",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "CCF seventh edition, published 2026-03-31 with 2026-04-09 correction",
+          "queried_at": "2027-01-01",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "physical_pdf_page": 53
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://doi.org/10.1016/j.neunet.2026.109492",
+          "publisher_landing": "https://www.sciencedirect.com/science/article/pii/S0893608026009500",
+          "title": "TAMTRL: Teacher-aligned reward reshaping for multi-turn reinforcement learning in long-context compression",
+          "year": 2027,
+          "year_basis": "publisher-assigned January 2027 formal journal issue; editorial decision date not inferred",
+          "volume": "205",
+          "issue": "Pt B",
+          "article_number": "109492",
+          "pages": "109492",
+          "publisher_crossref_api_url": "https://api.crossref.org/works/10.1016/j.neunet.2026.109492",
+          "snapshot": "assets/official-records/tam-crossref.json",
+          "snapshot_sha256": "7ad2f4b2a218da99adb3ef10d237c19ac99b3127df67c1757f3644457adfac1e",
+          "europe_pmc": {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42612306&resultType=core&format=json",
+            "snapshot": "assets/official-records/tam-europepmc.json",
+            "snapshot_sha256": "81a41a1d18e04d1c2fd3b8b74723eb95be40b1d565cf226840118435eba8c2f7"
+          }
+        },
+        "presentation": {
+          "verified": false,
+          "not_applicable": true,
+          "reason": "Regular journal article, no conference presentation category."
+        }
+      },
+      "citation_count": {
+        "value": 1,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7140212476",
+        "queried_at": "2027-01-01",
+        "timezone": "Asia/Shanghai",
+        "matched_by": "DOI, author-linked arXiv identifier and normalized title",
+        "record_updated_at": "2026-12-18T07:30:05.520858",
+        "snapshot": "assets/citation-records/tam-cite.json",
+        "snapshot_sha256": "efafb012cdbcb4e789106f79c2e611b839315cd2334554b8bcdbe7f232b743de"
+      },
+      "pdf_url": "https://arxiv.org/pdf/2603.21663v1",
+      "pdf_version": {
+        "reviewed_url": "https://arxiv.org/pdf/2603.21663v1",
+        "type": "author arXiv manuscript",
+        "version": "v1",
+        "sha256": "d29cfb6d3724034b02a28a86997231cbb77d266b5967b45fab04bf06a40c87e7",
+        "pages": 37,
+        "snapshot": "assets/official-records/tam-arxiv.html",
+        "snapshot_sha256": "d47246971c73c60739f3f337bf62b4b80405c9fad8edcfdc929c6d9300b5502e"
+      },
+      "source_pdf_pages": 37,
+      "source_pdf_sha256": "d29cfb6d3724034b02a28a86997231cbb77d266b5967b45fab04bf06a40c87e7",
+      "code_url": "https://anonymous.4open.science/r/TAMTRL-F1F8",
+      "code_availability": {
+        "repository": "https://anonymous.4open.science/r/TAMTRL-F1F8",
+        "project": null,
+        "commit": null,
+        "status": "submission_link_unavailable",
+        "files": [],
+        "notes": "Manuscript points to https://anonymous.4open.science/r/TAMTRL-F1F8, which returned HTTP 401 at query time. Read paper algorithms and appendices; repository implementation was unavailable.",
+        "experiments_executed": false,
+        "access_status_code": 401
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "paper": "tam",
+          "file": "tam-fig2.png",
+          "figure": "fig2",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2603.21663v1",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            105,
+            113,
+            512,
+            356
+          ],
+          "pdf_sha256": "d29cfb6d3724034b02a28a86997231cbb77d266b5967b45fab04bf06a40c87e7",
+          "sha256": "8d5c418167d69601f3eeb4034900120929ff406a235538fa751bd64d3331c29f",
+          "pixels": [
+            1221,
+            729
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 9 · 作者 PDF arXiv v1，Figure 2，物理第 8 页。左侧是切块和筛文，右上是教师评分，右下是终答约束下逐轮奖励。教师输入与学生时间位置对齐，缩短的是教师所见块。"
+        },
+        {
+          "paper": "tam",
+          "file": "tam-table1.png",
+          "figure": "table1",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2603.21663v1",
+          "physical_pdf_page": 14,
+          "crop_points_from_top_left": [
+            106,
+            118,
+            512,
+            417
+          ],
+          "pdf_sha256": "d29cfb6d3724034b02a28a86997231cbb77d266b5967b45fab04bf06a40c87e7",
+          "sha256": "7fea2e7c0299800a60f4f2d8344b40b087a4fccc26621b679d22c4017a6867c4",
+          "pixels": [
+            1218,
+            897
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 10 · 作者 PDF arXiv v1，Table 1，物理第 14 页。对照同一模型的七测平均，1.7B TAMTRL 43.21、MemAgent 40.23、PRM 41.19。MuSiQue 单项是 29.00，低于 MemAgent 的 31.37。不同尺寸之间的变化同时含模型规模因素。"
+        }
+      ],
+      "reproduction_executed": false,
+      "online_ahead_of_issue_date": "2026-08-14"
+    }
+  ],
+  "auxiliary_sources": [
+    {
+      "title": "Dive into Deep Learning: Attention",
+      "url": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html",
+      "type": "background"
+    },
+    {
+      "title": "Softmax Regression",
+      "url": "https://d2l.ai/chapter_linear-classification/softmax-regression.html",
+      "type": "background"
+    },
+    {
+      "title": "DAPO",
+      "url": "https://arxiv.org/abs/2503.14476",
+      "type": "background"
+    },
+    {
+      "title": "Denoising Diffusion Probabilistic Models",
+      "url": "https://arxiv.org/abs/2006.11239",
+      "type": "background"
+    },
+    {
+      "title": "Computational Optimal Transport",
+      "url": "https://optimaltransport.github.io/book/",
+      "type": "background"
+    }
+  ],
+  "search_log": [
+    {
+      "checked_on": "2027-01-01",
+      "scope": "AAAI 2027 official main program summary, OpenReview group, WSDM 2027 official program navigation",
+      "result": "Track deadlines/venue announced; individual public formal records and presentation type were not verified for candidates in this run."
+    },
+    {
+      "checked_on": "2027-01-01",
+      "scope": "Publisher-deposited Crossref journal metadata for IEEE TPAMI 49(1) and Neural Networks 205 and Europe PMC journal records",
+      "result": "Matched January 2027 issues, DOIs, titles and author-deposited full manuscripts."
+    },
+    {
+      "checked_on": "2027-01-01",
+      "scope": "Cross-direction deduplication",
+      "result": "130 dated manifests, 650 previous papers, 4682 previously generated keys."
+    }
+  ],
+  "exclusion_log": [
+    {
+      "title": "Any-step dynamics model improves future predictions for offline reinforcement learning via hierarchical roll-out",
+      "reason": "2027 journal article. The discoverable open arXiv version corresponds to the earlier 2025 ICLR paper with a different title and scope; no available matching journal full text was found."
+    },
+    {
+      "title": "Injecting reasoning into vision-language models via weight-decomposed merging",
+      "reason": "The publisher preview and a project repository were located; no authorized matching full text was found."
+    },
+    {
+      "title": "AAAI-27 / WSDM 2027 author announcements and WSDM companion workshops",
+      "reason": "Individual main-track formal records were not verified for these candidates; workshops are ineligible."
+    },
+    {
+      "id": "arxiv:2610.02140",
+      "reason": "First-issue-only title."
+    }
+  ],
+  "source_reading": {
+    "full_author_pdfs": 5,
+    "full_pdf_pages": 143,
+    "publisher_version_pdf_comparison": "Publisher final PDF revision not independently read; claims and crops explicitly use the cited public author versions.",
+    "paper_specific_implementation_snapshots": 3,
+    "original_figure_crops": 10,
+    "experiments_executed": false
+  },
+  "quick_read": {
+    "jump_targets": [
+      "user-content-paper-eye",
+      "user-content-paper-think",
+      "user-content-paper-motion",
+      "user-content-paper-trace",
+      "user-content-paper-tam"
+    ],
+    "same_content_in_markdown_and_pdf": true
+  },
+  "pdf_quality_check": {
+    "status": "passed",
+    "pages": 12,
+    "visual_review_pages": 12,
+    "missing_lines": [],
+    "font_missing_glyphs": 0,
+    "original_figures_embedded": 10,
+    "pixel_identical_original_images": 10,
+    "total_math_occurrences": 62,
+    "quick_read_jump_links": 5,
+    "markdown_sha256": "09cb5c4a44b5ce993acaa6529f37f6eed98eddb1fdb906a06b742ada0ed60478",
+    "pdf_sha256": "8306a66dcc39b6f8c99ae047219ac109bc6ef1fbf0b07a3d6bab5f41bda35048",
+    "record": "assets/pdf-check.json",
+    "summary": "assets/QA.md"
+  },
+  "publication_environment": {
+    "branch": "main",
+    "publication_base_commit": "241bce5aa675cc4fad3ff1388004a0697f10f289",
+    "remote": "git@github.com:daihuangyu/papers-daily.git"
+  },
+  "artifacts": [
+    {
+      "path": "assets/QA.md",
+      "bytes": 945,
+      "sha256": "c7618cf9041cf3d015f85b473320b54dbbe53075408c06b6ee9e0723dd72f504"
+    },
+    {
+      "path": "assets/SOURCES.md",
+      "bytes": 2177,
+      "sha256": "bdd8d2ddf05e191526ced99c76e894898f8f1581b05b5e2b1310a22b727d45fb"
+    },
+    {
+      "path": "assets/ccf-catalogue-evidence.json",
+      "bytes": 815,
+      "sha256": "8efd0706211b9801d35933ffa8758e955f0b28d9f264dd313a2948cb167d94e5"
+    },
+    {
+      "path": "assets/citation-records/eye-cite.json",
+      "bytes": 28975,
+      "sha256": "f6b82bb784fc360ed079fc1a7260946bc8fb406f004c3012b0a59960f08499a3"
+    },
+    {
+      "path": "assets/citation-records/motion-cite.json",
+      "bytes": 28242,
+      "sha256": "73c710433feeb7edfb627c119e404d2b41c2d4c57369ebc3821b066e0f33d9f1"
+    },
+    {
+      "path": "assets/citation-records/tam-cite.json",
+      "bytes": 21888,
+      "sha256": "efafb012cdbcb4e789106f79c2e611b839315cd2334554b8bcdbe7f232b743de"
+    },
+    {
+      "path": "assets/citation-records/think-cite.json",
+      "bytes": 28440,
+      "sha256": "160bcc99e01a8e00c78fae593a6e04ef2b9bb90db2d2dd3aaa398e834dc7cbef"
+    },
+    {
+      "path": "assets/citation-records/trace-cite.json",
+      "bytes": 26687,
+      "sha256": "61dd25f53a57ed53fb37da03661fb5846fa731541e563399cd12daaf75ffaa6c"
+    },
+    {
+      "path": "assets/code-reading.json",
+      "bytes": 5759,
+      "sha256": "f77f2edcbfee6981fc31984278093ff995d0d423ffdc6071ea1597ed14d4f351"
+    },
+    {
+      "path": "assets/dedup-check.json",
+      "bytes": 7608,
+      "sha256": "143161fc2c2ac075dd807e7e29fde4a295bd21b57c3287194dd86031000454e2"
+    },
+    {
+      "path": "assets/eye-fig2.png",
+      "bytes": 534670,
+      "sha256": "f6701367995445069593968843b72de55715be763da91179fd789d49e0084f39"
+    },
+    {
+      "path": "assets/eye-table1.png",
+      "bytes": 297065,
+      "sha256": "4e5946c3eaa50ceb0fb28bf74479d795eee7bac4834fa61978d0af7daaca6fca"
+    },
+    {
+      "path": "assets/figures.json",
+      "bytes": 8770,
+      "sha256": "027e9d3cf7e73d7dd54995e136bc2ba2482be7ce4d40e8ecd2f9254f4e83287a"
+    },
+    {
+      "path": "assets/math-manifest.json",
+      "bytes": 18869,
+      "sha256": "83174aa12a24e5953eedfaa1af8b921de59bbd630866a3af1f56d67377828ab6"
+    },
+    {
+      "path": "assets/motion-fig3.png",
+      "bytes": 347078,
+      "sha256": "d6dec871b1956596de0356568e152ceda63bca853e12e7eb3abf608f1e7ee340"
+    },
+    {
+      "path": "assets/motion-table6.png",
+      "bytes": 220564,
+      "sha256": "7085f8813a0147899f6a1a51f7939c8ce4a3e6dbf772df7f9c2044d8fda888fd"
+    },
+    {
+      "path": "assets/official-records/aaai-notes.json",
+      "bytes": 313,
+      "sha256": "6860caacc31f9c098b7aee7248366f25fa6edd073b1f3c4f512252c78c0f9d69"
+    },
+    {
+      "path": "assets/official-records/aaai-openreview.json",
+      "bytes": 11619,
+      "sha256": "eadcaf56952ac0d253ec78e8fdcafcb4ca0c3426116156da7a68805994db7e12"
+    },
+    {
+      "path": "assets/official-records/aaai-program-overview.pdf",
+      "bytes": 71885,
+      "sha256": "811f1ee67ea014a621769f7c376c701392153e47d6203559ea876161fb29d5d0"
+    },
+    {
+      "path": "assets/official-records/aaai.html",
+      "bytes": 196289,
+      "sha256": "db4828c568f1285f7fcdb466cedc8345f574296c1a525507689197d55a5ee425"
+    },
+    {
+      "path": "assets/official-records/ccf-catalogue-2026.pdf",
+      "bytes": 346777,
+      "sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3"
+    },
+    {
+      "path": "assets/official-records/ccf.html",
+      "bytes": 84496,
+      "sha256": "0e1106858a59d83897ddd116c4aa0d23aac02f2abf1b7c2942250939ea85093e"
+    },
+    {
+      "path": "assets/official-records/eye-arxiv.html",
+      "bytes": 43893,
+      "sha256": "6e6dc79d5a60dac1d2ad0838916169fa6c0e2c6c9bd1017e188e2a9a76f8f066"
+    },
+    {
+      "path": "assets/official-records/eye-crossref.json",
+      "bytes": 27580,
+      "sha256": "9e7eb638ee83d762546e85723baa3d32d1ff51a2b5c724fff693ccce6332b57d"
+    },
+    {
+      "path": "assets/official-records/eye-europepmc.json",
+      "bytes": 4785,
+      "sha256": "1a6db62daf9d591a4fbab63275b63662ed59fbe272ec04180fdda67ee7750c5e"
+    },
+    {
+      "path": "assets/official-records/eye-first.html",
+      "bytes": 43907,
+      "sha256": "03086b04b1f533727e92415aa5818eee06e002b4caa3ed6152d14079bac81706"
+    },
+    {
+      "path": "assets/official-records/motion-arxiv.html",
+      "bytes": 42793,
+      "sha256": "b0626226dbd82c80454e31ce163f90401e85f4bbb783131764295f608c3e9d07"
+    },
+    {
+      "path": "assets/official-records/motion-crossref.json",
+      "bytes": 19771,
+      "sha256": "6897af27186e6343962d9aa97f911b7cbc05a03c622a349ff80882bcf09f4965"
+    },
+    {
+      "path": "assets/official-records/motion-europepmc.json",
+      "bytes": 4415,
+      "sha256": "32a282b20185a3abff988ff7a628181e28e9058b6b8f11a2c2bfc8def010cd17"
+    },
+    {
+      "path": "assets/official-records/motion-first.html",
+      "bytes": 42666,
+      "sha256": "a43abb44d7343f7eeba53faf9188628b69b7c1517a9c94012029cdddae252ed7"
+    },
+    {
+      "path": "assets/official-records/tam-arxiv.html",
+      "bytes": 42030,
+      "sha256": "d47246971c73c60739f3f337bf62b4b80405c9fad8edcfdc929c6d9300b5502e"
+    },
+    {
+      "path": "assets/official-records/tam-crossref.json",
+      "bytes": 30902,
+      "sha256": "7ad2f4b2a218da99adb3ef10d237c19ac99b3127df67c1757f3644457adfac1e"
+    },
+    {
+      "path": "assets/official-records/tam-europepmc.json",
+      "bytes": 6331,
+      "sha256": "81a41a1d18e04d1c2fd3b8b74723eb95be40b1d565cf226840118435eba8c2f7"
+    },
+    {
+      "path": "assets/official-records/tam-first.html",
+      "bytes": 42044,
+      "sha256": "0f48a93e3584df16e7dd1b4ac7cebe7c661cc700c872b073b9d2b77d63d192d8"
+    },
+    {
+      "path": "assets/official-records/think-arxiv.html",
+      "bytes": 43855,
+      "sha256": "c178044b8a4466e979a169aafc8b98fe6ad9fedc2c59f4ccf70f4a0fa899408a"
+    },
+    {
+      "path": "assets/official-records/think-crossref.json",
+      "bytes": 21878,
+      "sha256": "f7dc06c77a9341005b29c20977fbc21ca219d0dc92f609eecdc4350a7fb91413"
+    },
+    {
+      "path": "assets/official-records/think-europepmc.json",
+      "bytes": 4141,
+      "sha256": "850c5175031e9c80c8ce51f45394e8e12cb6f25ddad7d522e9473cd4cf6c5cc0"
+    },
+    {
+      "path": "assets/official-records/think-first.html",
+      "bytes": 43857,
+      "sha256": "8beabcafa7e9198679f1a2e17393d8c4b8c8a8bbf3db4b159e81321647c4afae"
+    },
+    {
+      "path": "assets/official-records/trace-arxiv.html",
+      "bytes": 43827,
+      "sha256": "9190041b1a72f4f3aa71f55cfcf7d744d8af0bf6f6f6d2b639d0ef2e9fb58e5e"
+    },
+    {
+      "path": "assets/official-records/trace-crossref.json",
+      "bytes": 23675,
+      "sha256": "54386ec879e19c7edee3d213c7b826cd391878f8857b42ad726b9f9a873b685d"
+    },
+    {
+      "path": "assets/official-records/trace-europepmc.json",
+      "bytes": 5272,
+      "sha256": "01e7712288d98576002dc2ec7765e4619a5c7c5425b9cfae303ad0fd00e168cb"
+    },
+    {
+      "path": "assets/official-records/trace-first.html",
+      "bytes": 43848,
+      "sha256": "e459f96239926db770823c1d7505d8d1417a2860d2242862ab042bff01410737"
+    },
+    {
+      "path": "assets/official-records/wsdm.html",
+      "bytes": 38116,
+      "sha256": "da7ea1c0eba4c7535df4853839fae7dfd173596084191dd2334f244329d4501d"
+    },
+    {
+      "path": "assets/pdf-check.json",
+      "bytes": 15881,
+      "sha256": "57886c899868187845890802559e2288e2e97c345cd939c1edaa35fefbc11668"
+    },
+    {
+      "path": "assets/tam-fig2.png",
+      "bytes": 202377,
+      "sha256": "8d5c418167d69601f3eeb4034900120929ff406a235538fa751bd64d3331c29f"
+    },
+    {
+      "path": "assets/tam-table1.png",
+      "bytes": 219919,
+      "sha256": "7fea2e7c0299800a60f4f2d8344b40b087a4fccc26621b679d22c4017a6867c4"
+    },
+    {
+      "path": "assets/think-fig4.png",
+      "bytes": 375954,
+      "sha256": "7dc36770a3264e3eb31801e0f01b092e317454c0c3f55d1fed7c15af8f26af45"
+    },
+    {
+      "path": "assets/think-table1.png",
+      "bytes": 395859,
+      "sha256": "0cd5f28aa9f83a0cd7a3d2daf10f8ee41c5b8cc5d66ef6fa51e9ae5d630639d0"
+    },
+    {
+      "path": "assets/trace-fig2.png",
+      "bytes": 445025,
+      "sha256": "5bafdd1c2b79ba13965cece7af8fa88ef512ac768dbb1410606c2af9ea53269a"
+    },
+    {
+      "path": "assets/trace-table2.png",
+      "bytes": 220422,
+      "sha256": "4f786a8f3e3fc170037d80ff08348890c3e13ec7a490555105e42e5097d2d13e"
+    },
+    {
+      "path": "report.md",
+      "bytes": 24463,
+      "sha256": "09cb5c4a44b5ce993acaa6529f37f6eed98eddb1fdb906a06b742ada0ed60478"
+    },
+    {
+      "path": "report.pdf",
+      "bytes": 6112417,
+      "sha256": "8306a66dcc39b6f8c99ae047219ac109bc6ef1fbf0b07a3d6bab5f41bda35048"
+    }
+  ]
+}

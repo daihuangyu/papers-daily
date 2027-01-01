@@ -1,0 +1,222 @@
+[
+  {
+    "paper": "eye",
+    "file": "eye-fig2.png",
+    "figure": "fig2",
+    "pdf_version": "author manuscript arXiv v1",
+    "pdf_url": "https://arxiv.org/pdf/2607.11106v1",
+    "physical_pdf_page": 4,
+    "crop_points_from_top_left": [
+      46,
+      40,
+      567,
+      366
+    ],
+    "pdf_sha256": "675b4b87ed7c894f066bd85c6e075cbd18ac9804a7f7f0b56b3bb7a21bd962ad",
+    "sha256": "f6701367995445069593968843b72de55715be763da91179fd789d49e0084f39",
+    "pixels": [
+      1563,
+      978
+    ],
+    "modification": "216 dpi direct raster crop; no changes to the plot.",
+    "caption_conditions_and_reading_guide": "图 1 · 作者 PDF arXiv v1，Figure 2，物理第 4 页。读左边工具触发路径，再看右边 SFT 与奖励校准两阶段。架构示意中的操作流程不是速度测量。"
+  },
+  {
+    "paper": "eye",
+    "file": "eye-table1.png",
+    "figure": "table1",
+    "pdf_version": "author manuscript arXiv v1",
+    "pdf_url": "https://arxiv.org/pdf/2607.11106v1",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      46,
+      38,
+      568,
+      310
+    ],
+    "pdf_sha256": "675b4b87ed7c894f066bd85c6e075cbd18ac9804a7f7f0b56b3bb7a21bd962ad",
+    "sha256": "4e5946c3eaa50ceb0fb28bf74479d795eee7bac4834fa61978d0af7daaca6fca",
+    "pixels": [
+      1566,
+      816
+    ],
+    "modification": "216 dpi direct raster crop; no changes to the plot.",
+    "caption_conditions_and_reading_guide": "图 2 · 作者 PDF arXiv v1，Table 1，物理第 8 页。按同尺寸底座纵向读。同为 Qwen3-VL 8B，RW-Avg 从 69.1 到 75.3，POPE 从 87.6 到 87.7。闭源及大模型行的大小和评测来源不同，不能用来隔离训练收益。"
+  },
+  {
+    "paper": "think",
+    "file": "think-fig4.png",
+    "figure": "fig4",
+    "pdf_version": "author manuscript arXiv v2",
+    "pdf_url": "https://arxiv.org/pdf/2512.24100v2",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      45,
+      43,
+      568,
+      265
+    ],
+    "pdf_sha256": "cd7b4fe317a3e8e1250fb31ad5fe1d6cd8d35ee6453877b5d0e809a3d2496c2d",
+    "sha256": "7dc36770a3264e3eb31801e0f01b092e317454c0c3f55d1fed7c15af8f26af45",
+    "pixels": [
+      1569,
+      666
+    ],
+    "modification": "216 dpi direct raster crop; no changes to the plot.",
+    "caption_conditions_and_reading_guide": "图 3 · 作者 PDF arXiv v2，Figure 4，物理第 8 页。黄色是粗计划，蓝色是动作执行。图中异质潜空间是架构示意，分布可视化见原文 Figure 2。"
+  },
+  {
+    "paper": "think",
+    "file": "think-table1.png",
+    "figure": "table1",
+    "pdf_version": "author manuscript arXiv v2",
+    "pdf_url": "https://arxiv.org/pdf/2512.24100v2",
+    "physical_pdf_page": 9,
+    "crop_points_from_top_left": [
+      45,
+      41,
+      569,
+      407
+    ],
+    "pdf_sha256": "cd7b4fe317a3e8e1250fb31ad5fe1d6cd8d35ee6453877b5d0e809a3d2496c2d",
+    "sha256": "0cd5f28aa9f83a0cd7a3d2daf10f8ee41c5b8cc5d66ef6fa51e9ae5d630639d0",
+    "pixels": [
+      1572,
+      1098
+    ],
+    "modification": "216 dpi direct raster crop; no changes to the plot.",
+    "caption_conditions_and_reading_guide": "图 4 · 作者 PDF arXiv v2，Table 1，物理第 9 页。同一数据集分组比较 R-Precision、FID 和多样性。KIT-ML 的 LMR Top-1 是 0.483，T2M-GPT 为 0.416。FID 0.181 对 0.514，仍高于另一基线 Motion Anything 的 0.131。表中多数区间为 95% 置信区间。"
+  },
+  {
+    "paper": "motion",
+    "file": "motion-fig3.png",
+    "figure": "fig3",
+    "pdf_version": "author manuscript arXiv v2",
+    "pdf_url": "https://arxiv.org/pdf/2603.27185v2",
+    "physical_pdf_page": 5,
+    "crop_points_from_top_left": [
+      45,
+      37,
+      571,
+      316
+    ],
+    "pdf_sha256": "82c7ba0d8b2efddf85d8aa3d01010d830a75d6f92241616117e22c0e6f624a07",
+    "sha256": "d6dec871b1956596de0356568e152ceda63bca853e12e7eb3abf608f1e7ee340",
+    "pixels": [
+      1578,
+      837
+    ],
+    "modification": "216 dpi direct raster crop; no changes to the plot.",
+    "caption_conditions_and_reading_guide": "图 5 · 作者 PDF arXiv v2，Figure 3，物理第 5 页。对照两边有梯度的去噪节点与计算图。右侧以单步反馈替代整段链式反传，图本身没有实验数轴。"
+  },
+  {
+    "paper": "motion",
+    "file": "motion-table6.png",
+    "figure": "table6",
+    "pdf_version": "author manuscript arXiv v2",
+    "pdf_url": "https://arxiv.org/pdf/2603.27185v2",
+    "physical_pdf_page": 12,
+    "crop_points_from_top_left": [
+      46,
+      41,
+      568,
+      206
+    ],
+    "pdf_sha256": "82c7ba0d8b2efddf85d8aa3d01010d830a75d6f92241616117e22c0e6f624a07",
+    "sha256": "7085f8813a0147899f6a1a51f7939c8ce4a3e6dbf772df7f9c2044d8fda888fd",
+    "pixels": [
+      1566,
+      495
+    ],
+    "modification": "216 dpi direct raster crop; no changes to the plot.",
+    "caption_conditions_and_reading_guide": "图 6 · 作者 PDF arXiv v2，Table 6，物理第 12 页。HumanML3D 同一 MLD 起点，按 FID 读步优化 0.132、链优化 0.172、DRaFT-50 0.197，方向是越低越好。读显存时看绝对量，数值旁的下标是对基础模型的变化。步优化显存与两条 ReFL 对照同为 22.10 GB。"
+  },
+  {
+    "paper": "trace",
+    "file": "trace-fig2.png",
+    "figure": "fig2",
+    "pdf_version": "author manuscript arXiv v2",
+    "pdf_url": "https://arxiv.org/pdf/2611.04878v2",
+    "physical_pdf_page": 3,
+    "crop_points_from_top_left": [
+      45,
+      36,
+      567,
+      329
+    ],
+    "pdf_sha256": "1e6d9645912282d660c6cddc8aaa5c17d7bf57bd7c76bf830f116da1fb2f9457",
+    "sha256": "5bafdd1c2b79ba13965cece7af8fa88ef512ac768dbb1410606c2af9ea53269a",
+    "pixels": [
+      1566,
+      879
+    ],
+    "modification": "216 dpi direct raster crop; no changes to the plot.",
+    "caption_conditions_and_reading_guide": "图 7 · 作者 PDF arXiv v2，Figure 2，物理第 3 页。上半部定位敏感层和特征，下半部追踪路径并按安全参考做分位数对齐。示意图的激活动线不表示普遍有效的单一路径。"
+  },
+  {
+    "paper": "trace",
+    "file": "trace-table2.png",
+    "figure": "table2",
+    "pdf_version": "author manuscript arXiv v2",
+    "pdf_url": "https://arxiv.org/pdf/2611.04878v2",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      46,
+      48,
+      568,
+      286
+    ],
+    "pdf_sha256": "1e6d9645912282d660c6cddc8aaa5c17d7bf57bd7c76bf830f116da1fb2f9457",
+    "sha256": "4f786a8f3e3fc170037d80ff08348890c3e13ec7a490555105e42e5097d2d13e",
+    "pixels": [
+      1566,
+      714
+    ],
+    "modification": "216 dpi direct raster crop; no changes to the plot.",
+    "caption_conditions_and_reading_guide": "图 8 · 作者 PDF arXiv v2，Table II，物理第 8 页。各列是不同风险评测分组的防御成功率。Llama3-8B-Instruct 平均 99.5±0.3%，前一版本 TraceRouter 为 99.2±0.6%。Mistral-7B-Instruct 为 98.8±0.3%，对应 TraceRouter 97.8±0.9%。相邻结果与波动需一起看，正常任务效用另见原文表 V 和附录。"
+  },
+  {
+    "paper": "tam",
+    "file": "tam-fig2.png",
+    "figure": "fig2",
+    "pdf_version": "author manuscript arXiv v1",
+    "pdf_url": "https://arxiv.org/pdf/2603.21663v1",
+    "physical_pdf_page": 8,
+    "crop_points_from_top_left": [
+      105,
+      113,
+      512,
+      356
+    ],
+    "pdf_sha256": "d29cfb6d3724034b02a28a86997231cbb77d266b5967b45fab04bf06a40c87e7",
+    "sha256": "8d5c418167d69601f3eeb4034900120929ff406a235538fa751bd64d3331c29f",
+    "pixels": [
+      1221,
+      729
+    ],
+    "modification": "216 dpi direct raster crop; no changes to the plot.",
+    "caption_conditions_and_reading_guide": "图 9 · 作者 PDF arXiv v1，Figure 2，物理第 8 页。左侧是切块和筛文，右上是教师评分，右下是终答约束下逐轮奖励。教师输入与学生时间位置对齐，缩短的是教师所见块。"
+  },
+  {
+    "paper": "tam",
+    "file": "tam-table1.png",
+    "figure": "table1",
+    "pdf_version": "author manuscript arXiv v1",
+    "pdf_url": "https://arxiv.org/pdf/2603.21663v1",
+    "physical_pdf_page": 14,
+    "crop_points_from_top_left": [
+      106,
+      118,
+      512,
+      417
+    ],
+    "pdf_sha256": "d29cfb6d3724034b02a28a86997231cbb77d266b5967b45fab04bf06a40c87e7",
+    "sha256": "7fea2e7c0299800a60f4f2d8344b40b087a4fccc26621b679d22c4017a6867c4",
+    "pixels": [
+      1218,
+      897
+    ],
+    "modification": "216 dpi direct raster crop; no changes to the plot.",
+    "caption_conditions_and_reading_guide": "图 10 · 作者 PDF arXiv v1，Table 1，物理第 14 页。对照同一模型的七测平均，1.7B TAMTRL 43.21、MemAgent 40.23、PRM 41.19。MuSiQue 单项是 29.00，低于 MemAgent 的 31.37。不同尺寸之间的变化同时含模型规模因素。"
+  }
+]
