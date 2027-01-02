@@ -40812,6 +40812,923 @@
       ]
     },
     {
+      "id": "arxiv:2501.19057",
+      "key": "tezo",
+      "type": "paper",
+      "paper_type": "journal_regular",
+      "title": "TeZO: Empowering the Low-Rankness on the Temporal Dimension in the Zeroth-Order Optimization for Fine-Tuning LLMs",
+      "authors": [
+        "Yan Sun",
+        "Qixin Zhang",
+        "Liang Ding",
+        "Li Shen",
+        "Dacheng Tao"
+      ],
+      "title_aliases": [
+        "TeZO: Empowering the Low-Rankness on the Temporal Dimension in the Zeroth-Order Optimization for Fine-tuning LLMs"
+      ],
+      "published": "2025-01-31",
+      "original_date": "2025-01-31",
+      "publication_evidence_url": "https://arxiv.org/abs/2501.19057v1",
+      "first_release_evidence": {
+        "arxiv_v1": "2025-01-31",
+        "url": "https://arxiv.org/abs/2501.19057v1",
+        "snapshot": "assets/official-records/tezo-first.html",
+        "snapshot_sha256": "e28983b75f32d0df35152e99cb2541af7d67c97f6fda79c9048dce7aedcbcf3f"
+      },
+      "url": "https://ieeexplore.ieee.org/document/11691289/",
+      "doi": "10.1109/tpami.2026.3734392",
+      "arxiv_id": "2501.19057",
+      "canonical_urls": [
+        "https://ieeexplore.ieee.org/document/11691289/",
+        "https://doi.org/10.1109/tpami.2026.3734392",
+        "https://arxiv.org/abs/2501.19057",
+        "https://arxiv.org/abs/2501.19057v1",
+        "https://arxiv.org/pdf/2501.19057v1",
+        "https://doi.org/10.48550/arXiv.2501.19057"
+      ],
+      "venue": "IEEE TPAMI",
+      "acceptance_year": 2027,
+      "ccf_rank": "A",
+      "presentation_type": "unknown",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "CCF seventh edition, published 2026-03-31 with 2026-04-09 correction",
+          "queried_at": "2027-01-02",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "physical_pdf_page": 51
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://doi.org/10.1109/tpami.2026.3734392",
+          "publisher_landing": "https://ieeexplore.ieee.org/document/11691289/",
+          "title": "TeZO: Empowering the Low-Rankness on the Temporal Dimension in the Zeroth-Order Optimization for Fine-Tuning LLMs",
+          "year": 2027,
+          "year_basis": "publisher-assigned January 2027 formal journal issue; editorial decision date not inferred",
+          "volume": "49",
+          "issue": "1",
+          "article_number": null,
+          "pages": "262-273",
+          "publisher_crossref_api_url": "https://api.crossref.org/works/10.1109/tpami.2026.3734392",
+          "snapshot": "assets/official-records/tezo-crossref.json",
+          "snapshot_sha256": "05d104a78063a3057efc2863b95c88b1819b7c6e91d6ec24d43d2e8fb582daff",
+          "europe_pmc": {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42785259&resultType=core&format=json",
+            "matched": true,
+            "snapshot": "assets/official-records/tezo-europepmc.json",
+            "snapshot_sha256": "e4ab09d4c5dc318a8a87f2fb99db95038f8b9d10b1aa164a766259cd3eeea4f7"
+          }
+        },
+        "presentation": {
+          "verified": false,
+          "not_applicable": true,
+          "reason": "Regular journal article, no conference presentation category."
+        }
+      },
+      "citation_count": {
+        "value": 18,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4407091200",
+        "queried_at": "2027-01-02",
+        "timezone": "Asia/Shanghai",
+        "matched_by": "DOI, author-linked arXiv identifier and normalized title",
+        "record_updated_at": "2026-12-20T07:20:27.704170",
+        "snapshot": "assets/citation-records/tezo-cite.json",
+        "snapshot_sha256": "e8b8fdbd98c7fdc101be171d52dfa1dcbcc1b68ace427d3d8ac00b4796b24322"
+      },
+      "pdf_url": "https://arxiv.org/pdf/2501.19057v1",
+      "pdf_version": {
+        "reviewed_url": "https://arxiv.org/pdf/2501.19057v1",
+        "type": "author arXiv manuscript",
+        "version": "v1",
+        "sha256": "dca943eb4d94f46c738cc74579a2bc509934f43f56874f5eabac439562747364",
+        "pages": 22,
+        "snapshot": "assets/official-records/tezo-arxiv.html",
+        "snapshot_sha256": "62a9d7068486352b4589c2c12759330a37df4fe53fcd4257146b49dd4cc4d2f3"
+      },
+      "source_pdf_pages": 22,
+      "source_pdf_sha256": "dca943eb4d94f46c738cc74579a2bc509934f43f56874f5eabac439562747364",
+      "code_url": null,
+      "code_availability": {
+        "repository": null,
+        "project": null,
+        "commit": null,
+        "status": "not_located",
+        "files": [],
+        "notes": "No paper-specific implementation located in the public author PDF or exact-title search. Read the algorithms and implementation sections.",
+        "experiments_executed": false
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "paper": "tezo",
+          "file": "tezo-fig2.png",
+          "figure": "fig2",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2501.19057v1",
+          "physical_pdf_page": 4,
+          "crop_points_from_top_left": [
+            52,
+            79,
+            545,
+            208
+          ],
+          "pdf_sha256": "dca943eb4d94f46c738cc74579a2bc509934f43f56874f5eabac439562747364",
+          "sha256": "aafbb70b25d264cc634adf29b160833823e901f55ca4289ad44de0a2ca035b8d",
+          "pixels": [
+            1479,
+            387
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 1 · 作者 PDF arXiv v1，Figure 2，物理第 4 页。把右侧时间轴与左侧单步矩阵对照，因子复用发生在跨时间的扰动上。图中张量是构造示意。"
+        },
+        {
+          "paper": "tezo",
+          "file": "tezo-fig3.png",
+          "figure": "fig3",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2501.19057v1",
+          "physical_pdf_page": 8,
+          "crop_points_from_top_left": [
+            51,
+            61,
+            549,
+            244
+          ],
+          "pdf_sha256": "dca943eb4d94f46c738cc74579a2bc509934f43f56874f5eabac439562747364",
+          "sha256": "de77dfd7478246cd936aabf7eb63590650f0e924467cf3dea3084685750baf7c",
+          "pixels": [
+            1494,
+            549
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 2 · 作者 PDF arXiv v1，Figure 3，物理第 8 页。单张 H100、RTE、同一 OPT-13B。左边读峰值显存及构成，右边读每次迭代的耗时分项。部分基线缺少分项，按完整行比较。"
+        }
+      ],
+      "reproduction_executed": false,
+      "version_author_comparison": {
+        "author_pdf_authors": [
+          "Sun, Yan",
+          "Huang, Tiansheng",
+          "Ding, Liang",
+          "Shen, Li",
+          "Tao, Dacheng"
+        ],
+        "note": "The published edition lists Qixin Zhang where arXiv v1 lists Tiansheng Huang. Four authors, exact title and the DOI-to-preprint link in OpenAlex match."
+      },
+      "folder": "CCF_Papers/2027-01-02",
+      "aliases": [
+        "arxiv:2501.19057",
+        "doi:10.1109/tpami.2026.3734392",
+        "doi:10.48550/arxiv.2501.19057",
+        "id:arxiv:2501.19057",
+        "title:tezoempoweringthelowranknessonthetemporaldimensioninthezerothorderoptimizationforfinetuningllms",
+        "url:https://arxiv.org/abs/2501.19057",
+        "url:https://doi.org/10.1109/tpami.2026.3734392",
+        "url:https://doi.org/10.48550/arxiv.2501.19057",
+        "url:https://ieeexplore.ieee.org/document/11691289"
+      ]
+    },
+    {
+      "id": "arxiv:2609.34977",
+      "key": "spider",
+      "type": "paper",
+      "paper_type": "journal_regular",
+      "title": "SPIDER: Multi-Layer Semantic Token Pruning and Adaptive Sub-Layer Skipping in Multimodal Large Language Models",
+      "authors": [
+        "Tianxiang Chen",
+        "Zhentao Tan",
+        "Zi Ye",
+        "Yue Wu",
+        "Xiaobing Tu",
+        "Jinkui Ren",
+        "Xiantao Zhang",
+        "Tao Gong",
+        "Qi Chu",
+        "Nenghai Yu",
+        "Xipeng Qiu",
+        "Jieping Ye"
+      ],
+      "title_aliases": [],
+      "published": "2026-09-28",
+      "original_date": "2026-09-28",
+      "publication_evidence_url": "https://arxiv.org/abs/2609.34977v1",
+      "first_release_evidence": {
+        "arxiv_v1": "2026-09-28",
+        "url": "https://arxiv.org/abs/2609.34977v1",
+        "snapshot": "assets/official-records/spider-first.html",
+        "snapshot_sha256": "03aecd7c9c5f1f42ff0bfd72b6d356bbc0c29ff18847befd1d77245d04f1bd61"
+      },
+      "url": "https://ieeexplore.ieee.org/document/11694363/",
+      "doi": "10.1109/tpami.2026.3734987",
+      "arxiv_id": "2609.34977",
+      "canonical_urls": [
+        "https://ieeexplore.ieee.org/document/11694363/",
+        "https://doi.org/10.1109/tpami.2026.3734987",
+        "https://arxiv.org/abs/2609.34977",
+        "https://arxiv.org/abs/2609.34977v1",
+        "https://arxiv.org/pdf/2609.34977v1",
+        "https://doi.org/10.48550/arXiv.2609.34977"
+      ],
+      "venue": "IEEE TPAMI",
+      "acceptance_year": 2027,
+      "ccf_rank": "A",
+      "presentation_type": "unknown",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "CCF seventh edition, published 2026-03-31 with 2026-04-09 correction",
+          "queried_at": "2027-01-02",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "physical_pdf_page": 51
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://doi.org/10.1109/tpami.2026.3734987",
+          "publisher_landing": "https://ieeexplore.ieee.org/document/11694363/",
+          "title": "SPIDER: Multi-Layer Semantic Token Pruning and Adaptive Sub-Layer Skipping in Multimodal Large Language Models",
+          "year": 2027,
+          "year_basis": "publisher-assigned January 2027 formal journal issue; editorial decision date not inferred",
+          "volume": "49",
+          "issue": "1",
+          "article_number": null,
+          "pages": "226-241",
+          "publisher_crossref_api_url": "https://api.crossref.org/works/10.1109/tpami.2026.3734987",
+          "snapshot": "assets/official-records/spider-crossref.json",
+          "snapshot_sha256": "2b267550be356f95773f63fd525e0c00281b9311ae690c3da4655671accf8f51",
+          "europe_pmc": {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42752406&resultType=core&format=json",
+            "matched": true,
+            "snapshot": "assets/official-records/spider-europepmc.json",
+            "snapshot_sha256": "cdcb27c8332782ea544de888e7679c8408b32a34b6eacfadcc6f0a715e88e1b4"
+          }
+        },
+        "presentation": {
+          "verified": false,
+          "not_applicable": true,
+          "reason": "Regular journal article, no conference presentation category."
+        }
+      },
+      "citation_count": {
+        "value": 3,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W7213506729",
+        "queried_at": "2027-01-02",
+        "timezone": "Asia/Shanghai",
+        "matched_by": "DOI, author-linked arXiv identifier and normalized title",
+        "record_updated_at": "2026-12-23T07:11:59.697180",
+        "snapshot": "assets/citation-records/spider-cite.json",
+        "snapshot_sha256": "6f8385b892c447718774cc789a4d0b0170e2a7c8dea7ef119d4bcb9dd3f07ae9"
+      },
+      "pdf_url": "https://arxiv.org/pdf/2609.34977v1",
+      "pdf_version": {
+        "reviewed_url": "https://arxiv.org/pdf/2609.34977v1",
+        "type": "author arXiv manuscript",
+        "version": "v1",
+        "sha256": "95fcf98858b4445224a8a910bdeeb82445b1c4c8acac0e30a062569d31e3cb3f",
+        "pages": 16,
+        "snapshot": "assets/official-records/spider-arxiv.html",
+        "snapshot_sha256": "7095deb2589579e47c4e52c8f8ed0676782b7da03919443c0ef554e640ce0b97"
+      },
+      "source_pdf_pages": 16,
+      "source_pdf_sha256": "95fcf98858b4445224a8a910bdeeb82445b1c4c8acac0e30a062569d31e3cb3f",
+      "code_url": null,
+      "code_availability": {
+        "repository": null,
+        "project": null,
+        "commit": null,
+        "status": "not_located",
+        "files": [],
+        "notes": "No paper-specific implementation located in the public author PDF or exact-title search. Read the algorithms and implementation sections.",
+        "experiments_executed": false
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "paper": "spider",
+          "file": "spider-fig4.png",
+          "figure": "fig4",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2609.34977v1",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            44,
+            47,
+            570,
+            215
+          ],
+          "pdf_sha256": "95fcf98858b4445224a8a910bdeeb82445b1c4c8acac0e30a062569d31e3cb3f",
+          "sha256": "c0fcb4defbf7121013d4012230e62cf30951c2f9b79e666d36d0bdf8667fe22d",
+          "pixels": [
+            1578,
+            504
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 3 · 作者 PDF arXiv v1，Figure 4，物理第 6 页。左边看视觉特征如何选词元，右边看保留词元在哪些解码位置跳过计算。颜色代表数据流。"
+        },
+        {
+          "paper": "spider",
+          "file": "spider-table1.png",
+          "figure": "table1",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2609.34977v1",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            45,
+            40,
+            569,
+            343
+          ],
+          "pdf_sha256": "95fcf98858b4445224a8a910bdeeb82445b1c4c8acac0e30a062569d31e3cb3f",
+          "sha256": "63e249cdff020980d56db343f5233dce12fa3bac06d586accbe44815026717e8",
+          "pixels": [
+            1572,
+            909
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 4 · 作者 PDF arXiv v1，Table I，物理第 7 页。先定位底座，再对照相近 FLOPs 预算。末列是相对分数的平均值，OCR、幻觉和通用问答各有原始指标。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2027-01-02",
+      "aliases": [
+        "arxiv:2609.34977",
+        "doi:10.1109/tpami.2026.3734987",
+        "doi:10.48550/arxiv.2609.34977",
+        "id:arxiv:2609.34977",
+        "title:spidermultilayersemantictokenpruningandadaptivesublayerskippinginmultimodallargelanguagemodels",
+        "url:https://arxiv.org/abs/2609.34977",
+        "url:https://doi.org/10.1109/tpami.2026.3734987",
+        "url:https://doi.org/10.48550/arxiv.2609.34977",
+        "url:https://ieeexplore.ieee.org/document/11694363"
+      ]
+    },
+    {
+      "id": "arxiv:2512.16313",
+      "key": "laver",
+      "type": "paper",
+      "paper_type": "journal_regular",
+      "title": "LaverNet: Lightweight All-in-One Video Restoration via Selective Propagation",
+      "authors": [
+        "Haiyu Zhao",
+        "Yiwen Shan",
+        "Wangmeng Zuo",
+        "Yuanbiao Gou",
+        "Xi Peng"
+      ],
+      "title_aliases": [
+        "LaverNet: Lightweight All-in-one Video Restoration via Selective Propagation"
+      ],
+      "published": "2025-12-18",
+      "original_date": "2025-12-18",
+      "publication_evidence_url": "https://arxiv.org/abs/2512.16313v1",
+      "first_release_evidence": {
+        "arxiv_v1": "2025-12-18",
+        "url": "https://arxiv.org/abs/2512.16313v1",
+        "snapshot": "assets/official-records/laver-first.html",
+        "snapshot_sha256": "08fe572f798eb547ada00fa98cf75374efdf2f20d73c8ff024d078f8f555f643"
+      },
+      "url": "https://ieeexplore.ieee.org/document/11774959/",
+      "doi": "10.1109/tpami.2026.3750371",
+      "arxiv_id": "2512.16313",
+      "canonical_urls": [
+        "https://ieeexplore.ieee.org/document/11774959/",
+        "https://doi.org/10.1109/tpami.2026.3750371",
+        "https://arxiv.org/abs/2512.16313",
+        "https://arxiv.org/abs/2512.16313v1",
+        "https://arxiv.org/pdf/2512.16313v1",
+        "https://doi.org/10.48550/arXiv.2512.16313"
+      ],
+      "venue": "IEEE TPAMI",
+      "acceptance_year": 2027,
+      "ccf_rank": "A",
+      "presentation_type": "unknown",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "CCF seventh edition, published 2026-03-31 with 2026-04-09 correction",
+          "queried_at": "2027-01-02",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "physical_pdf_page": 51
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://doi.org/10.1109/tpami.2026.3750371",
+          "publisher_landing": "https://ieeexplore.ieee.org/document/11774959/",
+          "title": "LaverNet: Lightweight All-in-One Video Restoration via Selective Propagation",
+          "year": 2027,
+          "year_basis": "publisher-assigned January 2027 formal journal issue; editorial decision date not inferred",
+          "volume": "49",
+          "issue": "1",
+          "article_number": null,
+          "pages": "1769-1780",
+          "publisher_crossref_api_url": "https://api.crossref.org/works/10.1109/tpami.2026.3750371",
+          "snapshot": "assets/official-records/laver-crossref.json",
+          "snapshot_sha256": "142508ff1c8ebf5a4c293c2d26e67e38fd5c70a39171179c547bcec90ed47d01",
+          "europe_pmc": {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1109/tpami.2026.3750371&resultType=core&format=json",
+            "matched": false,
+            "snapshot": "assets/official-records/laver-europepmc.json",
+            "snapshot_sha256": "5039baa1796c6ef5f82ab1b2cdff226737f1ca9c4bffacdf0e1cd1d19a0565c7"
+          }
+        },
+        "presentation": {
+          "verified": false,
+          "not_applicable": true,
+          "reason": "Regular journal article, no conference presentation category."
+        }
+      },
+      "citation_count": {
+        "value": 3,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4417529974",
+        "queried_at": "2027-01-02",
+        "timezone": "Asia/Shanghai",
+        "matched_by": "DOI, author-linked arXiv identifier and normalized title",
+        "record_updated_at": "2026-12-16T07:09:27.436939",
+        "snapshot": "assets/citation-records/laver-cite.json",
+        "snapshot_sha256": "8b9387d191be9c8facfcab9636ffd8235947b86e95f250a3a8fc8d0690611084"
+      },
+      "pdf_url": "https://arxiv.org/pdf/2512.16313v1",
+      "pdf_version": {
+        "reviewed_url": "https://arxiv.org/pdf/2512.16313v1",
+        "type": "author arXiv manuscript",
+        "version": "v1",
+        "sha256": "d2109281c352cac3083243d69c1d167009fa36bc1d1cf3df7ad1741a18a74e8b",
+        "pages": 11,
+        "snapshot": "assets/official-records/laver-arxiv.html",
+        "snapshot_sha256": "11567d961481c415588dbcb7c70dcc98ed71f2976664a2d12a9813b3ffca9c10"
+      },
+      "source_pdf_pages": 11,
+      "source_pdf_sha256": "d2109281c352cac3083243d69c1d167009fa36bc1d1cf3df7ad1741a18a74e8b",
+      "code_url": "https://github.com/XLearning-SCU/2026-TPAMI-LaverNet",
+      "code_availability": {
+        "repository": "https://github.com/XLearning-SCU/2026-TPAMI-LaverNet",
+        "project": null,
+        "commit": "2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3",
+        "status": "available_static_review",
+        "files": [
+          {
+            "path": "README.md",
+            "sha256": "0eb0518f9a931049a071aa3e8bd17690e0bbb2098598a159f7852ea7abeeb73d",
+            "source_url": "https://raw.githubusercontent.com/XLearning-SCU/2026-TPAMI-LaverNet/2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3/README.md"
+          },
+          {
+            "path": "models/network_lavernet.py",
+            "sha256": "82b3a483e1b3dcc66d0277a823e51260a943349e88e7114fd8c50e2568925b21",
+            "source_url": "https://raw.githubusercontent.com/XLearning-SCU/2026-TPAMI-LaverNet/2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3/models/network_lavernet.py"
+          },
+          {
+            "path": "models/network_lavernet_release.py",
+            "sha256": "e1810f9eeaf44b302a09fb61cc25ff33a59e7d705816c1870ed5467b91907370",
+            "source_url": "https://raw.githubusercontent.com/XLearning-SCU/2026-TPAMI-LaverNet/2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3/models/network_lavernet_release.py"
+          },
+          {
+            "path": "data/video_tud_train.py",
+            "sha256": "5eba57a618190a1673f1df9f74c9a0e222d709ced9db5d5cde2577c33361cf12",
+            "source_url": "https://raw.githubusercontent.com/XLearning-SCU/2026-TPAMI-LaverNet/2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3/data/video_tud_train.py"
+          },
+          {
+            "path": "train.py",
+            "sha256": "79790ae24a9188ecd0bfc66af57993034ba8c2a2e59ca15f2e0f49c3ed7dd276",
+            "source_url": "https://raw.githubusercontent.com/XLearning-SCU/2026-TPAMI-LaverNet/2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3/train.py"
+          },
+          {
+            "path": "test.py",
+            "sha256": "1f0895406a8de2286f46677d4639b6fd3be5763f318d05b33c02215819573719",
+            "source_url": "https://raw.githubusercontent.com/XLearning-SCU/2026-TPAMI-LaverNet/2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3/test.py"
+          }
+        ],
+        "notes": "Read public training and testing entry points, video degradation loader, and recurrent propagation network.",
+        "experiments_executed": false
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "paper": "laver",
+          "file": "laver-fig2.png",
+          "figure": "fig2",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2512.16313v1",
+          "physical_pdf_page": 4,
+          "crop_points_from_top_left": [
+            47,
+            43,
+            568,
+            457
+          ],
+          "pdf_sha256": "d2109281c352cac3083243d69c1d167009fa36bc1d1cf3df7ad1741a18a74e8b",
+          "sha256": "03bd0ab6bb5e1fc1f315a7fa661352cb04621d4a00d7f52192703f905ea0707e",
+          "pixels": [
+            1563,
+            1242
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 5 · 作者 PDF arXiv v1，Figure 2，物理第 4 页。上方按时间读帧到状态，下方查看 SPM 门控与 LEM 的密集卷积及注意力。"
+        },
+        {
+          "paper": "laver",
+          "file": "laver-table3.png",
+          "figure": "table3",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2512.16313v1",
+          "physical_pdf_page": 6,
+          "crop_points_from_top_left": [
+            44,
+            43,
+            568,
+            278
+          ],
+          "pdf_sha256": "d2109281c352cac3083243d69c1d167009fa36bc1d1cf3df7ad1741a18a74e8b",
+          "sha256": "87064c64328359305479e848a8dd94454d60c81507c7be7bc8de4510b8cfed11",
+          "pixels": [
+            1572,
+            705
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 6 · 作者 PDF arXiv v1，Table 3，物理第 6 页。先确定 DAVIS-test 或 Set8，再固定切换间隔读取 PSNR 和 SSIM。DAVIS-test 间隔 12 时 LaverNet 32.60 dB 对 WDiffusion 31.79 dB。Set8 间隔 24 时 WDiffusion 30.82 dB 高于 LaverNet 30.56 dB。"
+        }
+      ],
+      "reproduction_executed": false,
+      "version_author_comparison": {
+        "author_pdf_authors": [
+          "Zhao, Haiyu",
+          "Shan, Yiwen",
+          "Gou, Yuanbiao",
+          "Peng, Xi"
+        ],
+        "note": "Wangmeng Zuo is added in the journal author list. Four other authors, exact title and the DOI-to-preprint link in OpenAlex match."
+      },
+      "folder": "CCF_Papers/2027-01-02",
+      "aliases": [
+        "arxiv:2512.16313",
+        "doi:10.1109/tpami.2026.3750371",
+        "doi:10.48550/arxiv.2512.16313",
+        "id:arxiv:2512.16313",
+        "title:lavernetlightweightallinonevideorestorationviaselectivepropagation",
+        "url:https://arxiv.org/abs/2512.16313",
+        "url:https://doi.org/10.1109/tpami.2026.3750371",
+        "url:https://doi.org/10.48550/arxiv.2512.16313",
+        "url:https://ieeexplore.ieee.org/document/11774959"
+      ]
+    },
+    {
+      "id": "arxiv:2408.07694",
+      "key": "affect",
+      "type": "paper",
+      "paper_type": "journal_regular",
+      "title": "End-to-End Semantic-Centric Video-Based Multimodal Affective Computing",
+      "authors": [
+        "Ronghao Lin",
+        "Ying Zeng",
+        "Sijie Mai",
+        "Haifeng Hu"
+      ],
+      "title_aliases": [
+        "End-to-end Semantic-centric Video-based Multimodal Affective Computing"
+      ],
+      "published": "2024-08-14",
+      "original_date": "2024-08-14",
+      "publication_evidence_url": "https://arxiv.org/abs/2408.07694v1",
+      "first_release_evidence": {
+        "arxiv_v1": "2024-08-14",
+        "url": "https://arxiv.org/abs/2408.07694v1",
+        "snapshot": "assets/official-records/affect-first.html",
+        "snapshot_sha256": "b9873d57e50868358b1e99bdd761ec4f4e7644c3b5c01c7fef82318165f30538"
+      },
+      "url": "https://ieeexplore.ieee.org/document/11793307/",
+      "doi": "10.1109/tpami.2026.3752601",
+      "arxiv_id": "2408.07694",
+      "canonical_urls": [
+        "https://ieeexplore.ieee.org/document/11793307/",
+        "https://doi.org/10.1109/tpami.2026.3752601",
+        "https://arxiv.org/abs/2408.07694",
+        "https://arxiv.org/abs/2408.07694v1",
+        "https://arxiv.org/pdf/2408.07694v1",
+        "https://doi.org/10.48550/arXiv.2408.07694"
+      ],
+      "venue": "IEEE TPAMI",
+      "acceptance_year": 2027,
+      "ccf_rank": "A",
+      "presentation_type": "unknown",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "CCF seventh edition, published 2026-03-31 with 2026-04-09 correction",
+          "queried_at": "2027-01-02",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "physical_pdf_page": 51
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://doi.org/10.1109/tpami.2026.3752601",
+          "publisher_landing": "https://ieeexplore.ieee.org/document/11793307/",
+          "title": "End-to-End Semantic-Centric Video-Based Multimodal Affective Computing",
+          "year": 2027,
+          "year_basis": "publisher-assigned January 2027 formal journal issue; editorial decision date not inferred",
+          "volume": "49",
+          "issue": "1",
+          "article_number": null,
+          "pages": "1911-1928",
+          "publisher_crossref_api_url": "https://api.crossref.org/works/10.1109/tpami.2026.3752601",
+          "snapshot": "assets/official-records/affect-crossref.json",
+          "snapshot_sha256": "bb3b1b028b7d669ae71e4a6f0be49583a2cd5a34458ca2d4839b2e3bcd2496e6",
+          "europe_pmc": {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1109/tpami.2026.3752601&resultType=core&format=json",
+            "matched": false,
+            "snapshot": "assets/official-records/affect-europepmc.json",
+            "snapshot_sha256": "8bd2619dc1246b5239d3b6091a230173a47cb5d3e114c2218a781e7e6e7fd62c"
+          }
+        },
+        "presentation": {
+          "verified": false,
+          "not_applicable": true,
+          "reason": "Regular journal article, no conference presentation category."
+        }
+      },
+      "citation_count": {
+        "value": 10,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4402427586",
+        "queried_at": "2027-01-02",
+        "timezone": "Asia/Shanghai",
+        "matched_by": "DOI, author-linked arXiv identifier and normalized title",
+        "record_updated_at": "2026-12-13T07:27:06.082647",
+        "snapshot": "assets/citation-records/affect-cite.json",
+        "snapshot_sha256": "171400b55dfad0a1adafe6328441ac7967c3bc9379774e5984f33b571b04327a"
+      },
+      "pdf_url": "https://arxiv.org/pdf/2408.07694v1",
+      "pdf_version": {
+        "reviewed_url": "https://arxiv.org/pdf/2408.07694v1",
+        "type": "author arXiv manuscript",
+        "version": "v1",
+        "sha256": "615ff3b9917318eb00f99c72d15d4a5f61995c940d2620705a39c5c77b8146a6",
+        "pages": 18,
+        "snapshot": "assets/official-records/affect-arxiv.html",
+        "snapshot_sha256": "325eed771935948fa4e25819207c4fefdcb0cf4f0be15b17b031aaf15166cf51"
+      },
+      "source_pdf_pages": 18,
+      "source_pdf_sha256": "615ff3b9917318eb00f99c72d15d4a5f61995c940d2620705a39c5c77b8146a6",
+      "code_url": null,
+      "code_availability": {
+        "repository": null,
+        "project": null,
+        "commit": null,
+        "status": "not_located",
+        "files": [],
+        "notes": "No paper-specific implementation located in the public author PDF or exact-title search. Read the algorithms and implementation sections.",
+        "experiments_executed": false
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "paper": "affect",
+          "file": "affect-fig3.png",
+          "figure": "fig3",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2408.07694v1",
+          "physical_pdf_page": 5,
+          "crop_points_from_top_left": [
+            45,
+            45,
+            567,
+            355
+          ],
+          "pdf_sha256": "615ff3b9917318eb00f99c72d15d4a5f61995c940d2620705a39c5c77b8146a6",
+          "sha256": "fc3e5b5cbaca49219c7546f6f0f01fb4eda744c96b56fc9f158281bc64c6215f",
+          "pixels": [
+            1566,
+            930
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 7 · 作者 PDF arXiv v1，Figure 3，物理第 5 页。左侧是原始视频三种输入，中间是特征路由，右边读伪标签监督和对比学习。跨模态门控的依据需要与人工标签对照。"
+        },
+        {
+          "paper": "affect",
+          "file": "affect-table3.png",
+          "figure": "table3",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2408.07694v1",
+          "physical_pdf_page": 11,
+          "crop_points_from_top_left": [
+            45,
+            42,
+            568,
+            291
+          ],
+          "pdf_sha256": "615ff3b9917318eb00f99c72d15d4a5f61995c940d2620705a39c5c77b8146a6",
+          "sha256": "9cd53d76a11754808a6899efe27ee27ab8af12e4099759d65c30832cc2c91a3d",
+          "pixels": [
+            1569,
+            747
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 8 · 作者 PDF arXiv v1，Table III，物理第 11 页。分别对 CMU-MOSI 和 CMU-MOSEI 读分类准确率、MAE 和相关系数。纳入共同 BERT 底座的行可更直接比较方法影响。"
+        }
+      ],
+      "reproduction_executed": false,
+      "folder": "CCF_Papers/2027-01-02",
+      "aliases": [
+        "arxiv:2408.07694",
+        "doi:10.1109/tpami.2026.3752601",
+        "doi:10.48550/arxiv.2408.07694",
+        "id:arxiv:2408.07694",
+        "title:endtoendsemanticcentricvideobasedmultimodalaffectivecomputing",
+        "url:https://arxiv.org/abs/2408.07694",
+        "url:https://doi.org/10.1109/tpami.2026.3752601",
+        "url:https://doi.org/10.48550/arxiv.2408.07694",
+        "url:https://ieeexplore.ieee.org/document/11793307"
+      ]
+    },
+    {
+      "id": "arxiv:2506.04516",
+      "key": "dre",
+      "type": "paper",
+      "paper_type": "journal_regular",
+      "title": "DRE: An effective dual-refined method for integrating small and large language models in open-domain dialogue evaluation",
+      "authors": [
+        "Kun Zhao",
+        "Bohao Yang",
+        "Chen Tang",
+        "Siyuan Dai",
+        "Haoteng Tang",
+        "Chenghua Lin",
+        "Liang Zhan"
+      ],
+      "title_aliases": [
+        "DRE: An Effective Dual-Refined Method for Integrating Small and Large Language Models in Open-Domain Dialogue Evaluation"
+      ],
+      "published": "2025-06-04",
+      "original_date": "2025-06-04",
+      "publication_evidence_url": "https://arxiv.org/abs/2506.04516v1",
+      "first_release_evidence": {
+        "arxiv_v1": "2025-06-04",
+        "url": "https://arxiv.org/abs/2506.04516v1",
+        "snapshot": "assets/official-records/dre-first.html",
+        "snapshot_sha256": "7216787b8babfdcc7b8a790069c19a3831d9ebcb48738abfd5d1c4a475ccfeb3"
+      },
+      "url": "https://www.sciencedirect.com/science/article/pii/S0893608026010312",
+      "doi": "10.1016/j.neunet.2026.109574",
+      "arxiv_id": "2506.04516",
+      "canonical_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0893608026010312",
+        "https://doi.org/10.1016/j.neunet.2026.109574",
+        "https://arxiv.org/abs/2506.04516",
+        "https://arxiv.org/abs/2506.04516v1",
+        "https://arxiv.org/pdf/2506.04516v1",
+        "https://doi.org/10.48550/arXiv.2506.04516"
+      ],
+      "venue": "Neural Networks",
+      "acceptance_year": 2027,
+      "ccf_rank": "B",
+      "presentation_type": "unknown",
+      "official_evidence": {
+        "ccf_classification": {
+          "verified": true,
+          "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "edition": "CCF seventh edition, published 2026-03-31 with 2026-04-09 correction",
+          "queried_at": "2027-01-02",
+          "snapshot": "assets/official-records/ccf-catalogue-2026.pdf",
+          "snapshot_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+          "physical_pdf_page": 53
+        },
+        "acceptance": {
+          "verified": true,
+          "url": "https://doi.org/10.1016/j.neunet.2026.109574",
+          "publisher_landing": "https://www.sciencedirect.com/science/article/pii/S0893608026010312",
+          "title": "DRE: An effective dual-refined method for integrating small and large language models in open-domain dialogue evaluation",
+          "year": 2027,
+          "year_basis": "publisher-assigned January 2027 formal journal issue; editorial decision date not inferred",
+          "volume": "205",
+          "issue": "Pt C",
+          "article_number": "109574",
+          "pages": "109574",
+          "publisher_crossref_api_url": "https://api.crossref.org/works/10.1016/j.neunet.2026.109574",
+          "snapshot": "assets/official-records/dre-crossref.json",
+          "snapshot_sha256": "39f23bce266114defb44aa6cdba9b460d293abd890cc228e388b886f1c10a29d",
+          "europe_pmc": {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42705118&resultType=core&format=json",
+            "matched": true,
+            "snapshot": "assets/official-records/dre-europepmc.json",
+            "snapshot_sha256": "adaf19094aa8a06b30d49d379018b3bef350b7391b236f6f368cb0496afc08e7"
+          }
+        },
+        "presentation": {
+          "verified": false,
+          "not_applicable": true,
+          "reason": "Regular journal article, no conference presentation category."
+        }
+      },
+      "citation_count": {
+        "value": 3,
+        "source": "OpenAlex cited_by_count",
+        "source_url": "https://api.openalex.org/works/W4412402670",
+        "queried_at": "2027-01-02",
+        "timezone": "Asia/Shanghai",
+        "matched_by": "DOI, author-linked arXiv identifier and normalized title",
+        "record_updated_at": "2026-12-23T07:11:59.697180",
+        "snapshot": "assets/citation-records/dre-cite.json",
+        "snapshot_sha256": "d3c199d520b710b366fb75b4e1d10773da5b83c07fbc22363d21582e4d4f2a08"
+      },
+      "pdf_url": "https://arxiv.org/pdf/2506.04516v1",
+      "pdf_version": {
+        "reviewed_url": "https://arxiv.org/pdf/2506.04516v1",
+        "type": "author arXiv manuscript",
+        "version": "v1",
+        "sha256": "63991ef37a366673ffb63986f34f3a4bb20cf5b79e294f653ee534f9979b1c7d",
+        "pages": 26,
+        "snapshot": "assets/official-records/dre-arxiv.html",
+        "snapshot_sha256": "ec54b4d08a8ccd1bad6172a0df4d67092cfb8a2c7f23dc865fadd7eec94611a6"
+      },
+      "source_pdf_pages": 26,
+      "source_pdf_sha256": "63991ef37a366673ffb63986f34f3a4bb20cf5b79e294f653ee534f9979b1c7d",
+      "code_url": null,
+      "code_availability": {
+        "repository": null,
+        "project": null,
+        "commit": null,
+        "status": "not_located",
+        "files": [],
+        "notes": "No paper-specific implementation located in the public author PDF or exact-title search. Read the algorithms and implementation sections.",
+        "experiments_executed": false
+      },
+      "project_or_author_blog_url": null,
+      "figures": [
+        {
+          "paper": "dre",
+          "file": "dre-fig1.png",
+          "figure": "fig1",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2506.04516v1",
+          "physical_pdf_page": 7,
+          "crop_points_from_top_left": [
+            48,
+            48,
+            438,
+            407
+          ],
+          "pdf_sha256": "63991ef37a366673ffb63986f34f3a4bb20cf5b79e294f653ee534f9979b1c7d",
+          "sha256": "ef6b724bcfbe7c80163b514eac8226a7e7eaae01d480be4d0937a78be0be7119",
+          "pixels": [
+            1170,
+            1077
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 9 · 作者 PDF arXiv v1，Figure 1，物理第 7 页。上半部分训练小模型，下半部分区分两个评分算法。DRE 的输入辅助和输出修正各有独立箭头。"
+        },
+        {
+          "paper": "dre",
+          "file": "dre-table4.png",
+          "figure": "table4",
+          "pdf_version": "author manuscript arXiv v1",
+          "pdf_url": "https://arxiv.org/pdf/2506.04516v1",
+          "physical_pdf_page": 19,
+          "crop_points_from_top_left": [
+            48,
+            163,
+            439,
+            660
+          ],
+          "pdf_sha256": "63991ef37a366673ffb63986f34f3a4bb20cf5b79e294f653ee534f9979b1c7d",
+          "sha256": "0a178fe1b768ce1e4a201a7e64eef48ff819b4e4c408222d277f0874fd1b0ccd",
+          "pixels": [
+            1173,
+            1491
+          ],
+          "modification": "216 dpi direct raster crop; no changes to the plot.",
+          "caption_conditions_and_reading_guide": "图 10 · 作者 PDF arXiv v1，Table 4，物理第 19 页。对同一评审模型比较 Non-DRE、In-DRE、Ex-DRE 和 DRE。Claude3 在 PersonaChat 的 Pearson 从 0.629 到 0.730，Spearman 从 0.617 到 0.737。DailyDialog++ 的 SLIDE Gemini Pearson 0.760 高于表中 DRE Gemini 的 0.748。两种相关性均衡量与人工评分的一致性。"
+        }
+      ],
+      "reproduction_executed": false,
+      "online_ahead_of_issue_date": "2026-08-31",
+      "folder": "CCF_Papers/2027-01-02",
+      "aliases": [
+        "arxiv:2506.04516",
+        "doi:10.1016/j.neunet.2026.109574",
+        "doi:10.48550/arxiv.2506.04516",
+        "id:arxiv:2506.04516",
+        "title:dreaneffectivedualrefinedmethodforintegratingsmallandlargelanguagemodelsinopendomaindialogueevaluation",
+        "url:https://arxiv.org/abs/2506.04516",
+        "url:https://doi.org/10.1016/j.neunet.2026.109574",
+        "url:https://doi.org/10.48550/arxiv.2506.04516",
+        "url:https://www.sciencedirect.com/science/article/pii/S0893608026010312"
+      ]
+    },
+    {
       "id": "arxiv:2607.11106",
       "key": "eye",
       "type": "paper",
@@ -82201,6 +83118,51 @@
     "id:arxiv:2611.12411": "OPSD/2026-11-16",
     "title:physopsdcodeasprivilegeforphysicallyplausiblevideogeneration": "OPSD/2026-11-16",
     "url:https://arxiv.org/abs/2611.12411": "OPSD/2026-11-16",
+    "arxiv:2501.19057": "CCF_Papers/2027-01-02",
+    "doi:10.1109/tpami.2026.3734392": "CCF_Papers/2027-01-02",
+    "doi:10.48550/arxiv.2501.19057": "CCF_Papers/2027-01-02",
+    "id:arxiv:2501.19057": "CCF_Papers/2027-01-02",
+    "title:tezoempoweringthelowranknessonthetemporaldimensioninthezerothorderoptimizationforfinetuningllms": "CCF_Papers/2027-01-02",
+    "url:https://arxiv.org/abs/2501.19057": "CCF_Papers/2027-01-02",
+    "url:https://doi.org/10.1109/tpami.2026.3734392": "CCF_Papers/2027-01-02",
+    "url:https://doi.org/10.48550/arxiv.2501.19057": "CCF_Papers/2027-01-02",
+    "url:https://ieeexplore.ieee.org/document/11691289": "CCF_Papers/2027-01-02",
+    "arxiv:2609.34977": "CCF_Papers/2027-01-02",
+    "doi:10.1109/tpami.2026.3734987": "CCF_Papers/2027-01-02",
+    "doi:10.48550/arxiv.2609.34977": "CCF_Papers/2027-01-02",
+    "id:arxiv:2609.34977": "CCF_Papers/2027-01-02",
+    "title:spidermultilayersemantictokenpruningandadaptivesublayerskippinginmultimodallargelanguagemodels": "CCF_Papers/2027-01-02",
+    "url:https://arxiv.org/abs/2609.34977": "CCF_Papers/2027-01-02",
+    "url:https://doi.org/10.1109/tpami.2026.3734987": "CCF_Papers/2027-01-02",
+    "url:https://doi.org/10.48550/arxiv.2609.34977": "CCF_Papers/2027-01-02",
+    "url:https://ieeexplore.ieee.org/document/11694363": "CCF_Papers/2027-01-02",
+    "arxiv:2512.16313": "CCF_Papers/2027-01-02",
+    "doi:10.1109/tpami.2026.3750371": "CCF_Papers/2027-01-02",
+    "doi:10.48550/arxiv.2512.16313": "CCF_Papers/2027-01-02",
+    "id:arxiv:2512.16313": "CCF_Papers/2027-01-02",
+    "title:lavernetlightweightallinonevideorestorationviaselectivepropagation": "CCF_Papers/2027-01-02",
+    "url:https://arxiv.org/abs/2512.16313": "CCF_Papers/2027-01-02",
+    "url:https://doi.org/10.1109/tpami.2026.3750371": "CCF_Papers/2027-01-02",
+    "url:https://doi.org/10.48550/arxiv.2512.16313": "CCF_Papers/2027-01-02",
+    "url:https://ieeexplore.ieee.org/document/11774959": "CCF_Papers/2027-01-02",
+    "arxiv:2408.07694": "CCF_Papers/2027-01-02",
+    "doi:10.1109/tpami.2026.3752601": "CCF_Papers/2027-01-02",
+    "doi:10.48550/arxiv.2408.07694": "CCF_Papers/2027-01-02",
+    "id:arxiv:2408.07694": "CCF_Papers/2027-01-02",
+    "title:endtoendsemanticcentricvideobasedmultimodalaffectivecomputing": "CCF_Papers/2027-01-02",
+    "url:https://arxiv.org/abs/2408.07694": "CCF_Papers/2027-01-02",
+    "url:https://doi.org/10.1109/tpami.2026.3752601": "CCF_Papers/2027-01-02",
+    "url:https://doi.org/10.48550/arxiv.2408.07694": "CCF_Papers/2027-01-02",
+    "url:https://ieeexplore.ieee.org/document/11793307": "CCF_Papers/2027-01-02",
+    "arxiv:2506.04516": "CCF_Papers/2027-01-02",
+    "doi:10.1016/j.neunet.2026.109574": "CCF_Papers/2027-01-02",
+    "doi:10.48550/arxiv.2506.04516": "CCF_Papers/2027-01-02",
+    "id:arxiv:2506.04516": "CCF_Papers/2027-01-02",
+    "title:dreaneffectivedualrefinedmethodforintegratingsmallandlargelanguagemodelsinopendomaindialogueevaluation": "CCF_Papers/2027-01-02",
+    "url:https://arxiv.org/abs/2506.04516": "CCF_Papers/2027-01-02",
+    "url:https://doi.org/10.1016/j.neunet.2026.109574": "CCF_Papers/2027-01-02",
+    "url:https://doi.org/10.48550/arxiv.2506.04516": "CCF_Papers/2027-01-02",
+    "url:https://www.sciencedirect.com/science/article/pii/S0893608026010312": "CCF_Papers/2027-01-02",
     "arxiv:2607.11106": "CCF_Papers/2027-01-01",
     "doi:10.1109/tpami.2026.3745877": "CCF_Papers/2027-01-01",
     "doi:10.48550/arxiv.2607.11106": "CCF_Papers/2027-01-01",

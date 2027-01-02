@@ -8,7 +8,7 @@
 
 | 方向 | 最新日期 | 主题 | 阅读 | 历史 |
 | --- | --- | --- | --- | --- |
-| [CCF-A/B 论文](CCF_Papers/README.md) | 2027-01-01 | 多模态推理与逐步奖励 | [Markdown](CCF_Papers/2027-01-01/report.md) · [PDF](CCF_Papers/2027-01-01/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
+| [CCF-A/B 论文](CCF_Papers/README.md) | 2027-01-02 | 模型微调、视觉加速与对话评估 | [Markdown](CCF_Papers/2027-01-02/report.md) · [PDF](CCF_Papers/2027-01-02/report.pdf) | [按月浏览](CCF_Papers/archive/README.md) |
 | [OPD / OPSD](OPSD/README.md) | 2027-01-02 | 裁剪信号、推理收尾与多轮反馈 | [Markdown](OPSD/2027-01-02/report.md) · [PDF](OPSD/2027-01-02/report.pdf) | [按月浏览](OPSD/archive/README.md) |
 | [VLM 后训练](VLM/README.md) | 2027-01-02 | 分层视频字幕、游戏空间数据、2B 影像适配、跨模型感知与时间定位 | [Markdown](VLM/2027-01-02/report.md) · [PDF](VLM/2027-01-02/report.pdf) | [按月浏览](VLM/archive/README.md) |
 

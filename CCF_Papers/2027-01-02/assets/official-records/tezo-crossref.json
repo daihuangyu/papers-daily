@@ -1,0 +1,673 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        12
+      ]
+    ],
+    "date-time": "2026-12-12T06:04:00Z",
+    "timestamp": 1797055440237,
+    "version": "4.11.3"
+  },
+  "reference-count": 64,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "issue": "1",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2027,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2027-01-01T00:00:00Z",
+        "timestamp": 1798761600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2027,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2027-01-01T00:00:00Z",
+        "timestamp": 1798761600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2027,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2027-01-01T00:00:00Z",
+        "timestamp": 1798761600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2027,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2027-01-01T00:00:00Z",
+        "timestamp": 1798761600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/tdmrep.html"
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "IEEE Trans. Pattern Anal. Mach. Intell."
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2027,
+        1
+      ]
+    ]
+  },
+  "DOI": "10.1109/tpami.2026.3734392",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        24
+      ]
+    ],
+    "date-time": "2026-09-24T14:30:53Z",
+    "timestamp": 1790260253000
+  },
+  "page": "262-273",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+    "TeZO: Empowering the Low-Rankness on the Temporal Dimension in the Zeroth-Order Optimization for Fine-Tuning LLMs"
+  ],
+  "prefix": "10.1109",
+  "volume": "49",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0003-2271-252X",
+      "authenticated-orcid": false,
+      "given": "Yan",
+      "family": "Sun",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "the University of Sydney",
+          "place": [
+            "Camperdown NSW, Australia"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Qixin",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "College of Computing and Data Science and the Generative AI Lab at Nanyang Technological University"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8976-2084",
+      "authenticated-orcid": false,
+      "given": "Liang",
+      "family": "Ding",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Alibaba Group",
+          "place": [
+            "Hangzhou, China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5659-3464",
+      "authenticated-orcid": false,
+      "given": "Li",
+      "family": "Shen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "JD Explore Academy",
+          "place": [
+            "Beijing, China"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7225-5449",
+      "authenticated-orcid": false,
+      "given": "Dacheng",
+      "family": "Tao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "College of Computing and Data Science and the Generative AI Lab at Nanyang Technological University"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref1",
+      "article-title": "OPT: Open pre-trained transformer language models",
+      "author": "Zhang",
+      "year": "2022"
+    },
+    {
+      "key": "ref2",
+      "article-title": "LLaMA: Open and efficient foundation language models",
+      "author": "Touvron",
+      "year": "2023"
+    },
+    {
+      "key": "ref3",
+      "article-title": "GPT-4 technical report",
+      "author": "Achiam",
+      "year": "2023"
+    },
+    {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3700439"
+    },
+    {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/9.119632"
+    },
+    {
+      "key": "ref6",
+      "first-page": "1356",
+      "article-title": "Stochastic zeroth-order optimization in high dimensions",
+      "volume-title": "Proc. Int. Conf. Artif. Intell. Statist.",
+      "author": "Wang",
+      "year": "2018"
+    },
+    {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MSP.2020.3003837"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3128572.3140448"
+    },
+    {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1609/aaai.v33i01.3301742"
+    },
+    {
+      "key": "ref10",
+      "article-title": "Efficient federated prompt tuning for black-box large pre-trained models",
+      "author": "Lin",
+      "year": "2023"
+    },
+    {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.52202/075280-2308"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1137/120880811"
+    },
+    {
+      "key": "ref13",
+      "first-page": "578",
+      "article-title": "Cuttlefish: Low-rank model training without all the tuning",
+      "volume-title": "Proc. Mach. Learn. Syst.",
+      "volume": "5",
+      "author": "Wang",
+      "year": "2023,"
+    },
+    {
+      "key": "ref14",
+      "article-title": "From galore to welore: How low-rank weights non-uniformly emerge from low-rank gradients",
+      "author": "Jaiswal",
+      "year": "2024"
+    },
+    {
+      "key": "ref15",
+      "article-title": "Memory-efficient LLM training by various-grained low-rank projection of gradients",
+      "author": "Wang",
+      "year": "2025"
+    },
+    {
+      "key": "ref16",
+      "article-title": "Enhancing zeroth-order fine-tuning for language models with low-rank structures",
+      "volume-title": "Proc. Int. Conf. Learn. Representations",
+      "author": "Chen"
+    },
+    {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCV51701.2025.00426"
+    },
+    {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/sapm192761164"
+    },
+    {
+      "key": "ref19",
+      "first-page": "2926",
+      "article-title": "Contrasting exploration in parameter and action space: A zeroth-order optimization perspective",
+      "volume-title": "Proc. 22nd Int. Conf. Artif. Intell. Statist.",
+      "author": "Vemula",
+      "year": "2019"
+    },
+    {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TAC.2019.2896025"
+    },
+    {
+      "key": "ref21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TIFS.2021.3139267"
+    },
+    {
+      "key": "ref22",
+      "article-title": "Gradientless descent: High-dimensional zeroth-order optimization",
+      "volume-title": "Proc. Int. Conf. Learn. Representations",
+      "author": "Golovin"
+    },
+    {
+      "key": "ref23",
+      "first-page": "14620",
+      "article-title": "On the convergence of prior-guided zeroth-order optimization algorithms",
+      "volume-title": "Proc. Adv. Neural Inf. Process. Syst.",
+      "volume": "34",
+      "author": "Cheng",
+      "year": "2021,"
+    },
+    {
+      "key": "ref24",
+      "first-page": "288",
+      "article-title": "Zeroth-order online alternating direction method of multipliers: Convergence analysis and applications",
+      "volume-title": "Proc. Int. Conf. Artif. Intell. Statist.",
+      "author": "Liu",
+      "year": "2018"
+    },
+    {
+      "key": "ref25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10994-023-06409-7"
+    },
+    {
+      "key": "ref26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.52202/075280-1599"
+    },
+    {
+      "key": "ref27",
+      "first-page": "3731",
+      "article-title": "Zeroth-order stochastic variance reduction for nonconvex optimization",
+      "volume-title": "Proc. Adv. Neural Inf. Process. Syst.",
+      "volume": "31",
+      "author": "Liu",
+      "year": "2018"
+    },
+    {
+      "key": "ref28",
+      "first-page": "3100",
+      "article-title": "Improved zeroth-order variance reduced algorithms and analysis for nonconvex optimization",
+      "volume-title": "Proc. Int. Conf. Mach. Learn.",
+      "author": "Ji",
+      "year": "2019"
+    },
+    {
+      "key": "ref29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TAC.2021.3108501"
+    },
+    {
+      "key": "ref30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/tpami.2023.3347082"
+    },
+    {
+      "key": "ref31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1609/aaai.v34i04.6173"
+    },
+    {
+      "key": "ref32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CVPR46437.2021.01360"
+    },
+    {
+      "key": "ref33",
+      "article-title": "Dpzero: Dimension-independent and differentially private zeroth-order optimization",
+      "volume-title": "Proc. Int. Workshop Federated Learn. Age Found. Models Conjunction NeurIPS 2023",
+      "author": "Zhang",
+      "year": "2023"
+    },
+    {
+      "key": "ref34",
+      "article-title": "On the inherent privacy of two point zeroth order projected gradient descent",
+      "volume-title": "Proc. OPT 2024: Optim. Mach. Learn.",
+      "author": "Gupta",
+      "year": "2024"
+    },
+    {
+      "key": "ref35",
+      "article-title": "DeepZero: Scaling up zeroth-order optimization for deep model training",
+      "volume-title": "Proc. Int. Conf. Learn. Representations",
+      "author": "Chen"
+    },
+    {
+      "key": "ref36",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3597503.3639181"
+    },
+    {
+      "key": "ref37",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TCNS.2020.3024321"
+    },
+    {
+      "key": "ref38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/LCSYS.2023.3281745"
+    },
+    {
+      "key": "ref39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.52202/068431-2286"
+    },
+    {
+      "key": "ref40",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSP.2022.3214122"
+    },
+    {
+      "key": "ref41",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.52202/075280-0832"
+    },
+    {
+      "key": "ref42",
+      "first-page": "1877",
+      "article-title": "Language models are few-shot learners",
+      "volume-title": "Proc. Adv. Neural Inf. Process. Syst.",
+      "volume": "33",
+      "author": "Brown",
+      "year": "2020,"
+    },
+    {
+      "key": "ref43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.52202/068431-1613"
+    },
+    {
+      "key": "ref44",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s11704-026-60308-3"
+    },
+    {
+      "key": "ref45",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3744746"
+    },
+    {
+      "key": "ref46",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1609/aaai.v38i16.29796"
+    },
+    {
+      "key": "ref47",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.18653/v1/2024.emnlp-main.56"
+    },
+    {
+      "key": "ref48",
+      "article-title": "Second-order fine-tuning without pain for LLMs: A Hessian informed zeroth-order optimizer",
+      "volume-title": "Proc. Int. Conf. Learn. Representations",
+      "author": "Zhao"
+    },
+    {
+      "key": "ref49",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.18653/v1/2025.emnlp-main.1323"
+    },
+    {
+      "key": "ref50",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.52202/085713-0712"
+    },
+    {
+      "key": "ref51",
+      "article-title": "Zeroth-order fine-tuning of LLMs with transferable static sparsity",
+      "volume-title": "Proc. Int. Conf. Learn. Representations",
+      "author": "Guo"
+    },
+    {
+      "key": "ref52",
+      "article-title": "Simultaneous computation and memory efficient zeroth-order optimizer for fine-tuning large language models",
+      "author": "Wang",
+      "year": "2024"
+    },
+    {
+      "key": "ref53",
+      "first-page": "15180",
+      "article-title": "Variance-reduced zeroth-order methods for fine-tuning language models",
+      "volume-title": "Proc. Int. Conf. Mach. Learn.",
+      "author": "Gautam"
+    },
+    {
+      "key": "ref54",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.52202/085713-3711"
+    },
+    {
+      "key": "ref55",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.52202/085713-5819"
+    },
+    {
+      "key": "ref56",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1609/aaai.v40i30.39715"
+    },
+    {
+      "key": "ref57",
+      "article-title": "LORENZA: Enhancing generalization in low-rank gradient LLM training via efficient zeroth-order adaptive SAM",
+      "author": "Refael",
+      "year": "2026",
+      "journal-title": "Trans. Mach. Learn. Res."
+    },
+    {
+      "key": "ref58",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.18653/v1/2025.emnlp-main.271"
+    },
+    {
+      "key": "ref59",
+      "article-title": "Towards fast LLM fine-tuning through zeroth-order optimization with projected gradient-aligned perturbations",
+      "author": "Mi",
+      "year": "2025"
+    },
+    {
+      "key": "ref60",
+      "first-page": "61121",
+      "article-title": "GaLore: Memory-efficient LLM training by gradient low-rank projection",
+      "volume-title": "Proc. Int. Conf. Mach. Learn.",
+      "author": "Zhao"
+    },
+    {
+      "key": "ref61",
+      "article-title": "RoBERTa: A robustly optimized bert pretraining approach",
+      "author": "Liu",
+      "year": "2019"
+    },
+    {
+      "key": "ref62",
+      "article-title": "Mixtral of experts",
+      "author": "Jiang",
+      "year": "2024"
+    },
+    {
+      "key": "ref63",
+      "article-title": "OLMoE: Open mixture-of-experts language models",
+      "volume-title": "Proc. Int. Conf. Learn. Representations",
+      "author": "Muennighoff"
+    },
+    {
+      "key": "ref64",
+      "article-title": "LoRA: Low-rank adaptation of large language models",
+      "volume-title": "Proc. Int. Conf. Learn. Representations",
+      "author": "Hu"
+    }
+  ],
+  "container-title": [
+    "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+  ],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx8/34/11843687/11691289.pdf?arnumber=11691289",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        12
+      ]
+    ],
+    "date-time": "2026-12-12T05:55:53Z",
+    "timestamp": 1797054953000
+  },
+  "score": 0.0,
+  "resource": {
+    "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/11691289/"
+    }
+  },
+  "issued": {
+    "date-parts": [
+      [
+        2027,
+        1
+      ]
+    ]
+  },
+  "references-count": 64,
+  "journal-issue": {
+    "issue": "1"
+  },
+  "URL": "https://doi.org/10.1109/tpami.2026.3734392",
+  "relation": {
+    "has-part": [
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1109/tpami.2026.3734392/mm1",
+        "asserted-by": "subject"
+      }
+    ]
+  },
+  "ISSN": [
+    "0162-8828",
+    "2160-9292",
+    "1939-3539"
+  ],
+  "issn-type": [
+    {
+      "value": "0162-8828",
+      "type": "print"
+    },
+    {
+      "value": "2160-9292",
+      "type": "electronic"
+    },
+    {
+      "value": "1939-3539",
+      "type": "electronic"
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2027,
+        1
+      ]
+    ]
+  }
+}

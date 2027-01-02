@@ -1,0 +1,78 @@
+{
+  "tezo": {
+    "repository": null,
+    "project": null,
+    "commit": null,
+    "status": "not_located",
+    "files": [],
+    "notes": "No paper-specific implementation located in the public author PDF or exact-title search. Read the algorithms and implementation sections.",
+    "experiments_executed": false
+  },
+  "spider": {
+    "repository": null,
+    "project": null,
+    "commit": null,
+    "status": "not_located",
+    "files": [],
+    "notes": "No paper-specific implementation located in the public author PDF or exact-title search. Read the algorithms and implementation sections.",
+    "experiments_executed": false
+  },
+  "laver": {
+    "repository": "https://github.com/XLearning-SCU/2026-TPAMI-LaverNet",
+    "project": null,
+    "commit": "2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3",
+    "status": "available_static_review",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "0eb0518f9a931049a071aa3e8bd17690e0bbb2098598a159f7852ea7abeeb73d",
+        "source_url": "https://raw.githubusercontent.com/XLearning-SCU/2026-TPAMI-LaverNet/2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3/README.md"
+      },
+      {
+        "path": "models/network_lavernet.py",
+        "sha256": "82b3a483e1b3dcc66d0277a823e51260a943349e88e7114fd8c50e2568925b21",
+        "source_url": "https://raw.githubusercontent.com/XLearning-SCU/2026-TPAMI-LaverNet/2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3/models/network_lavernet.py"
+      },
+      {
+        "path": "models/network_lavernet_release.py",
+        "sha256": "e1810f9eeaf44b302a09fb61cc25ff33a59e7d705816c1870ed5467b91907370",
+        "source_url": "https://raw.githubusercontent.com/XLearning-SCU/2026-TPAMI-LaverNet/2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3/models/network_lavernet_release.py"
+      },
+      {
+        "path": "data/video_tud_train.py",
+        "sha256": "5eba57a618190a1673f1df9f74c9a0e222d709ced9db5d5cde2577c33361cf12",
+        "source_url": "https://raw.githubusercontent.com/XLearning-SCU/2026-TPAMI-LaverNet/2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3/data/video_tud_train.py"
+      },
+      {
+        "path": "train.py",
+        "sha256": "79790ae24a9188ecd0bfc66af57993034ba8c2a2e59ca15f2e0f49c3ed7dd276",
+        "source_url": "https://raw.githubusercontent.com/XLearning-SCU/2026-TPAMI-LaverNet/2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3/train.py"
+      },
+      {
+        "path": "test.py",
+        "sha256": "1f0895406a8de2286f46677d4639b6fd3be5763f318d05b33c02215819573719",
+        "source_url": "https://raw.githubusercontent.com/XLearning-SCU/2026-TPAMI-LaverNet/2b04b9e72434e130275ce1f2ca5b83ba5a30f3f3/test.py"
+      }
+    ],
+    "notes": "Read public training and testing entry points, video degradation loader, and recurrent propagation network.",
+    "experiments_executed": false
+  },
+  "affect": {
+    "repository": null,
+    "project": null,
+    "commit": null,
+    "status": "not_located",
+    "files": [],
+    "notes": "No paper-specific implementation located in the public author PDF or exact-title search. Read the algorithms and implementation sections.",
+    "experiments_executed": false
+  },
+  "dre": {
+    "repository": null,
+    "project": null,
+    "commit": null,
+    "status": "not_located",
+    "files": [],
+    "notes": "No paper-specific implementation located in the public author PDF or exact-title search. Read the algorithms and implementation sections.",
+    "experiments_executed": false
+  }
+}
