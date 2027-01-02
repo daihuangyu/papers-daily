@@ -1,0 +1,518 @@
+{
+  "date": "2027-01-02",
+  "direction": "OPSD",
+  "topic": "裁剪信号、推理收尾与多轮反馈",
+  "timezone": "Asia/Shanghai",
+  "window_start": "2026-12-02",
+  "window_end": "2027-01-02",
+  "target_count": 5,
+  "actual_count": 5,
+  "shortfall_reason": null,
+  "search": {
+    "as_of_beijing": "2027-01-02T09:15:00+08:00",
+    "arxiv_submitted_queries": {
+      "A": "(ti:\"on-policy distillation\" OR abs:\"on-policy distillation\" OR abs:\"on-policy self-distillation\" OR abs:\"on-policy knowledge distillation\" OR ti:\"self-distillation\" OR abs:\"on policy self distillation\") AND submittedDate:[202612011600 TO 202701020115]",
+      "B": "(abs:\"online distillation\" OR abs:\"online self-distillation\" OR abs:\"rollout distillation\" OR abs:\"on-policy imitation learning\" OR abs:\"DAgger\" OR abs:\"on-policy distill\" OR abs:\"distill on-policy\" OR abs:\"student-generated trajectories\" OR abs:\"loss on student\" OR abs:\"privileged teacher\") AND submittedDate:[202612011600 TO 202701020115]",
+      "C": "(abs:\"student rollouts\" OR abs:\"on-policy supervision\" OR abs:\"teacher logits\" OR abs:\"teacher feedback\" OR abs:\"self-distillation\" OR abs:\"distribution matching\" OR abs:\"diffusion distillation\") AND submittedDate:[202612011600 TO 202701020115]"
+    },
+    "arxiv_api": {
+      "A": {
+        "count_retrieved": 200,
+        "count_in_window": 200,
+        "already_indexed": 120,
+        "earlier_publications_revised_in_window": 0,
+        "snapshot_sha256": "c99d844a6206542e7e7c6ff2a424315672d28e514a4054d609a42996f76e3f98"
+      },
+      "B": {
+        "count_retrieved": 213,
+        "count_in_window": 213,
+        "already_indexed": 87,
+        "earlier_publications_revised_in_window": 0,
+        "snapshot_sha256": "8616f0c7daba82cf1b383fbcd5ab057fb59a39d4125ba5b625c1dfe42dc43fa6"
+      },
+      "C": {
+        "count_retrieved": 200,
+        "count_in_window": 200,
+        "already_indexed": 61,
+        "earlier_publications_revised_in_window": 0,
+        "snapshot_sha256": "fd46c71bcfc6c15c3f7abc18bf9e0a9a6c664c3aa5c8948187cac3c8560f3b93"
+      }
+    },
+    "arxiv_updated_date_query": "(ti:\"on-policy distillation\" OR abs:\"on-policy distillation\" OR abs:\"on-policy self-distillation\" OR abs:\"on-policy knowledge distillation\" OR ti:\"self-distillation\" OR abs:\"on policy self distillation\")",
+    "arxiv_updated_date_scan": {
+      "count_retrieved": 500,
+      "count_in_window": 302,
+      "already_indexed": 135,
+      "earlier_publications_revised_in_window": 102,
+      "snapshot_sha256": "9a4b4f232e43c1467415bc7cde6d311098a611fc38a53e6f45296acb74bf7b2c"
+    },
+    "scan_basis": "Current arXiv submission and revision Atom feeds plus literature search. All selected v1 abstracts and PDFs were verified. See each source for the date evidence and category first announcements and original submission timestamps.",
+    "nearest_historical_title_by_arxiv_id": {
+      "2612.50068": {
+        "similarity": 0.621,
+        "title": "Turning Multi-Agent Communication into Token-Level Credit with On Policy Self Distillation"
+      },
+      "2612.49677": {
+        "similarity": 0.466,
+        "title": "Rethinking Reasoning Effort Training in Large Language Models: On-Policy Distillation or Reinforcement Learning?"
+      },
+      "2612.46160": {
+        "similarity": 0.443,
+        "title": "Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts"
+      },
+      "2612.45922": {
+        "similarity": 0.46,
+        "title": "WebArbiter: A Principle-Guided Reasoning Process Reward Model for Web Agents"
+      },
+      "2612.45732": {
+        "similarity": 0.468,
+        "title": "Which Successes Make Good References? Action-Sequence Alignment for Multi-Turn On-Policy Distillation"
+      }
+    },
+    "compared_global_manifests": 132,
+    "compared_global_records": 660,
+    "eligibility_decisions": [
+      "Exclude matches by version-free arXiv ID, DOI, normalized title and canonical URL across all directions.",
+      "Included papers focus on student-generated prefixes or closed-loop self-generated labels, and investigate how training states and supervision affect model outcomes.",
+      "Excluded PREACT and FS-OPSD because public ICLR 2027 reviews predate the window, and C2W because its core update is self-verification RL and rescue trajectories rather than same-prefix on-policy distillation."
+    ]
+  },
+  "sources": [
+    {
+      "id": "arxiv:2612.50068",
+      "type": "paper",
+      "title": "Turning Disagreement Into Supervision: Clipped-Token Suppression in On-Policy Self-Distillation",
+      "published": "2027-01-01",
+      "url": "https://arxiv.org/abs/2612.50068",
+      "arxiv_id": "2612.50068",
+      "doi": "10.48550/arXiv.2612.50068",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.50068",
+        "https://doi.org/10.48550/arXiv.2612.50068"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.50068",
+      "listing_category": "cs.CL",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.50068v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "20c9d81c23881e8ce14226ad64e18b140d5d573cb01ba03e36d73980953dc599"
+      },
+      "publication_evidence_snapshot_sha256": "467099689e3f10689eed57802d60450b3a8b753e15442f96b43e70ba507357c8",
+      "arxiv_v1_submitted_at_utc": "2026-12-31T08:45:48+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-31T16:45:48+08:00",
+      "submission_history": "From: Yuan Lei [ view email ] [v1] Thu, 31 Dec 2026 08:45:48 UTC (215 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.50068v1",
+      "read_version": "v1",
+      "source_pdf_pages": 21,
+      "source_pdf_sha256": "3f669b29f843a4ace384ae831f0b01a9b5d03cc146fb8267e24bbd0082eef686",
+      "code_status": "No paper-specific public implementation located.",
+      "figures": [
+        {
+          "file": "assets/clip-fig1.png",
+          "arxiv_id": "2612.50068",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.115,
+            0.087,
+            0.889,
+            0.39
+          ],
+          "sha256": "e5015e1389c2b4f0ae62c96e19c11173294b42bda73f0e89567f2f978a875415",
+          "source_url": "https://arxiv.org/pdf/2612.50068v1"
+        },
+        {
+          "file": "assets/clip-table2.png",
+          "arxiv_id": "2612.50068",
+          "page": 5,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.506,
+            0.082,
+            0.889,
+            0.268
+          ],
+          "sha256": "561bd4a35613afa5820c01b4c8832d6d5fbc8c9eee28f1aa9286796bd74e0a51",
+          "source_url": "https://arxiv.org/pdf/2612.50068v1"
+        },
+        {
+          "file": "assets/clip-table4.png",
+          "arxiv_id": "2612.50068",
+          "page": 7,
+          "paper_figure": "Table 4",
+          "crop_box_normalized": [
+            0.113,
+            0.077,
+            0.893,
+            0.325
+          ],
+          "sha256": "9eb64ef8089b3325bd7ce9c2ae6e3ea218b7fb65e0d629cef68c28d5122990a6",
+          "source_url": "https://arxiv.org/pdf/2612.50068v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located"
+    },
+    {
+      "id": "arxiv:2612.49677",
+      "type": "paper",
+      "title": "Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery",
+      "published": "2027-01-01",
+      "url": "https://arxiv.org/abs/2612.49677",
+      "arxiv_id": "2612.49677",
+      "doi": "10.48550/arXiv.2612.49677",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.49677",
+        "https://doi.org/10.48550/arXiv.2612.49677"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.49677",
+      "listing_category": "cs.CL",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.49677v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "20c9d81c23881e8ce14226ad64e18b140d5d573cb01ba03e36d73980953dc599"
+      },
+      "publication_evidence_snapshot_sha256": "49f4eb074a23c88574021376fc58ac6d2004a8d5d742135528386a91b19fae42",
+      "arxiv_v1_submitted_at_utc": "2026-12-31T03:22:46+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-31T11:22:46+08:00",
+      "submission_history": "From: YuanShuo Wang [ view email ] [v1] Thu, 31 Dec 2026 03:22:46 UTC (164 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.49677v1",
+      "read_version": "v1",
+      "source_pdf_pages": 20,
+      "source_pdf_sha256": "1197d19ef51239e05ad4f86cd2363d6be0ec1ad7c24f5d912616825721cb4b5c",
+      "code_status": "Verified author repository root has src, scripts, tests and results. No independent run.",
+      "figures": [
+        {
+          "file": "assets/occ-fig1.png",
+          "arxiv_id": "2612.49677",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.111,
+            0.116,
+            0.896,
+            0.487
+          ],
+          "sha256": "4640ba07455c30bf0b9dd6569adfa8205cc261de1b66066f8e53cd18a69a3c86",
+          "source_url": "https://arxiv.org/pdf/2612.49677v1"
+        },
+        {
+          "file": "assets/occ-fig2.png",
+          "arxiv_id": "2612.49677",
+          "page": 5,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.111,
+            0.089,
+            0.893,
+            0.439
+          ],
+          "sha256": "e44e283ee3fbe125376a7b3e0f6c4cb5cc8410cb783ab90116c8c3e5046e5acc",
+          "source_url": "https://arxiv.org/pdf/2612.49677v1"
+        },
+        {
+          "file": "assets/occ-table2.png",
+          "arxiv_id": "2612.49677",
+          "page": 6,
+          "paper_figure": "Table 2",
+          "crop_box_normalized": [
+            0.112,
+            0.078,
+            0.897,
+            0.472
+          ],
+          "sha256": "2bb14a20643b45d94bbc3c50a07333285d7f6fb39e45903f1bfc0485a55f6ab7",
+          "source_url": "https://arxiv.org/pdf/2612.49677v1"
+        }
+      ],
+      "code_url": "https://github.com/Chosen-David/overthinking-contagion-collapse",
+      "code_snapshot_sha256": {
+        "occ-repo.json": "a5ed70f779c9da34bdf52fb3bb17c903ccb89b7d5febcaa46072c0633ab15319"
+      },
+      "code_release_status": "public_source_verified",
+      "code_root_entries": [
+        ".gitignore",
+        "CONTRIBUTING.md",
+        "LICENSE",
+        "README.md",
+        "SHA256SUMS.json",
+        "examples",
+        "pyproject.toml",
+        "requirements.txt",
+        "results",
+        "scripts",
+        "src",
+        "tests"
+      ]
+    },
+    {
+      "id": "arxiv:2612.46160",
+      "type": "paper",
+      "title": "Keepace.ai 1.5: Better Workout Design by Internalizing Domain Expertise",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.46160",
+      "arxiv_id": "2612.46160",
+      "doi": "10.48550/arXiv.2612.46160",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.46160",
+        "https://doi.org/10.48550/arXiv.2612.46160"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.46160",
+      "listing_category": "cs.CL",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.46160v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "20c9d81c23881e8ce14226ad64e18b140d5d573cb01ba03e36d73980953dc599"
+      },
+      "publication_evidence_snapshot_sha256": "0975206d25e273683273a7d721ce661b5bf29444e871baeff71b2b9954f19b2c",
+      "arxiv_v1_submitted_at_utc": "2026-12-29T08:05:16+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-29T16:05:16+08:00",
+      "submission_history": "From: Bowen Wu [ view email ] [v1] Tue, 29 Dec 2026 08:05:16 UTC (165 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.46160v1",
+      "read_version": "v1",
+      "source_pdf_pages": 31,
+      "source_pdf_sha256": "4944c5d86e426367076b2df713512589e207bb8b5df7f54735f8edbc3e84b2d8",
+      "code_status": "No complete public code, weights, or internal QC dataset located.",
+      "figures": [
+        {
+          "file": "assets/keep-fig4.png",
+          "arxiv_id": "2612.46160",
+          "page": 13,
+          "paper_figure": "Figure 4",
+          "crop_box_normalized": [
+            0.166,
+            0.081,
+            0.835,
+            0.422
+          ],
+          "sha256": "d43adaed1bada6f75041fe5c08391415d812758c69d5553bedf64a053e5ca430",
+          "source_url": "https://arxiv.org/pdf/2612.46160v1"
+        },
+        {
+          "file": "assets/keep-fig5.png",
+          "arxiv_id": "2612.46160",
+          "page": 17,
+          "paper_figure": "Figure 5",
+          "crop_box_normalized": [
+            0.166,
+            0.316,
+            0.836,
+            0.59
+          ],
+          "sha256": "f907366ae628dd42cdfa7454d0be5daf04fade2d7fd46e3440ae39d9fe182e6b",
+          "source_url": "https://arxiv.org/pdf/2612.46160v1"
+        }
+      ],
+      "code_url": null,
+      "code_release_status": "not_located"
+    },
+    {
+      "id": "arxiv:2612.45922",
+      "type": "paper",
+      "title": "PREVENT: Preventing Premature Handoff in Service Agents",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.45922",
+      "arxiv_id": "2612.45922",
+      "doi": "10.1145/3862322.3877545",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.45922",
+        "https://doi.org/10.48550/arXiv.2612.45922",
+        "https://doi.org/10.1145/3862322.3877545"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.45922",
+      "listing_category": "cs.CL",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.45922v1"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000": "20c9d81c23881e8ce14226ad64e18b140d5d573cb01ba03e36d73980953dc599"
+      },
+      "publication_evidence_snapshot_sha256": "b16d421663b758dec79fb62237cdd5cd3df197ec0547ec925dddeb4ae7673a2e",
+      "arxiv_v1_submitted_at_utc": "2026-12-29T04:37:30+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-29T12:37:30+08:00",
+      "submission_history": "From: Minseong Hwang [ view email ] [v1] Tue, 29 Dec 2026 04:37:30 UTC (65 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.45922v1",
+      "read_version": "v1",
+      "source_pdf_pages": 5,
+      "source_pdf_sha256": "61a025a895b3dd5af29c82164ae8c3f4da66dc6c02a295282275de8e916a55fc",
+      "code_status": "Author-linked public URL returned 404 in this run.",
+      "figures": [
+        {
+          "file": "assets/prevent-fig1.png",
+          "arxiv_id": "2612.45922",
+          "page": 2,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.083,
+            0.101,
+            0.487,
+            0.458
+          ],
+          "sha256": "179cff96c6145d80dc1f467b01c82dc85ffa465174ad4bffc31913b955109a84",
+          "source_url": "https://arxiv.org/pdf/2612.45922v1"
+        },
+        {
+          "file": "assets/prevent-table1.png",
+          "arxiv_id": "2612.45922",
+          "page": 4,
+          "paper_figure": "Table 1",
+          "crop_box_normalized": [
+            0.086,
+            0.102,
+            0.916,
+            0.3
+          ],
+          "sha256": "8af86d181e1b7115d58a2ced94fe078f27fd85102d8256113017307674eab70f",
+          "source_url": "https://arxiv.org/pdf/2612.45922v1"
+        }
+      ],
+      "arxiv_doi": "10.48550/arXiv.2612.45922",
+      "code_url": "https://github.com/ldilab/prevent",
+      "code_snapshot_sha256": {
+        "prevent-repo.json": "0f74c8b9c1f03a2b9d2da1ebe4f7c027ecb616202d539401c259562157c5a216"
+      },
+      "code_release_status": "linked_contents_unverified",
+      "code_api_message": "Not Found"
+    },
+    {
+      "id": "arxiv:2612.45732",
+      "type": "paper",
+      "title": "Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog",
+      "published": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.45732",
+      "arxiv_id": "2612.45732",
+      "doi": "10.48550/arXiv.2612.45732",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.45732",
+        "https://doi.org/10.48550/arXiv.2612.45732"
+      ],
+      "publication_date_basis": "Official category first-announcement heading, corroborated by arXiv submission history and v1 PDF.",
+      "first_announcement_observed_in_category_listing": true,
+      "publication_evidence_url": "https://arxiv.org/abs/2612.45732",
+      "listing_category": "cs.LG",
+      "date_corroboration_urls": [
+        "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+        "https://arxiv.org/html/2612.45732v1",
+        "https://neurips.cc/Conferences/2026/Dates"
+      ],
+      "date_evidence_snapshot_sha256": {
+        "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000": "9f1bcb7efad9c7b0e180427d632254c963fb26d907f4f3cdba04488431247d51"
+      },
+      "publication_evidence_snapshot_sha256": "af10c2656062cb6098278e73caa344eb70deb5553113c32eefb7f574cd200c54",
+      "arxiv_v1_submitted_at_utc": "2026-12-29T01:06:27+00:00",
+      "arxiv_v1_submitted_at_beijing": "2026-12-29T09:06:27+08:00",
+      "submission_history": "From: Siddharth Sabata [ view email ] [v1] Tue, 29 Dec 2026 01:06:27 UTC (170 KB)",
+      "pdf_url": "https://arxiv.org/pdf/2612.45732v1",
+      "read_version": "v1",
+      "source_pdf_pages": 8,
+      "source_pdf_sha256": "e6bc4a30cf9fa3c8c60337619f12a210f8b45f390925d936656cb11de28a77c4",
+      "code_status": "No paper-specific public training release located. NeurIPS 2026 workshop date range is also within the review window.",
+      "figures": [
+        {
+          "file": "assets/dialog-fig1.png",
+          "arxiv_id": "2612.45732",
+          "page": 1,
+          "paper_figure": "Figure 1",
+          "crop_box_normalized": [
+            0.173,
+            0.582,
+            0.826,
+            0.903
+          ],
+          "sha256": "c52abb86d9b3fafd925ea7699adf3b96b05eca9bb4a32894221672d6ef58dcfc",
+          "source_url": "https://arxiv.org/pdf/2612.45732v1"
+        },
+        {
+          "file": "assets/dialog-fig2.png",
+          "arxiv_id": "2612.45732",
+          "page": 4,
+          "paper_figure": "Figure 2",
+          "crop_box_normalized": [
+            0.17,
+            0.093,
+            0.836,
+            0.332
+          ],
+          "sha256": "a39499421dbf748d5637c217513a6d5772a97bbe895d599d6d76a22ec5637d71",
+          "source_url": "https://arxiv.org/pdf/2612.45732v1"
+        }
+      ],
+      "first_announcement_scope": "arXiv first announcement. Paper lists the NeurIPS 2026 BiAlign Workshop.",
+      "code_url": null,
+      "code_release_status": "not_located"
+    }
+  ],
+  "auxiliary_sources": [
+    "https://thinkingmachines.ai/blog/on-policy-distillation/",
+    "https://huggingface.co/docs/trl/distillation_trainer",
+    "https://docs.pytorch.org/tutorials/beginner/knowledge_distillation_tutorial.html",
+    "https://proceedings.mlr.press/v15/ross11a.html",
+    "https://huggingface.co/docs/trl/grpo_trainer"
+  ],
+  "review": {
+    "pages": 12,
+    "prose_code_table_fragments_checked": 164,
+    "original_figures_and_tables": 12,
+    "original_image_pixels_matched": 12,
+    "unique_formulas": 96,
+    "math_occurrences": 101,
+    "display_formula_occurrences": 7,
+    "embedded_cjk_fonts": [
+      "/AAAAAA+STSongti-TC-Bold",
+      "/AAAAAB+STSongti-TC-Bold",
+      "/AAAAAC+STSongti-TC-Bold"
+    ],
+    "quick_read_link_destination_pages": [
+      1,
+      3,
+      6,
+      8,
+      10
+    ],
+    "page_bounds_checked": true,
+    "all_pages_rendered": true,
+    "page_renderer": "PDFium",
+    "markdown_sha256": "7139e5acdc4c18d9aab517f0121d933fe82970571fe41a868abd121bb32f919f",
+    "pdf_sha256": "9a8543f2762c26a197d85eb122a428946bab6448846d7356a267d6101a395698"
+  },
+  "artifact_sha256": {
+    "assets/QA.md": "7b60b18ba7e5b40dda14afe2486cce836d341c817a046f90a34ec271f8040a2b",
+    "assets/SOURCES.md": "1288875100937d7d9d3e81be2b980cbec1a9667fce64d7eb99fd75aea2dd5208",
+    "assets/clip-fig1.png": "e5015e1389c2b4f0ae62c96e19c11173294b42bda73f0e89567f2f978a875415",
+    "assets/clip-table2.png": "561bd4a35613afa5820c01b4c8832d6d5fbc8c9eee28f1aa9286796bd74e0a51",
+    "assets/clip-table4.png": "9eb64ef8089b3325bd7ce9c2ae6e3ea218b7fb65e0d629cef68c28d5122990a6",
+    "assets/dialog-fig1.png": "c52abb86d9b3fafd925ea7699adf3b96b05eca9bb4a32894221672d6ef58dcfc",
+    "assets/dialog-fig2.png": "a39499421dbf748d5637c217513a6d5772a97bbe895d599d6d76a22ec5637d71",
+    "assets/keep-fig4.png": "d43adaed1bada6f75041fe5c08391415d812758c69d5553bedf64a053e5ca430",
+    "assets/keep-fig5.png": "f907366ae628dd42cdfa7454d0be5daf04fade2d7fd46e3440ae39d9fe182e6b",
+    "assets/math-manifest.json": "79608fa0f47c6eb5ac750f3f8dd8739fa84b3c621c0ae8d98a36305cbeda5b20",
+    "assets/occ-fig1.png": "4640ba07455c30bf0b9dd6569adfa8205cc261de1b66066f8e53cd18a69a3c86",
+    "assets/occ-fig2.png": "e44e283ee3fbe125376a7b3e0f6c4cb5cc8410cb783ab90116c8c3e5046e5acc",
+    "assets/occ-table2.png": "2bb14a20643b45d94bbc3c50a07333285d7f6fb39e45903f1bfc0485a55f6ab7",
+    "assets/prevent-fig1.png": "179cff96c6145d80dc1f467b01c82dc85ffa465174ad4bffc31913b955109a84",
+    "assets/prevent-table1.png": "8af86d181e1b7115d58a2ced94fe078f27fd85102d8256113017307674eab70f",
+    "assets/render_report.py": "cb3e070ecbede04e133de7bde2d8c9e77b339aef8e7cb7b8841841453d00f11c",
+    "report.md": "7139e5acdc4c18d9aab517f0121d933fe82970571fe41a868abd121bb32f919f",
+    "report.pdf": "9a8543f2762c26a197d85eb122a428946bab6448846d7356a267d6101a395698"
+  }
+}
