@@ -2,6 +2,421 @@
   "schema_version": 2,
   "sources": [
     {
+      "id": "arxiv:2612.50856",
+      "type": "paper",
+      "arxiv_id": "2612.50856",
+      "doi": "10.48550/arXiv.2612.50856",
+      "title": "Multi-Turn Hierarchical Policies with Consensus Distillation for Dense Video Captioning",
+      "published": "2027-01-01",
+      "submitted_utc": "2026-12-31T16:41:33Z",
+      "url": "https://arxiv.org/abs/2612.50856",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.50856",
+        "https://doi.org/10.48550/arXiv.2612.50856"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.50856v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50856v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "code_url": null,
+      "code_verification": "No dedicated public author code verified. Paper provides a training and evaluation appendix.",
+      "pdf_sha256": "0f88e6bf380b071d0154d06d40d441e15fc205d3aff2fb620ee205b2704a7463",
+      "figures": [
+        {
+          "file": "assets/hico-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.08,
+            0.07474226804123711,
+            0.8966666666666666,
+            0.29381443298969073
+          ],
+          "size": [
+            1125,
+            391
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.50856v1",
+          "png_sha256": "6ba334e3ab63b0e304147790ef13842cb188d803a47a21516a5df5c3de4181be"
+        },
+        {
+          "file": "assets/hico-main.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.07989690721649484,
+            0.89,
+            0.35309278350515466
+          ],
+          "size": [
+            1111,
+            487
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.50856v1",
+          "png_sha256": "0783b5fdcf10430cffba3b71e9a607cbfe5f1123590d9c676e79ffa62951e0f9"
+        },
+        {
+          "file": "assets/hico-ablation.png",
+          "paper_figure": "Table 2",
+          "page": 7,
+          "crop_normalized": [
+            0.07666666666666666,
+            0.07731958762886598,
+            0.9066666666666666,
+            0.27319587628865977
+          ],
+          "size": [
+            1142,
+            349
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.50856v1",
+          "png_sha256": "bb64f9fd2425dd2b052629677fb4e4be34c6888d51b90d4271a59440bda95256"
+        }
+      ],
+      "folder": "VLM/2027-01-02",
+      "aliases": [
+        "arxiv:2612.50856",
+        "doi:10.48550/arxiv.2612.50856",
+        "id:arxiv:2612.50856",
+        "title:multiturnhierarchicalpolicieswithconsensusdistillationfordensevideocaptioning",
+        "url:https://arxiv.org/abs/2612.50856",
+        "url:https://doi.org/10.48550/arxiv.2612.50856"
+      ]
+    },
+    {
+      "id": "arxiv:2612.47971",
+      "type": "paper",
+      "arxiv_id": "2612.47971",
+      "doi": "10.48550/arXiv.2612.47971",
+      "title": "Game as Environment: Advancing Spatial Reasoning in VLMs with a 3D Open-World Game",
+      "published": "2026-12-30",
+      "submitted_utc": "2026-12-30T08:05:50Z",
+      "url": "https://arxiv.org/abs/2612.47971",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.47971",
+        "https://doi.org/10.48550/arXiv.2612.47971"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.47971v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47971v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": "https://github.com/zecongtang0410/Game-as-Environment",
+      "code_verification": "Official project repository returned HTTP 200; README and assets were visible, full engine not verified.",
+      "pdf_sha256": "adba09a0193c2202cc2c62515e063af40f33fe762fa08b2647286b9756ee5603",
+      "figures": [
+        {
+          "file": "assets/game-method.png",
+          "paper_figure": "Figure 1",
+          "page": 3,
+          "crop_normalized": [
+            0.10666666666666667,
+            0.08247422680412371,
+            0.9,
+            0.47164948453608246
+          ],
+          "size": [
+            1092,
+            693
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.47971v1",
+          "png_sha256": "b9b43ff3169c4065484be30509986811e1902d32e975e692f5756643a45383bc"
+        },
+        {
+          "file": "assets/game-main.png",
+          "paper_figure": "Table 1",
+          "page": 7,
+          "crop_normalized": [
+            0.10666666666666667,
+            0.08762886597938144,
+            0.8966666666666666,
+            0.4639175257731959
+          ],
+          "size": [
+            1088,
+            671
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.47971v1",
+          "png_sha256": "3bf3e79ca60b3711196c8cec8e3899b38ba4389bf237ed92ff373e71439d6a14"
+        },
+        {
+          "file": "assets/game-scale.png",
+          "paper_figure": "Figure 3 and Table 2",
+          "page": 9,
+          "crop_normalized": [
+            0.11,
+            0.09536082474226804,
+            0.8966666666666666,
+            0.5773195876288659
+          ],
+          "size": [
+            1084,
+            859
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.47971v1",
+          "png_sha256": "e8b25f71d8d20819e924beda3ee0a86df4cb1dc605c09e17ed682cfd7a228a7e"
+        }
+      ],
+      "folder": "VLM/2027-01-02",
+      "aliases": [
+        "arxiv:2612.47971",
+        "doi:10.48550/arxiv.2612.47971",
+        "id:arxiv:2612.47971",
+        "title:gameasenvironmentadvancingspatialreasoninginvlmswitha3dopenworldgame",
+        "url:https://arxiv.org/abs/2612.47971",
+        "url:https://doi.org/10.48550/arxiv.2612.47971"
+      ]
+    },
+    {
+      "id": "arxiv:2612.47743",
+      "type": "paper",
+      "arxiv_id": "2612.47743",
+      "doi": "10.48550/arXiv.2612.47743",
+      "title": "ChrestoMed: Designing the Dataset to train a 2B Vision-Language Model for the MMBU Challenge",
+      "published": "2026-12-30",
+      "submitted_utc": "2026-12-30T04:39:01Z",
+      "url": "https://arxiv.org/abs/2612.47743",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.47743",
+        "https://doi.org/10.48550/arXiv.2612.47743"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.47743v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47743v1",
+      "read_version": "v1",
+      "paper_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "code_url": "https://github.com/akaliutau/chrestomed",
+      "code_verification": "Author repository returned HTTP 200 with chrestomed package, configs, data and docs. Not rerun.",
+      "pdf_sha256": "960e816fb1de45306c9c4f994bda535070decb8355346d762f14ea0787ef1079",
+      "figures": [
+        {
+          "file": "assets/med-method.png",
+          "paper_figure": "Figure 1",
+          "page": 2,
+          "crop_normalized": [
+            0.08666666666666667,
+            0.07989690721649484,
+            0.91,
+            0.16494845360824742
+          ],
+          "size": [
+            1134,
+            152
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.47743v1",
+          "png_sha256": "f78632be594482a5d806f77ac0adb32024dc1b379df93cc43b73ed43847098d3"
+        },
+        {
+          "file": "assets/med-main.png",
+          "paper_figure": "Table 2",
+          "page": 4,
+          "crop_normalized": [
+            0.16666666666666666,
+            0.07989690721649484,
+            0.9233333333333333,
+            0.3015463917525773
+          ],
+          "size": [
+            1041,
+            395
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.47743v1",
+          "png_sha256": "ac2d3c064d6d43359a14aa2c30b5b7097a66436933467739a6c0abccffd07960"
+        },
+        {
+          "file": "assets/med-ablation.png",
+          "paper_figure": "Figure 2",
+          "page": 5,
+          "crop_normalized": [
+            0.07333333333333333,
+            0.08247422680412371,
+            0.9166666666666666,
+            0.40463917525773196
+          ],
+          "size": [
+            1161,
+            574
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.47743v1",
+          "png_sha256": "378d9d821c45651e7039d1519f483f4155f6b70f3a1b14e542ab725ab48c9933"
+        }
+      ],
+      "folder": "VLM/2027-01-02",
+      "aliases": [
+        "arxiv:2612.47743",
+        "doi:10.48550/arxiv.2612.47743",
+        "id:arxiv:2612.47743",
+        "title:chrestomeddesigningthedatasettotraina2bvisionlanguagemodelforthemmbuchallenge",
+        "url:https://arxiv.org/abs/2612.47743",
+        "url:https://doi.org/10.48550/arxiv.2612.47743"
+      ]
+    },
+    {
+      "id": "arxiv:2612.50862",
+      "type": "paper",
+      "arxiv_id": "2612.50862",
+      "doi": "10.48550/arXiv.2612.50862",
+      "title": "Splice: Vision-Language Models Share Perception, Not Reasoning",
+      "published": "2027-01-01",
+      "submitted_utc": "2026-12-31T16:44:38Z",
+      "url": "https://arxiv.org/abs/2612.50862",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.50862",
+        "https://doi.org/10.48550/arXiv.2612.50862"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.50862v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50862v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "No dedicated public implementation verified. The paper describes calibration, linear solver, and controlled comparisons.",
+      "pdf_sha256": "18c9c801e50dfa9dfd261507e8c2c06298c102d4a02d718f3fe2e1ba0e078d6f",
+      "figures": [
+        {
+          "file": "assets/splice-method.png",
+          "paper_figure": "Figure 2",
+          "page": 2,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.08247422680412371,
+            0.9,
+            0.25773195876288657
+          ],
+          "size": [
+            1124,
+            312
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.50862v1",
+          "png_sha256": "96351b7a8e5f63a812c5aadd7ca17d887a69c11781c479ea1fb8b1dfb6390249"
+        },
+        {
+          "file": "assets/splice-main.png",
+          "paper_figure": "Table 2",
+          "page": 5,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.07989690721649484,
+            0.8933333333333333,
+            0.2551546391752577
+          ],
+          "size": [
+            1115,
+            313
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.50862v1",
+          "png_sha256": "1e3ae236778ab857bcfbb9813af18563604b1615431dd225eb4c14f2a0233444"
+        },
+        {
+          "file": "assets/splice-ablation.png",
+          "paper_figure": "Tables 5–6",
+          "page": 9,
+          "crop_normalized": [
+            0.08,
+            0.07989690721649484,
+            0.9,
+            0.3479381443298969
+          ],
+          "size": [
+            1129,
+            478
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.50862v1",
+          "png_sha256": "feb4ef97cfeb224a10156bf7737d138f2c6b1eefddd1f476f80d857ac078cde0"
+        }
+      ],
+      "folder": "VLM/2027-01-02",
+      "aliases": [
+        "arxiv:2612.50862",
+        "doi:10.48550/arxiv.2612.50862",
+        "id:arxiv:2612.50862",
+        "title:splicevisionlanguagemodelsshareperceptionnotreasoning",
+        "url:https://arxiv.org/abs/2612.50862",
+        "url:https://doi.org/10.48550/arxiv.2612.50862"
+      ]
+    },
+    {
+      "id": "arxiv:2612.43208",
+      "type": "paper",
+      "arxiv_id": "2612.43208",
+      "doi": "10.48550/arXiv.2612.43208",
+      "title": "DriveTime-R1: Enhancing VLMs for Temporal Grounding in Autonomous Driving Scenarios via Reinforcement Learning with Verifiable Rewards",
+      "published": "2026-12-24",
+      "submitted_utc": "2026-12-24T01:12:49Z",
+      "url": "https://arxiv.org/abs/2612.43208",
+      "canonical_urls": [
+        "https://arxiv.org/abs/2612.43208",
+        "https://doi.org/10.48550/arXiv.2612.43208"
+      ],
+      "publication_evidence_url": "https://arxiv.org/abs/2612.43208v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43208v1",
+      "read_version": "v1",
+      "paper_license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "code_url": null,
+      "code_verification": "Author abstract promises release. No official complete repository verified.",
+      "pdf_sha256": "8207d18e2469982b81c9c59adf4f9f13507f600c460864e79aaa1ab7f4b9d7e8",
+      "figures": [
+        {
+          "file": "assets/drive-method.png",
+          "paper_figure": "Figure 2",
+          "page": 2,
+          "crop_normalized": [
+            0.08,
+            0.08247422680412371,
+            0.9266666666666666,
+            0.28865979381443296
+          ],
+          "size": [
+            1166,
+            367
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.43208v1",
+          "png_sha256": "562d644dc153a0e8878238644982b64abde89062a16da5d03399c563275d0052"
+        },
+        {
+          "file": "assets/drive-main.png",
+          "paper_figure": "Table 1",
+          "page": 5,
+          "crop_normalized": [
+            0.08333333333333333,
+            0.08247422680412371,
+            0.49333333333333335,
+            0.4020618556701031
+          ],
+          "size": [
+            564,
+            569
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.43208v1",
+          "png_sha256": "5cdf666b2a55d39c08ab692c1b126a37dc557215cb4528a374f1ee5bd5ee093c"
+        },
+        {
+          "file": "assets/drive-ablation.png",
+          "paper_figure": "Table 3 and Figure 7",
+          "page": 8,
+          "crop_normalized": [
+            0.07666666666666666,
+            0.08247422680412371,
+            0.92,
+            0.22164948453608246
+          ],
+          "size": [
+            1161,
+            248
+          ],
+          "source_url": "https://arxiv.org/pdf/2612.43208v1",
+          "png_sha256": "3c80ce301ef0a008a19d6de4af933138d1eb3fc10d4e8a91e3344765ebd30edd"
+        }
+      ],
+      "folder": "VLM/2027-01-02",
+      "aliases": [
+        "arxiv:2612.43208",
+        "doi:10.48550/arxiv.2612.43208",
+        "id:arxiv:2612.43208",
+        "title:drivetimer1enhancingvlmsfortemporalgroundinginautonomousdrivingscenariosviareinforcementlearningwithverifiablerewards",
+        "url:https://arxiv.org/abs/2612.43208",
+        "url:https://doi.org/10.48550/arxiv.2612.43208"
+      ]
+    },
+    {
       "id": "arxiv:2612.49023",
       "type": "paper",
       "arxiv_id": "2612.49023",
@@ -78714,6 +79129,36 @@
     }
   ],
   "aliases": {
+    "arxiv:2612.50856": "VLM/2027-01-02",
+    "doi:10.48550/arxiv.2612.50856": "VLM/2027-01-02",
+    "id:arxiv:2612.50856": "VLM/2027-01-02",
+    "title:multiturnhierarchicalpolicieswithconsensusdistillationfordensevideocaptioning": "VLM/2027-01-02",
+    "url:https://arxiv.org/abs/2612.50856": "VLM/2027-01-02",
+    "url:https://doi.org/10.48550/arxiv.2612.50856": "VLM/2027-01-02",
+    "arxiv:2612.47971": "VLM/2027-01-02",
+    "doi:10.48550/arxiv.2612.47971": "VLM/2027-01-02",
+    "id:arxiv:2612.47971": "VLM/2027-01-02",
+    "title:gameasenvironmentadvancingspatialreasoninginvlmswitha3dopenworldgame": "VLM/2027-01-02",
+    "url:https://arxiv.org/abs/2612.47971": "VLM/2027-01-02",
+    "url:https://doi.org/10.48550/arxiv.2612.47971": "VLM/2027-01-02",
+    "arxiv:2612.47743": "VLM/2027-01-02",
+    "doi:10.48550/arxiv.2612.47743": "VLM/2027-01-02",
+    "id:arxiv:2612.47743": "VLM/2027-01-02",
+    "title:chrestomeddesigningthedatasettotraina2bvisionlanguagemodelforthemmbuchallenge": "VLM/2027-01-02",
+    "url:https://arxiv.org/abs/2612.47743": "VLM/2027-01-02",
+    "url:https://doi.org/10.48550/arxiv.2612.47743": "VLM/2027-01-02",
+    "arxiv:2612.50862": "VLM/2027-01-02",
+    "doi:10.48550/arxiv.2612.50862": "VLM/2027-01-02",
+    "id:arxiv:2612.50862": "VLM/2027-01-02",
+    "title:splicevisionlanguagemodelsshareperceptionnotreasoning": "VLM/2027-01-02",
+    "url:https://arxiv.org/abs/2612.50862": "VLM/2027-01-02",
+    "url:https://doi.org/10.48550/arxiv.2612.50862": "VLM/2027-01-02",
+    "arxiv:2612.43208": "VLM/2027-01-02",
+    "doi:10.48550/arxiv.2612.43208": "VLM/2027-01-02",
+    "id:arxiv:2612.43208": "VLM/2027-01-02",
+    "title:drivetimer1enhancingvlmsfortemporalgroundinginautonomousdrivingscenariosviareinforcementlearningwithverifiablerewards": "VLM/2027-01-02",
+    "url:https://arxiv.org/abs/2612.43208": "VLM/2027-01-02",
+    "url:https://doi.org/10.48550/arxiv.2612.43208": "VLM/2027-01-02",
     "arxiv:2612.49023": "VLM/2027-01-01",
     "doi:10.48550/arxiv.2612.49023": "VLM/2027-01-01",
     "id:arxiv:2612.49023": "VLM/2027-01-01",
